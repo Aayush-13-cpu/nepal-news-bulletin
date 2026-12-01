@@ -1,0 +1,439 @@
+#!/usr/bin/env python3
+"""Last-24h Nepali news scraper and asset harvester (Phase 1).
+
+news_24h.py <output_dossier_dir> [--hours 24] [--max-clips 8]
+
+feeds -> strict NPT window -> URL + headline (rapidfuzz) clustering -> 8 buckets -> top stories ->
+article text (trafilatura / newspaper4k over fetch_engine), lead images, official PDFs (Preeti/OCR), B-roll clips.
+Writes facts/breaking_24h_segmented.json plus images/, documents/, clips/ manifests that Phase 2 reads as-is.
+All downloads go through the shared scripts/fetch_engine.py and scripts/media_harvester.py.
+"""
+import os
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent.parent          # news_24h/
+PROJECT = HERE.parent
+_VENV_PY = PROJECT / ".venv/bin/python"
+if __name__ == "__main__" and sys.prefix == sys.base_prefix and _VENV_PY.exists():
+    os.execv(_VENV_PY, [str(_VENV_PY), *sys.argv])   # feedparser/trafilatura/rapidfuzz live in the project venv
+sys.path.insert(0, str(PROJECT / "scripts"))
+
+import argparse
+import calendar
+import html as htmllib
+import io
+import json
+import re
+import tempfile
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from types import SimpleNamespace
+from urllib.parse import quote_plus, urljoin, urlparse
+
+import feedparser
+import trafilatura
+from rapidfuzz import fuzz, process
+
+from audit_logger import log
+import fetch_engine
+import media_harvester as mh
+import source_harvester as sh
+
+NPT = timezone(timedelta(hours=5, minutes=45))
+SCHEMA_PATH = HERE / "sources/segments_schema.json"
+FEEDS_PATH = HERE / "sources/feeds_24h.json"
+WORKERS = 8
+SIMILARITY = 80                  # rapidfuzz token_sort_ratio threshold for "same story"
+MIN_TEXT_CHARS = 300
+IMG_TARGET_W, IMG_FLOOR_W = 600, 400
+CLIP_START, CLIP_END = "0:10", "0:40"   # 30 s, inside the 15-45 s B-roll window
+PDF_CATEGORY = "cat_3_money_corruption_and_corporate"   # registry category that approves nrb.org.np; *.gov.np is approved everywhere
+PUNCT = re.compile(r"[\"'‘’“”!?,.:;()\[\]{}|।॥–—\-/]+")
+YOUTUBE_ID = re.compile(r"(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=|shorts/)|youtu\.be/)([\w-]{11})")
+PDF_HREF = re.compile(r"""href=["']([^"'#?]+\.pdf)(?:[?#][^"']*)?["']""", re.I)
+STAGE = "news_24h"
+SOCIAL_PER_BUCKET = 5
+
+
+# ---------- feeds ----------
+
+def feed_url(feed, templates):
+    return feed.get("url") or templates[feed["lang"]].format(q=quote_plus(feed["q"]))
+
+
+def strip_html(value):
+    return " ".join(htmllib.unescape(re.sub(r"<[^>]+>", " ", value or "")).split())
+
+
+def to_item(entry, feed):
+    """One feed entry -> item dict, or None when it carries no date (fail-closed: undated items cannot prove recency)."""
+    stamp = entry.get("published_parsed") or entry.get("updated_parsed")
+    if not stamp or not entry.get("link") or not entry.get("title"):
+        return None
+    title, outlet = strip_html(entry["title"]), feed["name"]
+    if feed["kind"] == "google_news":
+        outlet = (entry.get("source") or {}).get("title") or outlet
+        title = title.removesuffix(f" - {outlet}").strip()
+    return {"title": title, "url": entry["link"], "outlet": outlet, "feed_id": feed["id"], "kind": feed["kind"],
+            "tier": feed["tier"], "lang": feed["lang"], "segment_hint": feed["segment"], "scope_hint": feed["scope"],
+            "summary": strip_html(entry.get("summary"))[:600],
+            "published": datetime.fromtimestamp(calendar.timegm(stamp), timezone.utc).astimezone(NPT)}
+
+
+def bluesky_entries(body, actor):
+    """Bluesky getAuthorFeed JSON -> feedparser-shaped entries (title, link, summary, published_parsed) so to_item works unchanged."""
+    entries = []
+    for row in json.loads(body).get("feed", []):
+        post = row["post"]
+        text, created = post["record"].get("text", "").strip(), post["record"].get("createdAt")
+        if not text or not created:
+            continue
+        stamp = datetime.fromisoformat(created.replace("Z", "+00:00"))
+        entries.append({"title": text.splitlines()[0][:200], "summary": text, "published_parsed": time.gmtime(stamp.timestamp()),
+                        "link": f"https://bsky.app/profile/{actor}/post/{post['uri'].rsplit('/', 1)[-1]}"})
+    return entries
+
+
+def poll(feed, templates, dossier):
+    if feed["kind"] == "bluesky":  # documented public AppView endpoint; search needs a login, author feeds do not
+        url = f"https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor={feed['actor']}&limit=50&filter=posts_no_replies"
+    else:
+        url = feed_url(feed, templates)
+    try:
+        fetched = fetch_engine.fetch(url, dossier, wayback_fallback=False)  # an archived feed is not "last 24h"
+        if feed["kind"] == "bluesky":
+            return feed, bluesky_entries(fetched["content"], feed["actor"]), None
+        parsed = feedparser.parse(fetched["content"])
+        if parsed.bozo and not parsed.entries:
+            raise fetch_engine.FetchError(f"unparseable feed: {parsed.bozo_exception}")
+        return feed, parsed.entries, None
+    except Exception as exc:  # one dead feed must never stop the run
+        return feed, [], f"{type(exc).__name__}: {exc}"
+
+
+# ---------- classify & cluster ----------
+
+def compile_schema(schema):
+    rx = lambda words: re.compile(r"\b(?:" + "|".join(re.escape(w) for w in words) + r")\b") if words else None
+    return {"segments": {name: (seg["keywords_ne"], rx(seg["keywords_en"])) for name, seg in schema["segments"].items()},
+            "order": schema["segment_order"], "national": schema["national_markers"], "foreign": schema["foreign_markers"]}
+
+
+def hits(text, ne_words, en_rx):
+    return sum(w in text for w in ne_words) + (len(set(en_rx.findall(text))) if en_rx else 0)
+
+
+def classify(item, rules):
+    """-> (segment, scope) or (None, None) when no segment keyword matches an 'auto' feed item."""
+    text = f"{item['title']} {item['summary']}".lower()
+    segment = item["segment_hint"]
+    if segment == "auto":
+        scores = [(hits(text, *rules["segments"][name]), -i, name) for i, name in enumerate(rules["order"])]
+        best = max(scores)
+        segment = best[2] if best[0] > 0 else None
+    scope = item["scope_hint"]
+    if scope == "auto":
+        if any(m in text for m in rules["national"]):
+            scope = "national"
+        elif any(m in text for m in rules["foreign"]):
+            scope = "international"
+        else:
+            scope = "national" if item["lang"] == "ne" else "international"
+    return (segment, scope) if segment else (None, None)
+
+
+def normalize(title):
+    return " ".join(PUNCT.sub(" ", title.lower()).split())
+
+
+def cluster(items):
+    """Same canonical URL or headline similarity >= SIMILARITY to any member -> one cluster. token_sort (not token_set) so short headlines don't swallow long ones."""
+    clusters, titles, owners, by_url = [], [], [], {}
+    for item in sorted(items, key=lambda i: i["published"], reverse=True):
+        key, title = sh.canonical_url(item["url"]), normalize(item["title"])
+        index = by_url.get(key)
+        if index is None and titles:
+            match = process.extractOne(title, titles, scorer=fuzz.token_sort_ratio, score_cutoff=SIMILARITY)
+            index = owners[match[2]] if match else None
+        if index is None:
+            clusters.append([])
+            index = len(clusters) - 1
+        clusters[index].append(item)
+        titles.append(title)
+        owners.append(index)
+        by_url[key] = index
+    return clusters
+
+
+def primary(members):
+    """Best member to read: a real article URL (not a Google News redirect), lowest tier, newest."""
+    return min(members, key=lambda i: (i["kind"] == "google_news", i["tier"], -i["published"].timestamp()))
+
+
+def velocity(members):
+    outlets = {m["outlet"].strip().lower() for m in members}
+    return len(outlets) + 3 * any(m["tier"] == 1 for m in members) + any(m["tier"] == 2 for m in members), sorted({m["outlet"] for m in members})
+
+
+# ---------- enrichment ----------
+
+def is_official(url):
+    host = (urlparse(url).hostname or "").lower()
+    return fetch_engine.is_gov_np(url) or host == "nrb.org.np" or host.endswith(".nrb.org.np")
+
+
+def extract(url, html):
+    text, via, top_image = trafilatura.extract(html, url=url, favor_precision=True) or "", "trafilatura", ""
+    try:
+        from newspaper import Article
+        article = Article(url)
+        article.download(input_html=html)
+        article.parse()
+        top_image = article.top_image or ""
+        if len(text) < MIN_TEXT_CHARS and len(article.text or "") > len(text):
+            text, via = article.text, "newspaper4k"
+    except Exception:  # newspaper4k is the fallback; trafilatura's result stands
+        pass
+    meta = trafilatura.extract_metadata(html, default_url=url)
+    images = [urljoin(url, u) for u in (getattr(meta, "image", None), top_image) if u]
+    return text.strip(), via, images
+
+
+def image_size(data):
+    from PIL import Image
+    with Image.open(io.BytesIO(data)) as img:
+        img.verify()  # rejects truncated/broken thumbnails
+    with Image.open(io.BytesIO(data)) as img:
+        return img.size
+
+
+def harvest_image(dossier, story, candidates):
+    best = None
+    for url in dict.fromkeys(candidates):
+        try:
+            fetched = fetch_engine.fetch(url, dossier, wayback_fallback=False)
+            if not fetched["content_type"].startswith("image/"):
+                continue
+            width, height = image_size(fetched["content"])
+        except Exception:  # broken or undecodable image: try the next candidate
+            continue
+        if width >= IMG_FLOOR_W and (best is None or width > best[1]):
+            best = (url, width, height, fetched)
+        if width >= IMG_TARGET_W:
+            break
+    if not best:
+        return None
+    url, width, height, fetched = best
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "img"
+        path.write_bytes(fetched["content"])
+        row = mh.store_image(dossier, path, mh.suffix_for(fetched["final_url"], fetched["content_type"]), source_url=url,
+                             wayback_url=fetched["wayback_url"], source_type="lead_image", fetched_via=fetched["fetched_via"],
+                             width=width, height=height, story_id=story["story_id"], article_url=story["url"])
+    return row["img_id"]
+
+
+def enrich(dossier, story, members):
+    """Text, lead image, official PDF links and embedded videos for one story. Never raises."""
+    started = time.monotonic()
+    text, via, images, pdfs, videos, read_url = "", "", [], [], [], ""
+    for member in [m for m in members if m["kind"] != "google_news"][:3]:
+        url = member["url"]
+        try:
+            fetched = fetch_engine.fetch(url, dossier)
+        except Exception as exc:
+            log(dossier, STAGE, "WARNING", f"Fetch article {url}", str(exc)[:500], "Next corroborating outlet was tried")
+            continue
+        if fetched["content_type"] == "application/pdf" or url.lower().endswith(".pdf"):
+            pdfs.append(url)
+            continue
+        html = fetched["content"].decode("utf-8", "replace")
+        candidate, candidate_via, candidate_images = extract(url, html)
+        if not images:
+            images = candidate_images
+        pdfs += [u for u in (urljoin(url, h) for h in PDF_HREF.findall(html)) if is_official(u)]
+        videos += [f"https://www.youtube.com/watch?v={v}" for v in YOUTUBE_ID.findall(html)]
+        if len(candidate) > len(text):
+            text, via, read_url = candidate, candidate_via, url
+        if len(text) >= MIN_TEXT_CHARS:
+            break
+    if text:
+        path = dossier / "facts/articles" / f"{story['story_id']}.txt"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(f"{story['headline']}\n{read_url}\n\n{text}\n", encoding="utf-8")
+        story.update(text_file=str(path.relative_to(dossier)), text_chars=len(text), text_excerpt=text[:1500], extraction_via=via)
+    else:
+        story.update(text_file=None, text_chars=0, text_excerpt=story["summary"], extraction_via="feed_summary")
+        log(dossier, STAGE, "INTENDED_NOT_DONE", f"Extract article text for {story['story_id']}",
+            f"no readable text from {len(members)} member URL(s) (Google News redirects are not readable)", "Story kept with feed summary only")
+    story["img_ids"] = [i for i in [harvest_image(dossier, story, images)] if i]
+    if not story["img_ids"] and images:
+        log(dossier, STAGE, "WARNING", f"Lead image >= {IMG_TARGET_W}px for {story['story_id']}", f"no decodable image >= {IMG_FLOOR_W}px among {len(images)} candidate(s)", "Phase 2 falls back to a data card")
+    story["_pdfs"] = list(dict.fromkeys(pdfs))[:2]
+    story["_videos"] = list(dict.fromkeys(videos))
+    story["_seconds"] = time.monotonic() - started
+    return story
+
+
+def harvest_pdfs(dossier, story):
+    story["doc_ids"] = []
+    for url in story.pop("_pdfs"):
+        try:
+            story["doc_ids"].append(mh.doc(dossier, SimpleNamespace(url=url, category=PDF_CATEGORY, tier=1, wayback="")))
+        except Exception as exc:
+            log(dossier, STAGE, "ERROR", f"Ingest official PDF {url}", str(exc)[:500], "Retry with media_harvester.py doc")
+
+
+def harvest_clip(dossier, bucket, pool, dateafter):
+    """One 30 s B-roll clip per bucket: a video embedded in a top story first, then the bucket's YouTube-feed videos most similar to its lead headline."""
+    started = time.monotonic()
+    lead = bucket["stories"][0]
+    candidates = [(v, s["story_id"], "story_embed") for s in bucket["stories"] for v in s["_videos"]]
+    ranked = sorted(pool, key=lambda v: (fuzz.token_set_ratio(normalize(v["title"]), normalize(lead["headline"])), v["published"]), reverse=True)
+    candidates += [(v["url"], lead["story_id"], "bucket_topic") for v in ranked]
+    errors = []
+    for url, story_id, match in candidates[:3]:
+        try:
+            clip_id = mh.clip(dossier, SimpleNamespace(url=url, start=CLIP_START, end=CLIP_END, dateafter=dateafter))
+            title = next((v["title"] for v in pool if v["url"] == url), "")
+            bucket["broll_clips"].append({"clip_id": clip_id, "source_url": url, "video_title": title, "matched_story_id": story_id, "match": match})
+            break
+        except Exception as exc:
+            errors.append(f"{url}: {str(exc)[-200:]}")
+    if not bucket["broll_clips"]:
+        log(dossier, STAGE, "INTENDED_NOT_DONE", f"Harvest B-roll clip for {bucket['segment']}/{bucket['scope']}",
+            "; ".join(errors) or "no video candidate in the 24h window", "Phase 2 uses IMAGE_PAN / DATA_CARD beats")
+    bucket["_seconds"] += time.monotonic() - started
+
+
+# ---------- main ----------
+
+def run(dossier, hours, max_clips):
+    started = time.monotonic()
+    schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+    registry = json.loads(FEEDS_PATH.read_text(encoding="utf-8"))
+    rules = compile_schema(schema)
+    for folder, key in (("documents", "documents"), ("images", "images"), ("clips", "clips"), ("facts", None), ("production", None)):
+        (dossier / folder).mkdir(parents=True, exist_ok=True)
+        if key and not (dossier / folder / "manifest.json").exists():
+            sh.atomic_json(dossier / folder / "manifest.json", {key: []})
+    now = datetime.now(NPT)
+    cutoff = now - timedelta(hours=hours)
+
+    feeds = [f for f in registry["feeds"] if f.get("enabled", True)]
+    with ThreadPoolExecutor(WORKERS) as pool:
+        polled = list(pool.map(lambda f: poll(f, registry["google_news_templates"], dossier), feeds))
+    stats = {"polled": len(feeds), "ok": 0, "dead": [], "entries": 0, "undated_dropped": 0, "outside_window_dropped": 0,
+             "in_window": 0, "unclassified_dropped": 0}
+    items, videos, social = [], [], []
+    for feed, entries, error in polled:
+        if error:
+            stats["dead"].append({"id": feed["id"], "error": error[:300]})
+            log(dossier, STAGE, "INTENDED_NOT_DONE", f"Poll feed {feed['id']}", error[:500], "Fix or disable the feed in news_24h/sources/feeds_24h.json")
+            continue
+        stats["ok"] += 1
+        stats["entries"] += len(entries)
+        for entry in entries:
+            item = to_item(entry, feed)
+            if item is None:
+                stats["undated_dropped"] += 1
+            elif not cutoff <= item["published"] <= now + timedelta(minutes=15):
+                stats["outside_window_dropped"] += 1
+            else:
+                stats["in_window"] += 1
+                {"youtube": videos, "bluesky": social}.get(feed["kind"], items).append(item)
+
+    buckets = {(s, c): {"segment": s, "scope": c, "segment_label_ne": schema["segments"][s]["label_ne"],
+                        "scope_label_ne": schema["segments"][s]["scopes"][c]["label_ne"], "stories": [], "broll_clips": [], "social_posts": [],
+                        "_seconds": 0.0}
+               for s in schema["segment_order"] for c in schema["scope_order"]}
+    ranked = {key: [] for key in buckets}
+    for members in cluster(items):
+        lead = primary(members)
+        key = classify(lead, rules)
+        if key not in buckets:
+            stats["unclassified_dropped"] += len(members)
+            continue
+        score, outlets = velocity(members)
+        ranked[key].append((score, max(m["published"] for m in members), lead, members, outlets))
+    pools = {key: [] for key in buckets}
+    for video in videos:
+        key = classify(video, rules)
+        if key in pools:
+            pools[key].append(video)
+    for post in sorted(social, key=lambda p: p["published"], reverse=True):  # public reaction only: never clustered or ranked as a story
+        key = classify(post, rules)
+        if key in buckets and len(buckets[key]["social_posts"]) < SOCIAL_PER_BUCKET:
+            buckets[key]["social_posts"].append({"text": post["summary"], "url": post["url"], "outlet": post["outlet"],
+                                                 "published_npt": post["published"].isoformat()})
+
+    work = []
+    for key, entries in ranked.items():
+        entries.sort(key=lambda e: (e[0], e[1]), reverse=True)
+        for rank, (score, latest, lead, members, outlets) in enumerate(entries[:schema["max_stories_per_bucket"]], 1):
+            tier = min(m["tier"] for m in members)
+            story = {"story_id": f"{key[0][:3]}-{key[1][:3]}-{rank}", "rank": rank, "headline": lead["title"], "lang": lead["lang"],
+                     "url": lead["url"], "outlet": lead["outlet"], "tier": tier, "published_npt": lead["published"].isoformat(),
+                     "latest_update_npt": latest.isoformat(), "velocity_score": score, "outlet_count": len(outlets),
+                     "corroborating_outlets": outlets, "official_tier1": tier == 1, "single_source_tier3": len(outlets) == 1 and tier == 3,
+                     "summary": lead["summary"],
+                     "related": [{"title": m["title"], "url": m["url"], "outlet": m["outlet"], "tier": m["tier"],
+                                  "published_npt": m["published"].isoformat()} for m in members if m is not lead][:8]}
+            buckets[key]["stories"].append(story)
+            work.append((key, story, members))
+    with ThreadPoolExecutor(WORKERS) as pool:
+        list(pool.map(lambda w: enrich(dossier, w[1], w[2]), work))
+    for key, story, _ in work:
+        harvest_pdfs(dossier, story)   # sequential: documents/manifest.json is written by source_harvester without the manifest lock
+        buckets[key]["_seconds"] += story.pop("_seconds")
+
+    dateafter = (cutoff.astimezone(timezone.utc) - timedelta(days=1)).strftime("%Y%m%d")  # yt-dlp upload_date is a UTC day; RSS already enforced the exact window
+    targets = [b for b in buckets.values() if b["stories"]][:max_clips]
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(lambda b: harvest_clip(dossier, b, pools[(b["segment"], b["scope"])], dateafter), targets))
+
+    rows = []
+    for bucket in buckets.values():
+        for story in bucket["stories"]:
+            story.pop("_videos", None)
+        rows.append((bucket["segment"], bucket["scope"], len(bucket["stories"]), sum(len(s["img_ids"]) for s in bucket["stories"]),
+                     len(bucket["broll_clips"]), bucket.pop("_seconds")))
+    output = {"contract_version": 1, "generated_at_npt": now.isoformat(),
+              "window": {"hours": hours, "start_npt": cutoff.isoformat(), "end_npt": now.isoformat(), "timezone": "Asia/Kathmandu (UTC+05:45)"},
+              "feeds": {**stats, "disabled": [{"id": f["id"], "reason": f.get("disabled_reason", "")} for f in registry["feeds"] if not f.get("enabled", True)]},
+              "buckets": list(buckets.values())}
+    sh.atomic_json(dossier / "facts/breaking_24h_segmented.json", output)
+
+    print(f"\nFeeds {stats['ok']}/{stats['polled']} ok, {len(stats['dead'])} dead | entries {stats['entries']} -> in window {stats['in_window']} "
+          f"(undated {stats['undated_dropped']}, older {stats['outside_window_dropped']}, unclassified {stats['unclassified_dropped']})")
+    print(f"{'Segment':<11}| {'Scope':<14}| Stories | Images | Clips | Runtime")
+    print("-" * 62)
+    for segment, scope, stories, images, clips, seconds in rows:
+        print(f"{segment:<11}| {scope:<14}| {stories:>7} | {images:>6} | {clips:>5} | {seconds:>6.1f}s")
+    print(f"Total wall time {time.monotonic() - started:.1f}s -> {dossier / 'facts/breaking_24h_segmented.json'}")
+    return sum(r[2] for r in rows)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("dossier_dir", type=Path)
+    parser.add_argument("--hours", type=float, default=24)
+    parser.add_argument("--max-clips", type=int, default=8, help="B-roll clips to download (one per bucket); 0 disables")
+    args = parser.parse_args()
+    dossier = args.dossier_dir.resolve()
+    try:
+        stories = run(dossier, args.hours, args.max_clips)
+    except (OSError, ValueError, json.JSONDecodeError) as exc:
+        log(dossier, STAGE, "ERROR", "Run the 24h news scraper", str(exc), "Inspect the traceback and retry")
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
+    if not stories:  # fail closed: an empty bulletin must not reach the news desk
+        log(dossier, STAGE, "ERROR", "Collect last-24h stories", "zero stories in all 8 buckets", "Check network and feed health")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

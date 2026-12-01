@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+"""Deterministic dossier integrity checker; standard library only."""
+import hashlib, json, re, sys
+from pathlib import Path
+
+def nonempty(value): return isinstance(value, str) and bool(value.strip())
+def load(path, errors):
+    try:
+        with path.open(encoding="utf-8") as f: return json.load(f)
+    except FileNotFoundError: errors.append(f"missing required file: {path}")
+    except (OSError, json.JSONDecodeError) as exc: errors.append(f"invalid JSON in {path}: {exc}")
+def digest(path):
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for block in iter(lambda: f.read(1048576), b""): h.update(block)
+    return h.hexdigest()
+DAILY_SCHEMA = Path(__file__).resolve().parent.parent / "news_24h/sources/segments_schema.json"
+ASSETS = (("documents", "documents", "doc"), ("images", "images", "img"), ("clips", "clips", "clip"))
+VISUALS = {"BROLL_CLIP": "clip", "IMAGE_PAN": "img", "DOCUMENT_HIGHLIGHT": "doc", "DATA_CARD": None, "SEGMENT_BUMPER": None}
+AUDIO_CUES = ("intro_sting", "segment_sting", "bed_neutral", "bed_urgent", "bed_sports", "outro_sting")
+BEAT_KEYS = ("beat_id", "segment", "scope", "narration_text_ne", "estimated_duration_sec", "visual_type", "asset_ref",
+             "lower_third_title_ne", "lower_third_source_ne", "audio_cue")
+def devanagari(value): return isinstance(value, str) and re.search(r"[ऀ-ॿ]", value) is not None
+def verify_daily(root, full):
+    """Daily news dossier: asset hashes always; with full=True also the Phase 2 storyboard contract and narration script."""
+    errors, ids = [], {}
+    for folder, key, prefix in ASSETS:
+        path = root / folder / "manifest.json"
+        if not path.exists(): continue
+        manifest = load(path, errors)
+        rows = manifest.get(key) if isinstance(manifest, dict) else None
+        if manifest is not None and not isinstance(rows, list): errors.append(f"{folder}/manifest.json must be an object with a {key} array"); continue
+        for i, row in enumerate(rows or []):
+            label = f"{folder}[{i}]"
+            asset_id, name = row.get(f"{prefix}_id") if isinstance(row, dict) else None, row.get("filename") if isinstance(row, dict) else None
+            if not nonempty(asset_id) or not nonempty(name) or not nonempty(row.get("sha256")): errors.append(f"{label} needs {prefix}_id, filename and sha256"); continue
+            if asset_id in ids: errors.append(f"duplicate asset id: {asset_id}")
+            ids[asset_id] = prefix
+            asset = (root / folder / name).resolve()
+            if not asset.is_relative_to((root / folder).resolve()): errors.append(f"{label} filename escapes {folder}/: {name}")
+            elif not asset.is_file(): errors.append(f"missing asset for {asset_id}: {folder}/{name}")
+            elif digest(asset).lower() != row["sha256"].lower(): errors.append(f"SHA-256 mismatch for {asset_id}")
+    if full:
+        schema = load(DAILY_SCHEMA, errors) or {}
+        segments = set(schema.get("segments", {})) | {"open", "close"}
+        board = load(root / "production/storyboard.json", errors)
+        beat_ids = []
+        if board is not None and (not isinstance(board, list) or not board): errors.append("storyboard.json must be a non-empty JSON array")
+        for i, beat in enumerate(board if isinstance(board, list) else []):
+            label = f"storyboard[{i}]"
+            if not isinstance(beat, dict): errors.append(f"{label} is not an object"); continue
+            missing = [k for k in BEAT_KEYS if k not in beat]
+            if missing: errors.append(f"{label} missing keys: {', '.join(missing)}"); continue
+            visual, ref = beat["visual_type"], beat["asset_ref"]
+            if not isinstance(beat["beat_id"], str) or not re.fullmatch(r"BEAT_\d{2,}", beat["beat_id"]): errors.append(f"{label} beat_id must look like BEAT_01")
+            elif beat["beat_id"] in beat_ids: errors.append(f"duplicate beat_id {beat['beat_id']}")
+            else: beat_ids.append(beat["beat_id"])
+            if beat["segment"] not in segments: errors.append(f"{label} unknown segment {beat['segment']!r}")
+            if beat["scope"] not in ("national", "international") and not (beat["scope"] is None and visual == "SEGMENT_BUMPER"): errors.append(f"{label} invalid scope {beat['scope']!r}")
+            if not devanagari(beat["narration_text_ne"]): errors.append(f"{label} narration_text_ne lacks Devanagari text")
+            if not devanagari(beat["lower_third_title_ne"]): errors.append(f"{label} lower_third_title_ne lacks Devanagari text")
+            if not isinstance(beat["lower_third_source_ne"], str): errors.append(f"{label} lower_third_source_ne must be a string")
+            if beat["audio_cue"] not in AUDIO_CUES: errors.append(f"{label} audio_cue must be one of {', '.join(AUDIO_CUES)}")
+            if type(beat["estimated_duration_sec"]) not in (int, float) or beat["estimated_duration_sec"] <= 0: errors.append(f"{label} estimated_duration_sec must be a positive number")
+            if visual not in VISUALS: errors.append(f"{label} invalid visual_type {visual!r}")
+            elif ref is None:
+                if VISUALS[visual]: errors.append(f"{label} {visual} needs an asset_ref")
+            elif ids.get(ref) is None: errors.append(f"{label} asset_ref {ref!r} not found in any manifest")
+            elif VISUALS[visual] and ids[ref] != VISUALS[visual]: errors.append(f"{label} {visual} must reference a {VISUALS[visual]}_id, got {ref}")
+        try:
+            script = (root / "production/narration_script_ne.txt").read_text(encoding="utf-8")
+        except OSError as exc:
+            errors.append(f"cannot read narration script: {exc}"); script = None
+        if script is not None:
+            if not devanagari(script): errors.append("narration_script_ne.txt lacks Devanagari text")
+            if re.search(r"https?://|www\.", script): errors.append("narration_script_ne.txt contains a URL")
+            markers = re.findall(r"\[(BEAT_\d{2,})\]", script)
+            if sorted(markers) != sorted(beat_ids): errors.append(f"narration [BEAT_xx] markers do not match storyboard beat_ids ({len(markers)} vs {len(beat_ids)})")
+        try:
+            if not devanagari((root / "DAILY_BRIEF_NE.md").read_text(encoding="utf-8")): errors.append("DAILY_BRIEF_NE.md lacks Devanagari text")
+        except OSError as exc: errors.append(f"cannot read DAILY_BRIEF_NE.md: {exc}")
+    if errors:
+        print(f"FAIL: daily dossier check found {len(errors)} issue(s):"); print(*[f"- {e}" for e in errors], sep="\n"); return 1
+    print(f"PASS: {root} — {len(ids)} hashed asset(s)" + (", storyboard contract valid." if full else " (assets only).")); return 0
+def main(argv):
+    if len(argv) == 4 and argv[1] == "--mode" and argv[2] in ("daily_news", "daily_assets"):
+        return verify_daily(Path(argv[3]).resolve(), argv[2] == "daily_news")
+    print("usage: verify_dossier.py --mode daily_news|daily_assets <dossier_dir>", file=sys.stderr); return 1
+if __name__ == "__main__": raise SystemExit(main(sys.argv))

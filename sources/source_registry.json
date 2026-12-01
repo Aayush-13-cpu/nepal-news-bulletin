@@ -1,0 +1,81 @@
+{
+  "cat_1_deleted_and_web_archives": [
+    {"id":"wayback","name":"Wayback Machine CDX API","url":"https://web.archive.org/cdx/search/cdx","tier":1,"languages":["en","ne"],"scrape_method":"wayback_mcp","best_for":"Deleted government pages and edited releases"},
+    {"id":"internet_archive","name":"Internet Archive: Library of Nepal","url":"https://archive.org/details/libraryofnepal","tier":1,"languages":["en","ne"],"scrape_method":"api","best_for":"Scanned books, gazettes and reports"},
+    {"id":"archive_today","name":"Archive.today","url":"https://archive.ph","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Archived news snapshots"},
+    {"id":"press_council","name":"Press Council Nepal","url":"https://presscouncilnepal.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Digital portals and newspaper PDFs"},
+    {"id":"wikipedia_en","name":"Wikipedia English revision history","url":"https://en.wikipedia.org","tier":1,"languages":["en","ne"],"scrape_method":"api","best_for":"Revision history and contested consensus"},
+    {"id":"wikipedia_ne","name":"Wikipedia Nepali revision history","url":"https://ne.wikipedia.org","tier":1,"languages":["en","ne"],"scrape_method":"api","best_for":"Revision history and contested consensus"}
+  ],
+  "cat_2_legal_parliament_and_elections": [
+    {"id":"law_commission","name":"Nepal Law Commission","url":"https://lawcommission.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Acts /category/1757/ and historical decrees /category/1818/"},
+    {"id":"rajpatra","name":"Nepal Gazette / Rajpatra","url":"https://rajpatra.dop.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"pdf_download","best_for":"Official notifications, land and treaty notices"},
+    {"id":"supreme_court","name":"Supreme Court of Nepal","url":"https://supremecourt.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Constitutional and landmark verdicts"},
+    {"id":"parliament_digital","name":"Federal Parliament Digital Portal","url":"https://digital.parliament.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Attendance, bills and hearings"},
+    {"id":"house","name":"House of Representatives","url":"https://hr.parliament.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Committee reports and transcripts"},
+    {"id":"election","name":"Election Commission Nepal","url":"https://election.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Election archives and finance"}
+  ],
+  "cat_3_money_corruption_and_corporate": [
+    {"id":"ciaa","name":"CIAA","url":"https://ciaa.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Charges and annual reports"},
+    {"id":"oag","name":"Office of the Auditor General","url":"https://oag.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"pdf_download","best_for":"Irregularity audit reports"},
+    {"id":"ocr","name":"Office of Company Registrar / CAMIS","url":"https://ocr.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Company registration and ownership"},
+    {"id":"ppmo","name":"Public Procurement Monitoring Office","url":"https://ppmo.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Procurement and blacklists"},
+    {"id":"bolpatra","name":"Bolpatra","url":"https://bolpatra.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Government tenders"},
+    {"id":"mof","name":"Ministry of Finance","url":"https://mof.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"pdf_download","best_for":"Budgets and Red Book"},
+    {"id":"fcgo","name":"Financial Comptroller General Office","url":"https://fcgo.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Revenue and expenditure"},
+    {"id":"nrb","name":"Nepal Rastra Bank","url":"https://nrb.org.np","tier":1,"languages":["en","ne"],"scrape_method":"pdf_download","best_for":"Monetary policy and macroeconomic data"},
+    {"id":"sebon","name":"SEBON","url":"https://sebon.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Capital market reports"},
+    {"id":"icij","name":"ICIJ Offshore Leaks","url":"https://offshoreleaks.icij.org","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Offshore links"},
+    {"id":"opensanctions","name":"OpenSanctions","url":"https://opensanctions.org","tier":1,"languages":["en","ne"],"scrape_method":"api","best_for":"PEP screening"}
+  ],
+  "cat_4_ministries_open_data_and_maps": [
+    {"id":"open_data","name":"Open Data Nepal","url":"https://opendatanepal.com","tier":1,"languages":["en","ne"],"scrape_method":"api","best_for":"Budget, census, energy, aid and geographic datasets"},
+    {"id":"nso","name":"National Statistics Office","url":"https://nsonepal.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Socioeconomic data"},
+    {"id":"census","name":"Census Nepal","url":"https://censusnepal.cbs.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Census data"},
+    {"id":"moha","name":"Ministry of Home Affairs","url":"https://moha.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Home affairs"},
+    {"id":"mofa","name":"Ministry of Foreign Affairs","url":"https://mofa.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Foreign affairs"},
+    {"id":"moewri","name":"Ministry of Energy, Water Resources and Irrigation","url":"https://moewri.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Energy and water"},
+    {"id":"survey","name":"Department of Survey","url":"https://dos.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Official maps and borders"},
+    {"id":"bipad","name":"BIPAD Portal","url":"https://bipadportal.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"api","best_for":"Disaster data"}
+  ],
+  "cat_5_historical_and_academic_archives": [
+    {"id":"archive_nepal","name":"Archive Nepal","url":"https://archivenepal.org","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Historical archives"},
+    {"id":"national_archives","name":"National Archives Digital Repository","url":"https://repository.narchives.gov.np","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"National archival records"},
+    {"id":"digital_himalaya","name":"Digital Himalaya","url":"https://digitalhimalaya.com","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Himal Southasian and Regmi Research Series"},
+    {"id":"mpp","name":"Madan Puraskar Pustakalaya","url":"https://mpp.org.np","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Rare Nepali books and periodicals"},
+    {"id":"madan_puraskar","name":"Madan Puraskar","url":"https://madanpuraskar.org","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Nepali literature and archives"},
+    {"id":"nepjol","name":"NepJOL","url":"https://nepjol.info","tier":2,"languages":["en","ne"],"scrape_method":"pdf_download","best_for":"Peer-reviewed journals"},
+    {"id":"martin_chautari","name":"Martin Chautari","url":"https://martinchautari.org.np","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"SINHAS and policy research"}
+  ],
+  "cat_6_investigative_and_factcheck_journalism": [
+    {"id":"cij","name":"Centre for Investigative Journalism Nepal","url":"https://cijnepal.org","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Investigations"},
+    {"id":"cij_ne","name":"CIJ Nepal Nepali","url":"https://np.cijnepal.org","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Nepali investigations"},
+    {"id":"himal","name":"Himal Southasian","url":"https://himalmag.com","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Regional reporting"},
+    {"id":"nepali_times","name":"Nepali Times","url":"https://nepalitimes.com","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Deep reporting"},
+    {"id":"record","name":"Record Nepal","url":"https://recordnepal.com","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Deep reporting"},
+    {"id":"south_asia_check","name":"South Asia Check","url":"https://southasiacheck.org","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Fact checking"},
+    {"id":"nepal_check","name":"Nepal Check","url":"https://nepalcheck.org","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Fact checking"},
+    {"id":"ukeraa","name":"Ukeraa","url":"https://ukeraa.com","tier":2,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Deep reporting"}
+  ],
+  "cat_7_mainstream_nepali_news_leads_only": [
+    {"id":"kathmandu_post","name":"Kathmandu Post","url":"https://kathmandupost.com","tier":3,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Leads and timeline cross-check only"},
+    {"id":"ekantipur","name":"eKantipur","url":"https://ekantipur.com","tier":3,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Leads and timeline cross-check only"},
+    {"id":"onlinekhabar","name":"Onlinekhabar","url":"https://onlinekhabar.com","tier":3,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Leads and timeline cross-check only"},
+    {"id":"setopati","name":"Setopati","url":"https://setopati.com","tier":3,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Leads and timeline cross-check only"},
+    {"id":"ratopati","name":"Ratopati","url":"https://ratopati.com","tier":3,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Leads and timeline cross-check only"},
+    {"id":"himalkhabar","name":"Himal Khabar","url":"https://himalkhabar.com","tier":3,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Leads and timeline cross-check only"},
+    {"id":"gorkhapatra","name":"Gorkhapatra","url":"https://gorkhapatraonline.com","tier":3,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Leads and timeline cross-check only"},
+    {"id":"myrepublica","name":"My Republica","url":"https://myrepublica.nagariknetwork.com","tier":3,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Leads and timeline cross-check only"},
+    {"id":"himalayan_times","name":"The Himalayan Times","url":"https://thehimalayantimes.com","tier":3,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Leads and timeline cross-check only"},
+    {"id":"bbc_nepali","name":"BBC Nepali","url":"https://www.bbc.com/nepali","tier":3,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Leads and timeline cross-check only"}
+  ],
+  "cat_8_declassified_foreign_and_global_archives": [
+    {"id":"cia_foia","name":"CIA FOIA Electronic Reading Room","url":"https://www.cia.gov/readingroom","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Declassified records"},
+    {"id":"frus","name":"US State Department FRUS","url":"https://history.state.gov","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Foreign relations records"},
+    {"id":"british_library","name":"British Library Endangered Archives","url":"https://eap.bl.uk","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Endangered archival collections"},
+    {"id":"uk_archives","name":"UK National Archives Discovery","url":"https://discovery.nationalarchives.gov.uk","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"British government archives"},
+    {"id":"india_mea","name":"Indian MEA Treaties Database","url":"https://mea.gov.in","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Treaties"},
+    {"id":"world_bank","name":"World Bank Documents","url":"https://documents.worldbank.org","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Loan and infrastructure disclosures"},
+    {"id":"adb","name":"Asian Development Bank","url":"https://adb.org","tier":1,"languages":["en","ne"],"scrape_method":"web_fetch","best_for":"Loan and infrastructure disclosures"}
+  ]
+}

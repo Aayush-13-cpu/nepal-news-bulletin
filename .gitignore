@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+logs/
+# third-party skill clones with their own .git; reinstall per CLAUDE.md
+.agents/
+.claude/skills
+# rendered output is a CI artifact, not source
+news_24h/dossiers/*/production/*.mp4

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "timezone": "Asia/Kathmandu",
+  "utc_offset": "+05:45",
+  "max_stories_per_bucket": 5,
+  "segment_order": ["political", "economical", "financial", "sports"],
+  "scope_order": ["national", "international"],
+  "segments": {
+    "political": {
+      "label_ne": "राजनीतिक समाचार",
+      "scopes": {"national": {"label_ne": "राष्ट्रिय राजनीति"}, "international": {"label_ne": "अन्तर्राष्ट्रिय राजनीति"}},
+      "keywords_ne": ["सरकार", "संसद", "प्रधानमन्त्री", "मन्त्री", "पार्टी", "एमाले", "कांग्रेस", "माओवादी", "रास्वपा", "राप्रपा", "निर्वाचन", "चुनाव", "सांसद", "राष्ट्रपति", "सर्वोच्च", "अदालत", "अख्तियार", "गठबन्धन", "सभामुख", "आन्दोलन", "प्रदर्शन", "कूटनीति", "राजदूत", "युद्ध", "सेना", "प्रहरी"],
+      "keywords_en": ["government", "parliament", "prime minister", "minister", "party", "election", "lawmaker", "president", "supreme court", "court", "coalition", "protest", "diplomat", "ambassador", "war", "ceasefire", "military", "sanctions", "summit", "ciaa", "senate", "congress"]
+    },
+    "economical": {
+      "label_ne": "आर्थिक समाचार",
+      "scopes": {"national": {"label_ne": "राष्ट्रिय अर्थतन्त्र"}, "international": {"label_ne": "विश्व अर्थतन्त्र"}},
+      "keywords_ne": ["अर्थतन्त्र", "आर्थिक", "बजेट", "राजस्व", "मुद्रास्फीति", "महँगी", "आयात", "निर्यात", "व्यापार", "जीडीपी", "वृद्धिदर", "ऊर्जा", "बिजुली", "विद्युत", "जलविद्युत", "पूर्वाधार", "सडक", "विप्रेषण", "रेमिट्यान्स", "पर्यटन", "उद्योग", "कृषि", "पेट्रोलियम", "इन्धन", "भन्सार", "लगानी"],
+      "keywords_en": ["economy", "economic", "gdp", "inflation", "trade", "budget", "tariff", "tariffs", "energy", "oil", "fuel", "infrastructure", "exports", "imports", "remittance", "growth", "recession", "tourism", "industry", "manufacturing", "investment", "jobs", "unemployment", "hydropower", "electricity", "customs", "revenue"]
+    },
+    "financial": {
+      "label_ne": "वित्तीय समाचार",
+      "scopes": {"national": {"label_ne": "राष्ट्रिय वित्तीय बजार"}, "international": {"label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार"}},
+      "keywords_ne": ["नेप्से", "शेयर", "धितोपत्र", "राष्ट्र बैंक", "बैंक", "ब्याजदर", "कर्जा", "निक्षेप", "आईपीओ", "लाभांश", "बोनस", "सुन", "चाँदी", "विनिमय दर", "डलर", "बीमा", "बिमा", "लघुवित्त", "सेबोन", "पुँजी बजार", "कारोबार", "मौद्रिक नीति", "तरलता"],
+      "keywords_en": ["nepse", "shares", "stock", "stocks", "ipo", "bank", "banks", "interest rate", "rate cut", "rate hike", "gold", "silver", "forex", "exchange rate", "dollar", "bond", "bonds", "dividend", "markets", "wall street", "fed", "central bank", "crypto", "bitcoin", "nrb", "sebon", "insurance", "monetary policy", "liquidity"]
+    },
+    "sports": {
+      "label_ne": "खेलकुद समाचार",
+      "scopes": {"national": {"label_ne": "राष्ट्रिय खेलकुद"}, "international": {"label_ne": "अन्तर्राष्ट्रिय खेलकुद"}},
+      "keywords_ne": ["क्रिकेट", "फुटबल", "खेलाडी", "खेलकुद", "म्याच", "खेल", "विश्वकप", "लिग", "एथलेटिक्स", "पदक", "प्रतियोगिता", "टी-२०", "एकदिवसीय", "विकेट", "प्रशिक्षक", "भलिबल", "कप्तान", "उपाधि"],
+      "keywords_en": ["cricket", "football", "soccer", "match", "cup", "league", "goal", "wicket", "tennis", "olympic", "olympics", "championship", "premier league", "nba", "fifa", "icc", "coach", "athletics", "marathon", "title", "tournament", "squad", "striker", "batsman", "bowler"]
+    }
+  },
+  "national_markers": ["नेपाल", "काठमाडौं", "काठमाडौँ", "ललितपुर", "भक्तपुर", "पोखरा", "विराटनगर", "वीरगन्ज", "जनकपुर", "धनगढी", "बुटवल", "प्रदेश", "पालिका", "एमाले", "कांग्रेस", "माओवादी", "रास्वपा", "राप्रपा", "नेप्से", "राष्ट्र बैंक", "सेबोन", "अख्तियार", "सिंहदरबार", "नेपाली",
+    "nepal", "nepali", "nepalese", "kathmandu", "lalitpur", "bhaktapur", "pokhara", "biratnagar", "birgunj", "janakpur", "dhangadhi", "butwal", "nepse", "nrb", "sebon", "ciaa", "uml", "singha durbar"],
+  "foreign_markers": ["अमेरिक", "भारत", "चीन", "चिनियाँ", "रुस", "युक्रेन", "इजरायल", "प्यालेस्टाइन", "गाजा", "इरान", "पाकिस्तान", "बंगलादेश", "जापान", "बेलायत", "युरोप", "ट्रम्प", "विश्व", "अन्तर्राष्ट्रिय", "संयुक्त राष्ट्र"]
+}

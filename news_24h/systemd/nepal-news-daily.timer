@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the Nepal daily news bulletin at 05:00 NPT
+
+[Timer]
+# 05:00 NPT: closes a full Nepali news day plus overnight Wall Street / European football; bulletin ready before the 6-8 AM audience
+OnCalendar=*-*-* 05:00:00 Asia/Kathmandu
+# machine asleep at 05:00 -> run on next wake/boot
+Persistent=true
+
+[Install]
+WantedBy=timers.target

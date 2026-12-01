@@ -1,0 +1,103 @@
+import json
+import sys
+import tempfile
+import time
+import unittest
+from contextlib import redirect_stdout
+from datetime import datetime, timedelta
+from io import StringIO
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(HERE / "scripts"))
+sys.path.insert(0, str(HERE.parent / "scripts"))
+import news_24h as n  # noqa: E402
+import verify_dossier as v  # noqa: E402
+
+RULES = n.compile_schema(json.loads(n.SCHEMA_PATH.read_text(encoding="utf-8")))
+
+
+def item(title, url="https://x.test/a", lang="ne", segment="auto", scope="auto", tier=3, outlet="A", kind="rss", minutes=0):
+    return {"title": title, "url": url, "outlet": outlet, "feed_id": "f", "kind": kind, "tier": tier, "lang": lang,
+            "segment_hint": segment, "scope_hint": scope, "summary": "", "published": datetime.now(n.NPT) - timedelta(minutes=minutes)}
+
+
+class Classify(unittest.TestCase):
+    def test_segments_and_scopes(self):
+        self.assertEqual(n.classify(item("नेप्से २० अंकले बढ्यो"), RULES), ("financial", "national"))
+        self.assertEqual(n.classify(item("Fed holds interest rate as Wall Street rallies", lang="en"), RULES), ("financial", "international"))
+        self.assertEqual(n.classify(item("Nepal beat UAE in T20 cricket", lang="en"), RULES), ("sports", "national"))
+        self.assertEqual(n.classify(item("अमेरिकी संसदमा बजेट पारित"), RULES)[1], "international")
+        self.assertEqual(n.classify(item("मौसम सफा रहने"), RULES), (None, None))
+        self.assertEqual(n.classify(item("anything", segment="sports", scope="international"), RULES), ("sports", "international"))
+
+    def test_undated_entry_is_dropped(self):
+        feed = {"id": "f", "name": "F", "kind": "rss", "tier": 3, "lang": "ne", "segment": "auto", "scope": "auto"}
+        self.assertIsNone(n.to_item({"title": "t", "link": "https://x.test"}, feed))
+        dated = n.to_item({"title": "t - Kantipur", "link": "https://x.test", "published_parsed": time.gmtime(), "source": {"title": "Kantipur"}},
+                          {**feed, "kind": "google_news"})
+        self.assertEqual((dated["title"], dated["outlet"]), ("t", "Kantipur"))
+
+    def test_bluesky_author_feed(self):
+        body = json.dumps({"feed": [
+            {"post": {"uri": "at://did:plc:x/app.bsky.feed.post/3abc", "record": {"text": "नेप्से बढ्यो\nविस्तृत", "createdAt": "2026-12-01T03:00:00.000Z"}}},
+            {"post": {"uri": "at://did:plc:x/app.bsky.feed.post/3def", "record": {"text": "", "createdAt": "2026-12-01T03:00:00Z"}}}]})
+        entries = n.bluesky_entries(body, "a.bsky.social")
+        self.assertEqual(len(entries), 1)  # empty (image-only) posts are skipped
+        feed = {"id": "b", "name": "B", "kind": "bluesky", "tier": 3, "lang": "ne", "segment": "auto", "scope": "auto"}
+        post = n.to_item(entries[0], feed)
+        self.assertEqual((post["title"], post["url"]), ("नेप्से बढ्यो", "https://bsky.app/profile/a.bsky.social/post/3abc"))
+        self.assertEqual(post["published"].isoformat(), "2026-12-01T08:45:00+05:45")
+
+
+class Cluster(unittest.TestCase):
+    def test_url_and_headline_dedup(self):
+        clusters = n.cluster([
+            item("Government announces new budget for fiscal year", url="https://a.test/1", outlet="A"),
+            item("Government announces new budget for the fiscal year", url="https://b.test/2", outlet="B", minutes=5),
+            item("Totally different sports story", url="https://c.test/3", outlet="C"),
+            item("Same URL other title", url="https://a.test/1?utm_source=x", outlet="D"),
+        ])
+        self.assertEqual(sorted(len(c) for c in clusters), [1, 3])
+        big = max(clusters, key=len)
+        self.assertEqual(n.velocity(big)[0], 3)
+        self.assertEqual(n.primary(big + [item("g", kind="google_news", tier=1)])["kind"], "rss")
+
+
+class VerifyDaily(unittest.TestCase):
+    def make(self, root, narration="[BEAT_01]\nनमस्कार\n[BEAT_02]\nसमाचार\n", ref=None):
+        (root / "images").mkdir(parents=True)
+        (root / "production").mkdir()
+        (root / "images/a.jpg").write_bytes(b"img")
+        img_id = "img-" + v.digest(root / "images/a.jpg")
+        (root / "images/manifest.json").write_text(json.dumps({"images": [{"img_id": img_id, "filename": "a.jpg", "sha256": img_id[4:]}]}))
+        beat = {"segment": "political", "scope": "national", "narration_text_ne": "समाचार", "estimated_duration_sec": 4,
+                "lower_third_title_ne": "शीर्षक", "lower_third_source_ne": "स्रोत: क", "audio_cue": "bed_neutral"}
+        board = [{**beat, "beat_id": "BEAT_01", "segment": "open", "scope": None, "visual_type": "SEGMENT_BUMPER", "asset_ref": None, "audio_cue": "intro_sting"},
+                 {**beat, "beat_id": "BEAT_02", "visual_type": "IMAGE_PAN", "asset_ref": ref or img_id}]
+        (root / "production/storyboard.json").write_text(json.dumps(board, ensure_ascii=False))
+        (root / "production/narration_script_ne.txt").write_text(narration, encoding="utf-8")
+        (root / "DAILY_BRIEF_NE.md").write_text("# दैनिक समाचार", encoding="utf-8")
+
+    def check(self, mode="daily_news", **kw):
+        with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()) as out:
+            self.make(Path(tmp), **kw)
+            return v.main(["verify_dossier.py", "--mode", mode, tmp]), out.getvalue()
+
+    def test_pass(self):
+        self.assertEqual(self.check()[0], 0)
+
+    def test_failures(self):
+        self.assertEqual(self.check(ref="img-missing")[0], 1)
+        self.assertEqual(self.check(narration="[BEAT_01]\nhello\n[BEAT_02]\nhttps://x.test\n")[0], 1)
+        self.assertEqual(self.check(narration="[BEAT_01]\nनमस्कार\n")[0], 1)
+
+    def test_tampered_hash(self):
+        with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()):
+            self.make(Path(tmp))
+            (Path(tmp) / "images/a.jpg").write_bytes(b"changed")
+            self.assertEqual(v.main(["verify_dossier.py", "--mode", "daily_assets", tmp]), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "verified_live_utc": "2026-12-01",
+  "notes": "segment/scope 'auto' = classify per item with segments_schema.json keywords. kind: rss | google_news | youtube | bluesky (youtube items are B-roll candidates; bluesky posts, read via the public getAuthorFeed API with 'actor' = handle, become per-bucket social_posts, never stories). Google News links are redirects: those items count for corroboration only.",
+  "google_news_templates": {
+    "ne": "https://news.google.com/rss/search?q={q}+when:1d&hl=ne&gl=NP&ceid=NP:ne",
+    "en": "https://news.google.com/rss/search?q={q}+when:1d&hl=en-NP&gl=NP&ceid=NP:en"
+  },
+  "feeds": [
+    {"id": "nrb_notices", "name": "Nepal Rastra Bank notices", "url": "https://www.nrb.org.np/category/notices/feed/", "kind": "rss", "segment": "financial", "scope": "national", "tier": 1, "lang": "en"},
+    {"id": "nrb_main", "name": "Nepal Rastra Bank", "url": "https://www.nrb.org.np/feed/", "kind": "rss", "segment": "financial", "scope": "national", "tier": 1, "lang": "en"},
+    {"id": "mof", "name": "Ministry of Finance", "url": "https://mof.gov.np/feed", "kind": "rss", "segment": "economical", "scope": "national", "tier": 1, "lang": "ne", "enabled": false, "disabled_reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"},
+    {"id": "lawcommission", "name": "Nepal Law Commission", "url": "https://lawcommission.gov.np/feed", "kind": "rss", "segment": "political", "scope": "national", "tier": 1, "lang": "ne", "enabled": false, "disabled_reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"},
+    {"id": "ciaa", "name": "CIAA", "url": "https://ciaa.gov.np/feed", "kind": "rss", "segment": "political", "scope": "national", "tier": 1, "lang": "ne", "enabled": false, "disabled_reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"},
+
+    {"id": "nepalitimes", "name": "Nepali Times", "url": "https://nepalitimes.com/feed", "kind": "rss", "segment": "auto", "scope": "national", "tier": 2, "lang": "en"},
+    {"id": "recordnepal", "name": "The Record Nepal", "url": "https://www.recordnepal.com/feed", "kind": "rss", "segment": "auto", "scope": "national", "tier": 2, "lang": "en", "enabled": false, "disabled_reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"},
+    {"id": "himal", "name": "Himal Southasian", "url": "https://www.himalmag.com/feed", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 2, "lang": "en"},
+    {"id": "cijnepal", "name": "CIJ Nepal", "url": "https://cijnepal.org.np/feed", "kind": "rss", "segment": "auto", "scope": "national", "tier": 2, "lang": "ne", "enabled": false, "disabled_reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"},
+
+    {"id": "onlinekhabar", "name": "Onlinekhabar", "url": "https://www.onlinekhabar.com/feed", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "onlinekhabar_en", "name": "Onlinekhabar English", "url": "https://english.onlinekhabar.com/feed", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en"},
+    {"id": "setopati", "name": "Setopati", "url": "https://www.setopati.com/feed", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "ratopati", "name": "Ratopati", "url": "https://www.ratopati.com/feed", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "bbc_nepali", "name": "BBC Nepali", "url": "https://feeds.bbci.co.uk/nepali/rss.xml", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "rising_nepal", "name": "The Rising Nepal", "url": "https://risingnepaldaily.com/rss", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en"},
+    {"id": "bizmandu", "name": "Bizmandu", "url": "https://www.bizmandu.com/feed", "kind": "rss", "segment": "auto", "scope": "national", "tier": 3, "lang": "ne"},
+    {"id": "arthasarokar", "name": "Artha Sarokar", "url": "https://www.arthasarokar.com/feed", "kind": "rss", "segment": "auto", "scope": "national", "tier": 3, "lang": "ne"},
+    {"id": "khabarhub", "name": "Khabarhub", "url": "https://www.khabarhub.com/feed", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "khabarhub_en", "name": "Khabarhub English", "url": "https://english.khabarhub.com/feed", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en"},
+    {"id": "newsofnepal", "name": "News of Nepal", "url": "https://www.newsofnepal.com/feed", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "kathmandupress", "name": "Kathmandu Press", "url": "https://kathmandupress.com/feed", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "hamrokhelkud", "name": "HamroKhelkud", "url": "https://www.hamrokhelkud.com/feed", "kind": "rss", "segment": "sports", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "kathmandupost", "name": "The Kathmandu Post", "url": "https://kathmandupost.com/rss", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "enabled": false, "disabled_reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"},
+    {"id": "ekantipur", "name": "Ekantipur", "url": "https://ekantipur.com/rss", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne", "enabled": false, "disabled_reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"},
+    {"id": "merolagani", "name": "Merolagani", "url": "https://merolagani.com/rss", "kind": "rss", "segment": "financial", "scope": "national", "tier": 3, "lang": "ne", "enabled": false, "disabled_reason": "endpoint returns no entries; covered by gn_share_market"},
+    {"id": "sharesansar", "name": "ShareSansar", "url": "https://www.sharesansar.com/feed", "kind": "rss", "segment": "financial", "scope": "national", "tier": 3, "lang": "en", "enabled": false, "disabled_reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"},
+
+    {"id": "bbc_world", "name": "BBC News World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "kind": "rss", "segment": "political", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "bbc_asia", "name": "BBC News Asia", "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en"},
+    {"id": "bbc_business", "name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "kind": "rss", "segment": "auto", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "investing_markets", "name": "Investing.com stock market news", "url": "https://www.investing.com/rss/news_25.rss", "kind": "rss", "segment": "financial", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "bbc_sport", "name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml", "kind": "rss", "segment": "sports", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "bbc_cricket", "name": "BBC Sport Cricket", "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml", "kind": "rss", "segment": "sports", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "bbc_football", "name": "BBC Sport Football", "url": "https://feeds.bbci.co.uk/sport/football/rss.xml", "kind": "rss", "segment": "sports", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "espncricinfo", "name": "ESPNcricinfo", "url": "https://www.espncricinfo.com/rss/content/story/feeds/0.xml", "kind": "rss", "segment": "sports", "scope": "auto", "tier": 3, "lang": "en"},
+
+    {"id": "gn_ne_politics", "name": "Google News (ne): politics", "kind": "google_news", "lang": "ne", "q": "सरकार OR संसद OR प्रधानमन्त्री", "segment": "political", "scope": "auto", "tier": 3},
+    {"id": "gn_ne_economy", "name": "Google News (ne): economy", "kind": "google_news", "lang": "ne", "q": "अर्थतन्त्र OR बजेट OR राजस्व", "segment": "economical", "scope": "auto", "tier": 3},
+    {"id": "gn_ne_market", "name": "Google News (ne): market", "kind": "google_news", "lang": "ne", "q": "नेप्से OR शेयर OR राष्ट्र बैंक", "segment": "financial", "scope": "national", "tier": 3},
+    {"id": "gn_ne_sports", "name": "Google News (ne): sports", "kind": "google_news", "lang": "ne", "q": "क्रिकेट OR फुटबल", "segment": "sports", "scope": "auto", "tier": 3},
+    {"id": "gn_ekantipur", "name": "Google News: ekantipur.com", "kind": "google_news", "lang": "ne", "q": "site:ekantipur.com", "segment": "auto", "scope": "auto", "tier": 3},
+    {"id": "gn_en_nepal", "name": "Google News (en-NP): Nepal", "kind": "google_news", "lang": "en", "q": "nepal", "segment": "auto", "scope": "national", "tier": 3},
+    {"id": "gn_kathmandupost", "name": "Google News: kathmandupost.com", "kind": "google_news", "lang": "en", "q": "site:kathmandupost.com", "segment": "auto", "scope": "auto", "tier": 3},
+    {"id": "gn_share_market", "name": "Google News: NEPSE / ShareSansar / Merolagani", "kind": "google_news", "lang": "en", "q": "nepse OR site:sharesansar.com OR site:merolagani.com", "segment": "financial", "scope": "national", "tier": 3},
+    {"id": "gn_reuters_world", "name": "Google News: Reuters world", "kind": "google_news", "lang": "en", "q": "site:reuters.com world", "segment": "political", "scope": "international", "tier": 3},
+    {"id": "gn_reuters_business", "name": "Google News: Reuters business", "kind": "google_news", "lang": "en", "q": "site:reuters.com business", "segment": "auto", "scope": "international", "tier": 3},
+
+    {"id": "yt_nepal_television", "name": "Nepal Television (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTGVQIvtPu5kqNI5ABmN8Fw", "kind": "youtube", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "yt_news_of_nepal", "name": "News of Nepal (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8R76wrxgU9D3836IhWIy6g", "kind": "youtube", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "yt_yoho", "name": "YoHo TV (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnIEDKNRPQAsxU8gu0QqkaQ", "kind": "youtube", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "yt_reuters", "name": "Reuters (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChqUTb7kYRX8-EiaN3XFrSQ", "kind": "youtube", "segment": "auto", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "yt_kantipur_tv", "name": "Kantipur TV (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC3yDoaqQzOd1bNP74ZrGPTA", "kind": "youtube", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "yt_bbc_nepali", "name": "BBC News Nepali (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCa9wigEw31xDMh_nrscmL6g", "kind": "youtube", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "yt_onlinekhabar", "name": "Onlinekhabar (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCo4cuctdb-1YdZNgWEVZGwA", "kind": "youtube", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+
+    {"id": "bsky_breaknlinks", "name": "Breaknlinks Nepali (Bluesky)", "actor": "breaknlinksnp.bsky.social", "kind": "bluesky", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
+    {"id": "bsky_nepalnews", "name": "Nepal news (Bluesky)", "actor": "nepalnews.bsky.social", "kind": "bluesky", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "enabled": false, "disabled_reason": "no posts since 2025-03-26 (checked 2026-12-01)"},
+    {"id": "bsky_nepalfactcheck", "name": "Nepal Fact Check (Bluesky)", "actor": "nepalfactcheck.bsky.social", "kind": "bluesky", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "enabled": false, "disabled_reason": "no public posts (checked 2026-12-01)"}
+  ]
+}
