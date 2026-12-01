@@ -37,4 +37,9 @@ CURRENT_STAGE=news_desk
 
 CURRENT_STAGE=verifier
 python3 "$PROJECT_DIR/scripts/verify_dossier.py" --mode daily_news "$DOSSIER_DIR"
-echo "Daily bulletin ready: $DOSSIER_DIR/production/"
+
+CURRENT_STAGE=publish   # pushing the storyboard triggers .github/workflows/render-bulletin.yml, which renders the MP4
+git -C "$PROJECT_DIR" add -- "news_24h/dossiers/daily-$DATE"
+git -C "$PROJECT_DIR" commit -q -m "Bulletin dossier $DATE" -- "news_24h/dossiers/daily-$DATE"
+git -C "$PROJECT_DIR" push -q origin HEAD
+echo "Daily bulletin pushed; GitHub Actions renders it: $DOSSIER_DIR/production/"
