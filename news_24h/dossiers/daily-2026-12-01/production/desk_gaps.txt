@@ -1,0 +1,5 @@
+fin-nat-3: dropped ()
+spo-nat-1: dropped (beat1 must be Nepali in Devanagari only (no Latin letters or URLs); FATAL: beat1 must be Nepali in Devanagari only (no Latin letters or URLs))
+spo-nat-2: dropped ()
+spo-nat-3: dropped ()
+spo-int-2: dropped (headline_ne must be Nepali in Devanagari only (no Latin letters or URLs); beat1 must be Nepali in Devanagari only (no Latin letters or URLs); beat2 must be Nepali in Devanagari only (no Latin letters or URLs); brief must be Nepali in Devanagari only (no Latin letters or URLs); FATAL: headline_ne must be Nepali in Devanagari only (no Latin letters or URLs); FATAL: beat1 must be Nepali in Devanagari only (no Latin letters or URLs); FATAL: beat2 must be Nepali in Devanagari only (no Latin letters or URLs); FATAL: brief must be Nepali in Devanagari only (no Latin letters or URLs))

@@ -1,0 +1,30 @@
+{
+  "documents": [
+    {
+      "doc_id": "doc-86117fb5b76ca89adc5d765ebeab1592a50e396445f1518a04dafacdda6ec5bb",
+      "filename": "86117fb5b76ca89adc5d765ebeab1592a50e396445f1518a04dafacdda6ec5bb.pdf",
+      "source_url": "https://nrb.org.np/ofg/monetary-policy-2083-84-1st-quarter-review",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-01T07:33:08.296077+00:00",
+      "sha256": "86117fb5b76ca89adc5d765ebeab1592a50e396445f1518a04dafacdda6ec5bb",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "unicode",
+      "extracted_text_file": "86117fb5b76ca89adc5d765ebeab1592a50e396445f1518a04dafacdda6ec5bb.pdf.unicode.txt"
+    },
+    {
+      "doc_id": "doc-c3557f25be260294508f14cd68f194040aa3efb83b99d6c4b1519548b379c587",
+      "filename": "c3557f25be260294508f14cd68f194040aa3efb83b99d6c4b1519548b379c587.pdf",
+      "source_url": "https://nrb.org.np/bfr/%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%a8%e0%a4%82-%e0%a5%aa-%e0%a4%98-%e0%a5%ae%e0%a5%a9%e0%a5%a4%e0%a5%ae%e0%a5%aa-%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-01T07:33:23.790379+00:00",
+      "sha256": "c3557f25be260294508f14cd68f194040aa3efb83b99d6c4b1519548b379c587",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "preeti",
+      "extracted_text_file": "c3557f25be260294508f14cd68f194040aa3efb83b99d6c4b1519548b379c587.pdf.unicode.txt"
+    }
+  ]
+}

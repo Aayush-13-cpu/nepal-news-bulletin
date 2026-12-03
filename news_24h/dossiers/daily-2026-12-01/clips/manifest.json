@@ -1,0 +1,110 @@
+{
+  "clips": [
+    {
+      "clip_id": "clip-5cc948d9ca137792a7181ef57b83046949760249e2852992fb338ec6266cd9b2",
+      "filename": "5cc948d9ca137792a7181ef57b83046949760249e2852992fb338ec6266cd9b2.mp4",
+      "sha256": "5cc948d9ca137792a7181ef57b83046949760249e2852992fb338ec6266cd9b2",
+      "downloaded_at_utc": "2026-12-01T07:34:26.285591+00:00",
+      "source_url": "https://www.youtube.com/shorts/7KY6YqQm8Ks",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 30.03,
+      "duration_sec": 30.03,
+      "subtitle_files": [
+        "5cc948d9ca137792a7181ef57b83046949760249e2852992fb338ec6266cd9b2.en.vtt"
+      ]
+    },
+    {
+      "clip_id": "clip-418de0d4167772f4a78bcbdc20fdad97978564754a6660561f2a9e9bc3ef4aef",
+      "filename": "418de0d4167772f4a78bcbdc20fdad97978564754a6660561f2a9e9bc3ef4aef.mp4",
+      "sha256": "418de0d4167772f4a78bcbdc20fdad97978564754a6660561f2a9e9bc3ef4aef",
+      "downloaded_at_utc": "2026-12-01T07:35:16.497813+00:00",
+      "source_url": "https://www.youtube.com/watch?v=wrP7qC0yW88",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 30.0,
+      "duration_sec": 30.0,
+      "subtitle_files": [
+        "418de0d4167772f4a78bcbdc20fdad97978564754a6660561f2a9e9bc3ef4aef.en.vtt"
+      ]
+    },
+    {
+      "clip_id": "clip-1998aa9b1626c1a50cb96f905defca568e97052d75eddc2fbb94b997a7d331c8",
+      "filename": "1998aa9b1626c1a50cb96f905defca568e97052d75eddc2fbb94b997a7d331c8.mp4",
+      "sha256": "1998aa9b1626c1a50cb96f905defca568e97052d75eddc2fbb94b997a7d331c8",
+      "downloaded_at_utc": "2026-12-01T07:35:23.615377+00:00",
+      "source_url": "https://www.youtube.com/watch?v=5828pWJeRNE",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 30.0,
+      "duration_sec": 30.0,
+      "subtitle_files": []
+    },
+    {
+      "clip_id": "clip-b8a5f7bc73af83b6bce8fdd2cd796624f76723d3b128550b87d294f6897b5749",
+      "filename": "b8a5f7bc73af83b6bce8fdd2cd796624f76723d3b128550b87d294f6897b5749.mp4",
+      "sha256": "b8a5f7bc73af83b6bce8fdd2cd796624f76723d3b128550b87d294f6897b5749",
+      "downloaded_at_utc": "2026-12-01T07:36:09.818838+00:00",
+      "source_url": "https://www.youtube.com/watch?v=iAfFYO6zBAs",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 30.0,
+      "duration_sec": 30.0,
+      "subtitle_files": [
+        "b8a5f7bc73af83b6bce8fdd2cd796624f76723d3b128550b87d294f6897b5749.ne.vtt"
+      ]
+    },
+    {
+      "clip_id": "clip-4a6831a13e6bd7c57f2eea82a1bfda4b088f30ebd68b37f5f9581d5334440e33",
+      "filename": "4a6831a13e6bd7c57f2eea82a1bfda4b088f30ebd68b37f5f9581d5334440e33.mp4",
+      "sha256": "4a6831a13e6bd7c57f2eea82a1bfda4b088f30ebd68b37f5f9581d5334440e33",
+      "downloaded_at_utc": "2026-12-01T07:37:22.036093+00:00",
+      "source_url": "https://www.youtube.com/watch?v=N5LlOP0yWM4",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 30.0,
+      "duration_sec": 30.0,
+      "subtitle_files": [
+        "4a6831a13e6bd7c57f2eea82a1bfda4b088f30ebd68b37f5f9581d5334440e33.en.vtt"
+      ]
+    },
+    {
+      "clip_id": "clip-1ec568265ec81ba118bec5a27c9171aba9ff88ef187e7890e35c276ea0406afc",
+      "filename": "1ec568265ec81ba118bec5a27c9171aba9ff88ef187e7890e35c276ea0406afc.mp4",
+      "sha256": "1ec568265ec81ba118bec5a27c9171aba9ff88ef187e7890e35c276ea0406afc",
+      "downloaded_at_utc": "2026-12-01T07:37:43.867714+00:00",
+      "source_url": "https://www.youtube.com/watch?v=4iV7Ng7lp5c",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 30.0,
+      "duration_sec": 30.0,
+      "subtitle_files": []
+    },
+    {
+      "clip_id": "clip-0970caaca13874179eb5e13d9e823a8bf75bbbe8f3f80be41143ea509462dae9",
+      "filename": "0970caaca13874179eb5e13d9e823a8bf75bbbe8f3f80be41143ea509462dae9.mp4",
+      "sha256": "0970caaca13874179eb5e13d9e823a8bf75bbbe8f3f80be41143ea509462dae9",
+      "downloaded_at_utc": "2026-12-01T07:39:18.145716+00:00",
+      "source_url": "https://www.youtube.com/watch?v=Kc0FyT76FWg",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 2.887,
+      "duration_sec": 2.887,
+      "subtitle_files": []
+    }
+  ]
+}

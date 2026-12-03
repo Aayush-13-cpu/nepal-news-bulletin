@@ -9,5 +9,6 @@ WorkingDirectory=/home/sisyphus/Music/live/news channel/news_24h
 # claude (news-desk stage) lives in ~/.local/bin, which a systemd user unit does not have on PATH by default
 Environment=PATH=/home/sisyphus/.local/bin:/usr/local/bin:/usr/bin:/bin
 ExecStart="/home/sisyphus/Music/live/news channel/news_24h/run_daily_news.sh"
-TimeoutStartSec=3h
+# Kaggle GPU queue + voice + render
+TimeoutStartSec=6h
 Nice=5

@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""Open-source Nepali narration: storyboard beats -> production/audio/BEAT_xx.wav.
+
+voice_open.py <dossier> [--shard i/N]
+
+Model: AI4Bharat Indic Parler-TTS (Apache-2.0; Nepali is an officially supported language). One fixed speaker
+description keeps the anchor voice consistent. Text is spoken sentence by sentence (Parler drifts on long inputs),
+each sentence is checked against its expected length and regenerated with a new seed when it rambles or clips,
+then silence-trimmed and joined with natural pauses. With N GPUs, run N shards in parallel (the kernel does).
+"""
+import argparse
+import json
+import os
+import re
+import sys
+import wave
+from pathlib import Path
+
+import numpy as np
+
+MODEL = os.environ.get("NEWS_TTS_MODEL", "ai4bharat/indic-parler-tts")   # a local mirror path on Kaggle (no HF token needed)
+VOICE = ("Amrita speaks in a clear, confident and professional news-anchor voice at a moderate pace, with a neutral tone "
+         "and precise pronunciation. The recording is of very high quality, close-up, with no background noise.")
+MAX_WORDS = 22                  # longer chunks make Parler rush or loop
+SENTENCE_PAUSE, CLAUSE_PAUSE = 0.32, 0.14
+WORDS_PER_SEC = 2.3
+ATTEMPTS = 3
+BATCH = 6
+
+
+def chunks(text):
+    """Sentences on । ? !; overlong ones split at commas, then hard-split by words. -> [(chunk, pause_after)]."""
+    out = []
+    for sentence in [s.strip() for s in re.split(r"(?<=[।?!])\s+", text) if s.strip()]:
+        parts, buf = [], []
+        for clause in re.split(r"(?<=,)\s+", sentence):
+            words = clause.split()
+            if buf and len(buf) + len(words) > MAX_WORDS:
+                parts.append(" ".join(buf))
+                buf = []
+            buf += words
+            while len(buf) > MAX_WORDS:
+                parts.append(" ".join(buf[:MAX_WORDS]))
+                buf = buf[MAX_WORDS:]
+        if buf:
+            parts.append(" ".join(buf))
+        out += [(p, CLAUSE_PAUSE) for p in parts[:-1]] + [(parts[-1], SENTENCE_PAUSE)]
+    return out
+
+
+def trim(audio, sr, threshold=0.012, pad=0.04):
+    """Cut leading/trailing near-silence (Parler often adds breath noise at both ends)."""
+    loud = np.flatnonzero(np.abs(audio) > threshold * max(1e-6, np.abs(audio).max()))
+    if not len(loud):
+        return audio[:0]
+    p = int(pad * sr)
+    return audio[max(0, loud[0] - p): loud[-1] + p]
+
+
+def plausible(audio, sr, text):
+    """Reject rambling (way too long) or truncated (way too short) generations."""
+    seconds, expected = len(audio) / sr, max(0.8, len(text.split()) / WORDS_PER_SEC)
+    return 0.45 * expected <= seconds <= 2.2 * expected + 0.8
+
+
+class Voice:
+    def __init__(self, device):
+        import torch
+        from parler_tts import ParlerTTSForConditionalGeneration
+        from transformers import AutoTokenizer
+        self.torch, self.device = torch, device
+        dtype = torch.float16 if device.startswith("cuda") else torch.float32
+        self.model = ParlerTTSForConditionalGeneration.from_pretrained(MODEL, torch_dtype=dtype).to(device).eval()
+        self.tok = AutoTokenizer.from_pretrained(MODEL)
+        self.desc_tok = AutoTokenizer.from_pretrained(self.model.config.text_encoder._name_or_path)
+        self.sr = self.model.config.sampling_rate
+
+    def speak(self, texts, seed):
+        torch = self.torch
+        torch.manual_seed(seed)
+        desc = self.desc_tok([VOICE] * len(texts), return_tensors="pt", padding=True).to(self.device)
+        prompt = self.tok(texts, return_tensors="pt", padding=True).to(self.device)
+        with torch.inference_mode():
+            gen = self.model.generate(input_ids=desc.input_ids, attention_mask=desc.attention_mask,
+                                      prompt_input_ids=prompt.input_ids, prompt_attention_mask=prompt.attention_mask,
+                                      return_dict_in_generate=True)
+        audios = gen.sequences.float().cpu().numpy()
+        lengths = getattr(gen, "audios_length", None)
+        return [a[: int(lengths[i])] if lengths is not None else a for i, a in enumerate(audios)]
+
+
+def synth_beat(voice, text):
+    pieces = chunks(text)
+    results = [None] * len(pieces)
+    todo = list(range(len(pieces)))
+    for attempt in range(ATTEMPTS):
+        if not todo:
+            break
+        for start in range(0, len(todo), BATCH):
+            idx = todo[start:start + BATCH]
+            for i, audio in zip(idx, voice.speak([pieces[i][0] for i in idx], seed=1000 + attempt * 97 + start)):
+                audio = trim(audio, voice.sr)
+                if plausible(audio, voice.sr, pieces[i][0]) or attempt == ATTEMPTS - 1:
+                    results[i] = audio
+        todo = [i for i in todo if results[i] is None]
+    silence = lambda s: np.zeros(int(s * voice.sr), dtype=np.float32)
+    joined = np.concatenate([np.concatenate([a, silence(p)]) for a, (_, p) in zip(results, pieces)])
+    peak = np.abs(joined).max() or 1.0
+    return (joined / peak * 0.89).astype(np.float32)     # -1 dBFS peak; loudness is normalised again at render
+
+
+def write_wav(path, audio, sr):
+    with wave.open(str(path), "wb") as f:
+        f.setnchannels(1)
+        f.setsampwidth(2)
+        f.setframerate(sr)
+        f.writeframes((np.clip(audio, -1, 1) * 32767).astype("<i2").tobytes())
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("dossier_dir", type=Path)
+    parser.add_argument("--shard", default="0/1", help="i/N: this process voices beats i, i+N, ... (one per GPU)")
+    parser.add_argument("--device", default=None)
+    args = parser.parse_args()
+    index, total = map(int, args.shard.split("/"))
+    board = json.loads((args.dossier_dir / "production/storyboard.json").read_text(encoding="utf-8"))
+    out = args.dossier_dir / "production/audio"
+    out.mkdir(parents=True, exist_ok=True)
+    import torch
+    voice = Voice(args.device or ("cuda" if torch.cuda.is_available() else "cpu"))
+    for beat in board[index::total]:
+        path = out / f"{beat['beat_id']}.wav"
+        if path.is_file():
+            continue                                   # resumable: a retried kernel keeps finished beats
+        audio = synth_beat(voice, beat["narration_text_ne"])
+        write_wav(path, audio, voice.sr)
+        print(f"  {beat['beat_id']} {len(audio) / voice.sr:5.1f}s", flush=True)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,1058 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-01T13:17:12.811680+05:45",
+  "window": {
+    "hours": 24.0,
+    "start_npt": "2026-11-30T13:17:12.811680+05:45",
+    "end_npt": "2026-12-01T13:17:12.811680+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 43,
+    "ok": 43,
+    "dead": [],
+    "entries": 1311,
+    "undated_dropped": 0,
+    "outside_window_dropped": 459,
+    "in_window": 852,
+    "unclassified_dropped": 177,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "नेपाल–भारत सम्बन्ध पुनरावलोकनका लागि पुराना सन्धि सम्झौता संशोधनको बाटो खुल्योः परराष्ट्रमन्त्री खनाल",
+          "lang": "ne",
+          "url": "https://www.setopati.com/politics/403769",
+          "outlet": "Setopati",
+          "tier": 3,
+          "published_npt": "2026-12-01T13:01:50+05:45",
+          "latest_update_npt": "2026-12-01T13:01:50+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Ratopati",
+            "Setopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "परराष्ट्रमन्त्री शिशिर खनालले प्रधानमन्त्री बालेन शाहको राजकीय भारत भ्रमणबारे संसदीय समितिलाई जानकारी गराएका छन्।",
+          "related": [
+            {
+              "title": "नेपाल र भारतबिचका पुराना सन्धि सम्झौता संशोधनको बाटो खुल्यो : परराष्ट्रमन्त्री खनाल",
+              "url": "https://www.ratopati.com/story/608766/the-way-has-been-opened-for-amending-old-treaties-and-agreements-between-nepal-and-india-foreign-minister-khanal",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-01T11:52:32+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 3109,
+          "text_excerpt": "परराष्ट्रमन्त्री शिशिर खनालले प्रधानमन्त्री बालेन शाहको राजकीय भारत भ्रमणबारे संसदीय समितिलाई जानकारी गराएका छन्।  \nमंगलबार सिंहदरबारमा बसेको प्रतिनिधि सभाअन्तर्गतको अन्तर्राष्ट्रिय सम्बन्ध र पर्यटन समितिको बैठकमा प्रधानमन्त्री शाहको भारत भ्रमणबारे संसदीय समितिलाई जानकारी गराइएको हो।\nसमितिले नेपालको भारत भ्रमणको उपलब्धी र अन्य समसामयिक विषयहरूमा परराष्ट्र मन्त्रालयसँग छलफल गरेको थियो।\nछलफलका क्रममा परराष्ट्रमन्त्री खनालले नेपाल र भारतबीच रहेका पुराना सन्धि तथा सम्झौतालाई समयसापेक्ष बनाउन पुनरावलोकन र संशोधनको बाटो खुलेको बताए। \nप्रधानमन्त्रीको भारत भ्रमणका क्रममा जारी गरिएको ‘विकसित भारत, समुन्नत नेपाल’ सम्बन्धी संयुक्त दूरदृष्टि दस्तावेजले दुई देशबीचको सम्बन्धलाई नयाँ आयामबाट अघि बढाउने आधार तयार गरेको उनको भनाइ छ।\nमंसिर ७ गते भारतका राष्ट्रपति द्रौपदी मुर्मूसँग भएको शिष्टाचार भेटमा नेपाल–भारत सम्बन्धलाई थप सुदृढ बनाउने विषयमा छलफल भएको उनले जानकारी दिए।\nत्यसैगरी दुई देशका प्रधानमन्त्रीबीच हवाई, रेल, सडक, पुल, पारवहन तथा अन्य कनेक्टिभिटी, ऊर्जा साझेदारी, व्यापार, आर्थिक सहकार्य, कृषि र खेलकुद लगायतका विषयमा ठोस छलफल भएको उनले बताए। \nपरराष्ट्रमन्त्री खनालका अनुसार दुवै प्रधानमन्त्रीले विशेषगरी दुई देशका युवाको आकांक्षालाई सम्बोधन गर्ने गरी द्विपक्षीय सम्बन्धलाई थप सुदृढ बनाउने प्रतिबद्धता व्यक्त गरेका छन्।\nउक्त दस्तावेजले आर्थिक तथा विकास साझेदारी, भौतिक तथा डिजिटल कनेक्टिभिटी, ऊर्जा सहकार्य र जनस्तरको सम्बन्धलाई थप प्रगाढ बनाउने लक्ष्य राखेको उनले बताए। \nजलवायु उत्थानशीलता, विपद् जोखिम न्यूनीकरण, खेलकुद, कृषि, शिक्षा, स्वास्थ्य, स्टार्टअप, डिजिटल सेवा, अन्तरिक्ष तथा नवप्रवर्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c39a21f4f197692a7b41ebc4583404130739706c53627d1276a9340887080fe7"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "RSP deliberates on improving effectiveness of parliamentary committee",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89232",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-01T12:43:53+05:45",
+          "latest_update_npt": "2026-12-01T12:54:06+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Nepalnews.com",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 1: The Rastriya Swatantra Party (RSP) has held an informal discussion on ways to enhance the effectivenes...",
+          "related": [
+            {
+              "title": "RSP deliberates on improving effectiveness of parliamentary committee",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR2t2a29Jb0I4MlBBTDEtM3NyaDdQZkVHVml2ckxGQ29ZcS1qYUU2VjVsQjBfdTNObDhBME1sbnFMWDY5eDlRQk4yTGp3MUM4NnZxV1ZWUFN6X0ZQUmRiRzE0VFJtcF9STzNEcWZWamNfVUZNSE1jMzJjSkN1SDRTY3psTG1ld1dUS0Nhc0RoeWx4TW9GVFdRSnk3UEJjS2trOXpueGo5dGFHSGtDTGY4bQ?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-01T12:54:06+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-2.txt",
+          "text_chars": 1173,
+          "text_excerpt": "Kathmandu, Dec 1: The Rastriya Swatantra Party (RSP) has held an informal discussion on ways to enhance the effectiveness of parliamentary committees.\nThe discussion, underway at Singha Durbar today morning, brought together Deputy Leader of the RSP Parliamentary Party Ganesh Parajuli, Chief Whip Kabindra Burlakoti and chairpersons of various parliamentary committees.\nAccording to Chief Whip Burlakoti, the meeting reviewed the frequency of committee meetings, members' attendance and the level of participation of RSP lawmakers in committee proceedings.\nThe attendees of the meeting discussed legislative activities, initiatives undertaken by the committees, monitoring exercises and reports on their findings.\nThey also looked into complaints, grievances and suggestions received by the committees, along with their decisions and the status of their implementation.\nDetails of foreign visits undertaken by committee members are also included in the discussions, informed Burlakoti.\nHe shared that the meeting agenda also covered feedback and complaints concerning parliamentary office-bearers, as well as other issues related to the functioning of the committees.(RSS)",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-081ae5bdbb818fce802b15b5a53aa0a1ad901e99074a61ce3393323f370f1f2b"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "Nepal and Thailand 65 years of diplomatic relations",
+          "lang": "en",
+          "url": "https://nepalitimes.com/nepal-and-thailand-65-years-of-diplomatic-relations",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-01T11:45:25+05:45",
+          "latest_update_npt": "2026-12-01T11:45:25+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Interview with Dhan Bahadur Oli, Nepal’s ambassador to Thailand by Jeong Moontae",
+          "related": [
+            {
+              "title": "Nepal and Thailand 65 years of diplomatic relations",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaS1YN285WHZiNnk5WUludFVpR0kwYUFXUFVSVkN3UEtIYi1PRlFhWmQwSzBvRlFwQXRNWWtYMHl6VjVmV0lLc0tOT1B4ejFYb3Y4WjZXV1E5ZF83aC10SG5aZi1Xa0JkcUFkdHQ5eXo1MnVYNFJkdkRSbVJTQkJJUw?oc=5",
+              "outlet": "Nepali Times",
+              "tier": 3,
+              "published_npt": "2026-12-01T11:45:25+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-3.txt",
+          "text_chars": 9458,
+          "text_excerpt": "Nepali Times: Sixty-five years after diplomatic relations, how would you assess the present state of Nepal and Thailand bilateral ties?  \nDhan Bahadur Oli: Yes, we established diplomatic relations in 1959, and our own embassy in Bangkok in the 1980s. But the relations between Thailand and Nepal goes back thousands of years. His Majesty King Bhumibol Adulyadej, Rama IX, himself wrote a book entitled The Story of Mahajanaka, the wise king who was the father of Goddess Sita. The present Thai royal family, the Chakri Dynasty, traces its historical and cultural connection to King Mahajanaka.\nBeyond that, The Buddha was born in Lumbini in Nepal and in that sense, our historical connections and relations go back millennia. Later, in the 18th century, many Buddhist monks used to travel to Nepal for study and pilgrimage and this trend continues to this day. Our civilisational, cultural and spiritual connections date back to prehistoric times.\nIn addition, there are many Thai citizens of Nepali descent. But despite all these cultural links, we now need to strengthen our relationship into a mutual win-win in the economic sphere, particularly in trade, business, investment and tourism. There are many untapped opportunities.\nWhat are the lessons from the recent flood disasters in Nepal?\nIn recent years, as we have increasingly faced the consequences of climate change and other challenges in Nepal, we have initiated the Sagarmatha to the Sea dialogue which shows that we are also ecological",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-b2e773a8286706feb458095e99a7cede845d6886d5c4d65f1fe4c207bcf226df"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-5cc948d9ca137792a7181ef57b83046949760249e2852992fb338ec6266cd9b2",
+          "source_url": "https://www.youtube.com/shorts/7KY6YqQm8Ks",
+          "video_title": "राष्ट्रपति र प्रधानमन्त्रीको चिसो सम्बन्धको अर्थ |Onlinekhabar",
+          "matched_story_id": "pol-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": [
+        {
+          "text": "होल्डमा राखिएका ३ अध्यादेशबारे राष्ट्रपतिले लिए संविधानविद्‍हरूको राय breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3jy2vxqac23",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-11-30T20:33:45+05:45"
+        },
+        {
+          "text": "पार्टी कार्यालयमा धर्ना दिन आएका पत्रकारहरूको मागप्रति गगनले जनाए ऐक्यबद्धता breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3jc4ng3ns2i",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-11-30T14:01:01+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-11-30T16:02:10+05:45",
+          "latest_update_npt": "2026-11-30T16:02:10+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+          "related": [
+            {
+              "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+              "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-11-30T16:02:10+05:45"
+            },
+            {
+              "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+              "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-11-30T16:02:10+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-1.txt",
+          "text_chars": 5133,
+          "text_excerpt": "- Published\nJensen Huang was reinstated to the top job at Nvidia just 11 days after resigning in disgrace, but the saga is far from over for the boss of one of the world's most valuable companies.\nHuang is the subject of multiple investigations stemming from revelations of extramarital affairs, including one with an alleged Chinese spy.\nOn Tuesday, he will appear before US Congress to answer questions related to a string of events that moved global markets and raised serious concerns about national security.\nThe hearing is behind closed doors, but it is still a dressing down for a man seen as beyond criticism only a matter of weeks ago.\nSitting at the heart of the scandal, Huang knows more than anyone. So what questions is he expected to face?\n1. Did Huang threaten national security?\nTop of the list for US lawmakers will be national security concerns stemming from Huang's relationship with Alice Huang (no relation), who is alleged to have been a spy for China. Beijing has denied any espionage claims.\nAlice Huang is the former boss of Singapore-based company Megaspeed, which is a corporate customer of Nvidia, the world's largest AI microchip maker.\nUS lawmakers will likely take a microscope to the relationship, pressing Huang on when it started, how long it lasted, what the two talked about and other deeply private questions.\nThe central concern is that Megaspeed, the biggest buyer of Nvidia chips in South East Asia, could have funnelled advanced chips to China, circumventing ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6ecc90192fa7d931119848df9e79919bfffa6298116e2b31644281bcef26e01b"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-01T12:26:45+05:45",
+          "latest_update_npt": "2026-12-01T12:26:45+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Eight people have been arrested across three Australian states for helping fugitive murderer Dezi Freeman.",
+          "related": [
+            {
+              "title": "Eight people charged for allegedly assisting fugitive who gunned down police",
+              "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-01T12:26:45+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-2.txt",
+          "text_chars": 3420,
+          "text_excerpt": "- Published\nEight people have been arrested across three Australian states for allegedly assisting Dezi Freeman, who spent months on the run after killing two police officers.\nA well-known conspiracy theorist, Freeman gunned down two officers and injured a third on his property in the small Victorian town of Porepunkah in August 2025.\nFreeman, 56, fled into dense bushland, evading extensive searches, until he was shot and killed by police during a stand-off in March.\nVictoria Police's chief commissioner Mike Bush said Tuesday's arrests kept a promise, made to the loved ones of Freeman's victims, to track down anyone who had helped the fugitive.\nSenior constables Neal Thompson and Vadim de Waart were killed by Freeman while their squad was executing a search warrant at his property during an investigation into sex offences.\n\"A promise was made to Neal and Vadim's families, their colleagues and the broader community that we would relentlessly pursue every single person who played a role in this tragedy and for that reason, these arrests are significant,\" Bush said in a statement.\nSpeaking to reporters in Wodonga on Tuesday, Bush confirmed the victim's families had been told and it meant \"so much to them\" and were \"relieved\".\n\"This was a horrendous crime - a cold blooded killing of two police officers, two servants of the community, and the serious injury to another one of our officers - assisting a person who commits that kind of crime,\" he said.\nBush said the people arrested w",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-bef5a0b8be767ae13aa8db4f1709a361cb665f01e2dff401c38d3ce1fc5d8506"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-01T06:42:54+05:45",
+          "latest_update_npt": "2026-12-01T06:42:54+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
+          "related": [
+            {
+              "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-01T06:42:54+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-3.txt",
+          "text_chars": 2254,
+          "text_excerpt": "- Published\nPolice are investigating the death of a family after the bodies of two children and their mother were found hours after her husband died in a fishing accident.\nThe woman was found on Monday afternoon near Wedding Cake Rock, a popular tourist attraction in south Sydney, while the bodies of the children - a girl aged 8 and a boy aged 4 - were discovered hours later at a home in the suburb of Riverwood.\nThe dead are yet to be formally identified but police said the trio had been with a man who drowned while fishing on the outskirts of Sydney on Sunday.\nPolice are not looking for anyone else in connection with the three deaths, which they are investigating as possible domestic violence.\nThe family had gone to check on some crab pots at Cronulla, Superintendent Sheridan Waldau told reporters.\nThe wife and son stayed in the car, while the man and his daughter went out on the boat.\n\"At some stage he's entered the water,\" she said. \"The young daughter has alerted the mother of the circumstances and that's what prompted police to attend.\"\nThe 45-year-old man was pulled from the water at about 11pm on Sunday, Waldau said, but could not be revived.\nShe said welfare support services were offered to the family, who had not been previously known to police.\nThe children were believed to have died some time in the early hours of Monday morning, she said, though the exact time and cause of death was yet to be established.\nPolice had forced entry to the apartment after finding the ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-cc091b564ea66064290bcc056db45f246b5c8f443f63f2f4ad4185727f2525f3"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-0970caaca13874179eb5e13d9e823a8bf75bbbe8f3f80be41143ea509462dae9",
+          "source_url": "https://www.youtube.com/watch?v=Kc0FyT76FWg",
+          "video_title": "LIVE: Tate brothers due to appear in Miami court",
+          "matched_story_id": "pol-int-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "Xtreme Sudurpaschim Festival",
+          "lang": "en",
+          "url": "https://nepalitimes.com/xtreme-sudurpaschim-festival",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-01T11:50:29+05:45",
+          "latest_update_npt": "2026-12-01T11:50:29+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Agro Thai Foods Pvt. Ltd, the official producer of Xtreme Energy Drink has signed a partnership agreement with the Kailali Chamber of Commerce…",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 419,
+          "text_excerpt": "Agro Thai Foods Pvt. Ltd, the official producer of Xtreme Energy Drink has signed a partnership agreement with the Kailali Chamber of Commerce and Industry to become the title sponsor of Sudurpaschim Festival this year. Participants in the festival buying Xtreme Energy drink will get free entry to the festival.\nThe festival is being held from 8-20 December at Pashupati Tol, Kailali in Dhangadi Sub-Metropolitan City.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-7b059748674020845fd1399e0f37f2ebba4227cf9ee6b68dc921ad5ddaeda8c2"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "AI-generated fake photos and videos fuel blackmail of teenagers in Nepal",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/ai-generated-fake-photos-and-videos-fuel-blackmail-of-teenagers-in-nepal.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-01T11:44:11+05:45",
+          "latest_update_npt": "2026-12-01T11:44:11+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 1 Contacts that begin with casual conversations and romantic relationships on social media are increasingly becoming a means of blackmail and gender-based violence, police have said. Police Inspector Rachita Chaudhary Yadav, who works at the Women, Children and Senior Citizens Service Directorate under the Nepal Police Headquarters, said cases were on the rise […] The post AI-generated fake photos and videos fuel blackmail of teenagers in Nepal appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "AI-generated fake photos and videos fuel blackmail of teenagers in Nepal",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRVE1Skd0ZmJvMjNMSjFPYjgxMloybWZsYmxTXzRiWTMzMmFaak15bDBuSjZFQTBsR2JMM182Sm9HdGRWQWIyQ1c2eTl1LXUxNFh4NzVVZDNORnBrMHRGYjBrTU5GbXdNN0NpV05jM0lfQlk5SS1ZTmdMeDlRZ0gtQk03OVQxYllZTGNIZHg2SlZ1WElvZmJBeFBpdUtiS2FfcHcxNlpuNGpzeTZfMHJV?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-01T11:44:11+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 4355,
+          "text_excerpt": "Kathmandu, December 1\nContacts that begin with casual conversations and romantic relationships on social media are increasingly becoming a means of blackmail and gender-based violence, police have said.\nPolice Inspector Rachita Chaudhary Yadav, who works at the Women, Children and Senior Citizens Service Directorate under the Nepal Police Headquarters, said cases were on the rise in which perpetrators use artificial intelligence (AI) to create fake photos and videos of teenagers, threaten them with the fabricated content and demand money or other favours.\nShe made the remarks at a discussion programme jointly organised by the Forum for Women, Law and Development (FWLD) and UN Women in Kathmandu.\nHighlighting the changing forms of violence resulting from the misuse of digital technology, she said teenagers, particularly those studying in Grade 10 and Plus Two, were being targeted through online interactions, misuse of photos and videos, and blackmail.\nChaudhary presented data showing that underage girls and women were among the most affected by technology-facilitated violence. According to her, since 2023/24, complaints related to cybercrime can be filed directly at area police offices. Complaints can also be registered by calling 1247 within 24 hours.\n“Cases of teenagers being threatened and extorted using fake images and videos generated through artificial intelligence are increasing,” she said. “The chances of identifying networks involved in such crimes and recovering the ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-970255276ddda5bc33ba0d8b30ddd2d7abd6f6c181cee7c66905ba923da4ea1c"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "पहिलोपटक घर किन्नेले ८० प्रतिशतसम्म र ४० वर्षे कर्जा पाउने !",
+          "lang": "ne",
+          "url": "https://arthasarokar.com/2026/12/first-time-homebuyers-can-get-up-to-80-and-a-40-year-loan.html",
+          "outlet": "Artha Sarokar",
+          "tier": 3,
+          "published_npt": "2026-12-01T13:17:08+05:45",
+          "latest_update_npt": "2026-12-01T13:17:08+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Artha Sarokar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौँ । पहिलोपटक घर निर्माण वा खरिद गर्ने नागरिकको आवासमा पहुँच विस्तार गर्न सरकारले घरको मूल्यको ८० प्रतिशतसम्म वित्तीय लगानी उपलब्ध गराउने व्यवस्था गर्ने भएको छ । ऋणीको आय, उमेर र ऋण भुक्तानी क्षमताका आधारमा ४० वर्षसम्मको दीर्घकालीन मोर्टगेज कर्जा उपलब्ध गराउन आवश्यक नीतिगत तथा नियामकीय व्यवस्था ६० दिनभित्र मिलाइने भएको हो । कृषि तथा Continue reading \"पहिलोपटक घर किन्नेले ८० प्रतिशतसम्म र ४० वर्षे कर्जा पाउने !\"",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 1787,
+          "text_excerpt": "काठमाडौँ । पहिलोपटक घर निर्माण वा खरिद गर्ने नागरिकको आवासमा पहुँच विस्तार गर्न सरकारले घरको मूल्यको ८० प्रतिशतसम्म वित्तीय लगानी उपलब्ध गराउने व्यवस्था गर्ने भएको छ । ऋणीको आय, उमेर र ऋण भुक्तानी क्षमताका आधारमा ४० वर्षसम्मको दीर्घकालीन मोर्टगेज कर्जा उपलब्ध गराउन आवश्यक नीतिगत तथा नियामकीय व्यवस्था ६० दिनभित्र मिलाइने भएको हो ।\nकृषि तथा औद्योगिक विस्तार, जलविद्युत आयोजना र व्यवस्थित आवास विकासमा जग्गाको हदबन्दीका कारण सिर्जना भएका अवरोध हटाउन पनि ३० दिनभित्र नयाँ नीति ल्याइनेछ ।\nजग्गा सञ्चय, कारोबार तथा अन्य दुरुपयोग हुन नदिने स्पष्ट मापदण्डसहित व्यवस्था कार्यान्वयन गरिनेछ । त्यस्तै, एउटै औद्योगिक घराना वा व्यावसायिक समूहले औद्योगिक क्षेत्रमा उपलब्ध जग्गालाई अधिकतम उत्पादनशील रूपमा उपयोग गर्नसक्ने व्यवस्था ६० दिनभित्र मिलाइनेछ ।\nप्रचलित भू-उपयोग तथा कानूनी मापदण्डको अधीनमा रही जग्गा विभाजन गरेर सहायक कम्पनी स्थापना, उद्योग विस्तार तथा नयाँ उत्पादन एकाइ सञ्चालन गर्न पाइनेछ । गैरआवासीय नेपाली नागरिकता प्राप्त व्यक्तिले नेपालमा नेपाली नागरिकसरह लगानी गर्न, व्यापार व्यवसाय सञ्चालन गर्न तथा सम्पत्ति खरिद गर्नसक्ने व्यवस्था गरिने भएको छ । यस्तो लगानीबाट प्राप्त प्रतिफल तथा सम्पत्ति बिक्रीबाट प्राप्त रकम परिवर्त्य विदेशी मुद्रामा विदेश फिर्ता लैजाने व्यवस्था प्रचलित कानूनबमोजिम हुनेछ । नेपालमा दर्ता भई विदेशी मुद्रा आर्जन गर्ने सफ्टवेयर निर्माण गर्ने नेपाली कम्पनीको आयकर दर पुनरावलोकन गरिनेछ । यस्ता कम्पनीले निर्यातका क्रममा संकलन हुने मूल्य अभिवृद्धि करको विवरण पेस गरेको एक हप्ताभित्र रकम फिर्ता पाउने व्यवस्था गरिनेछ ।\nत्यस्तै, कम्पनीले आर्जन गरेको विदेशी मुद्राबाट व्यवसायका लागि",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-a26c738a1834a737189dbb266ee88acad610f908b8c7cd4ac1e3745b894bd0e8"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-b8a5f7bc73af83b6bce8fdd2cd796624f76723d3b128550b87d294f6897b5749",
+          "source_url": "https://www.youtube.com/watch?v=iAfFYO6zBAs",
+          "video_title": "Kantipur Samachar | कान्तिपुर समाचार, १५ मंसिर २०८३",
+          "matched_story_id": "eco-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": [
+        {
+          "text": "संकटमा घरेलु तथा साना उद्योगः व्यवसायमा चुनौतीको चाङ, खस्किँदै उद्यमीको मनोबल breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3jgdohbts2i",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-11-30T15:16:32+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "Christmas gift campaign to also give out blankets",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6d014yp5mjko?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Business",
+          "tier": 3,
+          "published_npt": "2026-12-01T11:50:40+05:45",
+          "latest_update_npt": "2026-12-01T11:50:40+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "BBC Business"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Stripey Stork is supplying blankets during its Christmas gift campaign as energy bills are rising.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-1.txt",
+          "text_chars": 2310,
+          "text_excerpt": "- Published\nA charity has expanded its gift donation campaign to include cold weather items amid concerns about the cost of living.\nStripey Stork, which collects and redistributes children's items to families experiencing hardship in Surrey and Croydon, said there was a \"really increasing need\" in December.\nThe Reigate-based \"baby bank\" runs an annual Christmas campaign, supplying presents to children who would otherwise be unlikely to receive a gift.\nIts founder, Nicola Dawes, said: \"This year... as well as the need for Christmas gifts, there's an increased need for those essentials, the winter warmth items\" including pyjamas and blankets.\n\"We all want to make Christmas magical for our children but that really does put families under pressure who are already struggling,\" she told BBC Radio Surrey.\n\"If you're a family that's struggling, Christmas time really puts a spotlight on that where there are additional costs and additional expectations, especially for children.\"\nShe said the charity had \"balanced\" its 2026 campaign \"in response to the needs of families\".\nShe added: \"Whilst we'll make sure children don't go without a Christmas gift, we're also focusing on some of those things like warm pyjamas, blankets and essentials that families need at this time of year.\"\nDan Paskins, Save the Children's executive director of UK impact, said families were struggling in Surrey and \"across the country\".\nHe told the BBC: \"There are some people who have been struggling for a long time a",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-0f7e2d550f45c4fe7560740194913cdd7119896a01ead6f33a90cace8751d226"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "Japan, Kuwait to expand joint crude oil stockpiling",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORTNvMnNycWdYRjVwVVNiSGV6YkxxeGRYV1A2bHkyMVBmX1MybzlaNk9MSEt6VE5wTkZGclZHMUdtNW83NzhGR0ZSLVNLZGliaW5SQXVpS2JueTFidGhtdTJaNGpIZUxkU2FHSVdCV2JfUGRMNTVMTDNTWUJoc012VGNKSDNGa2EyeExxSzRmRDlCQnpfZGFjTzgwd1ZPdjdF?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-01T07:59:00+05:45",
+          "latest_update_npt": "2026-12-01T07:59:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Japan, Kuwait to expand joint crude oil stockpiling Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Japan, Kuwait to expand joint crude oil stockpiling Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "US farmers won't receive fuel aid until 2027, says farm agency",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSE1HekgwbElnMEF6a09kWnJacFloLWp6VDVlSjhUQnI1ckljcHpnbUlQanFhbGxJUXZCMFZnbVpwcXBhSjhRREpYX0U0dGhsbXhDSWpDdGtzemhoZ3p1a1VCY2RNTzVtcFRjWWtPdkdjLXVGLVVMWC0zZ1ZwZHpzbWhDazdpVWZDVHV2MEhlX1pqYTlQYTdRQ0I0d0dYbl9Dd29RMW1XTThqUHplMXRtOHZR?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-01T01:17:23+05:45",
+          "latest_update_npt": "2026-12-01T01:17:23+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "US farmers won't receive fuel aid until 2027, says farm agency Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "US farmers won't receive fuel aid until 2027, says farm agency Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-418de0d4167772f4a78bcbdc20fdad97978564754a6660561f2a9e9bc3ef4aef",
+          "source_url": "https://www.youtube.com/watch?v=wrP7qC0yW88",
+          "video_title": "What happens next in the US-China tech showdown",
+          "matched_story_id": "eco-int-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "Monetary Policy 2083-84 1st Quarter Review",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/ofg/monetary-policy-2083-84-1st-quarter-review/?utm_source=rss&utm_medium=rss&utm_campaign=monetary-policy-2083-84-1st-quarter-review",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-11-30T19:13:08+05:45",
+          "latest_update_npt": "2026-11-30T19:13:08+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post Monetary Policy 2083-84 1st Quarter Review appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post Monetary Policy 2083-84 1st Quarter Review appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": [
+            "doc-86117fb5b76ca89adc5d765ebeab1592a50e396445f1518a04dafacdda6ec5bb"
+          ]
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "परिपत्र नं. ४ (घ) ८३।८४: नेपाल राष्ट्र बैंकबाट घ वर्गका लघुवित्त वित्तीय संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप ।",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/bfr/%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%a8%e0%a4%82-%e0%a5%aa-%e0%a4%98-%e0%a5%ae%e0%a5%a9%e0%a5%a4%e0%a5%ae%e0%a5%aa-%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25aa%25e0%25a4%25b0%25e0%25a4%25bf%25e0%25a4%25aa%25e0%25a4%25a4%25e0%25a5%258d%25e0%25a4%25b0-%25e0%25a4%25a8%25e0%25a4%2582-%25e0%25a5%25aa-%25e0%25a4%2598-%25e0%25a5%25ae%25e0%25a5%25a9%25e0%25a5%25a4%25e0%25a5%25ae%25e0%25a5%25aa-%25e0%25a4%25a8%25e0%25a5%2587%25e0%25a4%25aa%25e0%25a4%25be%25e0%25a4%25b2",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-11-30T16:26:17+05:45",
+          "latest_update_npt": "2026-11-30T16:26:17+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post परिपत्र नं. ४ (घ) ८३।८४: नेपाल राष्ट्र बैंकबाट घ वर्गका लघुवित्त वित्तीय संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप । appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post परिपत्र नं. ४ (घ) ८३।८४: नेपाल राष्ट्र बैंकबाट घ वर्गका लघुवित्त वित्तीय संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप । appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": [
+            "doc-c3557f25be260294508f14cd68f194040aa3efb83b99d6c4b1519548b379c587"
+          ]
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "AGM [NYADI]",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBicEJOX0pxOWhNS2FEU2Z2WTRFVktXbzZUQmgyQjh2cDA1LU9GTk4tV25ZV0I5S1hCQm1aT0JwVE00TFVtdHZ1RWNpV0tycWJJQXUzVU9aTzhuQmJkUWFidW9mcURIMm1sMEROWQ?oc=5",
+          "outlet": "ShareSansar",
+          "tier": 3,
+          "published_npt": "2026-12-01T13:14:32+05:45",
+          "latest_update_npt": "2026-12-01T13:14:32+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "ShareSansar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "AGM [NYADI] ShareSansar",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "AGM [NYADI] ShareSansar",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-1998aa9b1626c1a50cb96f905defca568e97052d75eddc2fbb94b997a7d331c8",
+          "source_url": "https://www.youtube.com/watch?v=5828pWJeRNE",
+          "video_title": "BBC Nepali Sewa - Nepal flood 2026: २०८३ मङ्सिर १४ गतेको 'बीबीसी हातेमालो' कार्यक्रम",
+          "matched_story_id": "fin-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": [
+        {
+          "text": "अस्ट्रेलियाले भिसा आवेदन शुल्क १ हजार ५०० डलरले वृद्धि गरेपछि विद्यार्थी र अस्थायी भिसाधारी प्रभावित breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3jt2dduxs2u",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-11-30T19:03:57+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "Sovereign fund Danantara Indonesia’s chief investment officer steps down",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/sovereign-fund-danantara-indonesiaschief-investment-officer-steps-down-5057555",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-01T13:09:26+05:45",
+          "latest_update_npt": "2026-12-01T13:09:26+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 1277,
+          "text_excerpt": "JAKARTA, Dec 1 (Reuters) - Danantara Indonesia said on Tuesday that Pandu Sjahrir, its chief investment officer, has stepped down to focus on his family.\nThe resignation comes less than a week after Pandu told a parliamentary panel that Danantara’s investment arm was expected to miss its 2026 net profit target by a large margin, even though it forecast a major recovery next year.\nDanantara said Pandu \"successfully established strategic partnerships with leading global investors and partners\" and secured investment-grade credit ratings equal to Indonesia’s sovereign rating.\nDanantara Investment Management, which Pandu managed, raised $1.5 billion from a global bond sale in June, Danantara said.\nPandu did not immediately respond to a request for comment.\nPandu, 47, is well known in Indonesia’s investment community. Before joining Danantara, he was involved in several investment companies, including AC Ventures, a venture capital firm he founded while working as a managing partner at Indies Capital Partners, a Singapore-based alternative asset manager.\nPandu’s departure could increase investor worries about Danantara’s operations, as he had overseen several commercial investment deals.\nHis work will be carried out by current CEO Rosan Roeslani, Danantara said.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c4695522ed9a3731ad7c1dcd3d5ceefff59e37862d869953382c89892d4e816c"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/norse-atlantic-files-for-bankruptcy-halts-flights-as-iran-war-drives-up-fuel-costs-5057577",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-01T13:03:28+05:45",
+          "latest_update_npt": "2026-12-01T13:03:28+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 4313,
+          "text_excerpt": "By Terje Solsvik and Gianluca Lo Nostro\nOSLO, Nov 27 (Reuters) - Budget carrier Norse Atlantic said on Friday it was filing a petition for bankruptcy for its main Norwegian operating unit after halting ticket sales and cancelling all flights, becoming the latest airline casualty of fuel-cost spikes stemming from the war in Iran.\nNorse will be the second European airline to formally enter bankruptcy proceedings this year after Latvia’s airBaltic, highlighting the toll of the Iran war on carriers that entered the crisis without fuel hedges as jet fuel prices surged.\n\"We were unable to absorb the extra cost... Fuel is what toppled this company,\" CEO Eivind Roald told Norwegian public broadcaster NRK.\nHaving failed to secure fresh funding to meet short-term liquidity needs, the board said it would petition Norway’s Agder District Court to place the operating subsidiary into bankruptcy proceedings.\nAIRCRAFT OWNERS TERMINATE LEASES\nEarlier on Friday the airline said that the leasing firms owning its fleet of 12 aircraft had terminated their contracts.\nNorse Atlantic said on Wednesday that its financial situation was \"critical\", warning the following day that the board could file for bankruptcy unless it secured funding.\nNorse in 2021 signed long-term leases for nine Boeing 787 Dreamliner aircraft from Ireland-based AerCap Holdings and six Dreamliners from Singapore-based BOC Aviation Ltd. It later returned three of the planes to AerCap.\n\"The company contests the validity of the ter",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-40548654f9c0ba372d78d97c9f6ecef6c56338d9f3f58d3c300b76b8cb5f9828"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "FINAL HOUR: Get InvestingPro and new AI picks for 60% off before Cyber Monday ends",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/final-hour-get-investingpro-and-new-ai-picks-for-60-off-before-cyber-monday-ends-5057563",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-01T12:51:12+05:45",
+          "latest_update_npt": "2026-12-01T12:51:12+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-3.txt",
+          "text_chars": 3742,
+          "text_excerpt": "Investing.com — THIS IS IT! YOUR FINAL CALL! In less than an hour, our 60% off Cyber Monday discount ends and access to our institutional-grade research at the year’s lowest price comes to an end. This is your absolute final last chance to secure discounted pricing for the next two years and avoid future prices increases.\nFor less than $7.50 a month—but only during these final 60 MINUTES—you can lock in every InvestingPro feature, including our flagship AI-selected stock portfolios that have outperformed the S&P 500 by +83.48% since launch.\nDon’t pay full price later for an entire suite of investor-grade tools—lock in your institutional edge before the clock hits zero.\nEven better: December’s brand-new ProPicks AI list just went LIVE. Following November’s tech pullback, our models have just rotated into their fresh December selections across all 88 strategies worldwide.\nDuring this final hour remaining, you can secure full access to this month’s newly released picks—along with WarrenAI Analyst 2.0, Fair Value models, one-click Chart Analysis, and our full research suite—for 60% off our regular price:\nAlready an InvestingPro member? THE NEW LIST OF PICKS FOR DECEMBER ARE RIGHT HERE.\nBelow is everything you can get with your InvestingPro subscription:\n- ProPicks AI Stock Strategies (88 Strategies Worldwide): Access monthly updated, equally weighted portfolios of 10 to 20 AI-selected stocks—including 11 exclusive US strategies alongside local market leaders in the UK, Japan, Ger",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-9a2a4c1fc13a450ae0929af8e1630babb068416375bafb529a541087d91241f6"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "Stuart Law resigns as Nepal men's head coach",
+          "lang": "en",
+          "url": "https://www.cricinfo.com/ci/content/story/1564760.html?ex_cid=OTC-RSS",
+          "outlet": "ESPNcricinfo",
+          "tier": 3,
+          "published_npt": "2026-12-01T00:10:49+05:45",
+          "latest_update_npt": "2026-12-01T00:10:49+05:45",
+          "velocity_score": 4,
+          "outlet_count": 4,
+          "corroborating_outlets": [
+            "Cricinfo",
+            "ESPN",
+            "ESPNcricinfo",
+            "Sportstar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Rajib Dutta has replaced him in an interim capacity",
+          "related": [
+            {
+              "title": "Stuart Law resigns as Nepal men's head coach",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRVh2ZGZKLTJVdWpNRlZfeVVnYjExVFZldmNUbWZ6bW1VazFXLTBKaTY1dXVGWUQ1d0Fwa3dNdUQ2Um5USFNHVE5NRTBNUlR5N3BPd3JoOEtuX0h6cmVUdnM3dlphWTdiR1lhWkhDYV9PMEJmdUhGcG9HWGlvdkZDZi1hdFJjZmRvUzNJ0gGcAUFVX3lxTFB5RDlfS2NzRi1wTVU2Z1BNSlFLTm1uX2U5VjFiT1Z6ZXBoaHlidVpFOHhUWU0tenh2eTVtVU1FQVAzbDBPZ2FGRjdYb3JCeWlVZmJnYnlndTJSQ29MM1Z5TTdRR0JnckcxRFpnTmRLeWZKQkxSRkxtSldFTS01R0phTmRwY2xjVGZCd3lkS0ZRS1V2SFRaRVFGQ21xeA?oc=5",
+              "outlet": "Cricinfo",
+              "tier": 3,
+              "published_npt": "2026-11-30T21:52:07+05:45"
+            },
+            {
+              "title": "Stuart Law resigns as Nepal men’s head coach",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRVlQd3duSFkzQ3RSc2xLRkk0ajZIdDNMd1o2NmhzM0RFTGpfbUd0cWtnVTRzV285TEVDVzgzS3NGdW1pSXhRMWFRaWJZdkNic3NXS2ltYVhvTS1XYkIxX1dtNWlHNkRGaGR1c1I0enZMcFFJVWVXX0VDcFRrLXEwNE96eXpJdlBMSFBrT2g5MER6anpWay1hZ2k5N1BaNVZ6ZEdINjlYSHdSTHVFV1RQQmxCT004Q1BvMTB0MTBGdXRWN09Fb0NLZ2w5XzhSX3hjcGFKdWJmc9IB3gFBVV95cUxNd2lsb3dwU290UVpCVnFMLVZPS3EycHh6MDV4bF9hMWtuRWZHdm1sTmNMRTdmcmR4MU9jZDdiTThlRldaczlRamlUTmtvb3BDU0VlbW1va3dfejhJVjlnYWQ5X0RvRUlzal9FamdvV2M4U253Z056WnJIc0JESnZrUFphc3AxejlBa1NMRkN6Unkyb3FEZWRrYkIyT0ZHU2VVWlMwRnNsdWZQRGRsbnN6NU9HN0JaYkZZM2xrYWdYMEgzTUxUeTY2TkVib05DLXRCQjhWMkVlU2pNMTVpTXc?oc=5",
+              "outlet": "Sportstar",
+              "tier": 3,
+              "published_npt": "2026-11-30T19:59:08+05:45"
+            },
+            {
+              "title": "Stuart Law resigns as Nepal men's head coach",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObFVHQnJxc2FySC1Zd2pEMXFrVHFhcW1RTGxMNnVXdzdSWkcxZURtZmFpZmdmOXlYVHViMWZNa1RIRXVjVFc1R1NpWUhjSzZHcTNrZnpYTFQzcTkwd2dqUDM5RHp6anpSMWlGSzZqTE5yTmVMTWdDVXRudWlPZ3RQdXFNdlNZRzhLLWpBLXBsbDJ2VWM?oc=5",
+              "outlet": "ESPN",
+              "tier": 3,
+              "published_npt": "2026-11-30T17:23:25+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-1.txt",
+          "text_chars": 1461,
+          "text_excerpt": "Stuart Law has resigned as Nepal men's head coach. The Cricket Association of Nepal (CAN) announced the decision on Monday, and put the move down to \"unavoidable personal circumstances concerning him and his family back home\". Rajib Dutta has replaced him in the interim capacity. His first assignment will be the ODI World Cup Qualifier Playoff, starting Friday.\nLaw had taken up the post in March 2025, and leaves four months ahead of his two-year contract was due to expire in April 2027.\n\"It has been a particularly challenging period for Stuart and his family, and we fully respect his decision and the circumstances surrounding it,\" a statement from CAN said. \"On behalf of the Cricket Association of Nepal, we would like to express our sincere gratitude to Stuart for his commitment, professionalism and contributions to the development of Nepal cricket during his tenure.\"\nLaw had replaced Monty Desai as Nepal's head coach, and they enjoyed considerable success after that. Under Law, Nepal beat West Indies 2-1 in a T20I series in September 2025, the first time they had beaten a Full Member team in a T20I or an ODI series. Next month, they booked their place at the T20 World Cup 2026, held in India and Sri Lanka in February-March.\nNepal also qualified for Asia Cup 2027 with Law in charge by beating UAE in the final of the ACC Men's Premier Cup in September. It will be their second appearance at the tournament, after the first one came in 2023.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-471a1e41c8d34b8f29a66964cb2e1b6bd4d42a2aa47781eed3d6e27be7673620"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "Rajiv Dutt Named Interim Coach of Nepal’s Cricket Team",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVFuM3VJTk1iNi1kRjFHbkdfMUtlbmpVb3pDaHIxMWp3aE5KOGF2dDNRaUpGcDd0aXdmZFRReGJNZHVVSjFLN3lyVkRLcElmVWt3Q1AzaEJoWnk0RmtoYUlxWDZmTEJleXdxdnZFZi1US3dQNXRjaXNVS2NEMHFBOUNCb3ZfSVFfRjJiVU5zQUdjWThFMTZkaW82SHVlWFR2QjZhbjM3b2dzUQ?oc=5",
+          "outlet": "Ekantipur",
+          "tier": 3,
+          "published_npt": "2026-12-01T00:55:18+05:45",
+          "latest_update_npt": "2026-12-01T00:55:18+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Ekantipur",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Rajiv Dutt Named Interim Coach of Nepal’s Cricket Team Ekantipur",
+          "related": [
+            {
+              "title": "Rajiv Dutt Named Interim Coach of Nepal’s Cricket Team",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVFuM3VJTk1iNi1kRjFHbkdfMUtlbmpVb3pDaHIxMWp3aE5KOGF2dDNRaUpGcDd0aXdmZFRReGJNZHVVSjFLN3lyVkRLcElmVWt3Q1AzaEJoWnk0RmtoYUlxWDZmTEJleXdxdnZFZi1US3dQNXRjaXNVS2NEMHFBOUNCb3ZfSVFfRjJiVU5zQUdjWThFMTZkaW82SHVlWFR2QjZhbjM3b2dzUQ?oc=5",
+              "outlet": "Ekantipur",
+              "tier": 3,
+              "published_npt": "2026-12-01T00:55:18+05:45"
+            },
+            {
+              "title": "Rajiv Dutt appointed interim coach of Nepal cricket team",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXVKaDhWR1B5eW9zOE10WFZ2MDJiazdiejdjb2ZyVTAzbll2Uzg0M09iNTc1dk5WSXdac2N3QS1Cc2pjaFVMTWxXcjF5M2l3Uk5pTU9GR2NtdHNoYUVORk5TbTBlLWRGSU5CbUxvMzFNMjdUal9kZl9lTXNrdnBDeHZaM1doOFBQallPd0tpdXRPTmZNUUNrVzBidFoxbTA5VWc?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-11-30T22:09:00+05:45"
+            },
+            {
+              "title": "Rajiv Dutt appointed interim coach of Nepal cricket team",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXVKaDhWR1B5eW9zOE10WFZ2MDJiazdiejdjb2ZyVTAzbll2Uzg0M09iNTc1dk5WSXdac2N3QS1Cc2pjaFVMTWxXcjF5M2l3Uk5pTU9GR2NtdHNoYUVORk5TbTBlLWRGSU5CbUxvMzFNMjdUal9kZl9lTXNrdnBDeHZaM1doOFBQallPd0tpdXRPTmZNUUNrVzBidFoxbTA5VWc?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-11-30T22:09:00+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Rajiv Dutt Named Interim Coach of Nepal’s Cricket Team Ekantipur",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "Glenn Phillips Latest News, Updates in Hindi | ग्लेन फिलिप्स के समाचार और अपडेट",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oNlY5ZTRQNzB4M0ZiWG1LVkE4M09yQnVTWWpPSUJSQmk0eVYzZmJ5T0UxUHc2dlNYLTVUWkJWdWtTVXFrNWJzTTlhUmhNZ3hOMTdEZw?oc=5",
+          "outlet": "AajTak",
+          "tier": 3,
+          "published_npt": "2026-12-01T13:07:17+05:45",
+          "latest_update_npt": "2026-12-01T13:07:17+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "AajTak"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Glenn Phillips Latest News, Updates in Hindi | ग्लेन फिलिप्स के समाचार और अपडेट AajTak",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Glenn Phillips Latest News, Updates in Hindi | ग्लेन फिलिप्स के समाचार और अपडेट AajTak",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-1ec568265ec81ba118bec5a27c9171aba9ff88ef187e7890e35c276ea0406afc",
+          "source_url": "https://www.youtube.com/watch?v=4iV7Ng7lp5c",
+          "video_title": "प्रधानमन्त्रीले उद्घाटन गर्ने राष्ट्रिय खेलकुद, कस्तो छ तयारी ? | Kantipur Samachar",
+          "matched_story_id": "spo-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": [
+        {
+          "text": "नेपाली राष्ट्रिय क्रिकेट टोलीको अन्तरिम प्रशिक्षकमा राजीव दत्त नियुक्त breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3jztif2h22n",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-11-30T21:05:24+05:45"
+        },
+        {
+          "text": "४ हजार खेलाडीको कीर्तिमानहरूको दस्तावेज लिएर आउँदै खेल पत्रकार नवीन अर्याल breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3jkdn3cdc2w",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-11-30T16:28:06+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "'I have team-mates whose families are on the front line'",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-01T13:05:44+05:45",
+          "latest_update_npt": "2026-12-01T13:05:44+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
+          "related": [
+            {
+              "title": "'I have team-mates whose families are on the front line'",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-01T13:05:44+05:45"
+            },
+            {
+              "title": "'I have team-mates whose families are on the front line'",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-01T13:05:44+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 6138,
+          "text_excerpt": "- Published\nUkraine's Nicola Kozlova will not be playing for her country on Tuesday night in the first leg of their World Cup qualification play-off against England.\nThat is because the Glasgow City striker is recovering from an anterior cruciate ligament injury picked up against the same opponents in March, during a game the Lionesses won 6-1.\nBut Kozlova, like the rest of her nation, will be rooting for Iya Andrushchak's team in their bid to reach the Women's World Cup for the first time.\nBecause of the ongoing war in Ukraine, this home leg will be played at Pinatar Arena in Murcia, Spain – one of the countries that has hosted Kozlova and her team-mates over the past four and a half years.\n\"I still don't understand what half of Ukraine is going through. The situation is worse than it has ever been,\" Kozlova tells BBC Sport.\n\"It would be unfathomable to be at the World Cup. I don't even know what my reaction would be.\n\"It would be extra special for the country.\"\nThe reality of home games in other countries\nPoland. Albania. Croatia. Spain. Turkey. Slovakia.\nUkraine's European tour has been extensive for home games since the Russian invasion in February 2022.\nEarlier this year Ukraine were put in a qualification group with world champions Spain as well as England. Kozlova says it was a desperate shame for fans at home not to see their team playing in those matches.\n\"It's definitely a missed opportunity and awful we can't [play at home],\" she says.\n\"In England, for example, lit",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-abd92c93a06bc4bc363cf47dfd317b49f7a2a72386a64a2379e243c1facf147b"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "After yet more VAR controversy - is a challenge system the answer?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-01T12:32:55+05:45",
+          "latest_update_npt": "2026-12-01T12:32:55+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
+          "related": [
+            {
+              "title": "After yet more VAR controversy - is a challenge system the answer?",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-01T12:32:55+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 9553,
+          "text_excerpt": "- Published\nImagine there was no video assistant referee in the Premier League, just like in Sweden.\nWhat difference would it have made on Sunday? Well, none whatsoever.\nJohn Brooks would not have given a handball against Arsenal's Viktor Gyokeres.\nAll the other contentious decisions would have remained on-field. The game would still have finished 2-2.\nSo, is VAR getting worse in the Premier League? Errors have not increased this season but - crucially - they have been coming in the most important of games. The high-profile derbies, the big-six clashes.\nIt is easy to think there is a utopian world where VAR is scrapped and the game just accepts referee mistakes, but that is not how tribal football fandom has ever worked.\nYou only need to look at the reaction to decisions in the EFL.\nHowever, it is the EFL that could provide an alternative.\nFrom January, a variation of a video review system which allows coaches to challenge a referee's decision is to be piloted in the EFL Trophy.\nIs this the answer?\nHere we look at the VAR errors, what might cause them and consider where VAR goes from here.\nThe clamour for VAR in the Premier League\n\"It's a joke. You go on about VAR this and VAR that, help the officials out.\n\"Clearly they need help. We play in the Premier League, the best league in the world, the most-watched league in the world.\"\nFrom this week? This season? No, the words of Southampton's Charlie Austin in November 2018.\nNine months later, Austin would get his wish as VAR was ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-07cbc5e374c99f909717c9f5072a31c059456be0b9b41d6341a17b19f9f639aa"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "Who am I? Plus today's other quizzes",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cke893pq901no?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-01T12:00:39+05:45",
+          "latest_update_npt": "2026-12-01T12:00:39+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "related": [
+            {
+              "title": "Who am I? Plus today's other quizzes",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cke893pq901no?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-01T12:00:39+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 481,
+          "text_excerpt": "- Published\nGuess the footballer in as few attempts as possible.\nAfter each wrong guess you unlock a new clue. The fewer clues you need to get the right answer, the more points you score.\nOnce you're done keep scrolling to beat all three of BBC Sport's daily quizzes.\nEnjoyed that quiz? Take on Five in Five\nGive us five correct answers inside five minutes.\nWill you beat our Brainteaser?\nGuess this fiendishly difficult question. You have five lives before the answer is revealed.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-bca96c04d1ac63871920a42581639cdcf297933fc2b97520904fc9762ef68e88"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-4a6831a13e6bd7c57f2eea82a1bfda4b088f30ebd68b37f5f9581d5334440e33",
+          "source_url": "https://www.youtube.com/watch?v=N5LlOP0yWM4",
+          "video_title": "",
+          "matched_story_id": "spo-int-1",
+          "match": "story_embed"
+        }
+      ],
+      "social_posts": []
+    }
+  ]
+}

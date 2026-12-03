@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Daily Nepali news bulletin: scrape (24h) -> asset check -> news-desk agent -> full verify; gap audit always runs on exit.
+# Daily Nepali news bulletin: scrape (24h) -> asset check -> news-desk agent -> full verify -> Kaggle render -> GitHub backup; gap audit always runs on exit.
 set -euo pipefail
 ROOT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 PROJECT_DIR=$(dirname -- "$ROOT_DIR")
@@ -38,8 +38,15 @@ CURRENT_STAGE=news_desk
 CURRENT_STAGE=verifier
 python3 "$PROJECT_DIR/scripts/verify_dossier.py" --mode daily_news "$DOSSIER_DIR"
 
-CURRENT_STAGE=publish   # pushing the storyboard triggers .github/workflows/render-bulletin.yml, which renders the MP4
+CURRENT_STAGE=commit
 git -C "$PROJECT_DIR" add -- "news_24h/dossiers/daily-$DATE"
 git -C "$PROJECT_DIR" commit -q -m "Bulletin dossier $DATE" -- "news_24h/dossiers/daily-$DATE"
+
+CURRENT_STAGE=render   # Kaggle GPU: Parler-TTS voice + 1080p render; pull waits for the kernel and copies the MP4 into production/
+"$PROJECT_DIR/.venv/bin/python" "$ROOT_DIR/scripts/kaggle_job.py" push "$DOSSIER_DIR"
+"$PROJECT_DIR/.venv/bin/python" "$ROOT_DIR/scripts/kaggle_job.py" pull "$DOSSIER_DIR"
+ls "$DOSSIER_DIR"/production/bulletin_*.mp4   # fails the stage if the kernel finished without a video
+
+CURRENT_STAGE=backup   # private GitHub repo, history only (MP4s and Kaggle work dirs are gitignored)
 git -C "$PROJECT_DIR" push -q origin HEAD
-echo "Daily bulletin pushed; GitHub Actions renders it: $DOSSIER_DIR/production/"
+echo "Daily bulletin rendered: $(ls "$DOSSIER_DIR"/production/bulletin_*.mp4)"

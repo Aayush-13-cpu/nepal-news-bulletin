@@ -5,5 +5,8 @@ logs/
 # third-party skill clones with their own .git; reinstall per CLAUDE.md
 .agents/
 .claude/skills
-# rendered output is a CI artifact, not source
+# rendered output lives on Kaggle and in the local dossier, not in git
 news_24h/dossiers/*/production/*.mp4
+# Kaggle work dirs (job.tar, kernel output) and GPU narration audio are rebuilt per run
+news_24h/dossiers/*/production/kaggle/
+news_24h/dossiers/*/production/audio/

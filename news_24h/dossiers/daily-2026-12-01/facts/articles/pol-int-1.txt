@@ -1,0 +1,39 @@
+Three questions facing Nvidia's Jensen Huang as he appears before Congress
+https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss
+
+- Published
+Jensen Huang was reinstated to the top job at Nvidia just 11 days after resigning in disgrace, but the saga is far from over for the boss of one of the world's most valuable companies.
+Huang is the subject of multiple investigations stemming from revelations of extramarital affairs, including one with an alleged Chinese spy.
+On Tuesday, he will appear before US Congress to answer questions related to a string of events that moved global markets and raised serious concerns about national security.
+The hearing is behind closed doors, but it is still a dressing down for a man seen as beyond criticism only a matter of weeks ago.
+Sitting at the heart of the scandal, Huang knows more than anyone. So what questions is he expected to face?
+1. Did Huang threaten national security?
+Top of the list for US lawmakers will be national security concerns stemming from Huang's relationship with Alice Huang (no relation), who is alleged to have been a spy for China. Beijing has denied any espionage claims.
+Alice Huang is the former boss of Singapore-based company Megaspeed, which is a corporate customer of Nvidia, the world's largest AI microchip maker.
+US lawmakers will likely take a microscope to the relationship, pressing Huang on when it started, how long it lasted, what the two talked about and other deeply private questions.
+The central concern is that Megaspeed, the biggest buyer of Nvidia chips in South East Asia, could have funnelled advanced chips to China, circumventing export restrictions.
+The US government has restricted exports of its most advanced microchips to Beijing since 2022 due to fears they could aid China's military and technological capabilities.
+Was Huang, who himself has argued in the past that such restrictions are counterproductive, aware of this backdoor smuggling risk?
+If so, what steps did he take to prevent exports of the high-powered chips? Did Huang put his company's interests before his country's?
+The affair also raises questions due to Huang's close relationship with US President Donald Trump.
+Huang has said previously he is committed to "protecting Nvidia and supporting America's national security" and Nvidia's board has said there is no evidence national security had been put at risk.
+Trump has also said Huang did not put national security at risk.
+But there are three investigations - one by Nvidia, one by US officials into Megaspeed and one into Huang by the FBI - still ongoing.
+2. Does Nvidia have a culture problem?
+Huang also had a second affair with a long-time Nvidia executive, Kimberly Powell, who reported directly to him.
+Some suggested this affair was the final straw that forced his resignation on 12 November, but his reinstatement followed assurances to the board over national security, which suggests that was not the case.
+Huang apologised to Nvidia employees the day after returning to the company, saying he made "terrible mistakes" and was engaging in therapy for 90 minutes a day.
+But what are the terrible mistakes in his eyes? Did Huang think it was appropriate to have a relationship with a colleague who reported to him? What does his return mean for the future of Powell, who, according to her LinkedIn profile, remains at the company?
+Martha Lane Fox, who founded Lastminute.com, has criticised Huang's return, questioning whether women working in such companies could trust that promotions were based on merit.
+"Think of the licence this gives for all kinds of behaviour," she said.
+Nvidia has not responded to a request for comment.
+3. Does Nvidia have a succession plan for Huang?
+Nvidia's decision to reinstate its co-founder after initially saying it had no plans to do so suggests the board believes that Huang is irreplaceable.
+The absence of an obvious successor was a major talking point during Huang's brief absence.
+Congress may ask whether Huang will look to change that going forward, though it doesn't seem to be likely anytime soon, based on what Huang has said since returning.
+He reportedly told staff he does not like traditional succession planning. Bloomberg reported that he doesn't want executives jockeying for the top job.
+While building Nvidia into the powerhouse it is today, steering it through crises and pivoting the company to AI chip manufacturing, Huang engineered the company's structure with him as the nucleus, with up to 200 people directly reporting to him.
+Huang may well be asked who holds him to account. On paper it is the job of the board, but its decision, and apparent influence from President Trump, has prompted scrutiny.
+There has been little disclosed in terms of disciplinary action for Huang's errors of judgement. The statement from the board revealing his reappointment only mentioned that national security concerns had been allayed - nothing on the other revelations.
+Harvey Jones, chair of the board, said Huang's return was in the "best interests" of stockholders, employees and customers.
+Does that mean that the U-turn was just about money? If that's the case, surely a company as big as Nvidia needs to think about succession planning if Huang were to leave in the future.
