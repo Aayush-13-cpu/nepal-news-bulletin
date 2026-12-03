@@ -1,0 +1,1512 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-04T05:00:02.598058+05:45",
+  "window": {
+    "hours": 24.0,
+    "start_npt": "2026-12-03T05:00:02.598058+05:45",
+    "end_npt": "2026-12-04T05:00:02.598058+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 43,
+    "ok": 43,
+    "dead": [],
+    "entries": 1259,
+    "undated_dropped": 0,
+    "outside_window_dropped": 376,
+    "in_window": 883,
+    "unclassified_dropped": 207,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "Foreign Minister Khanal to participate in Doha Forum",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89339",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-03T20:14:17+05:45",
+          "latest_update_npt": "2026-12-03T20:14:17+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Onlinekhabar English",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 3: Minister for Foreign Affairs Shisir Khanal is visiting the State of Qatar tomorrow to participate in t...",
+          "related": [
+            {
+              "title": "Foreign Minister Khanal to attend Doha Forum in Qatar",
+              "url": "https://english.khabarhub.com/2026/03/577875/",
+              "outlet": "Khabarhub English",
+              "tier": 3,
+              "published_npt": "2026-12-03T16:43:27+05:45"
+            },
+            {
+              "title": "Foreign Minister Shishir Khanal to attend Doha Forum in Qatar",
+              "url": "https://english.onlinekhabar.com/foreign-minister-shishir-khanal-to-attend-doha-forum-in-qatar.html",
+              "outlet": "Onlinekhabar English",
+              "tier": 3,
+              "published_npt": "2026-12-03T15:46:15+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 707,
+          "text_excerpt": "Kathmandu, Dec 3: Minister for Foreign Affairs Shisir Khanal is visiting the State of Qatar tomorrow to participate in the 24th edition of the Doha Forum being held under the theme \"Redefining Global Trust\" in Doha from December 5 to 7.\nThe Ministry of Foreign Affairs said that Minister Khanal will attend the Opening Ceremony of the Forum and participate in sessions focusing on global and regional governance, multilateralism, and labour mobility and decent work.\nDuring the visit, the Foreign Minister is scheduled to hold bilateral meeting with high-level dignitaries. He will also have interactions with the Nepali diaspora in Doha.\nForeign Minister will return to Kathmandu on December 8, 2026. (RSS)",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-28c1ec6b85f0d4c6b38a4a1c7bac3c7e43e8244361463a8e4263fd6c75a45109"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "संसद्लाई प्रभावकारी बनाएर आवश्यक कानुन निर्माण गर्नुपर्छः सभामुख अर्याल",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609436/necessary-laws-should-be-formulated-to-make-parliament-effective-speaker-aryal",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-03T21:59:38+05:45",
+          "latest_update_npt": "2026-12-03T21:59:38+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "जनकपुरधाम । प्रतिनिधिसभाका सभामुख डोलप्रसाद अर्यालले मुलुकको आवश्यकताअनुसार कानुन निर्माणका लागि संसद्लाई प्रभावकारी रूपमा उपयोग गर्नुपर्ने बताएका छन् । जनकपुरधाम विमानस्थलमा आज साँझ सञ्चारकर्मीसँग कुराकानी गर्दै सभामुख अर्यालले सरकारले अध्यादेश ल्याउनुभन्दा संसद्लाई प्रभावकारी रूपमा सञ्चालन गरी",
+          "related": [
+            {
+              "title": "संसद्लाई प्रभावकारी बनाएर आवश्यक कानुन निर्माण गर्नुपर्छ : सभामुख अर्याल",
+              "url": "https://khabarhub.com/2026/03/1054377/",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-03T20:55:11+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-2.txt",
+          "text_chars": 1260,
+          "text_excerpt": "संसद्लाई प्रभावकारी बनाएर आवश्यक कानुन निर्माण गर्नुपर्छः सभामुख अर्याल\nजनकपुरधाम । प्रतिनिधिसभाका सभामुख डोलप्रसाद अर्यालले मुलुकको आवश्यकताअनुसार कानुन निर्माणका लागि संसद्लाई प्रभावकारी रूपमा उपयोग गर्नुपर्ने बताएका छन् ।\nजनकपुरधाम विमानस्थलमा आज साँझ सञ्चारकर्मीसँग कुराकानी गर्दै सभामुख अर्यालले सरकारले अध्यादेश ल्याउनुभन्दा संसद्लाई प्रभावकारी रूपमा सञ्चालन गरी आवश्यक कानुन निर्माणको प्रक्रियालाई अघि बढाउनु उपयुक्त हुने बताए ।\nसरकारलाई अध्यादेश ल्याउने संवैधानिक अधिकार भए पनि त्यसलाई प्राथमिकता दिनुभन्दा संसद्मार्फत फास्ट ट्र्याक प्रक्रियाबाट आवश्यक कानुन निर्माण गर्नु लोकतान्त्रिक अभ्यासका दृष्टिले उपयुक्त हुने उनको भनाइ थियो ।\nउनले वर्तमान सरकारसँग आवश्यक बहुमत रहेकाले कानुन निर्माणका लागि कुनै समस्या नरहेको उल्लेख गरे । संसद्लाई प्रभावकारी बनाएर जनताको आवश्यकता र मुलुकको प्राथमिकताअनुसार कानुन निर्माण गर्नुपर्नेमा उनले जोड दिए ।\nप्रतिनिधिसभाको बैठक आह्वानका लागि प्रधानमन्त्रीसँग सकारात्मक कुराकानी भएको जानकारी दिँदै सभामुख अर्यालले छिट्टै प्रतिनिधिसभाको बैठक बस्ने विश्वास व्यक्त गरे ।\nसरकार र संसदबिच दूरी बढेको हो कि भन्ने सञ्चारकर्मीको जिज्ञासामा उनले सरकार र सदनबीच कुनै किसिमको दूरी नरहेको स्पष्ट पारे । सरकार र संसद्बीच आपसी समन्वय तथा सहकार्य कायम रहेको उल्लेख गर्दै उनले संसद्लाई प्रभावकारी बनाउने दिशामा आवश्यक पहल भइरहेको बताए ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-543be9fa00d2639dbaacf0a52502290b23487d999fa784f7713344e8687c2ce0"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "प्रधानमन्त्रीले भने : आफ्नै ठाउँमा बिहे गरौँ, आफ्नै गाउँमा गरौँ",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/03/1054372/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-03T20:31:47+05:45",
+          "latest_update_npt": "2026-12-03T20:31:47+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौं – प्रधानमन्त्री बालेन्द्र (बालेन) शाहले विवाह आफ्नै गाउँ तथा ठाउँमा गर्न आग्रह गरेका छन् । बिहीबार सामाजिक सञ्जाल फेसबुकमार्फत धारणा सार्वजनिक गर्दै उनले हिमाल, पहाड र तराईका नागरिकलाई आफ्नै क्षेत्रमा विवाह गर्न सुझाव दिएका हुन् । ‘हिमालमा बिहे गरौँ, पहाडमा बिहे गरौँ, तराईमा बिहे गरौँ, आफ्नै ठाउँमा बिहे गरौँ, आफ्नै गाउँमा गरौँ’, उनले लेखेका […]",
+          "related": [
+            {
+              "title": "प्रधानमन्त्रीले भने– आफ्नै गाउँ, ठाउँमा बिहे गरौँ",
+              "url": "https://www.ratopati.com/story/609422/the-prime-minister-said-lets-get-married-in-our-own-village-in-our-own-place",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-03T20:14:49+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-3.txt",
+          "text_chars": 729,
+          "text_excerpt": "काठमाडौं – प्रधानमन्त्री बालेन्द्र (बालेन) शाहले विवाह आफ्नै गाउँ तथा ठाउँमा गर्न आग्रह गरेका छन् ।\nबिहीबार सामाजिक सञ्जाल फेसबुकमार्फत धारणा सार्वजनिक गर्दै उनले हिमाल, पहाड र तराईका नागरिकलाई आफ्नै क्षेत्रमा विवाह गर्न सुझाव दिएका हुन् ।\n‘हिमालमा बिहे गरौँ, पहाडमा बिहे गरौँ, तराईमा बिहे गरौँ, आफ्नै ठाउँमा बिहे गरौँ, आफ्नै गाउँमा गरौँ’, उनले लेखेका छन् ।\nप्रधानमन्त्री शाहको यो अभिव्यक्ति गृहमन्त्री सुधन गुरुङको विवाह समारोहसँग जोडिएको देखिन्छ । बिहीबार नै गृहमन्त्री गुरुङ गोरखाको पुसुडाँडामा विवाह बन्धनमा बाँधिएका छन्। उक्त विवाह समारोहमा प्रधानमन्त्री शाह पनि सहभागी भएका थिए ।\nआफ्नै गाउँ–ठाउँमा विवाह गर्न गरिएको उनको आग्रहले स्थानीय क्षेत्रको महत्व र गाउँमै सामाजिक गतिविधि गर्ने विषयलाई चर्चामा ल्याएको छ ।\nप्रतिक्रिया",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "State responsibility to ensure rights to PWD: Chair Oli",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89338",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-03T18:11:54+05:45",
+          "latest_update_npt": "2026-12-03T19:24:58+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Nepalnews.com",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 3: Chairperson of the CPN (UML) and former Prime Minister KP Sharma Oli has said it is the responsibility...",
+          "related": [
+            {
+              "title": "State responsibility to ensure rights to PWD: Chair Oli",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVE5tdGpMSXYzbFdKRllTS1labmZLeEVud2dMU0NLNFZmbmZpSEpVdlZTVEk4X3ppeDM1eEVMMGdTdmIwSHFPM2VSVGhaaUpDQzRZbTlhV2tYQmp1NnZyclkwRjVWR0RwaFVWUXA4RG9RczFhX1RqeGo5OVNmZkgtWTVjNXppeWE2eWpNWG5mX1ZqX1QwQTkybWxWTWI?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-03T19:24:58+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-4.txt",
+          "text_chars": 747,
+          "text_excerpt": "Kathmandu, Dec 3: Chairperson of the CPN (UML) and former Prime Minister KP Sharma Oli has said it is the responsibility of state to ensure the rights of persons with disabilities (PWD).\nIn a message of best wishes given today on the occasion of the 35th International Day on Persons with Disabilities, chair Oli stressed the need for guaranteeing the protection of PWD and their education, health, progress, prosperity and safe future.\nStating that all citizens should be able to live safe and dignified life, chairperson Oli described it as their fundamental rights.\nPWD must not be discriminated on basis of origin, caste and language, he stressed. PWD also have capacities and potentials, so they deserve equal opportunities and respect. (RSS)",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-92e1ddd9959101f4d1630681ae2dc00e3b8603cdd7c65d3b9aeb94dbfc34856a"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "Saudi Ambassador pays courtesy call on Foreign Minister Khanal",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89336",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-03T17:37:07+05:45",
+          "latest_update_npt": "2026-12-03T17:37:07+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 3: Saudi Arabia's ambassador to Nepal, Fahd bin Mnikhr, paid a courtesy call on Foreign Affairs Minister...",
+          "related": [
+            {
+              "title": "Saudi Ambassador pays courtesy call on Foreign Minister Khanal",
+              "url": "https://english.khabarhub.com/2026/03/577881/",
+              "outlet": "Khabarhub English",
+              "tier": 3,
+              "published_npt": "2026-12-03T16:52:23+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-5.txt",
+          "text_chars": 527,
+          "text_excerpt": "Kathmandu, Dec 3: Saudi Arabia's ambassador to Nepal, Fahd bin Mnikhr, paid a courtesy call on Foreign Affairs Minister Shishir Khanal.\nThe ministry stated that in today's courtesy meeting at the Ministry of Foreign Affairs, discussion were held on further strengthening bilateral relations between Nepal and Saudi Arabia.\nDiscussions were also held on matters of mutual interests and concerns between the two countries, as well as the possibilities of further expanding and promoting economic and investment cooperation. (RSS)",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-1dd01412b79a590fc8a500f40904f5fd4a0fbea0382e57db171ee4498d0b4508"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "इजरायलको राजनीतिमा नाटकीय मोडः बेनेटका सबै सांसदले छोडे साथ, आइसेनकोटसँग वार्तामा breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3rljspsds2v",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-03T21:10:44+05:45"
+        },
+        {
+          "text": "बहुमतको सरकारले अध्यादेशबाट हैन, संसद्‍बाटै कानुन बनाउनुपर्छः सभामुख अर्याल breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3rdsnhuz22v",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-03T18:52:31+05:45"
+        },
+        {
+          "text": "प्रधान न्यायाधीश शर्मा र भारतीय राजदूत दलेलाबीच भेटवार्ता breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3rbwfd56k2v",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-03T18:18:49+05:45"
+        },
+        {
+          "text": "राष्ट्रपतिले जारी गरे एक अध्यादेश, २ अझै होल्डमा breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3r6xzykb22v",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-03T17:26:03+05:45"
+        },
+        {
+          "text": "एमाले चुनाव र आन्दोलन दुवैको लागि तयार छः महेश बस्नेत breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3qwowbyrs2v",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-03T14:57:47+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-04T04:47:31+05:45",
+          "latest_update_npt": "2026-12-04T04:47:31+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+          "related": [
+            {
+              "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+              "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-04T04:47:31+05:45"
+            },
+            {
+              "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+              "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-04T04:47:31+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-1.txt",
+          "text_chars": 5545,
+          "text_excerpt": "- Published\nNvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China, during a fierce three-hour grilling on Capitol Hill.\nIn his first public questioning since he admitted having an affair with a woman suspected of being a Chinese spy, the tech billionaire was accused by lawmakers of lying, corruption, naivety and endangering national security.\nHuang told the hearing that \"regretfully, I do believe that computers are being smuggled with our chips in it\", but argued such activity did not stem directly from the company, but from customers.\nHeld just over a week after Nvidia's board reinstated Huang as its CEO at the urging of President Donald Trump, the hearing at times appeared deeply emotional and damaging for the Nvidia boss.\nSenators asked repeatedly about Alice Huang, with whom he had an extramarital affair and who US officials have accused of having links to Chinese intelligence.\nHuang had stepped down from his job as CEO when his affair came to light, but was reinstated to the top job just 11 days after leaving.\nAcknowledging the affair, the tech billionaire told lawmakers that he had had a sexual relationship with her, but denied sharing sensitive information or having any knowledge that she was a Chinese spy.\nAsked if he believed Megaspeed, the company linked to Alice Huang, transferred chips to companies in China, Huang replied: \"Based on our investigation, we found no evidence that the claims were true.\"\nUS authorities h",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-b1195facdd76adddbf3c1cf6d5ad2d595ad0097e6bcac37bc03ef9fbd4cbc09d"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "China seeks to regulate relationships between humans and robots",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-04T00:38:03+05:45",
+          "latest_update_npt": "2026-12-04T00:38:03+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+          "related": [
+            {
+              "title": "China seeks to regulate relationships between humans and robots",
+              "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-04T00:38:03+05:45"
+            },
+            {
+              "title": "China seeks to regulate relationships between humans and robots",
+              "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-04T00:38:03+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-2.txt",
+          "text_chars": 2799,
+          "text_excerpt": "- Published\nChina has proposed new rules to stop people falling in love with robots.\nUnder the Information Ministry's (MIIT) plans to curb what they call \"excessive emotional companionship\", the humanoid robots will be required to remind users constantly they are not, in fact, human.\nUsers will also have to give consent before physical contact between themselves and the humanoid is initiated.\n\"The industry has long lacked a unified, rigorous set of ethical standards,\" MIIT said.\n\"The distortion of human-robot emotional bonds… continue to threaten individual dignity, as well as physical and mental wellbeing.\"\nChina is the world's largest producer of humanoid machines and expects to produce over 100,000 units this year. It says that global regulatory efforts remain fragmented.\nEarlier this year, Chinese company UBTech drew global attention when it unveiled a hyper-realistic humanoid robot, fitted with silicone skin, expressive eyes, and over 20 emotional states.\nBoth female and male versions of the youthful-looking life-size robots were made available. Buyers could even customise their appearance.\nConcerns were raised that the humanoid, and similar models by other firms, could eventually replace real-life intimate relationships. However, the MIIT proposals, which will be put to a public consultation, also seek to regulate robots which service every day, platonic interactions.\nThe ministry says humanoid robots are \"rapidly\" entering Chinese households, assisting with elderly car",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-70def40370531f32d4db6cd02b8dabf8ae263d794b7202137867a7ad89e3f93b"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "Nepal confirms thousands more deaths from August floods",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-03T15:13:18+05:45",
+          "latest_update_npt": "2026-12-03T15:13:18+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "BBC",
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+          "related": [
+            {
+              "title": "Nepal confirms thousands more deaths from August floods",
+              "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-03T15:13:18+05:45"
+            },
+            {
+              "title": "Nepal confirms thousands more deaths from August floods",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ROHBqcUk3MVBZV25GY3JkQ256RGVMOXZoaUlKamd4RzlFZlp4TndFVk1YbDl4WEh3ak9jN0JFZGE4OGJOV2g0TFVyZ2R6RFN4b25fS1NiZnJmeEk?oc=5",
+              "outlet": "BBC",
+              "tier": 3,
+              "published_npt": "2026-12-03T15:13:18+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-3.txt",
+          "text_chars": 3026,
+          "text_excerpt": "- Published\nNepal has confirmed thousands more people died in the devastating floods in August than previously declared.\nDisaster authority chief Dharam Raj Uprety said on Wednesday that nearly 4,000 people initially said to be missing were now confirmed dead, AFP reported, lifting the country's overall death toll for the disaster to 5,366.\nFamilies have been struggling to secure death certificates for their loved ones, some of whom told the BBC about the legal struggles in transferring property, settling inheritance and accessing bereavement payments.\nThe sharp rise in casualties makes it one of Nepal's deadliest natural disasters.\n\"In total, 3,915 missing people have been declared dead with endorsement of the government,\" Uprety said.\n\"Of them 623 are foreigners from 19 countries,\" he added.\nThe Deputy Mayor of Bidur municipality, Prabha Bogati, told the BBC it would now be easier for families to access state services and support. In her municipality alone, the government estimates more than 3,000 buildings had been damaged or destroyed.\nVisitors from the UK, India, Australia and the US are among the foreign nationals known to have been caught up in the floods that tore through the Nepal-Tibet border.\nScientists say they were caused by a collapse of rock wall and glacier ice near the peak of Langtang Lirung, a mountain on Nepal's side of the Himalayas.\nThe exact number of casualties remains unclear, with authorities in China confirming 43 people have died and 519 others are",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d0b44304b73c4a57cf6c32050de5856235d55536c630a09e9c0a7e82ede0681a"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-04T04:44:13+05:45",
+          "latest_update_npt": "2026-12-04T04:44:13+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+          "related": [
+            {
+              "title": "No, the Taliban didn't ban the use of women's names - but it's complicated",
+              "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-04T04:44:13+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-4.txt",
+          "text_chars": 7666,
+          "text_excerpt": "- Published\nIn November, a stunning claim appeared online: that authorities in a northern part of Afghanistan had banned hospitals from using women's names on medical prescriptions and official documents.\nInstead, they were to be called \"bibi\", an honorific used for women which translates to madam, auntie or granny.\nTo many, the report seemed entirely plausible. Since returning to power in 2021, the Taliban government has imposed sweeping restrictions on women and girls, barring them from secondary and university education, restricting job opportunities and limiting their participation in public life.\nWithin days, the story had gone viral.\nThe New Arab and New York Post had reported it, and billionaire Elon Musk shared a Daily Mail article on X, along with two words: \"Extremely troubling\". Human rights advocates weighed in too.\nBBC Afghan spoke to eight doctors and health workers, two women and three Taliban officials to find out if indeed a nationwide decree - or a local one in Balkh, the province cited in the reports - had been issued.\nWe found no evidence.\nA senior surgeon we spoke to in the capital of Balkh, Mazar-e-Sharif, said no such directive had been received by hospitals in the province.\n\"We have not received any official instruction, and women continue to be registered under their full legal names as listed on their national identity cards,\" he said. \"Registering all women under the title 'bibi' would not be practical. It would create confusion and affect patient c",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-4fa7bc8e3134ecbe8021f07d52edbe3bab3c21619c9eb9e5cdf49e82b65d3661"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-03T23:02:29+05:45",
+          "latest_update_npt": "2026-12-03T23:02:29+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+          "related": [
+            {
+              "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+              "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-03T23:02:29+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-5.txt",
+          "text_chars": 584,
+          "text_excerpt": "Watch: Key moments from Jensen Huang’s first public US Senate hearing\nNvidia CEO Jensen Huang faced a barrage of questions in his first public US Senate hearing following his affair with a suspected Chinese spy, Alice Huang.\nJensen Huang told the committee: \"I never provided sensitive or confidential information to her,\" adding that he did not believe Alice Huang was a spy.\nIn heated questioning, Senator Elizabeth Warren asked Huang if he previously lied about whether Nvidia chips were being \"siphoned off\" to China - he says he's been truthful.\nRead more about the hearing here.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-09e7fdd71621319eb03b94637cfc26f0421ce090862b17c83c77a0844b93f659"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "प्राविधिक शिक्षामा जोड दिनुपर्छ : पूर्वराष्ट्रपति भण्डारी",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/03/1054379/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-03T21:22:38+05:45",
+          "latest_update_npt": "2026-12-03T21:22:38+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "भोजपुर – पूर्वराष्ट्रपति विद्यादेवी भण्डारीले कृषि, पर्यटन, उद्योग, सूचना प्रविधि तथा अन्य उत्पादनमूलक क्षेत्रमा आवश्यक दक्ष जनशक्ति उत्पादन गर्न प्राविधिक तथा व्यावसायिक शिक्षाको विस्तार गर्नुपर्ने बताएकी छन् । देशको आवश्यकता र बजारको मागअनुसार सीपयुक्त जनशक्ति तयार पार्न विद्यालय तहदेखि नै प्राविधिक शिक्षालाई प्राथमिकता दिनुपर्ने उनको भनाइ छ । आज भोजपुर नगरपालिका–१२ टक्सारस्थित यशोधरा माध्यमिक विद्यालयको […]",
+          "related": [
+            {
+              "title": "प्राविधिक शिक्षामा जोड दिनुपर्छ : पूर्वराष्ट्रपति भण्डारी",
+              "url": "https://www.ratopati.com/story/609430/emphasis-should-be-placed-on-technical-education-former-president-bhandari",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-03T21:05:04+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 1358,
+          "text_excerpt": "भोजपुर – पूर्वराष्ट्रपति विद्यादेवी भण्डारीले कृषि, पर्यटन, उद्योग, सूचना प्रविधि तथा अन्य उत्पादनमूलक क्षेत्रमा आवश्यक दक्ष जनशक्ति उत्पादन गर्न प्राविधिक तथा व्यावसायिक शिक्षाको विस्तार गर्नुपर्ने बताएकी छन् ।\nदेशको आवश्यकता र बजारको मागअनुसार सीपयुक्त जनशक्ति तयार पार्न विद्यालय तहदेखि नै प्राविधिक शिक्षालाई प्राथमिकता दिनुपर्ने उनको भनाइ छ । आज भोजपुर नगरपालिका–१२ टक्सारस्थित यशोधरा माध्यमिक विद्यालयको ७५औँ हीरक जन्मोत्सव समारोहलाई सम्बोधन गर्दै उनले शिक्षा केवल परीक्षा उत्तीर्ण गर्ने र प्रमाणपत्र प्राप्त गर्ने माध्यम मात्र बन्न नहुने बताए ।\nशिक्षा व्यक्ति, समाज र राष्ट्रको विकासको आधारशिला भएकाले यसलाई जीवनोपयोगी र व्यावहारिक बनाउनुपर्ने उनले उल्लेख गरे । विद्यार्थीलाई किताबी ज्ञानमा मात्र सीमित नराखी अनुसन्धान, सिर्जनशीलता, आलोचनात्मक सोच, समस्या समाधान र प्रविधिको उपयोग गर्न सक्ने क्षमताको विकास गराउनुपर्ने उनले बताए ।\nशिक्षालाई उत्पादन र श्रमसँग जोड्नु आजको आवश्यकता रहेको उल्लेख गर्दै विद्यार्थीको रुचि, क्षमता र दक्षताअनुसार विद्यालय तहबाटै व्यावहारिक सीप हासिल गर्ने वातावरण बनाउनुपर्ने उनले धारणा राखे ।\nगुणस्तरीय शिक्षा प्रदान गर्ने जिम्मेवारी विद्यालयको मात्र नभई राज्य, स्थानीय सरकार, शिक्षक, अभिभावक, समुदाय र समग्र समाजको साझा दायित्व भएको उनले बताए । सामुदायिक विद्यालय सार्वजनिक शिक्षा प्रणालीका महत्वपूर्ण आधार भएकाले तिनको गुणस्तर सुधार र शैक्षिक वातावरण निर्माणमा सबै पक्षको सहकार्य आवश्यक रहेको उनको भनाइ थियो ।\nप्रतिक्रिया",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "Economic strategy",
+          "lang": "en",
+          "url": "https://nepalitimes.com/economic-strategy",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-03T14:55:55+05:45",
+          "latest_update_npt": "2026-12-03T14:55:55+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Finance Minister Swarnim Wagle has unveiled a 25-point Plan aimed at reviving the country’s economy that will try to encourage private sector…",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 482,
+          "text_excerpt": "Finance Minister Swarnim Wagle has unveiled a 25-point Plan aimed at reviving the country’s economy that will try to encourage private sector investment, expand production and create jobs with reforms in the legal and tax structures. It aims to spur the construction industry with soft loans for first-time home builders. The plan comes amidst a sense of apprehension in the corporate sector about the government's own jail-now-try-later policy targetting CEOs and senior officials.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-b862c277ff20c8157cd61a9aca5aef1cd0971d8ff6d3d267b6f570681bd67b61"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "Kathmandu Vision 2040",
+          "lang": "en",
+          "url": "https://nepalitimes.com/kathmandu-vision-2040",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-03T14:53:48+05:45",
+          "latest_update_npt": "2026-12-03T14:53:48+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The Ministry of Infrastructure Development has launched a ‘Vision 2040’ program to upgrade Kathmandu Valley’s urban infrastructure, public…",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 451,
+          "text_excerpt": "The Ministry of Infrastructure Development has launched a ‘Vision 2040’ program to upgrade Kathmandu Valley’s urban infrastructure, public transport, protect cultural heritage and improve environment management, aiming to raise $2 billion. The Asian Development Bank (ADB) has pledged $750 million for the program by 2029, hoping to integrate the Valley’s municipalities to improve public transport, waste disposal and control air and water pollution.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-dbc9009d4748d33f62cac7d5ee57e9d53c089e088d5167f844f299947dc27d5e"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "Electricity Tax",
+          "lang": "en",
+          "url": "https://nepalitimes.com/electricity-tax",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-03T14:51:53+05:45",
+          "latest_update_npt": "2026-12-03T14:51:53+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The Value Added Tax (VAT) on electricity consumption has changed, exempting consumers using up to 150 units monthly. Consumers using above 150…",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-4.txt",
+          "text_chars": 189,
+          "text_excerpt": "The Value Added Tax (VAT) on electricity consumption has changed, exempting consumers using up to 150 units monthly. Consumers using above 150 units will be charged 1% starting 16 December.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-51fb24ccd70f69ad3d014fe6078c3432f23c86de53068fd5d647bbc5995e7c3b"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "Ather Chitwan",
+          "lang": "en",
+          "url": "https://nepalitimes.com/ather-chitwan",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-03T14:50:50+05:45",
+          "latest_update_npt": "2026-12-03T14:50:50+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Vaidya Energy officially inaugurated its Ather Experience Center in Tandi, Chitwan for its electric scooters. The company says its 17th centre…",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-5.txt",
+          "text_chars": 257,
+          "text_excerpt": "Vaidya Energy officially inaugurated its Ather Experience Center in Tandi, Chitwan for its electric scooters. The company says its 17th centre will strengthen Ather's presence in the region and make electric mobility more accessible to customers in Chitwan.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-499f993ac0ba1f187d4d7082b36ebb965766b2a75a55ec84602e39853011ddab"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "मध्यपूर्वका इन्धन पूर्वाधार ‘ध्वस्त पार्ने’ इरानको चेतावनी breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3qtzsgp722v",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-03T14:10:11+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-04T02:24:48+05:45",
+          "latest_update_npt": "2026-12-04T02:24:48+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTliWE5sc2k0R25tcVBRNjNlUjg5OHl1aE1Lc0tfdUhtZmFoUzlxWTdNWEYzbmNybDRGX2MtU1U1MGZRWXBiTGg1b2hia2wwRk9ELTZibVFpUzMyUW1rYzM1U1JlUWk1ajh4R2hoOUpjbHJtcW52X2JVQ1pUcGNxV2JzQWZneDFTODZWdW9RRVBJZkVMYWxqeFY3MUhnLUlqbC12d25R?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-04T00:50:51+05:45",
+          "latest_update_npt": "2026-12-04T00:50:51+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "'There's nothing tangible in this Budget - it's performative empathy'",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Business",
+          "tier": 3,
+          "published_npt": "2026-12-03T23:45:36+05:45",
+          "latest_update_npt": "2026-12-03T23:45:36+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "BBC Business"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Scots on a range of incomes react to the Scottish Budget and how it will affect them",
+          "related": [],
+          "text_file": "facts/articles/eco-int-3.txt",
+          "text_chars": 5116,
+          "text_excerpt": "- Published\nFinance Secretary Jenny Gilruth has delivered her first Scottish Budget.\nShe has set out the SNP-led Scottish government's tax and spending plans for 2027-28.\nTop lines include no income tax increases, rates support for business, a landlord tax, mansion tax and private jet tax.\nThere's also an increase to the Scottish Child Payment for those under a year and free breakfast clubs.\nBBC Scotland News has been speaking to people on a range of incomes about their hopes - and their reactions to the Scottish Budget.\nJames Holloway, from Stirlingshire, is disabled and lives on benefits. He describes the current economic situation of rising bills, threats to cut benefits and unaffordable food and heating as \"a bin fire\".\nHe's not blown away by the Budget statement.\n\"There's nothing tangible in it,\" he said.\nJames had hoped for an increase in the Scottish Child Payment, but he said the uplift to £40 a week for under 1s was \"a start\".\n\"Somebody might get a year out of it and then the support stops,\" he added.\n\"We will feast for a year, then in year two we are back to famine.\"\nAs a single dad with a 10-year-old daughter, James said none of this set of measures would put extra cash in his pocket.\n\"They are evading what needs to be done,\" he said.\n\"It is just people in the same predicament - I've not heard anything about energy, or the cost of living.\n\"Breakfast clubs are already galvanised throughout our communities. It feels like performative empathy.\n\"I kind of knew nothing ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c02d6c26977e41299cd5742e5b537db726a75652bc24748d1f3db3918750d702"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-4",
+          "rank": 4,
+          "headline": "Continental signs production agreement for oil block in Venezuela",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbUd3b0dlR2pKQVA5WEFnRHlHNFA0UXp4cF9BS3Rxc0RRM2Nub283bHdNRTUzWHJMeEVFRkhPblJJSnlpWlhkTFFfMnlldWZMRDNETkhhMHVycGlRZ08teVhxeWR2WWFsQ21lSkVVeU8teEUtelc5ZWZzdHlUT3RqSGJYZXY2M2VWTnYtZjlhaEVxdVhCYkFRN2Y1WWF1SnVXdnA5VFlFS1BIc3RnbHBv?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-03T23:24:50+05:45",
+          "latest_update_npt": "2026-12-03T23:24:50+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Continental signs production agreement for oil block in Venezuela Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Continental signs production agreement for oil block in Venezuela Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-5",
+          "rank": 5,
+          "headline": "Fuel sales restrictions across Russia",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb3NPclB2aVg4UEpYVUZrOEx3NVplQ19namxQbXZIYVdILVVMQ3RFNUxLbTZjTjdQUGpKU2I1azZvYVN4blNkeUQyUmtjTUFQVjd4c2szWHBiRHBxdWJpcTNOZjdQY19nQjdEM19KOUtxVUdmRDJiVU1NazhQeVlacklkaDZVamRuQkRyeEEwY1NudkU?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-03T20:14:34+05:45",
+          "latest_update_npt": "2026-12-03T20:14:34+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Fuel sales restrictions across Russia Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Fuel sales restrictions across Russia Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "Invitation for Bids for the Supply and Delivery of Electric Battery Operated Car (EV) – 8 Units (NRB/SAWARI/GOODS/NCB/01/083/84)",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/gsd/invitation-for-bids-for-the-supply-and-delivery-of-electric-battery-operated-car-ev-8-units-nrb-sawari-goods-ncb-01-083-84/?utm_source=rss&utm_medium=rss&utm_campaign=invitation-for-bids-for-the-supply-and-delivery-of-electric-battery-operated-car-ev-8-units-nrb-sawari-goods-ncb-01-083-84",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-04T00:00:00+05:45",
+          "latest_update_npt": "2026-12-04T00:00:00+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post Invitation for Bids for the Supply and Delivery of Electric Battery Operated Car (EV) – 8 Units (NRB/SAWARI/GOODS/NCB/01/083/84) appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post Invitation for Bids for the Supply and Delivery of Electric Battery Operated Car (EV) – 8 Units (NRB/SAWARI/GOODS/NCB/01/083/84) appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": [
+            "doc-3a21370cc7626750cfa7534fd5a1c151dd94852d766dedbe0944d91b5f3155ce"
+          ]
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "सिलबन्दी दरभाउपत्र स्वीकृत गर्ने आशयको सूचना-नेपालगञ्ज कार्यालय ।",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/federal-offices/nep/%e0%a4%b8%e0%a4%bf%e0%a4%b2%e0%a4%ac%e0%a4%a8%e0%a5%8d%e0%a4%a6%e0%a5%80-%e0%a4%a6%e0%a4%b0%e0%a4%ad%e0%a4%be%e0%a4%89%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80-8/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25b8%25e0%25a4%25bf%25e0%25a4%25b2%25e0%25a4%25ac%25e0%25a4%25a8%25e0%25a5%258d%25e0%25a4%25a6%25e0%25a5%2580-%25e0%25a4%25a6%25e0%25a4%25b0%25e0%25a4%25ad%25e0%25a4%25be%25e0%25a4%2589%25e0%25a4%25aa%25e0%25a4%25a4%25e0%25a5%258d%25e0%25a4%25b0-%25e0%25a4%25b8%25e0%25a5%258d%25e0%25a4%25b5%25e0%25a5%2580-8",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-03T15:57:45+05:45",
+          "latest_update_npt": "2026-12-03T15:57:45+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post सिलबन्दी दरभाउपत्र स्वीकृत गर्ने आशयको सूचना-नेपालगञ्ज कार्यालय । appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post सिलबन्दी दरभाउपत्र स्वीकृत गर्ने आशयको सूचना-नेपालगञ्ज कार्यालय । appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": [
+            "doc-9c8bf1024a4809d536cac23e5f545f8399602c021075a5c8cdb1a3cc82302ef2"
+          ]
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "मङ्सिर १७ गते रु.४० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a7%e0%a5%ad-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%aa%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25ae%25e0%25a4%2599%25e0%25a5%258d%25e0%25a4%25b8%25e0%25a4%25bf%25e0%25a4%25b0-%25e0%25a5%25a7%25e0%25a5%25ad-%25e0%25a4%2597%25e0%25a4%25a4%25e0%25a5%2587-%25e0%25a4%25b0%25e0%25a5%2581-%25e0%25a5%25aa%25e0%25a5%25a6-%25e0%25a4%2585%25e0%25a4%25b0%25e0%25a5%258d%25e0%25a4%25ac%25e0%25a4%2595%25e0%25a5%258b",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-03T10:16:50+05:45",
+          "latest_update_npt": "2026-12-03T10:16:50+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post मङ्सिर १७ गते रु.४० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना । appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post मङ्सिर १७ गते रु.४० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना । appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": [
+            "doc-2da66185b8c1d12c455057d0a563fc843d1acdf0e8fe3d5440b424271833753e"
+          ]
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "Trend and Current Status of Real Estate Transaction-FY2083/84-Q1",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/red/trend-and-current-status-of-real-estate-transaction-fy2083-84-q1/?utm_source=rss&utm_medium=rss&utm_campaign=trend-and-current-status-of-real-estate-transaction-fy2083-84-q1",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-03T10:01:50+05:45",
+          "latest_update_npt": "2026-12-03T10:01:50+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post Trend and Current Status of Real Estate Transaction-FY2083/84-Q1 appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post Trend and Current Status of Real Estate Transaction-FY2083/84-Q1 appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": [
+            "doc-6a0f9dc96367778088cb8761fe15992ead09f7af8ebb114bbe144390f01bcd1d"
+          ]
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "खरिद सम्झौता भएको सूचना – धनगढी कार्यालय",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/dhn/%e0%a4%96%e0%a4%b0%e0%a4%bf%e0%a4%a6-%e0%a4%b8%e0%a4%ae%e0%a5%8d%e0%a4%9d%e0%a5%8c%e0%a4%a4%e0%a4%be-%e0%a4%ad%e0%a4%8f%e0%a4%95%e0%a5%8b-%e0%a4%b8%e0%a5%82%e0%a4%9a%e0%a4%a8%e0%a4%be/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%2596%25e0%25a4%25b0%25e0%25a4%25bf%25e0%25a4%25a6-%25e0%25a4%25b8%25e0%25a4%25ae%25e0%25a5%258d%25e0%25a4%259d%25e0%25a5%258c%25e0%25a4%25a4%25e0%25a4%25be-%25e0%25a4%25ad%25e0%25a4%258f%25e0%25a4%2595%25e0%25a5%258b-%25e0%25a4%25b8%25e0%25a5%2582%25e0%25a4%259a%25e0%25a4%25a8%25e0%25a4%25be",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-03T10:00:43+05:45",
+          "latest_update_npt": "2026-12-03T10:00:43+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post खरिद सम्झौता भएको सूचना – धनगढी कार्यालय appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post खरिद सम्झौता भएको सूचना – धनगढी कार्यालय appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": [
+            "doc-890745e783499d58cac9630e0e0408c3d483a6b88ea1b17e513cc10a44987fba"
+          ]
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "Tesla could owe millions after judge tentatively finds it discriminated against Black workers",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/tesla-could-owe-millions-after-judge-tentatively-finds-it-discriminated-against-black-workers-5065240",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-04T04:28:25+05:45",
+          "latest_update_npt": "2026-12-04T04:28:25+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "Tesla could owe millions after judge tentatively finds it discriminated against Black workers",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNXzNBSTM2RW5BS3FEU0pBSk9maTVISTVnXzB1NkxpeEpqQzhKTWx0RVA2SWhiWDNSMXpJaVNTR3JsT1JZLWI5ZHl6SVV5dEJ1aTFhRFdVcVRPcl93aGJ6ME1MaE9mTUtGUmM3UTVYbkEzWlRvcl8xZGZpaEFfUkdoSmJPX2NOcmZqZTFRWFc1RU9DRm9paERrUHUtNnB6NFF6dEdyVG1TRUs4OHQzWERpY0dTSTBYTWgtSzFfWFhwOHBBZV9KdUEzUm9KZlphS3V1bXhSbQ?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-04T04:23:48+05:45"
+            },
+            {
+              "title": "Tesla could owe millions after judge tentatively finds it discriminated against Black workers",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNXzNBSTM2RW5BS3FEU0pBSk9maTVISTVnXzB1NkxpeEpqQzhKTWx0RVA2SWhiWDNSMXpJaVNTR3JsT1JZLWI5ZHl6SVV5dEJ1aTFhRFdVcVRPcl93aGJ6ME1MaE9mTUtGUmM3UTVYbkEzWlRvcl8xZGZpaEFfUkdoSmJPX2NOcmZqZTFRWFc1RU9DRm9paERrUHUtNnB6NFF6dEdyVG1TRUs4OHQzWERpY0dTSTBYTWgtSzFfWFhwOHBBZV9KdUEzUm9KZlphS3V1bXhSbQ?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-04T04:23:48+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 3145,
+          "text_excerpt": "By Daniel Wiessner\nDec 3 (Reuters) - Tesla could be on the hook for millions of dollars in damages after a California state judge tentatively agreed with a state agency that the electric vehicle maker ignored pervasive racial harassment at its flagship factory and discriminated against Black workers.\nCalifornia Superior Court Judge Peter Borkon could rule as soon as this month on whether to finalize his initial decision finding that discrimination against Black workers, including in pay and promotions, was \"standard operating procedure\" at the Fremont, California, factory and throughout the state.\nFollowing a five-week trial that ended in October, the judge found Black workers at the Fremont plant endured near-daily racial harassment including slurs and graffiti depicting nooses and swastikas, and that Tesla failed to prevent it despite having a zero-tolerance policy for racist conduct.\nBorkon said the California Civil Rights Department also proved a separate claim in its lawsuit, filed in 2022, that Tesla paid Black workers less than other workers, promoted them less often, and was more likely to terminate them.\nThe New York Times first reported the tentative ruling on Wednesday.\nA spokesperson for the Civil Rights Department said that at trial, the agency proved \"a years-long pattern or practice of race discrimination and systemic racial harassment of Black workers employed by Tesla.\"\nTesla, which has denied wrongdoing, did not respond to a request for comment.\nNO CAP ON DA",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-a9a08030cd1074a95cee9405219a30a80f03067b2e2d15eea312cf97b3ee6139"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "Why is Veeva Systems stock sliding today?",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-veeva-systems-stock-sliding-today-93CH-5065750",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-04T04:39:41+05:45",
+          "latest_update_npt": "2026-12-04T04:39:41+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 2462,
+          "text_excerpt": "Investing.com -- Shares of Veeva Systems fell 8.7% in after-hours trading today after the Pleasanton, California-based life sciences cloud software company released its fiscal third-quarter 2027 results and issued fourth-quarter guidance that disappointed investors focused on forward momentum. The company posted adjusted EPS of $2.40, beating the $2.34 consensus estimate, and revenue of $953.4 million, up 18% year over year and above the $935.2 million analyst forecast — yet neither metric was enough to prevent a sharp after-hours selloff.\nThe core concern was the Q4 outlook: management guided for fourth-quarter revenue of $950 million to $953 million, a range that sits essentially flat with the $953.4 million just reported, while non-GAAP EPS guidance of approximately $2.29 came in slightly below the $2.31 analyst consensus. CFO Brian Van Wagener stated that \"third quarter results exceeded guidance on all metrics, reflecting another quarter of broad-based, profitable growth,\" but investors zeroed in on the sequential deceleration implied by the Q4 numbers rather than the full-year revenue guidance of $3.71 billion–$3.72 billion, which did clear the $3.69 billion consensus. The stock had also climbed roughly 50% in the six months leading into the print, embedding expectations that a flat near-term outlook could not satisfy.\nThe broader market provided no cover for the decline: the S&P 500 ended the regular session down 0.1%, the Dow Jones slipped 0.04%, and the Nasdaq was ess",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-361bcbed097abf147ce273740cbf2fffddd7ac2cfcf745949d0651e1b96acac5"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "Why is SentinelOne stock surging today?",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-sentinelone-stock-surging-today-93CH-5065748",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-04T04:39:11+05:45",
+          "latest_update_npt": "2026-12-04T04:39:11+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-3.txt",
+          "text_chars": 2351,
+          "text_excerpt": "Investing.com -- SentinelOne stock surged 14.4% in after-hours trading after the AI-powered cybersecurity company delivered a fiscal third-quarter earnings report that topped Wall Street forecasts across the board and raised its full-year financial outlook. The company posted adjusted diluted EPS of $0.11, beating the analyst consensus of $0.09 by $0.02, while revenue rose 22% year-over-year to $314.7 million, above the consensus estimate of $310.17 million. The board of directors also authorized a $300 million share repurchase program.\nCFO Sonalee Parekh stated that Q3 results \"exceeded guidance across all top- and bottom-line metrics, with 22% revenue growth, 21% ARR growth, and a record 14% non-GAAP operating margin,\" adding that the company is \"raising our revenue and operating income outlook for the fiscal year.\" CEO Tomer Weingarten highlighted \"record third-quarter net new ARR and record profitability, as more organizations consolidate on Singularity to secure the AI era.\" For the full fiscal year 2027, the company raised its revenue outlook to $1.209 billion versus the analyst consensus of $1.2 billion, and set full-year adjusted EPS guidance at $0.34, above the $0.32 consensus.\nDuring the regular session, cybersecurity stocks broadly closed higher, a day after an NSA post-quantum encryption warning that lifted sentiment across the sector. Sentiment heading into the report had been cautious, with the stock advancing 12% in 2026 before earnings, and the beat-plus-raise",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-30570f802794abdba98fb7f1243dfc27a2867b9c2f255f036bb797adf1d2f113"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-4",
+          "rank": 4,
+          "headline": "Why is PagerDuty stock surging today?",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-pagerduty-stock-surging-today-93CH-5065747",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-04T04:39:03+05:45",
+          "latest_update_npt": "2026-12-04T04:39:03+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-4.txt",
+          "text_chars": 2389,
+          "text_excerpt": "Investing.com -- PagerDuty stock rose 9.9% in after-hours trading after the company reported fiscal third-quarter 2027 results that topped analyst expectations on both the top and bottom lines and lifted its full-year outlook. Adjusted earnings per diluted share came in at $0.42, exceeding the analyst consensus of $0.36 by $0.06. Revenue rose 1.2% year-over-year to $126.0 million, topping the consensus estimate of $124.19 million, while Annual Recurring Revenue grew to $504 million as of October 31, 2026, and the dollar-based net retention rate was 98%.\nBeyond the quarterly beat, the guidance raise was a key driver of investor enthusiasm. PagerDuty now sees full-year fiscal 2027 EPS of $1.42–$1.44 versus the analyst consensus of $1.36, and full-year revenue of $495.5M–$497.5M versus the analyst consensus of $494.40M. The company also reported net income attributable to common stockholders of $2.8 million, representing its sixth consecutive quarter of GAAP profitability. CEO John DiLullo noted in the official release: \"In Q3, we delivered both record revenue and non-GAAP operating margin above the high end of our guidance, improving retention, growing ARR, and raising our FY27 top and bottom line outlook,\" adding that the launch of the Paige SRE agent and the PD Reliability Platform exceeded expectations, and that growing AI complexity is making reliability \"more valuable than ever.\"\nOn the analyst front, the stock had already attracted positive attention heading into the prin",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8452cd6bf76f51b47d3b106f76bbc25def103d73cc86202be06c34e60c931e57"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "Why is Guidewire Software stock tumbling today?",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-guidewire-software-stock-tumbling-today-93CH-5065746",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-04T04:38:54+05:45",
+          "latest_update_npt": "2026-12-04T04:38:54+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-5.txt",
+          "text_chars": 2517,
+          "text_excerpt": "Investing.com -- Shares of Guidewire Software fell -12.7% in after-hours trading today after the property and casualty insurance cloud platform delivered a mixed earnings report: a strong Q1 beat on both revenue and profitability was overshadowed by second-quarter revenue guidance that fell meaningfully short of analyst expectations. Management projected Q2 fiscal 2027 revenue of $403 million to $409 million, trailing the Wall Street consensus of $418.6 million, while full-year FY2027 guidance of $1.698 billion to $1.718 billion also came in with a midpoint slightly below the $1.718 billion consensus.\nOn the Q1 results themselves, the company posted adjusted diluted EPS of $0.90, beating the $0.74 consensus by $0.16, and total revenue of $381.4 million, up 15% year-over-year and above the $376.32 million estimate. Subscription and support revenue grew 29% year-over-year, a bright spot. However, license revenue contracted sharply — down 28% year-over-year — raising investor concerns about the pace at which legacy customers are transitioning to the cloud platform. Adding to the uncertainty, Guidewire is in the process of closing its $1.7 billion all-cash acquisition of hyperexponential, a London-based AI-native underwriting platform, with the deal expected to finalize this month. While the company estimates the acquisition will add roughly $85 million to FY2027 ending ARR and approximately $50 million to total revenue, it is also projected to reduce adjusted operating income by",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-52bd413937a3a82ad161a2c267f8a76eb30ec50c28c1bcefa51adca1a49ed0bc"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "१५ लाख ६१ हजार पुरस्कारको ‘एक्सट्रिम फ्री फायर नेपाल सिरिज’ सुरु",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/03/797390/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-03T19:51:44+05:45",
+          "latest_update_npt": "2026-12-03T19:51:44+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "Artha Sarokar",
+            "News of Nepal",
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौं । नेपाली गेमिङ तथा ई–स्पोर्ट्स क्षेत्रलाई प्रवर्द्धन गर्ने उद्देश्यसहित ‘एक्सट्रिम फ्री फायर नेपाल सिरिज’ औपचारिक रूपमा सुरु भएको छ। प्रतियोगितामा कुल १५ लाख ६१ हजार रुपैयाँ पुरस्कार राखिएको आयोजकले जनाएको छ। सानेपास्थित इन्टरनेशनल क्लबमा आयोजित विशेष कार्यक्रममार्फत प्रतियोगिताको घोषणा गरिएको हो। प्रतियोगिताले फ्री फायर खेलमा रुचि राख्ने नेपाली युवा खेलाडीलाई आफ्नो प्रतिभा प्रदर्शन गर्ने […]",
+          "related": [
+            {
+              "title": "एक्स्ट्रिम ‘फ्री फायर नेपाल सिरिज’ सुरु, पुरस्कार १५ लाख ६१ हजार",
+              "url": "https://www.onlinekhabar.com/2026/12/2070157/extreme-free-fire-nepal-series-begins-prize-money-1-5-million-61-thousand",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-03T17:04:52+05:45"
+            },
+            {
+              "title": "एक्सट्रिम फ्रि फायर नेपाल सिरिज: १५ लाख ६१ हजारको पुरस्कारका लागि महायुद्ध !",
+              "url": "https://arthasarokar.com/2026/12/extreme-free-fire-nepal-series-the-great-war-for-a-prize-of-1561000.html",
+              "outlet": "Artha Sarokar",
+              "tier": 3,
+              "published_npt": "2026-12-03T13:32:16+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-1.txt",
+          "text_chars": 1259,
+          "text_excerpt": "काठमाडौं ।\nनेपाली गेमिङ तथा ई–स्पोर्ट्स क्षेत्रलाई प्रवर्द्धन गर्ने उद्देश्यसहित ‘एक्सट्रिम फ्री फायर नेपाल सिरिज’ औपचारिक रूपमा सुरु भएको छ। प्रतियोगितामा कुल १५ लाख ६१ हजार रुपैयाँ पुरस्कार राखिएको आयोजकले जनाएको छ।\nसानेपास्थित इन्टरनेशनल क्लबमा आयोजित विशेष कार्यक्रममार्फत प्रतियोगिताको घोषणा गरिएको हो। प्रतियोगिताले फ्री फायर खेलमा रुचि राख्ने नेपाली युवा खेलाडीलाई आफ्नो प्रतिभा प्रदर्शन गर्ने तथा राष्ट्रियस्तरमा पहिचान बनाउने अवसर प्रदान गर्ने अपेक्षा गरिएको छ।\nकार्यक्रममा लोकप्रिय गेमिङ कन्टेन्ट क्रिएटर २बी गेमरलाई प्रतियोगिताको ब्रान्ड एम्बेसडर घोषणा गरिएको थियो। उनको आबद्धताले नेपाली गेमिङ समुदायसँग प्रतियोगिताको सम्बन्ध थप मजबुत बनाउने र युवालाई ई–स्पोर्ट्सतर्फ आकर्षित गर्ने आयोजकको विश्वास छ।\nप्रतियोगिताको शुभारम्भ कार्यक्रममा भीजेडएनको सांगीतिक प्रस्तुति, गेमिङ प्रतिस्पर्धा, १ भर्सेस १ फ्यान जोन, उपहार वितरणलगायत विभिन्न मनोरञ्जनात्मक गतिविधि सञ्चालन गरिएको थियो। कार्यक्रममा गेमिङ समुदायका सदस्य, कन्टेन्ट क्रिएटर तथा फ्री फायर खेलप्रेमीहरूको सहभागिता थियो।\nआयोजकका अनुसार १५ लाख ६१ हजार रुपैयाँको पुरस्कार राशिसहित आयोजना हुन लागेको प्रतियोगिताले नेपाली गेमिङ प्रतिभालाई राष्ट्रियस्तरमा प्रतिस्पर्धा गर्ने अवसर दिनुका साथै देशको ई–स्पोर्ट्स क्षेत्रलाई थप व्यवस्थित र सशक्त बनाउन सहयोग पुग्ने अपेक्षा गरिएको छ।\nतपाईंको विचार लेख्नुहोस्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e1342f29a4507431449face40c94bd9212b7e63382920792fe503be278d02332"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "जुडोका दिदीबहिनी देवकी र निशालाई स्वर्ण",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175632",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-03T23:11:21+05:45",
+          "latest_update_npt": "2026-12-03T23:11:21+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "HamroKhelkud",
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "जुडोमा दिदीबहिनी देवकी र निशालाई स्वर्ण",
+              "url": "https://www.onlinekhabar.com/2026/12/2070341/sisters-devaki-and-nisha-win-gold-in-judo",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-03T21:05:31+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-2.txt",
+          "text_chars": 1330,
+          "text_excerpt": "जुडोका दिदीबहिनी देवकी र निशालाई स्वर्ण\nसुर्खेत (हाम्रो खेलकुद) - १० औं राष्ट्रिय खेलकुद अन्तर्गत जुडोको पहिलो दिन दिदीबहिनी देवकीमाया श्रेष्ठ र निशा श्रेष्ठले स्वर्ण जितेका छन् ।\nसल्यानको श्रीनगरस्थित बहुउद्देश्यीय सभाहलमा भएको प्रतियोगिताको महिला ५२ केजीमुनि फाइनलमा बागमतीकी देवकीले कोशी प्रदेशकी विनिता नेपालीलाई पराजित गरिन् । कर्णाली प्रदेशकी प्रतीक्षा केसी र नेपाल पुलिस क्लबकी सुमित्रा राईले कास्य पदक प्राप्त गरिन्।\nमहिला ४८ केजीमुनि फाइनलमा बागमतीकी निशाले नेपाल आर्मी क्लबकी मोनिका चौधरीलाई हराइन् । लुम्बिनीकी दीक्षा मगर र कोशीकी सुस्मिता नेपालीले कास्य पदक प्राप्त गरे। बन्दी सहायता नियोग (पाम) का दुवैले जापानमा भएको २० औं एसियाली खेलकुद पनि सँगै खेलका थिए।\nपुरुष ६० केजीमुनि कोशीका सविनकुमार दियालीले स्वर्ण पदक जिते । उनले पुलिसका विकास विकलाई फाइनलमा पाखा लगाए । कर्णालीका लक्ष्मण महत र आर्मीका लक्ष्मण राई तेश्रो भए ।\nविकासका भाइ विशेष भने स्वर्ण पदक जित्नबाट चुकेनन् । ६६ केजीमुनि फाइनलमा नेपाल पुलिसका विशेषले आर्मीका कर्मा तामाङलाई पन्छाए । विकास र विशेषले २० औं एसियाडमा सहभागिता जनाएका थिए ।\nजुडोको पहिलो दिन ४ स्वर्णको टुंगो लाग्दा बागमतीले २ तथा कोशी र पुलिसले समान १ स्वर्ण जितेका छन् । दोश्रो दिन भोलि पुरुष र महिलामा समान २ स्वर्णका लागि प्रतिस्पर्धा हुनेछ ।\nआइतबार सम्म चल्ने प्रतियोगितामा तीन विभागीय टोली, सात प्रदेश र एन आरएनएका गरी १० टिमका १ सय ५६ खेलाडीले कुल १८ स्पर्धामा प्रतिस्पर्धा गर्नेछन्।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-a0103a2e3365b58ce9a0ca70fd412ff736e0a5b27b380213caaeb8a3aa092e15"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "Xtreme ICC Men's World Cup",
+          "lang": "en",
+          "url": "https://nepalitimes.com/xtreme-icc-mens-world-cup",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-03T14:27:22+05:45",
+          "latest_update_npt": "2026-12-03T14:27:22+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Xtreme Energy Drink is set to become the title sponsor of the ICC Men’s Cricket World Cup Qualifier Play-off 2026. The brand has underlined…",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-3.txt",
+          "text_chars": 353,
+          "text_excerpt": "Xtreme Energy Drink is set to become the title sponsor of the ICC Men’s Cricket World Cup Qualifier Play-off 2026. The brand has underlined their commitment to the sports sector by becoming a part of the international tournament. The international tournament being held for the first time in Nepal, will be broadcasted live from Kantipur Max Television.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-33a4b1b30cf3d9ea1a44e00d8c35c704a37f15c2d1cbc707ab03cf61e2fe70cf"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "पुलिसका स्वर्णिम र अलिशालाई दोहोरो स्वर्ण",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175633",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-03T23:37:00+05:45",
+          "latest_update_npt": "2026-12-03T23:37:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "HamroKhelkud"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-4.txt",
+          "text_chars": 966,
+          "text_excerpt": "पुलिसका स्वर्णिम र अलिशालाई दोहोरो स्वर्ण\nसुर्खेत (हाम्रो खेलकुद) - कर्णाली प्रदेशमा जारी १०औँ राष्ट्रिय खेलकुद प्रतियोगिता अन्तर्गत करातेको कातामा नेपाल पुलिस क्लबले क्लिन स्विप गर्दै चारै स्वर्ण पदक जितेको छ।\nपुलिसले वर्चस्व जमाउँदा स्वर्णिम मानन्धर र अलिशा रास्कोटी मगरले दोहोरो स्वर्ण पदक जिते। दुवैले एकल र टिम कातामा स्वर्ण जितेका हुन्।\nपुरुष एकल कातातर्फ पुलिसका स्वर्णिमले स्वर्ण जित्दा सुदूरपश्चिम प्रदेशका नागेश थलाल दोस्रो भए। त्रिभुवन आर्मी क्लबका प्रवीण मानन्धर र बागमती प्रदेशका सन्दीप राईले कास्य पदक प्राप्त गरे।\nयस्तै पुरुष टिम कातातर्फ पनि पुलिसनै पहिलो बन्दा आर्मी दोस्रो तथा एपीएफ क्लब र बागमती प्रदेश तेस्रो स्थानमा रहे।\nमहिलातर्फ एकल कातामा पुलिसकी अलिशाले स्वर्ण पदक जित्ने क्रममा एपीएफकी सञ्जु देसारलाई हराइन्। लुम्बिनी प्रदेशकी श्रीदी कर्माचार्य र नेपाल आर्मीकी सानुमाया थिङले कांस्य पदकमा चित्त बुझाए।\nमहिला टिम कातातर्फ समेत पुलिसले स्वर्ण पदक आफ्नो पोल्टामा पार्दा बागमती प्रदेश दोस्रो बन्यो। आर्मी र कोशी प्रदेशले तेस्रो स्थान हासिल गरे।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-fd58887234a051e39e1aed8aab07393ec3d397c4b8590d167b6576c868ccc6c1"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "ब्याडमिन्टनमा एपिएफ र आर्मीलाई स्वर्ण",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609441/apf-and-army-win-gold-in-badminton",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-03T23:10:01+05:45",
+          "latest_update_npt": "2026-12-03T23:10:01+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "सुर्खेत । दसौँ राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत ब्याडमिन्टनको टिम इभेन्टमा सशस्त्र प्रहरी बल (एपिएफ) र नेपाली सेनाले स्वर्ण पदक जितेका छन् । बिहीबार सम्पन्न प्रतिस्पर्धामा एपिएफ पुरुष र सेनाले महिला टिमतर्फ उपाधि जितेका हुन् । कर्णाली रङ्गशालास्थित",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-5.txt",
+          "text_chars": 1348,
+          "text_excerpt": "ब्याडमिन्टनमा एपिएफ र आर्मीलाई स्वर्ण\nसारांश\n- एपिएफले पुरुष ब्याडमिन्टनमा स्वर्ण जित्यो ।\n- सेनाले महिला ब्याडमिन्टनमा स्वर्ण जित्यो ।\n- एपिएफले सेनालाई पुरुष फाइनलमा ३-० ले हरायो ।\nसुर्खेत । दसौँ राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत ब्याडमिन्टनको टिम इभेन्टमा सशस्त्र प्रहरी बल (एपिएफ) र नेपाली सेनाले स्वर्ण पदक जितेका छन् । बिहीबार सम्पन्न प्रतिस्पर्धामा एपिएफ पुरुष र सेनाले महिला टिमतर्फ उपाधि जितेका हुन् ।\nकर्णाली रङ्गशालास्थित मिनी कभर्डहलमा भएको पुरुष टिम इभेन्टको फाइनलमा एपिएफले सेनालाई ३–० को सोझो सेटमा पराजित गर्‍यो । पहिलो एकल खेलमा एपिएफका प्रिन्स दाहालले सेनाका प्रफुल महर्जनलाई १७–२१, २१–१० र २१–१६ ले पराजित गरे । दोस्रो एकलमा एपिएफका विष्णु कटुवालले सेनाका रुकुश महर्जनलाई २१–१५ र २१–१६ ले पराजित गरे । तेस्रो एकलमा एपिएफका क्षितिज खनालले सेनाका विधान अधिकारीलाई २१–६ र २१–१३ ले पराजित गर्दै टोलीलाई स्वर्ण दिलाए । पुरुषतर्फ बागमती र नेपाल पुलिस तेस्रो भए ।\nमहिला टिम इभेन्टको फाइनलमा सेनाले एपिएफलाई २–१ ले हराउँदै स्वर्ण जित्यो । पहिलो एकलमा सेनाकी रसिला महर्जनले एपिएफकी शोभा गौचनलाई २१–१२ र २१–१० ले पराजित गरिन् । दोस्रो एकलमा एपिएफकी रिहाना शेरचनले सेनाकी अनुमाया राईलाई २१–६ र २१–१४ ले हराउँदै खेल बराबरीमा गरिन् ।\nनिर्णायक युगल खेलमा सेनाका अमिता गिरी र रसिला महर्जनको जोडीले एपिएफका दिलाशा राना र रिहाना शेरचनको जोडीलाई २१–१८ र २१–१२ ले पराजित गर्दै टोलीलाई स्वर्ण दिलायो । महिला टिमतर्फ नेपाल पुलिस र कोशी तेस्रो भए ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-9f827ca2c8565e888cea60875ef92b425f0aac3a5b2c9f5359f066ef16f5177d"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "Who is talking rubbish? Sutton's predictions v Count Binface",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-04T04:38:08+05:45",
+          "latest_update_npt": "2026-12-04T04:38:08+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "BBC Sport football expert Chris Sutton takes on intergalactic space warrior Count Binface, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+          "related": [
+            {
+              "title": "Who is talking rubbish? Sutton's predictions v Count Binface",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-04T04:38:08+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 19090,
+          "text_excerpt": "- Published\nCount Binface has already taken on some of the UK's best-known politicians - but could Fifa president Gianni Infantino be next?\nBinface, an intergalactic space warrior and novelty election candidate, missed Wednesday's deadline to stand at next year's Fifa presidential election, but says fixing football is on his to-do list.\n\"I'd be well up for running Fifa,\" he told BBC Sport. \"I couldn't do a worse job than the last couple of clowns they've had in charge and 'Binfantino' is a hell of a campaign slogan.\n\"I would pledge to not hold World Cups in countries with appalling human rights records and 50°C heat, and if the election was a fan vote [as it should be], I'd walk it.\"\nFifa will have to wait. Before that, Binface is taking on Chris Sutton at predicting the outcome of this weekend's Premier League games with the assistance of his human alter-ego (and special football predictions adviser), comedian Jon Harvey.\nA Tottenham fan, Harvey has been involved with BBC comedy shows including The Thick of It and Have I Got News For You. His latest book, A Fan For All Seasons, is a memoir about building the ultimate sporting season ticket and is out now.\nDo you agree with their predictions? You can pick your own below.\nThe most popular scoreline selected for each game is used in the scoreboards and tables at the bottom of this page.\nA correct result (picking a win, draw or defeat) is worth 10 points. The exact score earns 40 points.\nWant to make more predictions? You can pl",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-5e5a37dec33783789d80523121dcf4c5a3eb3aebcf39c268553c70517b5fcb99"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "Spurs' Maddison problem as tinkerman De Zerbi struggles for fix",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-04T04:31:44+05:45",
+          "latest_update_npt": "2026-12-04T04:31:44+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed was in the stands.",
+          "related": [
+            {
+              "title": "Spurs' Maddison problem as tinkerman De Zerbi struggles for fix",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-04T04:31:44+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 5292,
+          "text_excerpt": "- Published\nSeeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation.\nUnfortunately for him, the man he really needed to bring on was wrapped up warm and watching from the stands on a mizzly evening in north London.\nWithout James Maddison as their creative fulcrum, Spurs were only able to draw 1-1 with the side who started Thursday 17th in the Premier League.\nA deflected second-half equaliser from Lucas Bergvall - one of the half-time substitutes - cancelled out Rodrigo Muniz's Fulham opener but could not disguise a blunt display from Spurs.\nSince the start of the 2023-24 season, they have won 55% of the games Maddison has started - 28 out of 51 - compared to only 23% of the ones he hasn't (18 from 75). He has the most goals and assists in that time of any player still at the club - except Richarlison, who is out of the first-team picture.\nSpurs are not a high-scoring side under De Zerbi. Maddison is the top league scorer this season with three goals - two came against Sunderland last Saturday, and one was direct from a corner.\nBut more than goals, they miss his creativity dreadfully when he can't play. This term, Spurs have won only one of nine league matches where the former Leicester City attacking midfielder has not started - and that was against bottom club Crystal Palace.\nIn the four matches Maddison has started, Spurs have won all four with nine goals scored and only one conceded.\nThe",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d40f45f86fc54f6e207ee7e140050340b2f962394cee0741a75b77f826602b9f"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "Bergvall rescues a point for Spurs against Fulham",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-04T04:19:40+05:45",
+          "latest_update_npt": "2026-12-04T04:19:40+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "In-form striker Rodrigo Muniz gives Fulham the lead in the first half, before three changes at the break by Roberto De Zerbi inspire Spurs to fight back for a draw through Lukas Bergvall's deflected effort.",
+          "related": [
+            {
+              "title": "Bergvall rescues a point for Spurs against Fulham",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c6ly5exzvnpzo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-04T04:19:40+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 411,
+          "text_excerpt": "Bergvall rescues a point for Spurs against Fulham\nThis content is not available in your location.\nThere was an error\nIn-form striker Rodrigo Muniz gives Fulham the lead in the first half, before three changes at the break by Roberto De Zerbi inspire Spurs to fight back for a draw through Lukas Bergvall's deflected effort.\nMATCH REPORT: Premier League - Tottenham Hotspur 1-1 Fulham\nAvailable to UK users only.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-315b95b2869c8f65f8572b3892b572f3f8a2f6e78918830310bf58b06ca89d3e"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "Liverpool opener included mistake, Pro Ref tells Sunderland",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-04T03:58:20+05:45",
+          "latest_update_npt": "2026-12-04T03:58:20+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Sunderland say Pro Ref has admitted there was a \"mistake\" in the build-up to Liverpool's opening goal in the Black Cats' 2-1 defeat at Anfield.",
+          "related": [
+            {
+              "title": "Liverpool opener included mistake, Pro Ref tells Sunderland",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-04T03:58:20+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 1834,
+          "text_excerpt": "- Published\nSunderland say Pro Ref has admitted there was a \"mistake\" in the build-up to Liverpool's opening goal in the Black Cats' 2-1 defeat at Anfield.\nFlorian Wirtz put Liverpool in front in the ninth minute on Wednesday, but there was a video assistant referee (VAR) check to see if Dominik Szoboszlai had kept the ball in play in the build-up.\nPro Ref conceded the assistant referee should have been looking at the ball when it might have gone out of play, but Sunderland accepted there was not the evidence available to the VAR official to establish whether it had fully crossed the line.\nSunderland's club's director of football, Florent Ghisolfi, said he had had a \"constructive conversation\" with the chief of the referees' body, Howard Webb.\nThe goal stood as the VAR official said the footage was inconclusive, but Sunderland manager Regis le Bris told BBC Match of the Day it was \"absolutely obvious\" the ball had gone out of play.\n\"I'm sad for our players, staff and fans. They deserved much more for their performance at Anfield,\" said Ghisolfi.\n\"There's obviously a lot of frustration over the decision around Liverpool's first goal. We respect the difficult job the officials do, but we have a responsibility to stand up for our club.\n\"We had a constructive conversation with Howard Webb and Pro Ref today. They acknowledged the mistake and the impact it may have had on the match and on the club.\n\"We hope an error of this kind won't happen again. Our focus now is on preparing for",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-50d8d3de2887ef99369f430e1c6b25122ab20521abee7c69cb2a2e52985fbf0f"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "Endrick asks to leave Real Madrid - Friday's gossip",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-04T03:31:13+05:45",
+          "latest_update_npt": "2026-12-04T03:31:13+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Endrick asks to leave Real Madrid amid interest from AC Milan, Manchester United expect at least three departures in January and Chelsea are set to offer Alex Scott a long-term contract.",
+          "related": [
+            {
+              "title": "Endrick asks to leave Real Madrid - Friday's gossip",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-04T03:31:13+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 2706,
+          "text_excerpt": "- Published\nEndrick asks to leave Real Madrid amid interest from AC Milan, Manchester United expect at least three departures in January and Chelsea are set to offer Alex Scott a long-term contract.\nBrazilian striker Endrick, 20, has told Real Madrid he wants to leave the club in January as he continues to be frustrated by a lack of playing time under Jose Mourinho. (ESPN), external\nItalian giants AC Milan are the frontrunners for Endrick's signature, and prepared to offer him the iconic number 10 shirt as an incentive. (Gazzetta dello Sport - in Italian), external\nManchester United are expected to see at least three players depart in January amid their Premier League struggles, with 20-year-old English defender Ayden Heaven, Dutch striker Joshua Zirkzee, 25, and Argentina centre-back Lisandro Martinez, 28, the most likely candidates. (Daily Mail - subscription required), external\nLiverpool have withdrawn their interest in Newcastle and England defender Lewis Hall, 22, as a left-back is no longer on their list of priorities for the January window. (Daily Express), external\nBournemouth are preparing for the departure of midfielder Alex Scott, 23, with Chelsea expected to offer the Englishman a long-term contract in January. (Teamtalk), external\nTottenham are aware of interest from several clubs in their Spanish right-back Pedro Porro, with Liverpool, Manchester City, Chelsea, Barcelona and Real Madrid all keeping tabs on the 27-year-old. (CaughtOffside), external\nChelsea and T",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e0afbc293823eaf9b5035bc3dd51c854d7230cb052fcb03632ae0e6df937b29d"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    }
+  ]
+}

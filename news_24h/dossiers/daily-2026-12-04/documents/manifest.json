@@ -1,0 +1,69 @@
+{
+  "documents": [
+    {
+      "doc_id": "doc-3a21370cc7626750cfa7534fd5a1c151dd94852d766dedbe0944d91b5f3155ce",
+      "filename": "3a21370cc7626750cfa7534fd5a1c151dd94852d766dedbe0944d91b5f3155ce.pdf",
+      "source_url": "https://nrb.org.np/gsd/invitation-for-bids-for-the-supply-and-delivery-of-electric-battery-operated-car-ev-8-units-nrb-sawari-goods-ncb-01-083-84",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-03T23:15:48.839982+00:00",
+      "sha256": "3a21370cc7626750cfa7534fd5a1c151dd94852d766dedbe0944d91b5f3155ce",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "unicode",
+      "extracted_text_file": "3a21370cc7626750cfa7534fd5a1c151dd94852d766dedbe0944d91b5f3155ce.pdf.unicode.txt"
+    },
+    {
+      "doc_id": "doc-9c8bf1024a4809d536cac23e5f545f8399602c021075a5c8cdb1a3cc82302ef2",
+      "filename": "9c8bf1024a4809d536cac23e5f545f8399602c021075a5c8cdb1a3cc82302ef2.pdf",
+      "source_url": "https://nrb.org.np/federal-offices/nep/%e0%a4%b8%e0%a4%bf%e0%a4%b2%e0%a4%ac%e0%a4%a8%e0%a5%8d%e0%a4%a6%e0%a5%80-%e0%a4%a6%e0%a4%b0%e0%a4%ad%e0%a4%be%e0%a4%89%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80-8",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-03T23:15:53.850260+00:00",
+      "sha256": "9c8bf1024a4809d536cac23e5f545f8399602c021075a5c8cdb1a3cc82302ef2",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "unicode",
+      "extracted_text_file": "9c8bf1024a4809d536cac23e5f545f8399602c021075a5c8cdb1a3cc82302ef2.pdf.unicode.txt"
+    },
+    {
+      "doc_id": "doc-2da66185b8c1d12c455057d0a563fc843d1acdf0e8fe3d5440b424271833753e",
+      "filename": "2da66185b8c1d12c455057d0a563fc843d1acdf0e8fe3d5440b424271833753e.pdf",
+      "source_url": "https://nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a7%e0%a5%ad-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%aa%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-03T23:15:57.886786+00:00",
+      "sha256": "2da66185b8c1d12c455057d0a563fc843d1acdf0e8fe3d5440b424271833753e",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "preeti",
+      "extracted_text_file": "2da66185b8c1d12c455057d0a563fc843d1acdf0e8fe3d5440b424271833753e.pdf.unicode.txt"
+    },
+    {
+      "doc_id": "doc-6a0f9dc96367778088cb8761fe15992ead09f7af8ebb114bbe144390f01bcd1d",
+      "filename": "6a0f9dc96367778088cb8761fe15992ead09f7af8ebb114bbe144390f01bcd1d.pdf",
+      "source_url": "https://nrb.org.np/red/trend-and-current-status-of-real-estate-transaction-fy2083-84-q1",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-03T23:16:02.374713+00:00",
+      "sha256": "6a0f9dc96367778088cb8761fe15992ead09f7af8ebb114bbe144390f01bcd1d",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "preeti",
+      "extracted_text_file": "6a0f9dc96367778088cb8761fe15992ead09f7af8ebb114bbe144390f01bcd1d.pdf.unicode.txt"
+    },
+    {
+      "doc_id": "doc-890745e783499d58cac9630e0e0408c3d483a6b88ea1b17e513cc10a44987fba",
+      "filename": "890745e783499d58cac9630e0e0408c3d483a6b88ea1b17e513cc10a44987fba.pdf",
+      "source_url": "https://nrb.org.np/dhn/%e0%a4%96%e0%a4%b0%e0%a4%bf%e0%a4%a6-%e0%a4%b8%e0%a4%ae%e0%a5%8d%e0%a4%9d%e0%a5%8c%e0%a4%a4%e0%a4%be-%e0%a4%ad%e0%a4%8f%e0%a4%95%e0%a5%8b-%e0%a4%b8%e0%a5%82%e0%a4%9a%e0%a4%a8%e0%a4%be",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-03T23:16:06.518106+00:00",
+      "sha256": "890745e783499d58cac9630e0e0408c3d483a6b88ea1b17e513cc10a44987fba",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "scanned",
+      "extracted_text_file": "890745e783499d58cac9630e0e0408c3d483a6b88ea1b17e513cc10a44987fba.pdf.unicode.txt"
+    }
+  ]
+}
