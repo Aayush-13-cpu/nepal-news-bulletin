@@ -1,0 +1,1518 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-03T10:32:33.586765+05:45",
+  "window": {
+    "hours": 24.0,
+    "start_npt": "2026-12-02T10:32:33.586765+05:45",
+    "end_npt": "2026-12-03T10:32:33.586765+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 43,
+    "ok": 41,
+    "dead": [
+      {
+        "id": "nrb_notices",
+        "error": "FetchError: all fetch tiers failed: tier1: ConnectionError: Failed to perform, curl: (56) Connection closed abruptly. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+      },
+      {
+        "id": "nrb_main",
+        "error": "FetchError: all fetch tiers failed: tier1: ConnectionError: Failed to perform, curl: (56) Connection closed abruptly. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+      }
+    ],
+    "entries": 1303,
+    "undated_dropped": 0,
+    "outside_window_dropped": 448,
+    "in_window": 855,
+    "unclassified_dropped": 211,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "रसियाली ड्रोन आक्रमणमा युक्रेनमा २५ जनाको मृत्यु, कीभस्थित जर्मन दूतावासमा पनि क्षति",
+          "lang": "ne",
+          "url": "https://bizmandu.com/content/20261203083600.html",
+          "outlet": "Bizmandu",
+          "tier": 3,
+          "published_npt": "2026-12-03T08:36:00+05:45",
+          "latest_update_npt": "2026-12-03T08:36:00+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "Bizmandu",
+            "News of Nepal",
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "रसियाले युक्रेनका विभिन्न सहरमा गरेको ड्रोन तथा क्षेप्यास्त्र आक्रमणमा कम्तीमा २५ जनाको मृत्यु भएको छ। राजधानी कीभस्थित जर्मन दूतावास र राष्ट्रिय ओपेरा भवनमा समेत क्षति पुगेको छ भने देशभर ९० भन्दा बढी घाइते भएका छन्। युक्रेनी अधिकारीहरूका अनुसार राजधानी कीभमा मात्रै कम्तीमा १० जनाको मृत्यु भएको छ। राष्ट्रपति भोलोदिमिर जेलेन्स्कीले रसियाली आक्रमणलाई जानाजानी गरिएको निर्लज्ज […] The post रसियाली ड्रोन आक्रमणमा युक्रेनमा २५ जनाको मृत्यु, कीभस्थित जर्मन दूतावासमा पनि क्षति appeared first on BIZMANDU .",
+          "related": [
+            {
+              "title": "युक्रेनमा रुसी ड्रोन आक्रमणः २५ जनाको मृत्यु, जर्मन दूतावासमा पनि क्षति",
+              "url": "https://newsofnepal.com/2026/12/03/797279/",
+              "outlet": "News of Nepal",
+              "tier": 3,
+              "published_npt": "2026-12-03T08:30:26+05:45"
+            },
+            {
+              "title": "रुसी ड्रोन आक्रमणबाट युक्रेनभर २५ जनाको मृत्यु, जर्मन दूतावासमा पनि क्षति",
+              "url": "https://www.onlinekhabar.com/2026/12/2069646/russian-drone-attacks-kill-25-across-ukraine-damage-to-german-embassy",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-03T05:44:56+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 3518,
+          "text_excerpt": "रसियाले युक्रेनका विभिन्न सहरमा गरेको ड्रोन तथा क्षेप्यास्त्र आक्रमणमा कम्तीमा २५ जनाको मृत्यु भएको छ। राजधानी कीभस्थित जर्मन दूतावास र राष्ट्रिय ओपेरा भवनमा समेत क्षति पुगेको छ भने देशभर ९० भन्दा बढी घाइते भएका छन्।\nयुक्रेनी अधिकारीहरूका अनुसार राजधानी कीभमा मात्रै कम्तीमा १० जनाको मृत्यु भएको छ। राष्ट्रपति भोलोदिमिर जेलेन्स्कीले रसियाली आक्रमणलाई जानाजानी गरिएको निर्लज्ज र घृणित आतंकको संज्ञा दिएका छन्।\nकीभका मेयर भिटाली क्लित्स्कोका अनुसार ड्रोनका टुक्रा खस्दा सहरको मध्यभागमा रहेका गाडीहरूमा आगलागी भएको थियो। आक्रमणबाट भवनका झ्याल र बाहिरी संरचनामा क्षति पुगेको छ।\nयुक्रेनको राष्ट्रिय ओपेरा भवन पनि आक्रमणबाट प्रभावित भएको छ। सन् १९०१ मा निर्माण गरिएको ऐतिहासिक भवनका झ्याल फुटेका छन् भने भित्री भागका केही संरचना र फर्निचरमा क्षति पुगेको छ।\nआक्रमणमा ओपेरा हाउसको अर्केस्ट्राका ८० वर्षीय सदस्य अलेक्जेन्डर मेल्निकको मृत्यु भएको छ। उनी सन् १९८० देखि उक्त अर्केस्ट्रामा डबल बेस बजाउँदै आएका थिए भने घटनामा अन्य कर्मचारी पनि घाइते भएका छन्।\nकीभस्थित जर्मन दूतावासको बाहिरी भागमा पनि क्षति पुगेको छ। जर्मनीका अनुसार दूतावासका केही झ्याल फुटेका छन्। तर, कर्मचारी घाइते भएका छैनन्।\nआक्रमणका बेला दूतावासका सबै कर्मचारी सुरक्षित स्थानमा आश्रय लिएर बसेका थिए। जर्मन राजदूत बोरिस रुगेले घटनामा ज्यान गुमाउनेका परिवारप्रति समवेदना व्यक्त गर्दै कीभस्थित दूतावासको काम निरन्तर संचालन हुने बताएका छन्।\nयसअघि बुधबार नै युक्रेनको दोस्रो ठूलो सहर खार्किभस्थित मुख्य बस टर्मिनलमा भएको रसियाली आक्रमणमा ६ जनाको मृत्यु भएको थियो। उक्त घटनामा ३४ जना घाइते भएको स्थानीय अधिकारीहरूले बताएका छन्।\nदक्षिणी जापोरिजिय",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-3881504897ee9763b2ab90c866474df6b0b99e15e8299f542290c8b9e1c0ac66"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "Rubio warns of Russia-Ukraine war spillover with ‘unimaginable’ dangers",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb09qNEkyX1dlTmkyaFUxOHhfZ2NaM0p2SkNvaEFzazkwOW1zaUZmNDhhazVkRlFMSWg3cEJRc2xRWjdmNXdaVDAtTUpDb0UxWEp5aEhWU0NRRW5uVURCNnBDRUNiZllhQXJyUEpTSndyeU14ajNoODlkZVJUZXc4cVRIaWZ5ajhmeGhRY3gxcnhXQU5feUIwcVhyR25ZekNQTVhZaWZsa1Q3cGpJaTJtQ0t3?oc=5",
+          "outlet": "The Kathmandu Post",
+          "tier": 3,
+          "published_npt": "2026-12-02T18:55:22+05:45",
+          "latest_update_npt": "2026-12-02T18:55:22+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Rubio warns of Russia-Ukraine war spillover with ‘unimaginable’ dangers The Kathmandu Post",
+          "related": [
+            {
+              "title": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSm1pZktKV1lNMDBzcTdRNFBvLW1IVnNsaEE0V1BQb3lad00xeGRsQS00Nl8zT212NFRHLXFBcW5hSzJiUGJmemFGbU52ZDZPWmNTcmRZMEdBamlWdXJHU1pYN3FuRS0yWEsxaUduR3l6MmZxZlV0SS1YNDlxd0dyY253cDN5eHY3S1FNMS1WVFdQLTF4M0x6dDdnSkIzNEN6NTMzdzdDalBNVDNpaTJNNnBxemZDUQ?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-02T16:59:00+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Rubio warns of Russia-Ukraine war spillover with ‘unimaginable’ dangers The Kathmandu Post",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "What did Prime Minister Shah say while inaugurating the 10th National Games?",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZnhvSC1EN1h1M21SWkk4d2R1Ml80ekZna2pxNy1ObjY4R3VycUh0a2g5bjE3NEN4Q1ByMkNOWkVCUnIya1BZaXgyRGsxTFRXTFEzM0l0Yjh5WXdVWEdYVEZDQWIxQ3dsVi1YZHNVRTBoZG55RDE0eXlrQnh1Yk1aT2xfUTMwUXBiQW4tUHByNUVpZnZ4TWE2Xy1QZEFCYmxudjNfZzA2RUpWbVV6UlItakY2Q3Y3YlhHZGpEY3BHTG9pUGtIRnZJVQ?oc=5",
+          "outlet": "Ekantipur",
+          "tier": 3,
+          "published_npt": "2026-12-02T16:22:16+05:45",
+          "latest_update_npt": "2026-12-02T16:22:16+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Ekantipur",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "What did Prime Minister Shah say while inaugurating the 10th National Games? Ekantipur",
+          "related": [
+            {
+              "title": "Prime Minister Shah Inaugurates the 10th National Games",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWhJMmVxaEN4cnYtZ2hXTGtYaTQtX0hwenFjRnU3TTRDVEtnUnlCM0ZjZnhUbWFfUE5ZeXdIcGl1Z29VTmlWdC1wU1JVYjctOEpHY2toVEY3TXBjbUtJN1czZUo3ZHN5NVM5dXpwOFlmbWFmVVI1QTNQbTdtcmNVVUNGY3NLbFZMRm05TU9VQjJNamMzb1pITHVBbmVYRnFudjFnUHBlM3hLNkJWd3c?oc=5",
+              "outlet": "Ekantipur",
+              "tier": 3,
+              "published_npt": "2026-12-02T15:18:00+05:45"
+            },
+            {
+              "title": "Prime Minister Shah inaugurates 10th National Games in Surkhet",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUtZalF3ZVFBbUxmak9PLXZsSG5Ra1JfYWpSajc1cnNjUXVIUm9IeUNLM2QyRV8wanFnblZPU0ZibXF6S1o2bXBwZ1psSjBqcEdRckZqbDRPalBSZmw0c0lSYVBDRWpzWWJCN3huUkdBWklmRGpKZHc2OC1hbVdNRzJoQ2ExRl9IOG15ZnJuN09HMFBYMk5EbU9nT1JmdXB4akpYU3hIR0NLQQ?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-02T12:03:27+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "What did Prime Minister Shah say while inaugurating the 10th National Games? Ekantipur",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "Rebuilding differently after the Nepal flood",
+          "lang": "en",
+          "url": "https://nepalitimes.com/rebuilding-differently-after-the-nepal-flood",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-02T14:07:06+05:45",
+          "latest_update_npt": "2026-12-02T14:07:06+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The Trisuli Basin can be build back stronger only if all three tiers of government work together",
+          "related": [
+            {
+              "title": "Rebuilding differently after the Nepal flood",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MN2FVdTBTMkZ3Zm1VcDlDRGVQTVBRUFZ4TDZBLWVCdm11eG51VTNiM2p6a1VpWWI4Y1NEdUg0QmtYSjlLSGZnTEdJdFMxOEI0bmFvVlctQzBuemhCN3cwSVFuQWpMVG5yTFZGZnE2LWR0VFBIODlZ?oc=5",
+              "outlet": "Nepali Times",
+              "tier": 3,
+              "published_npt": "2026-12-02T14:07:06+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-4.txt",
+          "text_chars": 4957,
+          "text_excerpt": "Three months after the 26 August flood, money for reconstruction is adding up. India has announced Rs240 billion, including Rs56 billion in grants and Rs184 billion in concessional loans, for reconstruction and long-term development. The World Bank has made up to $170 million available.\nThe UN’s Loss and Damage Fund has approved $20 million. The Asian Development Bank, Japan and China have given $5 million, $3 million and $2 million in emergency grants. Nepalis donated more than Rs18 billion to the Prime Minister’s Relief Fund.\nYet the 15 local governments hit hardest have received just Rs67.5 million in emergency grants, less than half of one percent of that fund. Each source of money comes with its own rules, timelines and channels. Whether Nepal rebuilds differently or simply rebuilds again will depend less on how much money arrives than on how it moves.\nThe stakes are high. The flood killed 1,453 people and left 5,285 missing. The government estimates recovery will cost Rs723 billion. Without a common framework, each development partner will fund its own projects in its own way.\nSo Nepal should channel all flood recovery funds, domestic and foreign, through a basin compact in which federal, provincial and local governments plan and finance the recovery together.\nNepal has seen what happens without such a compact. After the 2015 earthquake, political wrangling delayed the reconstruction authority by almost eight months, and in that time none of the $4.1 billion pledged was",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-72e7cb3f85e3698ecbe0271811301f164376ca8d77d1efc3a693f79a845fb703"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "Dressed in Gurung attire, Home Minister Gurung leaves Barpak as a groom",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/gurung-leaves-barpak-as-a-groom.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-03T10:30:04+05:45",
+          "latest_update_npt": "2026-12-03T10:30:04+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Kathmandu, December 3 Home Minister Sudhan Gurung, as the groom, has dressed in the traditional attire of his own community and is accompanied by a wedding procession. He set out from Barpak to bring home his bride. The procession is heading toward Pusudanda, which lies on the border between Dharche and Barpak Sulikot rural municipalities […] The post Dressed in Gurung attire, Home Minister Gurung leaves Barpak as a groom appeared first on OnlineKhabar English News .",
+          "related": [],
+          "text_file": "facts/articles/pol-nat-5.txt",
+          "text_chars": 531,
+          "text_excerpt": "Kathmandu, December 3\nHome Minister Sudhan Gurung, as the groom, has dressed in the traditional attire of his own community and is accompanied by a wedding procession. He set out from Barpak to bring home his bride.\nThe procession is heading toward Pusudanda, which lies on the border between Dharche and Barpak Sulikot rural municipalities in Gorkha.\nA wedding pavilion has been prepared at Pusudanda, near Gupsipakha in Laprak. The Home Minister’s marriage is scheduled to be held there in line with Gurung tradition and culture.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-52d88e8f7e2fc7ace90d8e0c811d2a4c123b98cea84371233f680acfcbad5fb7"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-bd78b20f65b06c6b21a379f130f01f11ed3ee6db28f695555626b0e2b01d3adf",
+          "source_url": "https://www.youtube.com/watch?v=EujyMCKINpk",
+          "video_title": "पूर्वराष्ट्रपति विद्यादेवी भण्डारीद्वारा पौवादुङमा गाउँपालिकाको नवनिर्मित प्रशासनिक भवन उद्घाटन",
+          "matched_story_id": "pol-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": [
+        {
+          "text": "बिहेको अघिल्लो रात गृहमन्त्रीलाई कुकुरले टोक्यो breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3p2oj2sak25",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-02T21:03:49+05:45"
+        },
+        {
+          "text": "गृहमन्त्रीको विवाहमा सहभागी हुन गोरखा पुगे रवि–बालेन, एउटै होटलमा बस्ने breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3otbufg5225",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-02T18:51:28+05:45"
+        },
+        {
+          "text": "कानुनमन्त्रीको स्पष्टोक्तिः राजनीतिक नियुक्ति खारेजीसम्बन्धी व्यवस्था ब्युँताउन विधेयक ल्याइएको हो breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3omcquysk25",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-02T16:46:42+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "China tested a new space-based weapon, Pentagon says",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-02T16:55:28+05:45",
+          "latest_update_npt": "2026-12-02T16:55:28+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World",
+            "Nepalnews.com"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+          "related": [
+            {
+              "title": "China tested a new space-based weapon, Pentagon says",
+              "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-02T16:55:28+05:45"
+            },
+            {
+              "title": "Pentagon says China tested space-based weapon system",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX3huMXJwbFBXQTlPZFRzMWZiMHpyOHNkTzV6NmJYRGhsX3JNMFFEeWQ0N3cxejc4SEdHMHcyU3lya2NqQzh4VzJGY3hiWkUtMXl0U3M0X200OU5vaUVNYUZqaUI3Ylp3dndMSWc1emwxSDFoZzd0azZpME9fRGFOcHdfam54MENNOW1zU0ItRHBjM250Rm01ZU9Rem0wemww?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-02T13:50:29+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-1.txt",
+          "text_chars": 2318,
+          "text_excerpt": "- Published\nChina recently tested a space-based weapon system, according to the Pentagon.\nThe Pentagon did not provide details of the test. However, Reuters earlier reported, citing anonymous sources, that China tested a kinetic weapon system that can hit a satellite with a missile or projectile.\nThe test took place in late October in a low-Earth orbit, Reuters reported.\n\"This event demonstrates that space is broadly recognised and treated as a warfighting domain and emphasizes that China is actively developing weapons capabilities that threaten US national security interests,\" the Pentagon said.\nResponding to reporters' questions in a daily press briefing, foreign ministry spokeswoman Mao Ning said that \"China has always upheld the peaceful use of outer space\" and that it opposes any arms race and the \"weaponisation of outer space\".\nThe US has long warned about efforts by China and Russia to militarise space, even as it has also tested weapons in Earth's orbit.\nAsked for comment on China's space weapons test on Tuesday, US President Donald Trump said the US was \"looking\" into the matter, adding, \"We're testing a lot of things in space, also\".\nIn September, the US admitted for the first time that it had tested space weapons. US Secretary of the Air Force Troy Meink said the \"on orbit\" weapon was necessary to safeguard US forces against hostile enemy action.\nChina responded at the time by warning against an \"arms race\" in space.\nThe Trump administration has said that space-bas",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f7956b728ae08b99137b74dfdd068921e49a61b646696a784e96cd29b4f42e82"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "Home Minister Sudan Gurung ties knot in Gorkha",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/03/577846/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-03T10:03:54+05:45",
+          "latest_update_npt": "2026-12-03T10:03:54+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "GORKHA: Home Minister Sudan Gurung is tying the knot in his home district of Gorkha today, following traditional Gurung wedding customs. Dressed in traditional Gurung attire, Gurung has left from Barpak with his family as part of the wedding procession to receive the bride. The wedding ceremonies are being held at Pusudanda, near Barpak, and […]",
+          "related": [
+            {
+              "title": "Home Minister Sudan Gurung to marry in Gorkha’s Laprak",
+              "url": "https://english.onlinekhabar.com/home-minister-sudan-gurung-to-marry-in-gorkhas-laprak.html",
+              "outlet": "Onlinekhabar English",
+              "tier": 3,
+              "published_npt": "2026-12-02T18:01:16+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-2.txt",
+          "text_chars": 694,
+          "text_excerpt": "GORKHA: Home Minister Sudan Gurung is tying the knot in his home district of Gorkha today, following traditional Gurung wedding customs.\nDressed in traditional Gurung attire, Gurung has left from Barpak with his family as part of the wedding procession to receive the bride.\nThe wedding ceremonies are being held at Pusudanda, near Barpak, and Gupsipakhan in Laprak, Dharche Rural Municipality-4, Gorkha.\nPrime Minister Balendra Shah (Balen), accompanied by his wife Sabina Kafle and daughter, and Rastriya Swatantra Party (RSP) Chair Rabi Lamichhane arrived in Barpak on Wednesday to attend the wedding ceremony.\nThe wedding is being held in the presence of a limited number of guests.\nComment",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "Russian attacks across Ukraine kill 25, damage German embassy in Kyiv",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/03/577835/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-03T07:06:43+05:45",
+          "latest_update_npt": "2026-12-03T07:06:43+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News World",
+            "Khabarhub English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "KYIV: Russian drone and missile attacks across Ukraine have killed at least 25 people and injured more than 90, with the German embassy in Kyiv among the buildings damaged, according to officials. At least 10 people were killed and dozens injured in the Ukrainian capital. President Volodymyr Zelensky condemned the assault, describing it as “absolutely […]",
+          "related": [
+            {
+              "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+              "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News World",
+              "tier": 3,
+              "published_npt": "2026-12-03T06:00:42+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-3.txt",
+          "text_chars": 2684,
+          "text_excerpt": "KYIV: Russian drone and missile attacks across Ukraine have killed at least 25 people and injured more than 90, with the German embassy in Kyiv among the buildings damaged, according to officials.\nAt least 10 people were killed and dozens injured in the Ukrainian capital. President Volodymyr Zelensky condemned the assault, describing it as “absolutely deliberate, brazen and vile Russian terror”.\nThe National Opera House in central Kyiv also sustained damage to its facade, while one of its orchestra members was among those killed. Germany confirmed that the facade of its embassy had been damaged but said no embassy staff or other personnel were injured.\nIn Ukraine’s second-largest city, Kharkiv, a Russian strike on the main bus terminal on Wednesday killed six people and injured 34, officials said.\nFour people were also killed in Russian attacks in the southern Zaporizhzhia region, while three more deaths were reported in the Odesa region. In the central Poltava region, one person died when a Russian drone struck a petrol station. Another person was killed in an attack on the eastern city of Slovyansk in the Donetsk region.\nUkraine’s Interior Minister Ivan Vyhivskyi said more than 90 people had been injured nationwide. According to the State Emergency Service of Ukraine (DSNS), 50 of the injured were in Kyiv.\nKyiv Mayor Vitaliy Klitschko said falling debris from drones had set several cars on fire in the city centre.\nThe attack also claimed the life of an 80-year-old musician ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-39d0a32d510abf5b1f5b2f9c3c667e0e4d84106c338362612b0d201782aba1d4"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-02T21:57:07+05:45",
+          "latest_update_npt": "2026-12-02T21:57:07+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+          "related": [
+            {
+              "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+              "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-02T21:57:07+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-4.txt",
+          "text_chars": 7344,
+          "text_excerpt": "- Published\nRepublicans in Congress who questioned Nvidia chief executive Jensen Huang at length on Tuesday have said he was evasive and did not come across as credible at times.\n\"I think there is a wilful blindness, based upon all of the testimonies today,\" said Republican Congressman Brian Mast, who heads the House Foreign Affairs Committee.\nHuang was questioned for nearly 12 hours behind closed doors by US lawmakers and told them that he did not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.\n\"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,\" he said in prepared remarks.\nNvidia shares fell in early trading on Wednesday - down about 3.6% - reversing Tuesday's gains following reports from the Hill of Huang's testimony.\nA Nvidia spokesperson said the firm is continuing \"to engage Congress on a bipartisan basis and answer any questions they may have\", following reports Huang was answering questions from the House Intelligence Committee on Wednesday.\nHowever a spokesperson for the committee said there was no meeting with Huang.\nHuang did appear at Nvidia's conference in Washington on Wednesday morning, however, ahead of another appearance before the Banking Committee on Thursday.\nAlice Huang, who is not related to Jensen Huang, is a former executive at Nvidia's Singapore-based customer Megaspeed and is alleged to have been working with Chinese intelligen",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d531418a6ab9e7701a978f1cd923ec0ac8776928ad7e8deed3cc0fe31dbbf567"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "Where will Warren Buffett's billions go?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-02T18:56:25+05:45",
+          "latest_update_npt": "2026-12-02T18:56:25+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+          "related": [
+            {
+              "title": "Where will Warren Buffett's billions go?",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-02T18:56:25+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-5.txt",
+          "text_chars": 3231,
+          "text_excerpt": "- Published\nWarren Buffett has died at the age of 96, leaving behind an estimated fortune of $157bn (£120bn).\nBut the Berkshire Hathaway founder's three children are set to inherit less than 1% of that amount.\nTwenty years ago Buffett – widely regarded as the world's most successful investor - pledged to gradually give the vast majority of his wealth to charitable causes. He later described it as a decision he \"couldn't be happier with\".\nA few years later, in 2010, he launched the Giving Pledge with his friend Bill Gates, asking their fellow American billionaires to give half of their wealth to charity.\n\"More than 99% of my wealth will go to philanthropy during my lifetime or at death,\" he wrote.\n\"Measured by dollars, this commitment is large. In a comparative sense, though, many individuals give more to others every day.\"\nEach year, Buffett sold some of his Berkshire Hathaway shares to fulfil his pledge.\nBuffett's billions given to charity\nBuffett's wealth placed him comfortably in the top 10 on the world's rich list, but he wasn't a typical billionaire.\nWhile he valued his private plane, he felt owning multiple properties would be a burden and warned that \"too often, a vast collection of possessions ends up possessing its owner\".\nRonald Olson, a director at Berkshire Hathaway and close friend of Buffett, recalled how he'd had a simple life, living in the same house for 60 years.\nHe told the BBC's Wake Up To Money: \"He drove his own car. He ate simple food. He had lunch with",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-9a6365a745df875d4649ad68161fb9258851a53b6e30b67e30ade62a772de278"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-20312f4bdd997c1214ecafc0f8c837ba80a47b3e30c11212145c12ef99989cdd",
+          "source_url": "https://www.youtube.com/watch?v=3QNCzCcYe-Q",
+          "video_title": "Supreme Court, Epstein bill, Warren Buffett remembered | Reuters World News",
+          "matched_story_id": "pol-int-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "सागसब्जीले फेरिएको लालारामको जीवन",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/03/1054046/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-03T08:50:00+05:45",
+          "latest_update_npt": "2026-12-03T08:50:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "कञ्चनपुर- कुनै समय बिजुली र पानीको महसुल तिर्न कठिनाइ भोगेका भीमदत्त नगरपालिका–१४ का लालाराम रानाको जीवनमा हाल व्यापक परिवर्तन आएको छ । आर्थिक अभावका कारण सामान्य घरायसी खर्च जुटाउन समस्या हुने उनको परिवार सागसब्जीखेतीबाट सहज रुपमा जीविकोपार्जन गरिरहेका छन् । एकदशकअघि एक कट्ठाबाट सुरु गरेको सागसब्जीखेती अहिले १५ कट्ठामा विस्तार भएको छ । ‘सागसब्जीखेती गर्नुअघि […]",
+          "related": [
+            {
+              "title": "सागसब्जीले फेरिएको लालारामको जीवन",
+              "url": "https://www.ratopati.com/story/609242/lalarams-life-changed-by-vegetables",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-03T07:29:37+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 1362,
+          "text_excerpt": "कञ्चनपुर- कुनै समय बिजुली र पानीको महसुल तिर्न कठिनाइ भोगेका भीमदत्त नगरपालिका–१४ का लालाराम रानाको जीवनमा हाल व्यापक परिवर्तन आएको छ ।\nआर्थिक अभावका कारण सामान्य घरायसी खर्च जुटाउन समस्या हुने उनको परिवार सागसब्जीखेतीबाट सहज रुपमा जीविकोपार्जन गरिरहेका छन् । एकदशकअघि एक कट्ठाबाट सुरु गरेको सागसब्जीखेती अहिले १५ कट्ठामा विस्तार भएको छ । ‘सागसब्जीखेती गर्नुअघि बिजुलीको महसुल तिर्न समस्या हुन्थ्यो’, रानाले विगत सम्झिँदै भने, ‘अहिले सागसब्जी बिक्रीबाट आम्दानी हुन्छ परिवारको जीविकोपार्जनका लागि सहज भएको छ ।’ उनले काउली, बन्दा, आलु, खुर्सानी, मुलालगायत सागसब्जी उत्पादन गर्ने गरेको बताए ।\n‘दुई बिघामा लगाएको धान गहुँभन्दा १५ कठ्ठामा लगाएको सागसब्जीखेतीबाट बढी फाइदा हुन्छ’, रानाले भने, ‘धान गहुँबाट एक याममा करिब एक लाख मात्रै आम्दानी हुन्छ सागसब्जीबाट एक याममा डेढ लाखसम्म आम्दानी हुन्छ ।’\nउनले सागसब्जी बिक्रीबाट सबै खर्च कटाएर वार्षिक डेढ लाखसम्म आम्दानी हुने गरेको बताए । आफ्नै जमिनमा सागसब्जी उत्पादन गरेर बिक्री गर्न थालेपछि आर्थिक अवस्थामा निकै सुधार आएको उनको भनाइ छ ।\n‘उत्पादन भएको सागसब्जी महेन्द्रनगर बजारमा बिक्री हुने गरेको छ तर समयमा मलखाद नपाउँदा उत्पादनमा समस्या हुन्छ ।’ उनले भने, ‘सागसब्जी सिजनमाभन्दा बेमौसममा उत्पादन गर्नसके राम्रो मूल्य पाइन्छ ।’\nसागसब्जीखेती सुरु गर्नुअघि घरखर्च चलाउनसमेत समस्या भोगेका रानाका लागि हाल सागसब्जीखेती आम्दानीको आधार बनेको छ । ‘मेहनत गरे आफ्नै ठाउँमा पनि आत्मनिर्भर बन्न सकिँदोरहेछ’, रानाले भने ।\nप्रतिक्रिया",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "गुल्मीमा धान उत्पादन पाँच प्रतिशतले घट्यो",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609265/rice-production-in-gulmi-drops-by-five-percent",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-03T10:17:28+05:45",
+          "latest_update_npt": "2026-12-03T10:17:28+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "गुल्मी । यस वर्ष यहाँ धान उत्पादन पाँच प्रतिशतले घटेको छ । धान भित्र्याउने समयमा परेको असिनापानीले उत्पादन घटेको हो । कृषि ज्ञान केन्द्रका अनुसार जिल्लामा यस वर्ष बर्खे र चैते गरी छ हजार ६९५ हेक्टर",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 753,
+          "text_excerpt": "गुल्मीमा धान उत्पादन पाँच प्रतिशतले घट्यो\nगुल्मी । यस वर्ष यहाँ धान उत्पादन पाँच प्रतिशतले घटेको छ । धान भित्र्याउने समयमा परेको असिनापानीले उत्पादन घटेको हो ।\nकृषि ज्ञान केन्द्रका अनुसार जिल्लामा यस वर्ष बर्खे र चैते गरी छ हजार ६९५ हेक्टर क्षेत्रफलमा धानखेती गरिएको थियो । उक्त क्षेत्रफलबाट २३ हजार ६६३ मेट्रिकटन धान उत्पादन भएको छ ।\nकेन्द्रका अनुसार छ हजार ५४१ हेक्टरमा गरिएको बर्खे धान खेतीबाट २३ हजार २४ मेट्रिकटन उत्पादन भएको छ । त्यसैगरी, १५४ हेक्टरमा गरिएको चैते धान खेतीबाट ६३९ मेट्रिक टन उत्पादन भएको छ । गत वर्ष २४ हजार ८०३ मेट्रिकटन धान उत्पादन भएको थियो ।\nकेन्द्रका प्रमुख विवेक पन्त बढ्दो बसाइँसराइका कारण खेती नहुनु, खेतीगर्ने जनशक्ति घट्नु नै उत्पादन कम हुनुको प्रमुख कारण भएको बताउनुहुन्छ । धानमा घाटीमरुवा र पोके रोगको समस्या पनि थियो ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-94bde4756647a8f233dbe30a186e482ef7ff5859ae80d92f56c2fbf020f339ad"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "म्यादभित्र सडक निर्माण नसकेपछि कपिलवस्तु नगरपालिकाद्वारा ठेक्का रद्द, कालोसूचीमा राख्न सिफारिस",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609261/kapilvastu-municipality-cancels-contract-after-road-construction-fails-to-meet-deadline-recommends-blacklisting",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-03T10:06:06+05:45",
+          "latest_update_npt": "2026-12-03T10:06:06+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "कपिलवस्तु । तोकिएको म्यादभित्र सडक कालोपत्रेको काम सम्पन्न नगरेको भन्दै कपिलवस्तु नगरपालिकाले निर्माण व्यवसायीसँगको ठेक्का सम्झौता अन्त्य गरेको छ। नगरपालिकाको नगर कार्यपालिका कार्यालयले वडा नं. २ स्थित सागरटोल दुर्गामन्दिर कालोपत्रे सडक निर्माणको ठेक्का रद्द गर्दै निर्माण",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 1879,
+          "text_excerpt": "म्यादभित्र सडक निर्माण नसकेपछि कपिलवस्तु नगरपालिकाद्वारा ठेक्का रद्द, कालोसूचीमा राख्न सिफारिस\nकपिलवस्तु । तोकिएको म्यादभित्र सडक कालोपत्रेको काम सम्पन्न नगरेको भन्दै कपिलवस्तु नगरपालिकाले निर्माण व्यवसायीसँगको ठेक्का सम्झौता अन्त्य गरेको छ।\nनगरपालिकाको नगर कार्यपालिका कार्यालयले वडा नं. २ स्थित सागरटोल दुर्गामन्दिर कालोपत्रे सडक निर्माणको ठेक्का रद्द गर्दै निर्माण कम्पनीलाई कालोसूचीमा राख्न सिफारिस गर्ने निर्णय गरेको हो।\nनगरपालिकाद्वारा प्रकाशित सूचना अनुसार आर्थिक वर्ष २०८१/०८२ मा सम्झौता भई सञ्चालनमा रहेको ठेक्का तोकिएको समयभित्र पूरा नभएपछि कार्यालयको मंसिर ११ गतेको निर्णयानुसार सम्झौता अन्त्य गरिएको जनाइएको छ। कपिलवस्तु नगरपालिका-३ ठेगाना रहेको ‘श्री इस्लाम निर्माण सेवा’ (प्रोप्राइटर श्याम सुन्दर कुर्मी) सँग गरिएको उक्त ठेक्का सार्वजनिक खरिद ऐन, २०६३ को दफा ५९ को उपदफा (७) तथा सम्झौता बमोजिम रद्द गरिएको कार्यालयले स्पष्ट पारेको छ।\nठेक्का सम्झौता अन्त्य भएसँगै सार्वजनिक खरिद ऐनको दफा ५९ (८) अनुसार निर्माण व्यवसायीको कार्य सम्पादन जमानत (पर्फर्मेन्स सेक्युरिटी) बापतको रकम जफत गरिने भएको छ। यसैगरी बाँकी रहेको अधुरो काम पूरा गर्न आवश्यक पर्ने थप रकम सरकारी बाँकी सरह व्यवसायीबाटै असुलउपर गरिने नगरपालिकाले जनाएको छ। सार्वजनिक खरिद नियमावली, २०६४ को नियम १२८ (२) बमोजिमको कानुनी उपचार प्राप्त गर्ने र नियम १४१ अनुसार सम्बन्धित व्यवसायीलाई कालोसूचीमा राख्न सार्वजनिक खरिद अनुगमन कार्यालयमा सिफारिस गरिने व्यहोरा सूचनामा उल्लेख छ।\nठेक्का सम्झौताबमोजिम सूचना प्रकाशित भएको मितिले १५ दिनभित्र निर्माणस्थल खाली गरी कार्यालयलाई हस्तान्तरण गर्न निर्देशन दिइएको छ। त्यसैगरी उक्त सडकमा हालसम्म",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-440957c53089b4f22f68c02beb7abe4ab61d7a5b5c1d3810f096f91e45ae0516"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "पाँच दिन राजधानीका यी स्थानमा विद्युत् अवरुद्ध हुने",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609260/power-outages-to-continue-in-these-areas-of-the-capital-for-five-days",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-03T10:05:20+05:45",
+          "latest_update_npt": "2026-12-03T10:05:20+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौं । काठमाडौं उपत्यकाका विभिन्न स्थानमा पाँच दिनसम्म विद्युत् आपूर्ति अवरुद्ध हुने भएको छ । नेपाल विद्युत् प्राधिकरणले भूमिगत विद्युत् वितरण प्रणालीको केबल जडान तथा व्यवस्थापन कार्यका लागि मंसिर १७ देखि २१ गतेसम्म विभिन्न स्थानमा विद्युत्",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-4.txt",
+          "text_chars": 1187,
+          "text_excerpt": "पाँच दिन राजधानीका यी स्थानमा विद्युत् अवरुद्ध हुने\nसारांश\n- नेपाल विद्युत् प्राधिकरणले भूमिगत विद्युत् वितरण प्रणालीको केबल जडान तथा व्यवस्थापन कार्यका लागि मंसिर १७ देखि २१ गतेसम्म काठमाडौं उपत्यकाका विभिन्न स्थानमा विद्युत् आपूर्ति बन्द गर्ने भएको छ ।\n- रत्नपार्क वितरण केन्द्रअन्तर्गत सञ्चालित आयोजनाले केबल जडानको काम गर्ने भएकाले विभिन्न फिडरअन्तर्गतका क्षेत्रमा विद्युत् आपूर्ति बन्द हुनेछ ।\n- तोकिएको समयभन्दा अगावै काम सम्पन्न भएमा विद्युत् सेवा सुचारु गरिने प्राधिकरणले जनाएको छ ।\nकाठमाडौं । काठमाडौं उपत्यकाका विभिन्न स्थानमा पाँच दिनसम्म विद्युत् आपूर्ति अवरुद्ध हुने भएको छ ।\nनेपाल विद्युत् प्राधिकरणले भूमिगत विद्युत् वितरण प्रणालीको केबल जडान तथा व्यवस्थापन कार्यका लागि मंसिर १७ देखि २१ गतेसम्म विभिन्न स्थानमा विद्युत् आपूर्ति बन्द गर्न लागेको हो ।\nप्राधिकरणको रत्नपार्क वितरण केन्द्रअन्तर्गत सञ्चालित काठमाडौं उपत्यका पूर्व तथा दक्षिण वितरण प्रणाली सुदृढीकरण आयोजनाले केबल जडानको काम गर्ने भएकाले विभिन्न फिडरअन्तर्गतका क्षेत्रमा विद्युत् आपूर्ति बन्द हुने जनाएको छ ।\nप्राधिकरणले तोकिएको समयभन्दा अगावै काम सम्पन्न भएमा विद्युत् सेवा सुचारु गरिने जनाएको छ । विद्युत् अवरोधबाट पर्न जाने असुविधाप्रति प्राधिकरणले क्षमासमेत मागेको छ ।\nयी हुन् विद्युत अवरुद्ध हुने स्थानहरु",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-abce46002f1b976274f4ba353e463eca60903b068ba0f7e259c7debabada8bbd"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "चिया उद्योगमा आगलागी, ५० लाखको क्षति",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609259/fire-at-tea-factory-rs-5-million-damage",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-03T09:55:06+05:45",
+          "latest_update_npt": "2026-12-03T09:55:06+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "झापा । भद्रपुर नगरपालिका–१ स्थित साना किसान कृषि सहकारी संस्था लिमिटेडको चिया उद्योगमा आगलागी हुँदा रु ५० लाख बराबरको क्षति भएको छ । उद्योगको एउटा विद्युतीय यन्त्र बुधबार साँझ तातेर आगो लागेको जिल्ला प्रहरी कार्यालयका सूचना",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-5.txt",
+          "text_chars": 394,
+          "text_excerpt": "चिया उद्योगमा आगलागी, ५० लाखको क्षति\nझापा । भद्रपुर नगरपालिका–१ स्थित साना किसान कृषि सहकारी संस्था लिमिटेडको चिया उद्योगमा आगलागी हुँदा रु ५० लाख बराबरको क्षति भएको छ ।\nउद्योगको एउटा विद्युतीय यन्त्र बुधबार साँझ तातेर आगो लागेको जिल्ला प्रहरी कार्यालयका सूचना अधिकारी रञ्जन अवालेले जानकारी दिए । नेपाल प्रहरी, सशस्त्र प्रहरी बल, भद्रपुर नगरपालिकाको दमकल र स्थानीयको सहयोगमा आगो निभाइएको थियो ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-176ac918228fb2aa7115108326525918b0cbb77c43d4e5e80528cc2e744b9bec"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-9b6c0b16559f1d63b07cd0661c35623e8c490815219c1467e621b321b056946c",
+          "source_url": "https://www.youtube.com/watch?v=YBWQvIuy9FY",
+          "video_title": "संसारकै महान् लगानीकर्ता वारेन बफेट, कसरी बने सेयरका बादशाह ? | Prime Time Sama Thapa",
+          "matched_story_id": "eco-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "Salesforce shares slide on weaker-than-expected revenue forecast",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNWk1Qi1ybDlaQURqRWYtbTI2NWdyNGRtN09hUGtoTjVjckExR0d4VklGc0hIbEZLMTFVbTdUREptS2NNLWNZUUhJVFZLaEtzOXY5SE9jQUdZU1c0MGg2Ymk4TndpWFR5NjRKS2E0UWZ6M25ZbDJ2RHNlWkdrZ2M2Y19EZW5mbnBSQ0dGTkZrVENCM0FwUkFUdHAxMjUzQXFRUEZaTlQzRkVRUQ?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-03T05:22:26+05:45",
+          "latest_update_npt": "2026-12-03T05:22:26+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Salesforce shares slide on weaker-than-expected revenue forecast Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Salesforce shares slide on weaker-than-expected revenue forecast Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "Chevron to shift 2027 upstream spending outside US to pursue international growth",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdUZ1UXl2YnRnNDd2OThybEZieHptVWNleDhCYUJ4S1owUXAzLVRpR09PNU9EeGtXYmFGdmMxRXFTNGQzazdWWXZWbm9nU2FEZkxES0F2eE8zX2VhV2J0ZHhnWGhlMXk0dmR0MUFXSDBnRTJmRW1uZjRCWmxvM0FTcjV3TXNuYWNsQ01tODNCdjNjbUhZRkNIcDBaTTVmbTliVksxamVhazYzLWpWbHBZOUJmd0pPdG1tOHJrcWhWMUwtQTEwZmc?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-03T04:46:37+05:45",
+          "latest_update_npt": "2026-12-03T04:46:37+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Chevron to shift 2027 upstream spending outside US to pursue international growth Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Chevron to shift 2027 upstream spending outside US to pursue international growth Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "'I'm on a low income. This economy's like a bin fire'",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Business",
+          "tier": 3,
+          "published_npt": "2026-12-03T04:33:25+05:45",
+          "latest_update_npt": "2026-12-03T04:33:25+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "BBC Business"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-3.txt",
+          "text_chars": 7201,
+          "text_excerpt": "- Published\nFinance Secretary Jenny Gilruth will deliver her first Scottish Budget later.\nAgainst a backdrop of soaring energy costs, a cost of living crisis that's not going away, and pressure on public services, she will set out her government's spending for the next year.\nIt comes under the cloud of a £4.8bn underfunding \"black hole\" for the Scottish government.\nBBC Scotland has been speaking to people on a range of incomes about how the Budget is likely to affect them.\nJames Holloway is disabled and lives on benefits. He described the current economic situation of rising bills, threats to cut benefits and unaffordable food and heating as \"a bin fire\".\n\"When you are in a lower income bracket, it's not just energy and food we have to worry about.\n\"It's a constant battle and now the government wants to reduce benefits and attack neurodivergent people.\n\"Sometimes it feels like there is profit in suffering, when you see the energy companies.\"\nJames said he has been cutting more and more out of his spending and he is at the stage of keeping his home warm for his 10-year-old daughter \"by any means necessary\".\nThis is likely to mean going into debt. He said the new price cap coming into effect in January - which will see about 26% added onto bills - is going to be \"unmanageable\".\nJames is grateful for school meals but worries about the Christmas holidays when he can't guarantee at least one hot meal for his daughter.\nHe also told BBC Scotland he will use food banks this winter.\nJ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c02d6c26977e41299cd5742e5b537db726a75652bc24748d1f3db3918750d702"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-4",
+          "rank": 4,
+          "headline": "Decision on Rosebank oil field likely to be pushed into next year",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Business",
+          "tier": 3,
+          "published_npt": "2026-12-03T04:22:03+05:45",
+          "latest_update_npt": "2026-12-03T04:22:03+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "BBC Business"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-4.txt",
+          "text_chars": 5263,
+          "text_excerpt": "- Published\nA decision on the controversial Rosebank oil field is likely to be pushed into next year, MPs believe.\nThe BBC has spoken to politicians from both sides of the debate who believe Energy Secretary Miatta Fahnbulleh will wait until 2027 to officially decide whether to approve the project.\nRosebank is proving to be highly divisive among Labour MPs. Dozens have signed a letter saying they do not want it to go ahead – but many others want it to be approved arguing it would give the UK an economic boost.\nIt had been widely assumed a decision would be taken before the end of the year.\nBut insiders have now told the BBC that Fahnbulleh has suggested privately the decision will not be taken before Christmas.\nOther sources have been told the decision is not imminent – while some union sources have also said they believe it will be next year.\nA spokesperson for the Department for Energy Security and Net Zero said: \"Any decision on Rosebank will be made through the quasi-judicial process, taking into account all relevant evidence, including environmental assessments and public representations received as part of the regulatory process.\"\nThe department did not deny the claim a decision would not come before 2027.\nRosebank, which is about 80 miles (128km) north-west of Shetland, is Britain's largest untapped oil field and would also produce some gas.\nThe BBC reported last month that ministerial aides could quit if the scheme is given the green light. Some 92 Labour MPs signed a",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-82ab02c370719e56d22fb099dee0b689422ba1408a77e2a59924f46c676729c9"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-5",
+          "rank": 5,
+          "headline": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONUQ2WThUUG0zblZMX2ZlT0k4WWFPWHpqMWVWQUNlZXpIVWs3bXZIUW5Mb0NkMF9PYjRPcVV2aENJUGFfV2NXTGljZ0MyZ1NBTThYUnVXVFZTWHdONW1Bc1VVNUpwSGFaem1pakRHbm96TmFFd0pzYnZkczhVYjdjMFJlaGRVLW5DMzIwRkREMHRRR2FkdEw2THBEN0oxMTBL?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-03T04:17:16+05:45",
+          "latest_update_npt": "2026-12-03T04:17:16+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-cc766b70b8ef4750043e418ad5f0a2307ae750c80994fec33e41db6a8ed04b17",
+          "source_url": "https://www.youtube.com/shorts/Kz-MvkBAbug",
+          "video_title": "Likeness consent and the use of AI",
+          "matched_story_id": "eco-int-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "Metro Bank Appoints Matthew Stevens As Chair Of Risk Oversight Committee Effective Feb 1, 2027",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPU2E2T1hfRldzNXR4cW92ZHoxYnRLVUxYTUNjOHoxRE5hd0tsU01jLWliMnpMZVAtSnN2S3dYQ01nNXVWQjA2X0FzM083MXNtUGl2dnFmQXI0ODhvRTVpcm1jY3dITEdTNjB1VWd0djZZOXMyZk5XQjU1TjUxdURsclVzbEJyclloRjFEejBaLU16Qy02My1hNFNYOGpheVJkbkFpZm5PVjRWSXZLSFZaRUM2RlJwRjhuemJTcFZHcFhCM1lOZWxxSjVrYkdFMXNOZWl5dkcxeGU4aU5ySnlKUUlCSHQ0R1FjeS0zMkVQVllXcmZTLVE?oc=5",
+          "outlet": "TradingView",
+          "tier": 3,
+          "published_npt": "2026-12-02T22:22:16+05:45",
+          "latest_update_npt": "2026-12-02T22:22:16+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "FX News Group",
+            "TradingView"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Metro Bank Appoints Matthew Stevens As Chair Of Risk Oversight Committee Effective Feb 1, 2027 TradingView",
+          "related": [
+            {
+              "title": "Matthew Stevens appointed as Metro Bank’s Chair of Risk Oversight Committee",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTVJpbWx1U3R0VHlrR19SdjZad0V2elhrUXNRbW15ck1yWVNNN1RROW9BeWdyaWxsZ0JlZzlMQ0loN00xYzkyaXJ2SDAwWTE5VkZiUkFTT0NycW5wNzViT3daUEkyVFpzanFlbV9MQzRhNmVmQWlVQTdxbFVFNWR0ZnlCVGlFVjRaM2RTSWpRVHpUUVR5UGlFQy0wTkpCVndQSngwRWJsMm5nWDgzT2gtVGo1YXpiRmJJblRyQ1Fn?oc=5",
+              "outlet": "FX News Group",
+              "tier": 3,
+              "published_npt": "2026-12-02T21:17:09+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Metro Bank Appoints Matthew Stevens As Chair Of Risk Oversight Committee Effective Feb 1, 2027 TradingView",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "15th AGM call [SHPC]",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xdVFiZVMtekhMc2RIMnNIeHA1a3E1QWN3TkRVMTh0QmE4XzdjTmVLT0JsWlg4NUlRNWNqaHlxZUlnLWtUTEQ0dnZPSUVDTjFhRk1ueXRPUE9oWXlUTDVHRThOakREa2dIdGxCTlNzSl9wemxyQmhiTw?oc=5",
+          "outlet": "ShareSansar",
+          "tier": 3,
+          "published_npt": "2026-12-03T10:31:44+05:45",
+          "latest_update_npt": "2026-12-03T10:31:44+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "ShareSansar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "15th AGM call [SHPC] ShareSansar",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "15th AGM call [SHPC] ShareSansar",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "Appointment of CEO [VLBS]",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5cWNVYndLMUE0cTlTa3JTZzBzcmlZUHlqblQwanhheUl2aE8zVlJUNXdXdVMzR3ZsLXhjMDlDdk9QVTVCdDZBQ0dna0JUSDBNZTFhajFDd3B4YVFPZEZtWTl2bHdzOGFCY1U5NzhVeEN1ZWZXeHVZOG9lWnFBaUU?oc=5",
+          "outlet": "ShareSansar",
+          "tier": 3,
+          "published_npt": "2026-12-03T10:31:44+05:45",
+          "latest_update_npt": "2026-12-03T10:31:44+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "ShareSansar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Appointment of CEO [VLBS] ShareSansar",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Appointment of CEO [VLBS] ShareSansar",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "Kutheli Bukhari Small Hydropower Unveils Book Closure For it's 18.9474% Dividend; Agenda to Issue Right Shares",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN09jQURhRkRXSTVZOW9IaEZRbUNWVXpuOTRRMXdfVG1FVllWZHVUVlZOTTgtRkE3WlhRMFZ1N1FTZ19TNW1ibk1PSl9nd2VQc0NfYi1rOEhfWWllc2FrU21iaVUyZEQ4cHhIWkhLeExIa2JpNU9KTGQ1SkxjU2JVMXVneWlmT1lneGR3aWRXbGVmcUh5N1ZjdjRhVDY0UGVoeGVyRzlxalVYeHFJYTUyZGtmOTJUa2l5TUZMZTVXbmxLT2tZLV9iNzh5M09Eb2hxeXByUEhEVzNhOURzcmkwZHNOUVB1Z1JSamRqZg?oc=5",
+          "outlet": "ShareSansar",
+          "tier": 3,
+          "published_npt": "2026-12-03T10:30:48+05:45",
+          "latest_update_npt": "2026-12-03T10:30:48+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "ShareSansar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Kutheli Bukhari Small Hydropower Unveils Book Closure For it's 18.9474% Dividend; Agenda to Issue Right Shares ShareSansar",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Kutheli Bukhari Small Hydropower Unveils Book Closure For it's 18.9474% Dividend; Agenda to Issue Right Shares ShareSansar",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "अन्तर्राष्ट्रिय अपाङ्गता दिवस : काठमाडौँमा प्रभातफेरी (तस्बिर)",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/03/1054072/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-03T10:26:00+05:45",
+          "latest_update_npt": "2026-12-03T10:26:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौँ– ३५औँ अन्तर्राष्ट्रिय अपाङ्गता दिवसको अवसरमा बिहीबार काठमाडौँमा प्रभातफेरी कार्यक्रम गरिएको छ। राष्ट्रिय अपाङ्ग महासंघ नेपाललगायत विभिन्न संघसंस्थाको सहभागितामा आयोजित प्रभातफेरी खुलामञ्चबाट सुरु भई भृकुटीमण्डप पुगेर मूल समारोहमा परिणत भएको थियो। प्रभातफेरीमा अपाङ्गता भएका व्यक्ति, अधिकारकर्मी तथा विभिन्न संघसंस्थाका प्रतिनिधिहरू सहभागी भएका थिए। उनीहरूले अपाङ्गता भएका व्यक्तिको अधिकार सुनिश्चितता, समान अवसर, पहुँचयुक्त संरचना र समावेशी […]",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-5.txt",
+          "text_chars": 1074,
+          "text_excerpt": "काठमाडौँ– ३५औँ अन्तर्राष्ट्रिय अपाङ्गता दिवसको अवसरमा बिहीबार काठमाडौँमा प्रभातफेरी कार्यक्रम गरिएको छ।\nराष्ट्रिय अपाङ्ग महासंघ नेपाललगायत विभिन्न संघसंस्थाको सहभागितामा आयोजित प्रभातफेरी खुलामञ्चबाट सुरु भई भृकुटीमण्डप पुगेर मूल समारोहमा परिणत भएको थियो।\nप्रभातफेरीमा अपाङ्गता भएका व्यक्ति, अधिकारकर्मी तथा विभिन्न संघसंस्थाका प्रतिनिधिहरू सहभागी भएका थिए। उनीहरूले अपाङ्गता भएका व्यक्तिको अधिकार सुनिश्चितता, समान अवसर, पहुँचयुक्त संरचना र समावेशी समाज निर्माणको माग गर्दै दिवस मनाएका छन्।\nयस वर्षको अन्तर्राष्ट्रिय अपाङ्गता दिवसको अन्तर्राष्ट्रिय नारा ‘२० वर्षे सिआरपिडी : प्रगतिको खोजी, समुन्नत भविष्यको रोजाइ’ भन्ने रहेको छ ।\nनेपाल सरकार, महिला, बालबालिका तथा ज्येष्ठ नागरिक लैङ्गिक अल्पसङ्ख्यक मन्त्रालय, राष्ट्रिय अपाङ्ग महासंघ नेपाल, राष्ट्रिय अपाङ्गता कोष तथा विभिन्न साझेदार संस्थाहरूको सहकार्यमा दिवसका अवसरमा सप्ताहव्यापी कार्यक्रम आयोजना गरिएको छ।\nदिवसले अपाङ्गता भएका व्यक्तिको अधिकार, सम्मान, सहभागिता र आत्मनिर्भरता सुनिश्चित गर्दै समावेशी तथा पहुँचयुक्त समाज निर्माणका लागि सामूहिक प्रयास गर्नुपर्ने सन्देश दिएको छ।\nतस्बिर : नेपाल फोटो लाइब्रेरी\nप्रतिक्रिया",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-1c003ba3a86321dd9c0c64f96d2b3dff64914cccde7b4709a24ca6393174c879",
+          "source_url": "https://www.youtube.com/shorts/bk4gDz-5WJ8",
+          "video_title": "Business Idea छ? २० लाखसम्म कर्जा पाउने अवसर! आवेदनको अन्तिम मिति पुस ७।",
+          "matched_story_id": "fin-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "Copper rebound faces ceiling as supply growth threatens to cap gains, ANZ says",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/copper-rebound-faces-ceiling-as-supply-growth-threatens-to-cap-gains-anz-says-5063211",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-03T10:14:28+05:45",
+          "latest_update_npt": "2026-12-03T10:14:28+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 2384,
+          "text_excerpt": "Investing.com -- Copper prices may recover from their recent sell-off, but gains are likely to remain limited as improving mine supply, moderating expectations for artificial intelligence-related demand and potential shifts in U.S. inventories weigh on the outlook, ANZ said on Thursday.\nIn its Commodity Call report, ANZ said the latest correction reflected changing market expectations rather than a material deterioration in underlying fundamentals.\nCopper prices fell sharply below $12,000 a tonne during November's equity market sell-off before recovering late in the month, supported by short-covering.\nThe bank said the unwinding of futures positions linked to artificial intelligence followed a retreat in technology stocks, while uncertainty over U.S. tariffs raised questions about whether copper stocks would remain concentrated in the country.\nNearly 90% of exchange inventories are now held in the U.S., equivalent to about 45% of annual demand, compared with a historical average of 10%.\nHowever, a narrowing spread between the COMEX and London Metal Exchange prices, alongside slower U.S. imports, could encourage exports of refined copper from the U.S. and ease supply tightness elsewhere, ANZ said.\nANZ expects investment in AI infrastructure to continue, although with greater capital discipline as power constraints and project approvals delay some developments.\nData centres are expected to add 35,000 to 39,000 tonnes of copper demand in 2027, while electrification and the broad",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-1dd39bc08bdba2baeb98edb9bfb58200cb74840cd6c8563687c37771928d2380"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "Hyundai Motor shares rise as automaker opens new EV factory in South Korea",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/hyundai-motor-shares-rise-as-automaker-opens-new-ev-factory-in-south-korea-5063198",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-03T09:51:22+05:45",
+          "latest_update_npt": "2026-12-03T09:51:22+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 1685,
+          "text_excerpt": "Investing.com -- Hyundai Motor (KS:005380) shares rose on Thursday as the automaker opened a new electric-vehicle factory in South Korea, expanding its domestic manufacturing capacity as it seeks to strengthen its position in an increasingly competitive global EV market.\nThe shares climbed 2.7% to 281,000 won, outperforming the benchmark KOSPI, which gained around 1.6% on Thursday.\nThe new facility, located in Ulsan, represents an investment of about $2 billion and has annual production capacity of up to 200,000 vehicles.\nThe plant has already begun mass-producing the Genesis GV90 electric SUV, with production starting in October, and Hyundai plans to add the IONIQ 5 and Genesis GV70 extended-range electric vehicle next year.\nHyundai has not specified when the factory will reach full production capacity.\nThe facility is designed as a software-defined factory, incorporating artificial intelligence-based quality inspection, autonomous carts and heavy-lifting robots to support more flexible manufacturing.\nThe investment comes as global electric-vehicle demand growth slows and Chinese manufacturers intensify competition, while automakers face increasing pressure to expand local production in major markets such as the United States and Europe.\nSouth Korea is also seeking to strengthen its domestic EV industry. The government has approved tax incentives for locally produced electric vehicles and aims to increase domestic production to 2 million units by 2030, from around 400,000 cu",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-korea-taiwan-rally-nvidia-probe-clouds-ai-trade-5063189",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-03T09:47:44+05:45",
+          "latest_update_npt": "2026-12-03T09:47:44+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-3.txt",
+          "text_chars": 3338,
+          "text_excerpt": "Investing.com -- Most Asian stocks advanced on Thursday as investors returned to technology shares, although fresh questions over Nvidia's compliance with U.S. chip-export controls and mounting scrutiny of its management kept sentiment around the artificial-intelligence trade fragile.\nWall Street ended mixed on Wednesday, with the Dow Jones Industrial Average rising 0.6%, while the S&P 500 edged down 0.04% and the Nasdaq Composite lost 0.5%. Nasdaq 100 futures gained 0.4% and S&P 500 futures were up 0.1% in Asian trade on Thursday.\nTechnology shares came under pressure after Nvidia's General Counsel Tim Teter gave lawmakers a detailed account of the chipmaker's export-control compliance, contradicting parts of Chief Executive Jensen Huang's earlier testimony.\nNvidia shares fell 3.2% during Wednesday's session and slipped a further 0.9% in extended trading, while Salesforce tumbled around 11% after hours after issuing a weaker-than-expected fourth-quarter revenue forecast.\nLawmakers said Teter's testimony provided substantially more detail than Huang's responses during his lengthy closed-door interview on Tuesday.\nRepresentative Gregory Meeks said the testimony raised questions about whether Nvidia had a clearly designated individual overseeing export-control compliance, after Huang repeatedly referred lawmakers to Teter.\nHuang is scheduled to appear before the Senate Banking Committee on Thursday, while the congressional investigation continues to examine whether Nvidia chips",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-4",
+          "rank": 4,
+          "headline": "Airbus, Boeing need busy December to hit 2026 jet delivery targets",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/airbus-boeing-need-busy-december-to-hit-2026-jet-delivery-targets-5063183",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-03T09:45:23+05:45",
+          "latest_update_npt": "2026-12-03T09:45:23+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-4.txt",
+          "text_chars": 1739,
+          "text_excerpt": "By Joanna Plucinska and Dan Catchpole\nLONDON/SEATTLE, Dec 2 (Reuters) - European planemaker Airbus needs to hand over a record-high 160 jets in December to hit its 2026 target of 870 deliveries.\nMeanwhile, US rival Boeing has already said it will not meet its goal of 500 737 deliveries this year, though it expects to be on the low end of its projected 90 to 100 787 deliveries.\nAirbus delivered 82 planes in November, compared with Boeing’s 43 deliveries, according to provisional data from aviation consultancy IBA. The actual numbers can differ based on how the planemakers determine the contractual delivery date.\nAirbus declined to comment on the figures, which it is expected to unveil formally on Monday. The most deliveries it has previously made in a single month was 138 in December 2019.\nBoeing declined to comment on its November figures, which it is expected to release on Tuesday.\nThe company has struggled to increase its 737 production rate this year, prompting Boeing CEO Kelly Ortberg in October to say that it would not hit its goal for the aircraft.\nAccording to IBA’s provisional data, Boeing delivered seven 787 Dreamliners in November, putting it at 80 deliveries through Tuesday.\nBoeing and Airbus have been racing to meet their annual delivery targets in an effort to satisfy airlines’ steep demand for jets, despite challenges in their supply chains.\nAirbus shares were up 6.4% when markets closed on Wednesday, while Boeing shares held steady during trading hours.\nBloombe",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-243c4a96b88f322250f9b962e27059350022f2d0a7bbfab4c1efb80967dbecd8"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "Taylor Swift wins Hollywood leadership honor with Oscar in sight",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/taylor-swift-wins-hollywood-leadership-honor-with-oscar-in-sight-5062865",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-03T09:33:39+05:45",
+          "latest_update_npt": "2026-12-03T09:33:39+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-5.txt",
+          "text_chars": 1972,
+          "text_excerpt": "By Danielle Broadway\nLOS ANGELES, Dec 2 (Reuters) - Taylor Swift received a Hollywood award honoring female entertainment trailblazers on Wednesday as the 14-time Grammy winner pursues another career first: an Oscar nomination for a song she co-wrote for Disney’s \"Toy Story 5.\"\nSwift, 36, received the Sherry Lansing Leadership Award, named for the first woman to head a Hollywood studio, at the Hollywood Reporter’s Women in Entertainment gala.\n\"The world tells women to get smaller, and she didn’t,\" said Oscar-nominated director Greta Gerwig, who presented the award.\nAccepting the honor, Swift reflected on her transformation from a teenage newcomer in the country music industry to one of music’s biggest stars.\n\"Leadership in the entertainment industry is an interesting concept because it sort of snuck up on me,\" Swift said on stage.\n\"One day, I looked around and realized that the people around me were looking at me to provide the answers and the plan,\" she added.\nSwift said good leadership meant being reliable, rational and resilient.\nSwift co-wrote and produced \"I Knew It, I Knew You\" with Jack Antonoff for \"Toy Story 5.\" The song debuted at No. 1 on the Billboard Hot 100 in June and remains in contention for song of the year and best song written for visual media at the Grammys on February 7, five weeks before the Oscars on March 14.\nMindy Kaling also received the Equity in Entertainment Award, recognizing efforts to elevate underrepresented voices in Hollywood. Maitreyi Rama",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e1ae0179c8c3838285ea542f4b77893de0d2dd4f6850cb83d6b931674a244099"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "ट्रफी टुरको समापनमा धनगढीमा कन्सर्ट हुने",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175622",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-03T10:21:00+05:45",
+          "latest_update_npt": "2026-12-03T10:21:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "HamroKhelkud",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "ट्रफी टुरको समापन आइतबार, धनगढीमा कन्सर्ट हुने",
+              "url": "https://www.ratopati.com/story/609256/trophy-tour-concludes-on-sunday-concert-to-be-held-in-dhangadhi",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-03T09:44:52+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-1.txt",
+          "text_chars": 1134,
+          "text_excerpt": "ट्रफी टुरको समापनमा धनगढीमा कन्सर्ट हुने\nकाठमाडौं (हाम्रो खेलकुद)- नेपाल प्रिमियर लिग (एनपीएल) को तेस्रो संस्करणको विजेता टोली सुदूरपश्चिम रोयल्सको ट्रफी टूर यतिबेला बझाङ पुगेको छ। ट्रफी टूरअन्तर्गत बझाङको चैनपुर बजारमा आज र्‍याली आयोजना हुने बताइएको छ।\nट्रफी टूर भोलि मंसिर १८ गते डडेल्धुरा पुग्नेछ। त्यस दिन दिउँसो १२:३० बजे परशुराम धाममा ट्रफी प्रदर्शन गरिने कार्यक्रम छ।\nमंसिर १९ गते कैलालीको टीकापुर पार्कमा बिहान ८:३० बजे ट्रफी प्रदर्शन हुनेछ। त्यसपछि बिहान १० बजे चिसापानी, ११:३० बजे लम्की, १२:३० बजे घोडाघोडी ताल र दिउँसो २ बजे अत्तरियामा ट्रफी पुर्‍याइनेछ।\nसोही दिन दिउँसो ४ देखि ६ बजेसम्म महेन्द्रनगर बजारदेखि दोधारा चाँदनी पुलसम्म र्‍याली आयोजना हुनेछ।\nट्रफी टूरको अन्तिम दिन मंसिर २० गते धनगढीमा विभिन्न कार्यक्रम हुनेछन्। दिउँसो ३ देखि ५ बजेसम्म धनगढी चौराहादेखि महोत्सव मैदानसम्म र्‍याली आयोजना हुनेछ। त्यसपछि साँझ ५ बजे धनगढी–१, पशुपति टोलस्थित महोत्सव ग्राउन्डमा हुने कार्यक्रममा आएर सुदूरपश्चिमको ट्रफी सेलेब्रेसन कार्यक्रममा सहभागी हुन् टोलीले समर्थकलाई आग्रह गरेको छ।\nसुदूरपश्चिम पहिलो पटक एनपिएलको च्याम्पियन बनेको थियो। मंसिर ५ गते भएको फाइनलमा लुम्बिनी लायन्सलाई १० विकेटले हराउँदै सुदूरपश्चिमले एनपिएल जितेको छ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-39cccb1a4fb16f06ef23bb767eb2cfd6a309a76a7fb21433404d281e516b805c"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "Nepal face familiar and new challenges in World Cup Qualifier Play-off",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/nepal-world-cup-qualifier-opponent.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-03T08:00:22+05:45",
+          "latest_update_npt": "2026-12-03T08:00:22+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 3 The ICC Cricket World Cup Qualifier Play-off is set to begin in Kathmandu this Friday, with all eight participating teams, including Nepal, announcing their final squads. Nepal will face seven opponents with different strengths and levels of experience in the tournament, which features the bottom four teams from the ICC Cricket World […] The post Nepal face familiar and new challenges in World Cup Qualifier Play-off appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Nepal face familiar and new challenges in World Cup Qualifier Play-off",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oSFJyaVI2VTBJZFRKMzlKZEJ3cUl1Yk54eW5hUXprWkpjckJtZ0NFWXlQRGJjWXJpbFhqb3p1WF9LMWdLTjMxQWZWS0RwdXplXzgtOEhHRzBoeTlLYmpFUmtzX2huSmtYbFJ3R2FrZVpndkV1ejh2TU1XTnQ?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-03T08:00:22+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-2.txt",
+          "text_chars": 7152,
+          "text_excerpt": "Kathmandu, December 3\nThe ICC Cricket World Cup Qualifier Play-off is set to begin in Kathmandu this Friday, with all eight participating teams, including Nepal, announcing their final squads.\nNepal will face seven opponents with different strengths and levels of experience in the tournament, which features the bottom four teams from the ICC Cricket World Cup League 2 and the top four teams from the Challenge League.\nThe top four teams in the competition will advance to the final stage of qualification for the 2027 ODI World Cup.\nAlongside Nepal, Namibia, Canada and the UAE have qualified for the play-off after finishing in the bottom four of League 2. Italy, Uganda, Jersey and Kuwait secured their places by finishing among the top teams in their respective Challenge League groups.\nEach team will play the other seven teams once. Nepal will play all its matches at the Tribhuvan University International Cricket Ground in Kirtipur.\nBased on the squads announced for the tournament, here is a look at Nepal’s seven opponents and what they bring to the competition.\nItaly\nNepal will begin its campaign against Italy on December 4. Italy enters the play-off after an impressive run in the Challenge League, having lost only one of its last 15 matches in the competition.\nKrisna Kalugamage was Italy’s leading wicket-taker in the Challenge League, while Marcus Campopiano consistently impressed with the bat, averaging 46 runs. Both are expected to play important roles again.\nThe squad, led b",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-0c603d24704bdd1becc4986cef321d48c7bbc018eca17329330285e291ba1da0"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "Turkish World Golf",
+          "lang": "en",
+          "url": "https://nepalitimes.com/turkish-world-golf-1",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-02T12:38:00+05:45",
+          "latest_update_npt": "2026-12-02T12:38:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The Turkish Airlines World Golf Cup was held in Antalya on 26-27 November. The tournament brought together golf enthusiasts from different…",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-3.txt",
+          "text_chars": 779,
+          "text_excerpt": "The Turkish Airlines World Golf Cup was held in Antalya on 26-27 November. The tournament brought together golf enthusiasts from different geographies this year through 99 qualifying tournaments held in 66 countries.\nTony McDonnell from England won the Gold Category title by earning 73 stableford points over two rounds in the finals. Shahab Raja came in second with 70 points, while Shih How Kevin Liau came in third with the same score. In the Silver Category, the winner was Ian David Forsyth with 85 stableford points over two rounds. Chandan Krishna Kayestha from Nepal came second with 79 stableford points, and in third came Nana Rosalie N’Dah with 76 stableford points. Jaques Iyeze Gatera became the World Champion of the tournament with a score of 149 over two rounds.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-19befc0c36f6800406faba9f285ba5dfa460cc88efb09e11e62e8b5db65e7ceb"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "National Games football semi-finals kick off in Jumla",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM1BfaWloemxhN1JzbURSUHlZdEx0bGJVeW1mWTQ1NXlvUi0yTXNBTkZYaXJrVTFvSEt6Q2pOT1NJdEdDSUdicjdNQzNZZHdzczFVODdqVExQUUZsV05uakJZbk5STEhVRk5FOFZXMTdvRzl6YWI4eENJMEpEUzBQNUxGcGU0Zl9pWkRGYm5kR0xrakNmOC1iNnVMUnR0dw?oc=5",
+          "outlet": "The Kathmandu Post",
+          "tier": 3,
+          "published_npt": "2026-12-03T10:08:17+05:45",
+          "latest_update_npt": "2026-12-03T10:08:17+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "National Games football semi-finals kick off in Jumla The Kathmandu Post",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "National Games football semi-finals kick off in Jumla The Kathmandu Post",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "Nepal Premier League Trophy Tour Reaches Bajhang",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb0JjZEVXSEU1bERjb3ExZDRELS1SSU5uSXZYMkJXTktYYTZPQ1p5bDJIWmxQM1NSNXZEM3VLaEo0VVN5OW4taTg3VjNDNUxFR0lYY0tYMDNXX2JySVhDZHlwMTZHODdZLWNZODJSVFh0TEo0T0hmMmo0dVBsMkRHU3Awc1BwN2FQVy1VT0RqelgxN1ZLS2djOHdMWWVWQnBtYnVZRWZfUQ?oc=5",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-03T09:49:54+05:45",
+          "latest_update_npt": "2026-12-03T09:49:54+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Nepal Premier League Trophy Tour Reaches Bajhang Ratopati",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nepal Premier League Trophy Tour Reaches Bajhang Ratopati",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-7d7bce761b39cc871bf949f96760672545c313fc1ac2219750405f9346e56357",
+          "source_url": "https://www.youtube.com/watch?v=F38gdH9-SBo",
+          "video_title": "सुर्खेतमा दशौं राष्ट्रिय खेलकुद प्रतियोगिताको प्रधानमन्त्री वालेन्द्र शाहद्वारा उद्घाटन || NTV",
+          "matched_story_id": "spo-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": [
+        {
+          "text": "१०औं राष्ट्रिय खेलकुद प्रतियोगिता उद्‍घाटन गर्दै प्रधानमन्त्रीले भनेः अब नियमित र व्यवस्थित हुन्छ breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3o7lcjcoc2l",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-02T12:58:50+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-03T06:21:57+05:45",
+          "latest_update_npt": "2026-12-03T06:21:57+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+          "related": [
+            {
+              "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-03T06:21:57+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 2907,
+          "text_excerpt": "- Published\nArsenal might be four points clear at the top of the Premier League, but the Gunners are not firing on all cylinders.\nWith three straight draws in the competition, the charge to defend their crown has suddenly slowed and there appears to be a lack of belief in front of goal.\nDespite having an expected goals total of 3.18 against Brentford on Wednesday night, they were left to rue countless missed opportunities when Dango Ouattara slotted home in the 88th minute to secure a 1-1 draw for the Bees.\n\"I think the result should be very different for the amount of chances we created,\" Mikel Arteta told BBC Match of the Day.\n\"We gave them the opportunity to equalise at the end. It's very frustrating.\"\nFrom Arsenal's 17 shots, just six were on target and they even had a slice of luck for their first-half goal as Eberechi Eze's strike took a deflection off Sepp van den Berg.\n\"I just don't think they were ruthless tonight,\" former Wales defender Ashley Williams told BBC Match of the Day.\n\"They have got to see that game out. They will be disappointed that they didn't get the win. We saw that from a number of chances.\"\nBefore scoring, Eze lashed a volley into the stands from six yards out, while Mikel Merino failed to beat Caoimhin Kelleher from close range. Gabriel also prodded wide during a goalmouth scramble.\n\"They will be frustrated because it wasn't for a lack of chances created,\" Williams added.\n\"It is just that ruthlessness. They have got to put teams to bed when they g",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-fe8fceb4b91991f0ceccb859dd2ddb0d0b3168113923ed5a4f43b95cb692ecf5"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-03T06:20:45+05:45",
+          "latest_update_npt": "2026-12-03T06:20:45+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 games across the past five days?",
+          "related": [
+            {
+              "title": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-03T06:20:45+05:45"
+            },
+            {
+              "title": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-03T06:20:45+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 4289,
+          "text_excerpt": "- Published\nFive days. 12 matches. 48 goals.\nThe Scottish Premiership has been wildly unpredictable and utterly captivating this season, none more so than the past two rounds of fixtures.\nBut what exactly can we take from such eye-catching scorelines and how does the league stand before the festive fixture pile-up?\n'I don't see big scores stopping soon'\nBefore welcoming St Johnstone to Tannadice on Saturday, Dundee United were unbeaten in the league since 2 October. They lost 7-2.\nHearts beat Celtic 3-1 at Tynecastle on Sunday having lost 7-1 to the defending champions in October.\nKilmarnock were winless in five heading to St Mirren on Saturday. They won 4-1 in Paisley before losing 2-1 to 10-man Hibernian on Wednesday.\nAt the same time, St Mirren bounced back from four successive losses with a superb 4-1 win at St Johnstone.\nThere are plenty more examples of teams winning handsomely and then getting a rude awakening, or vice-versa.\nThose wild results are part of what has made the league so exciting this season, with most teams capable of beating anyone on their day.\nFar more teams are playing a more attractive, front-foot style of football this term, perhaps inspired by Motherwell's results last season under Jens Berthel Askou.\nDundee United have switched to a more possession-focused approach, with silky midfield trio Zidane Iqbal, Lyall Cameron and Dylan Tait at the heart of things.\nHearts under Wouter Vrancken are the league's top scorers and are on course to score 104 lea",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6f704f03d9a96ccbe44614878ee9c4d24823441169b68a38b08a45e946c581f0"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-03T06:01:50+05:45",
+          "latest_update_npt": "2026-12-03T06:01:50+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+          "related": [
+            {
+              "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-03T06:01:50+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 5926,
+          "text_excerpt": "- Published\nThe misery goes on for Manchester United and Mauricio Pochettino.\nA 2-1 defeat at Newcastle means it is now three league games, three defeats for the Argentine. The worst start to a Manchester United managerial reign in 105 years. Still in the relegation zone, still deep in trouble.\nThe Red Devils are left to grasp at very small crumbs of comfort.\nThey did at least score at St James' Park, with Luke Shaw netting a consolation. And Chelsea's late comeback ensured they did not finish the day at the foot of the table, where they sat for 46 uncomfortable minutes as Crystal Palace led at Stamford Bridge.\nNot that the admirably loud visiting supporters even acknowledged that good fortune from their position high up in the Leazes Stand.\nThey were singing songs from the pre-Sir Alex Ferguson days, when trophies were rare and results were grim - albeit not as grim as they are just now.\n\"Man United, Man United, we'll support you ever more,\" they sang. Then: \"We'll never die, we'll never die. We'll keep the red flag flying high, cos Man United will never die.\"\nThe fans gave a better display than the players they had paid to watch, who were decent without being brilliant, didn't really threaten until Shaw headed home from close range two minutes from time, and, yet again, gave away cheap goals.\nAfter Harvey Barnes scored what turned out to be the winner - his second goal of the game - Pochettino spun round in frustration and kicked out at a tray of water bottles.\nPochettino w",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c24942221846c9e38b74860f9755e2cc05820489f993218bbe3c0a63e1b5c80c"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-03T05:44:19+05:45",
+          "latest_update_npt": "2026-12-03T05:44:19+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Danny Murphy talking on if Dominik Szoboszlai keep the ball in play just before Liverpool opened the scoring against Sunderland on Match of the Day.",
+          "related": [
+            {
+              "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-03T05:44:19+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 413,
+          "text_excerpt": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?\nThis content is not available in your location.\nThere was an error\nMatch of the Day pundits Danny Murphy and Ashley Williams look at whether Dominik Szoboszlai kept the ball in play just before Liverpool opened the scoring against Sunderland on Match of the Day.\nMATCH REPORT: Premier League - Liverpool 2-1 Sunderland\nAvailable to UK users only.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-67917ef5af636aafd682d9aaea33ac145d6285a473b4931d1ee9846d15c0ad9b"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "Are Man Utd genuinely one of the worst three teams in the league?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-03T05:44:13+05:45",
+          "latest_update_npt": "2026-12-03T05:44:13+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams discuss Man Utd's terrible start to the season, their poor defending against Newcastle and whether or not they are genuine relegation candidates.",
+          "related": [
+            {
+              "title": "Are Man Utd genuinely one of the worst three teams in the league?",
+              "url": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-03T05:44:13+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 442,
+          "text_excerpt": "Are Man Utd genuinely one of the worst three teams in the league?\nThis content is not available in your location.\nThere was an error\nMatch of the Day's Kelly Cates, Danny Murphy and Ashley Williams discuss Man Utd's terrible start to the season, their poor defending against Newcastle and whether or not they are genuine relegation candidates.\nREAD MORE: Man Utd lose again as Barnes double gives Newcastle victory\nAvailable to UK users only.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-447d6bcafc74d05ecbf0949efff498e6ac8495fa7aebec176144e11e049b5939"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-d83b55c0a35137a4794984decc12ed0048b986d7db243520392b597a5ba3ebc4",
+          "source_url": "https://www.youtube.com/watch?v=q2cnTaVdOYQ",
+          "video_title": "",
+          "matched_story_id": "spo-int-1",
+          "match": "story_embed"
+        }
+      ],
+      "social_posts": []
+    }
+  ]
+}

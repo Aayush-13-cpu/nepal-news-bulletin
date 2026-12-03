@@ -1,0 +1,48 @@
+Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal
+https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss
+
+- Published
+Republicans in Congress who questioned Nvidia chief executive Jensen Huang at length on Tuesday have said he was evasive and did not come across as credible at times.
+"I think there is a wilful blindness, based upon all of the testimonies today," said Republican Congressman Brian Mast, who heads the House Foreign Affairs Committee.
+Huang was questioned for nearly 12 hours behind closed doors by US lawmakers and told them that he did not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.
+"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang," he said in prepared remarks.
+Nvidia shares fell in early trading on Wednesday - down about 3.6% - reversing Tuesday's gains following reports from the Hill of Huang's testimony.
+A Nvidia spokesperson said the firm is continuing "to engage Congress on a bipartisan basis and answer any questions they may have", following reports Huang was answering questions from the House Intelligence Committee on Wednesday.
+However a spokesperson for the committee said there was no meeting with Huang.
+Huang did appear at Nvidia's conference in Washington on Wednesday morning, however, ahead of another appearance before the Banking Committee on Thursday.
+Alice Huang, who is not related to Jensen Huang, is a former executive at Nvidia's Singapore-based customer Megaspeed and is alleged to have been working with Chinese intelligence.
+China has rejected allegations of a spying operation targeting Jensen Huang, describing these as "groundless speculation".
+News of extramarital affairs, including with Alice Huang, prompted his resignation from Nvidia last month - before he was reinstated just days later.
+After Jensen Huang finished testifying on Capitol Hill in Washington on Tuesday, Nvidia released a statement saying his appearance was part of its "commitment to transparency and open engagement with the government".
+"We appreciate the opportunity to share our perspective and facts and are committed to continuing this dialogue about Nvidia's role in protecting America's national security and sustaining US technology leadership globally," the statement read.
+So far, the only public accounts of what was said by Huang have come from his prepared remarks and statements from committee members. A fuller picture is expected to emerge once a transcript of the interview is produced.
+Both Mast and Republican Representative John Moolenaar, who leads the House China Select Committee, said Huang's day-long appearance on Tuesday left both committees unsatisfied.
+"The most frequent phrase that we heard over and over and over again was 'I don't recall' and 'I don't know,'" Mast told reporters.
+"I think that at least with his work as CEO, there is a wilful blindness to the crossroads of national security and his chips very specifically, which he has the purview of," he added.
+Moolenaar said Huang did not come across as credible at some points.
+"He did not have clarity on Megaspeed and basically said that, at some point, he found out they were on an internal do-not-sell list, which I did not find credible when you consider the volume of sales to Megaspeed as well as the personal relationship" with Alice Huang, Moolenaar said.
+"That's something he's going to have to answer for in the future."
+In his prepared remarks, Huang said he "did not believe" Alice Huang was a spy and denied receiving a "defensive intelligence briefing about her from the US government".
+He said it was his belief that "Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China".
+He added that Megaspeed "did not divert chips to China, to the best of my knowledge", and said that Nvidia had complied with all national security and export control laws that apply to the firm.
+After Huang's testimony, a press release from Mast's committee alleged that the Nvidia boss "stated that he had seen reports that chip smuggling had occurred, and that he did not deny it" - and that this represented a change in his previous position.
+Trump: 'Let him get back to business'
+The tone from leading Republican lawmakers contrasted with that of US President Donald Trump, who earlier in the day hailed the CEO and his return to the company.
+Asked at the White House about Huang's appearance, Trump - who intervened to help Huang be reinstated by Nvidia's board - said he "always felt very good about him" and called him a "great gentleman".
+Regarding Huang's statement, the US president said it "sounded to me to be a very truthful statement."
+"He'll be questioned for a few days, and then, I think, assuming everything's okay, we have to let him get back to business," Trump said.
+Additionally, he said he believed that Huang's reinstatement helped stave off a "market collapse".
+"We're building it up, but it would have been a tremendous, tremendous hit to the market."
+Looking to the future, Trump said the US would "watch pretty carefully" for potential intelligence compromises among tech leaders, although he repeatedly said he believed Huang was himself not compromised by foreign intelligence.
+In his pre-prepared statement, Huang also acknowledged making "serious mistakes in my personal life".
+"I was unfaithful to my wife. My actions hurt her, our children, and our families. I hope they will heal," his statement said, adding that his extramarital affairs "brought turmoil to the company that my colleagues and I worked so hard to build".
+"I fell short of the standards expected of everyone at Nvidia. I take full responsibility for these mistakes, and I am deeply sorry."
+Nvidia's general counsel, Tim Teter, will appear on Capitol Hill on Wednesday for a closed-door hearing of his own.
+US Commerce Secretary Howard Lutnick has also reportedly agreed to testify to Congress over the saga, after Republican Senator Tim Scott threatened to issue a subpoena forcing him to answer questions about exports of sensitive Nvidia AI chips to China.
+Share volatility as Huang touts 'American success story'
+Prior to Huang's appearances, Nvidia announced on Monday that it was expanding its national security and export control compliance programmes to "strengthen oversight of how its technology is sold, deployed and accessed worldwide".
+Nvidia, one of the world's most valuable companies, also announced new roles – a chief compliance officer and a vice president of global intelligence and national security – both reporting to Jensen Huang.
+The company said it would also implement the Department of Commerce's new remote access rules around the world.
+Huang's remarks to the committee said his time at Nvidia marked an "American success story", explaining that his parents sent him to the US when he was nine because they believed in the American dream. He said he went on to be a busboy and dishwasher at Denny's restaurant before co-founding Nvidia 33 years ago.
+Before falling on Wednesday, Nvidia shares had surged in Tuesday trading, ending the day up 2.7% as investors reacted positively to Huang's opening statement.
+The company's shares have had a volatile few weeks, falling after the midterm elections and plummeting further as news broke of Huang's affairs and ouster - before soaring on news of his return as chief executive.
