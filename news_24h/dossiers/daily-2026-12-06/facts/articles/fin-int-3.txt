@@ -1,0 +1,31 @@
+Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO
+https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359
+
+By David Shepardson, Karen Freifeld and Courtney Rozen
+WASHINGTON, Dec 4 (Reuters) - Pressed by skeptical lawmakers about the diversion of advanced AI chips to China, Nvidia CEO Jensen Huang said "I do not recall" 138 times and "I don’t know" 122 times during closed-door testimony in Congress this week, lawmakers said on Friday as a transcript was released.
+House Foreign Affairs Committee Chairman Brian Mast and Select Committee on China Chairman John Moolenaar provided the counts in a statement accompanying the transcript of Tuesday’s interview, which was lightly redacted.
+The 253-page transcript included 113 references to Alice Huang, a former executive of Singaporean cloud firm Megaspeed with whom Jensen Huang has acknowledged having an affair. US officials have accused her of having links to Chinese intelligence, an allegation Beijing denies. Reuters has been unable to reach her for comment.
+The lack of answers stood out for Huang, who founded Nvidia in 1993 and has built it into one of the world’s most valuable companies, suggesting he did not have a detailed view of his company’s dealings or was possibly unwilling to discuss them under oath.
+Lawmakers are weighing whether Nvidia’s conduct and the flow of its AI chips to China despite US export restrictions warrant tougher controls on the company’s business. Nvidia is a key player in the US-China race to develop advanced AI because its chips power many leading AI systems.
+Despite decades leading the chipmaker and overseeing its global operations, Huang frequently said he did not know or could not recall details about the company’s business activities, communications with government officials and his own conduct.
+The testimony and a public hearing later in the week offered a chance for Huang to repair his standing with lawmakers after news reports showed his extramarital relationship with Alice Huang. But his cautious responses have done the opposite, intensifying congressional scrutiny of both the executive and the company.
+The Nvidia executive told the committee he could not remember whether he was aware that Chinese intelligence services had an interest in Nvidia chips and whether he actively held a US security clearance, the transcript showed.
+At one point a questioner asked: "Do you have a memory disorder?" Huang’s attorney interjected, saying: "That’s not appropriate."
+The executive also said it would be good for America to sell its advanced Blackwell chips to China, which drew anger from lawmakers, according to the transcript.
+Mast and Moolenaar said in their statement that Huang did not know whether Nvidia is helping China train AI models on Blackwell.
+Nvidia did not immediately respond to a request for comment.
+Megaspeed, which bought billions of dollars’ worth of Nvidia chips, is under investigation by US and Singaporean authorities for potentially smuggling some of those chips into China. Megaspeed has said that it conducted "lawful business."
+Huang testified he would still sell chips to Alibaba, even if he knew they were potentially being used for facial recognition of the Uyghurs, whom the US government has identified as victims of a genocide in the Xinjiang region of China.
+He said, "If it’s legal for us to do so, we would do so," about potential chip sales.
+US authorities say Chinese authorities have established internment camps for Uyghurs and other religious and ethnic minority groups in China’s western Xinjiang region and subjected them to forced labor and other abuses. Beijing has denied any abuses.
+Huang told the committee that his primary contacts in the Trump administration were President Donald Trump and Commerce Secretary Howard Lutnick, who oversees US export controls. He said he had exchanged text messages with both men but could not recall whether he had deleted any of those communications.
+The Nvidia CEO said this week at a hearing in Washington that he and Alice Huang were not in love ‌during their sexual relationship.
+Asked whether he had ever fallen asleep or stepped out of a room where his devices were present and Alice Huang had access, Jensen Huang said such an incident occurred in Shanghai in 2024 and involved his computer and smartphone, the transcript showed. Both contained nonpublic Nvidia business information.
+After Huang’s closed-door interview with lawmakers on Tuesday, US lawmakers said they were skeptical of Huang’s answers, saying his responses exposed a deep misunderstanding of national security concerns.
+Huang said he was introduced to Alice Huang by a member of his sales force at an event in Singapore. "Over the course of three years, we had — between 2023 and 2026 — we had three to four sexual encounters," he said, according to the transcript.
+Huang was asked whether he engaged in behavior in China that the Chinese authorities could use against him. "Twice was in China — once in Shanghai and once in Beijing," he said of the sexual encounters.
+Is NVDA a bargain right now?
+The fastest way to find out is looking at our Fair Value estimate. It runs 17 proven valuation models on NVDA and gives you one number, plus the upside or downside against today’s price. 
+Do the same for thousands of other stocks and you stop guessing which ones are already priced for perfection. 
+370,000+ investors rely on powerful InvestingPro tools from Investing.com to validate their trading ideas. 
+Full access now 55% off during our extended Cyber Monday sale.

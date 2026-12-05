@@ -1,0 +1,15 @@
+OpenAI, Anthropic speed up efforts to prevent cryptography attacks
+https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120
+
+Dec 5 (Reuters) - Anthropic and OpenAI said on Saturday they are speeding up implementation of safeguards on their commercially available and internal AI models to prevent them from being used to attack the cryptography that protects the internet.
+The move comes after the companies in testing discovered weaknesses in the cryptography, the encoding that keeps data secure.
+In line with US government guidance, the companies said in a joint statement they strongly support a move to new standards of cryptography called post-quantum cryptography that rely on different math principles and do not share the weaknesses. The weaknesses pose no immediate threat to the public, they said.
+Anthropic and OpenAI said they "are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier."
+Earlier this week, the US National Security Agency warned that recent discoveries by leading AI companies posed a "significant threat" to cryptographic systems that protect sensitive information across a wide range of digital services.
+Other measures the companies are taking include restricting access to their cryptographic research, tightening security around their most advanced models and withholding details about the methods used to uncover the weaknesses.
+A coalition of major US technology companies, including OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare, called for speedier adoption of advanced encryption designed to withstand attacks from future quantum computers.
+Is OAI a bargain right now?
+The fastest way to find out is looking at our Fair Value estimate. It runs 17 proven valuation models on OAI and gives you one number, plus the upside or downside against today’s price. 
+Do the same for thousands of other stocks and you stop guessing which ones are already priced for perfection. 
+370,000+ investors rely on powerful InvestingPro tools from Investing.com to validate their trading ideas. 
+Full access now 55% off during our extended Cyber Monday sale.

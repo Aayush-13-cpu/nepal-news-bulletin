@@ -1,0 +1,97 @@
+{
+  "clips": [
+    {
+      "clip_id": "clip-0303f4338d23e1c13349fe8beee6f8cb94d7717ef9679fab626e7aa302c826b5",
+      "filename": "0303f4338d23e1c13349fe8beee6f8cb94d7717ef9679fab626e7aa302c826b5.mp4",
+      "sha256": "0303f4338d23e1c13349fe8beee6f8cb94d7717ef9679fab626e7aa302c826b5",
+      "downloaded_at_utc": "2026-12-05T23:29:00.834261+00:00",
+      "source_url": "https://www.youtube.com/shorts/AbuNgeySyCI",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 25.926,
+      "duration_sec": 25.926,
+      "subtitle_files": [
+        "0303f4338d23e1c13349fe8beee6f8cb94d7717ef9679fab626e7aa302c826b5.en.vtt",
+        "0303f4338d23e1c13349fe8beee6f8cb94d7717ef9679fab626e7aa302c826b5.ne.vtt"
+      ]
+    },
+    {
+      "clip_id": "clip-bcb2b47dc4bc2d56de0fd3d3e50e6d6eb8e39126384cd7709993745533eae3ec",
+      "filename": "bcb2b47dc4bc2d56de0fd3d3e50e6d6eb8e39126384cd7709993745533eae3ec.mp4",
+      "sha256": "bcb2b47dc4bc2d56de0fd3d3e50e6d6eb8e39126384cd7709993745533eae3ec",
+      "downloaded_at_utc": "2026-12-05T23:29:20.387050+00:00",
+      "source_url": "https://www.youtube.com/watch?v=mQACGoRffgw",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 30.0,
+      "duration_sec": 30.0,
+      "subtitle_files": []
+    },
+    {
+      "clip_id": "clip-d0f34be036da85d6cd8bb98e7db370d6cf96bf04e30659c045419a2cec14a0b0",
+      "filename": "d0f34be036da85d6cd8bb98e7db370d6cf96bf04e30659c045419a2cec14a0b0.mp4",
+      "sha256": "d0f34be036da85d6cd8bb98e7db370d6cf96bf04e30659c045419a2cec14a0b0",
+      "downloaded_at_utc": "2026-12-05T23:29:39.038266+00:00",
+      "source_url": "https://www.youtube.com/shorts/j9tpXGJJgTg",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 3.676,
+      "duration_sec": 3.676,
+      "subtitle_files": []
+    },
+    {
+      "clip_id": "clip-439905f60bdfc95e28a3ab92e822c3a53ae058b14fb135087b8acefa139dbecf",
+      "filename": "439905f60bdfc95e28a3ab92e822c3a53ae058b14fb135087b8acefa139dbecf.mp4",
+      "sha256": "439905f60bdfc95e28a3ab92e822c3a53ae058b14fb135087b8acefa139dbecf",
+      "downloaded_at_utc": "2026-12-05T23:30:02.879197+00:00",
+      "source_url": "https://www.youtube.com/shorts/nu7ZxlJk2p0",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 30.03,
+      "duration_sec": 30.03,
+      "subtitle_files": [
+        "439905f60bdfc95e28a3ab92e822c3a53ae058b14fb135087b8acefa139dbecf.ne.vtt"
+      ]
+    },
+    {
+      "clip_id": "clip-c0150c011e76201b5c1ec9535f7def2e3c67308c50de6935f0bb2e62dbcff694",
+      "filename": "c0150c011e76201b5c1ec9535f7def2e3c67308c50de6935f0bb2e62dbcff694.mp4",
+      "sha256": "c0150c011e76201b5c1ec9535f7def2e3c67308c50de6935f0bb2e62dbcff694",
+      "downloaded_at_utc": "2026-12-05T23:30:34.083640+00:00",
+      "source_url": "https://www.youtube.com/watch?v=QQntqYj04yQ",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 30.0,
+      "duration_sec": 30.0,
+      "subtitle_files": [
+        "c0150c011e76201b5c1ec9535f7def2e3c67308c50de6935f0bb2e62dbcff694.en.vtt"
+      ]
+    },
+    {
+      "clip_id": "clip-e8fc9681c3c90a863d484aba2f23f2673f27442a5d3827af8c716f6ec30f3036",
+      "filename": "e8fc9681c3c90a863d484aba2f23f2673f27442a5d3827af8c716f6ec30f3036.mp4",
+      "sha256": "e8fc9681c3c90a863d484aba2f23f2673f27442a5d3827af8c716f6ec30f3036",
+      "downloaded_at_utc": "2026-12-05T23:33:58.624522+00:00",
+      "source_url": "https://www.youtube.com/watch?v=uKpk8vK9oWk",
+      "start": "0:10",
+      "end": "0:40",
+      "start_s": 10.0,
+      "end_s": 40.0,
+      "duration_s": 30.0,
+      "duration_sec": 30.0,
+      "subtitle_files": [
+        "e8fc9681c3c90a863d484aba2f23f2673f27442a5d3827af8c716f6ec30f3036.ne.vtt"
+      ]
+    }
+  ]
+}

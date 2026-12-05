@@ -1,0 +1,1552 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-06T05:00:31.971972+05:45",
+  "window": {
+    "hours": 24.0,
+    "start_npt": "2026-12-05T05:00:31.971972+05:45",
+    "end_npt": "2026-12-06T05:00:31.971972+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 43,
+    "ok": 41,
+    "dead": [
+      {
+        "id": "nrb_notices",
+        "error": "FetchError: all fetch tiers failed: tier1: Timeout: Failed to perform, curl: (28) Operation timed out after 45001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+      },
+      {
+        "id": "nrb_main",
+        "error": "FetchError: all fetch tiers failed: tier1: Timeout: Failed to perform, curl: (28) Operation timed out after 45002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+      }
+    ],
+    "entries": 1264,
+    "undated_dropped": 0,
+    "outside_window_dropped": 496,
+    "in_window": 768,
+    "unclassified_dropped": 160,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "Indian ambassador Dalela calls on RSP president",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWXlic3pKZGZnM0VJMDBLdndMWjFEUXVvNkNtU2JlS3V5V2hIWVVicTFmRm8weTBnTUhIU1hsTDRVVUN6NVBXZDRMcWNPYXhLNGt5SVNlYlVsZmw3U3d3ZFZPQUwzd1hmQWEtOHJLY1NTX1EyNW9kakVWTTBkbnBxYnpXUFFxMzh3VkZqT2QwNmhoR2x0?oc=5",
+          "outlet": "Nepalnews.com",
+          "tier": 3,
+          "published_npt": "2026-12-05T21:50:46+05:45",
+          "latest_update_npt": "2026-12-05T21:50:46+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Nepalnews.com",
+            "myRepublica"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Indian ambassador Dalela calls on RSP president Nepalnews.com",
+          "related": [
+            {
+              "title": "Indian ambassador Dalela calls on RSP president",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT3pvMG1JV2wwZVlNMUp1bHRNeXk0aU5UU0RWdTZwUjU2U0thaFJoQ19ROWZBV2NHOHlpQ0lEMkp4MVdJeFRJTXBrdHBmS3NReVZ0Z0tza21HVlUwNFJobFk4VnhYTEphbHNoNmpFcjRaWEQ4RENiajBjSE5lS2NSOWs5SC1GWHV4YWlPeF8xNkVXOEFwT2N3N1YtQ3BhWjFwZ1F0RQ?oc=5",
+              "outlet": "myRepublica",
+              "tier": 3,
+              "published_npt": "2026-12-05T21:31:52+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Indian ambassador Dalela calls on RSP president Nepalnews.com",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "Govt to accept 19.98 million Swiss francs in grant",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89412",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-05T18:05:55+05:45",
+          "latest_update_npt": "2026-12-05T20:55:38+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "The Rising Nepal",
+            "myRepublica"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 5: The government has decided to accept the grant of 19.98 million Swiss francs to be provided by the Swi...",
+          "related": [
+            {
+              "title": "Govt to accept 19.98 million Swiss francs in grant",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR0FYWThETVpFV1c2WlJ2bEstaXhGMGg0azkxUWJKcXp0M0FjVnBzY0JQclhvOVlFMEUtbVpkbEFKS3JqM2sybHZzZW13dmxyOFJOYzdPLXhGdXJfckRIRWZEX1k1Qnc0RzdzUnpZdDdoQmVZejl1dWZXZ3hCdkd4Ykc2VHZieUpCMkczMWJtWmZFU2ZaWEk2Q0FPeVRLTXBkQ3V2X2xjMA?oc=5",
+              "outlet": "myRepublica",
+              "tier": 3,
+              "published_npt": "2026-12-05T20:55:38+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-2.txt",
+          "text_chars": 1283,
+          "text_excerpt": "Kathmandu, Dec 5: The government has decided to accept the grant of 19.98 million Swiss francs to be provided by the Swiss government for reform and strengthening of technical and vocational education and training system.\nMinister for Information and Communications, Dr Bikram Timilsina, shared the information about the government decisions made on Saturday. The Cabinet meeting was held virtually.\nA Nepali delegation will be formed under the coordination of joint secretary at Home Ministry to attend the bilateral meeting to be held between the Nepali and Indian government agencies on control of drug trafficking. The event is scheduled in New Delhi, India from December 9 to 10.\nThe Cabinet approved creation of five officer level temporary quotas required at Bhotekoshi-Chilime Reconstruction Project Office for the fiscal year, 2083/84.\nSimilarly, the government decided to allow publishing in gazette the notice on determining applicable fee and charges for the land of 'kha.jha' category as per Section 7(2) of Birta Abolition Act, 2016BS.\nDr Timilsina further informed media that government would recommend the President for issuing the ordinances drawn up to amend some Acts relating to the facilitation of investment, infrastructure development and good governance.(RSS)",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-090baf4f292b8dd93c397624e3c41261b98241e79aeead05454f98fcdcb39b99"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "स्थानीय चुनावबाटै एमालेको विजय यात्रा फेरि सुरु हुन्छ : केपी ओली",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609794/umls-victory-journey-will-begin-again-with-local-elections-kp-oli",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-05T19:32:34+05:45",
+          "latest_update_npt": "2026-12-05T19:32:34+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "दोलखा । नेकपा एमालेका अध्यक्ष केपी शर्मा ओलीले आगामी स्थानीय तहको निर्वाचनबाट पार्टीले पुनः विजय यात्रा सुरु गर्ने बताएका छन् । दोलखाको चरिकोटमा लोकतान्त्रिक थामी संघको प्रथम महाधिवेशन उद्घाटन गर्दै अध्यक्ष ओलीले राजनीतिमा कहिलेकाहीँ हारजित हुने",
+          "related": [
+            {
+              "title": "ओलीको दाबी– स्थानीय चुनावबाट फेरि एमालेको विजय यात्रा सुरु हुँदैछ",
+              "url": "https://www.onlinekhabar.com/2026/12/2071186/oli-claims-umls-victory-journey-is-starting-again-with-local-elections",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-05T18:44:52+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-3.txt",
+          "text_chars": 1810,
+          "text_excerpt": "स्थानीय चुनावबाटै एमालेको विजय यात्रा फेरि सुरु हुन्छ : केपी ओली\nसारांश\n- नेकपा एमालेका अध्यक्ष केपी शर्मा ओलीले आगामी स्थानीय तहको निर्वाचनबाट पार्टीले पुनः विजय यात्रा सुरु गर्ने बताएका छन् ।\n- उनले एक पटकको हारबाट आत्तिन नहुने र यही निर्वाचनबाट एमालेले फेरि विजय यात्रा सुरु गर्ने बताए ।\n- उनले एमालेसँग देशव्यापी संगठन छ र हामी जित्छौँ भन्ने आत्मविश्वास कार्यकर्तामा जगाउनुपर्ने बताए ।\nदोलखा । नेकपा एमालेका अध्यक्ष केपी शर्मा ओलीले आगामी स्थानीय तहको निर्वाचनबाट पार्टीले पुनः विजय यात्रा सुरु गर्ने बताएका छन् ।\nदोलखाको चरिकोटमा लोकतान्त्रिक थामी संघको प्रथम महाधिवेशन उद्घाटन गर्दै अध्यक्ष ओलीले राजनीतिमा कहिलेकाहीँ हारजित हुने भएकाले एक पटकको हारबाट आत्तिन नहुने बताए ।\n‘अस्ति एउटा चुनावमा हामी हार्‍यौँ । विरोधीहरूले अब एमाले सिद्धियो भन्ने ठाने । त्यही हल्ला लिएर केही केही कुदे पनि । अब स्थानीय तहको निर्वाचन आउँदैछ । एमालेले यही निर्वाचनबाट फेरि विजय यात्रा सुरु गर्दैछ’, उनले भने ।\nअध्यक्ष ओलीले एकातिर एमाले सिद्धियो भन्ने र अर्कातिर एमालेसँग डराएर वैशाखमा निर्वाचन गर्न हिचकिचाउने प्रवृत्ति देखिएको बताए ।\n‘एमाले सकियो भन्ने तर एमालेसँग उनीहरूको मुटु काँपेको छ । त्यसैले खर्च हुन्छ भनेर वैशाखको निर्वाचन पछि सार्ने, मंसिरको निर्वाचन अघि सार्ने, यस्ता गोलमाल कुरा गर्दैछन्’, सरकारप्रति लक्षित गर्दै उनले भने ।\nनिर्वाचनमा खर्च हुने भए पनि लोकतान्त्रिक तरिकाले आएको सरकार किन ढालिएको र त्यसपछि विध्वंस, आगजनी, लुटपाट तथा हत्याकाण्ड किन भएको भन्दै ओलीले प्रश्न गरे ।\nएमाले अब नयाँ आत्मविश्वासका साथ अघि बढ्नुपर्ने उनको भनाइ थियो । सबै कार्यकर्ताले हामी जित्छौँ भन्ने आत्मविश्वास जगाउनुपर्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2f229f319b3a146e8aeb112e95dc9d26552d06f6f4a711567776120f93e614d8"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "रास्वपा सभापति लामिछाने र भारतीय राजदूत दलेलाबिच भेट",
+          "lang": "ne",
+          "url": "https://kathmandupress.com/detail/132564",
+          "outlet": "Kathmandu Press",
+          "tier": 3,
+          "published_npt": "2026-12-05T17:30:03+05:45",
+          "latest_update_npt": "2026-12-05T17:30:03+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Kathmandu Press",
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "बुढानीलकण्ठस्थित सभापति लामिछानेको निवासमा आज भएको शिष्टचार भेटवार्तामा उनीहरूबीच नेपाल–भारत द्विपक्षीय सम्बन्ध तथा आपसी सहकार्यका विविध विषयमा छलफल भएको हो।",
+          "related": [
+            {
+              "title": "रास्वपा सभापति लामिछानेसँग भारतीय राजदूत दलेलाको भेट",
+              "url": "https://www.onlinekhabar.com/2026/12/2071153/indian-ambassador-dalela-meets-with-rsp-president-lamichhane",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-05T16:47:54+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-4.txt",
+          "text_chars": 755,
+          "text_excerpt": "रास्वपा सभापति लामिछाने र भारतीय राजदूत दलेलाबिच भेट\nबुढानीलकण्ठस्थित सभापति लामिछानेको निवासमा आज भएको शिष्टचार भेटवार्तामा उनीहरूबीच नेपाल–भारत द्विपक्षीय सम्बन्ध तथा आपसी सहकार्यका विविध विषयमा छलफल भएको हो।\nकाठमाडौं, मंसिर १९ : राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सभापति रवि लामिछानेसँग नेपालका लागि भारतका राजदूत सुधाकर दलेलाले शिष्टाचार भेटवार्ता गरेका छन् ।\nबुढानीलकण्ठस्थित सभापति लामिछानेको निवासमा आज भएको शिष्टचार भेटवार्तामा उनीहरूबीच नेपाल–भारत द्विपक्षीय सम्बन्ध तथा आपसी सहकार्यका विविध विषयमा छलफल भएको हो।\nभेटवार्ताका अवसरमा सभापति लामिछानेले राजदूत दलेलाको कार्यकालमा नेपाल र भारतबीचको सम्बन्धले थप उचाइ प्राप्त गर्ने विश्वास व्यक्त गरे । साथै, सभापति लामिछानेले दुई देशबीचको आपसी समझदारी र सहकार्य अझ सुदृढ हुने अपेक्षा व्यक्त गरे ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6cbc80115b9f78564c41310c6d369454257aff0e59b264161767f858c4cd526e"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "A New Chapter in India's Nuclear Journey",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZQk4xTVJZd0tXS01jcGZyYnVVb2VwMjA3ck1CZ1E1b3B6VmRqM3NwMEMyX1A4NE1zYXU1RUpWVDBSSEx6RTRNOWNDRXFIV0dhcm1KdzNLc2hPQUdCdnhlS0VSNDRwSl9IYmw2VUdn?oc=5",
+          "outlet": "pib.gov.in",
+          "tier": 3,
+          "published_npt": "2026-12-06T04:05:51+05:45",
+          "latest_update_npt": "2026-12-06T04:05:51+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "pib.gov.in"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "A New Chapter in India's Nuclear Journey pib.gov.in",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "A New Chapter in India's Nuclear Journey pib.gov.in",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-bcb2b47dc4bc2d56de0fd3d3e50e6d6eb8e39126384cd7709993745533eae3ec",
+          "source_url": "https://www.youtube.com/watch?v=mQACGoRffgw",
+          "video_title": "BBC Nepali Sewa - Nepali Congress dispute: कांग्रेसको वैधानिकता विवादमा निर्वाचन आयोगका पूर्वप्रमुख",
+          "matched_story_id": "pol-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": [
+        {
+          "text": "देउवालाई ‘सर्वोच्च नेता’ बनाउने तयारी breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3wexcrh6c25",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-05T18:56:20+05:45"
+        },
+        {
+          "text": "देउवालाई ‘सर्वोच्च नेता’ बनाउने तयारी breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3wedwgcts25",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-05T18:45:30+05:45"
+        },
+        {
+          "text": "रवि भेट्न बुढानिलकण्ठ पुगे भारतीय राजदूत, के भयो कुराकानी? breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3w7rphd6c25",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-05T17:23:43+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-06T04:54:51+05:45",
+          "latest_update_npt": "2026-12-06T04:54:51+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+          "related": [
+            {
+              "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+              "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-06T04:54:51+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-1.txt",
+          "text_chars": 3668,
+          "text_excerpt": "- Published\nThree foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in the Balochistan region of Pakistan, the government says.\nOne Australian and two South Africans were among the dead, Pakistan's foreign ministry said. Those killed have not been identified.\nOfficials said others had been taken hostage, while a further 14 had been wounded in the attack. Seven attackers were killed during a hostage rescue operation, the government said.\nThe Balochistan Liberation Front (BLF) claimed responsibility for the attack on the Reko Diq copper mining project, and said it had taken 46 hostages, two of which were South African and two others Australian.\nThe western region of Pakistan is prone to separatist violence, with the BLF among militant groups seeking its independence.\nThose killed had been \"murdered in cold blood and haste\" after the attackers made \"propaganda videos\", the government added.\nThe Pakistani government said more than 1,000 employees at the mine - operating on one of the largest underdeveloped sites for copper and gold - had been evacuated during a rescue operation.\nIt added that one soldier had been killed in the gunfight.\nPakistan also accused India, its longtime adversary, of sponsoring the network behind the attack. Delhi denied any involvement and said the claim was \"baseless\".\nThe Barrick Mining Corporation, which co-owns the mine with the Pakistani government, said four employees and four contractors had been kille",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-dad904fc4b3fd3b4ad2af576a9e8a4642aa59a1213110e01146e51cb3692412e"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-05T21:08:42+05:45",
+          "latest_update_npt": "2026-12-05T21:08:42+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters",
+          "related": [
+            {
+              "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-05T21:08:42+05:45"
+            },
+            {
+              "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUWVlLThYUGhYd1FISERHMzZoYUFDUXRjQWtPSnZfQTNUNks1MmhGWlhQQkVfXy1jQjk4dXJLcXRhblZYNFZ3aC1JNWhoQUhwS0pINkVmSVg0MHJPU3J5TXZEdTdJaXJta3RDMkQtaTRKUTJFUWtGUUdiS2pRWjNzMnVyMlVpZnBKS0FJdUk4b1VWYm5OdVJhTlFoZGU4Rmg2S2dzVjFuNFBtYklMbGRadWd1aEVvNmhLTDFjMGJUSQ?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-05T15:50:02+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-05T19:48:48+05:45",
+          "latest_update_npt": "2026-12-05T19:48:48+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
+          "related": [
+            {
+              "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-05T19:48:48+05:45"
+            },
+            {
+              "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not ‘inexorable’",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMU9CLU9uTzR2LWd5d191Sng3d0JkVWtnWi1mQXMwTTBzSlZ3N3VFa0xRYU5CQmZxNDVTYTIzTDNhdFVQUllwYnNIVmVYR256STdYYlZuNGtLSUY5S3RyMFhxZUJfLUd6M2NVRUR0R2dQcHlKZEgxZ0I4dVpEWEdVdlN6WG5kU2w1bjlsdjI3UDVycnd2bmFndWYxOERXRnVJN1hZUzdNSWVCYWNKdXN3YktnOGtYN0NsZkE?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-05T18:34:38+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "NA Chair Dahal emphasizes collaboration among 3-tiers of government",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89414",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-05T19:03:55+05:45",
+          "latest_update_npt": "2026-12-05T19:20:43+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Nepalnews.com",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Gandaki, Dec 5: Chairman of the National Assembly, Narayan Prasad Dahal, has said effective coordination and collaborati...",
+          "related": [
+            {
+              "title": "NA Chair Dahal emphasizes collaboration among 3-tiers of government",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOU5EMkFuTnUzNUljdno2S3FjRUd1NGVOTHVPbHB6N2Utcl9DWGV6TE15ZGJTUFp0TWtBOFFmWTlpYnVLdUh5SVpXLWpGQlBwWmpCNlNsbGFUeG5rbXNpYTAxYUFqcmFSb3FPajcwc0Z0WU1wb3BLRWV0ckllc2VVaE5ka0ZQMEQyWmcwXzAxR2tJOU5yZVIyVi1VLUYtMEhRejBZWU80YlY1YWRFQVE?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-05T19:20:43+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-4.txt",
+          "text_chars": 1664,
+          "text_excerpt": "Gandaki, Dec 5: Chairman of the National Assembly, Narayan Prasad Dahal, has said effective coordination and collaboration is imperative among three tiers of government so that federalism would be reinforced.\nAt an interaction programme among National Assembly members and local level chairs/vice chairs in Pokhara on Saturday, Chairman Dahal underscored the need for strengthening relationship among the National Assembly, Provincial Assembly and local levels because the electoral college is formed with the participation of Provincial Assembly members and local level mayors, deputy mayors, chairpersons and vice-chairpersons.\nAt the programme organized by the Federal Parliament Secretariat, Chairman Dahal reminded that the National Assembly has a vital role in implementing federalism because it is the permanent house of the federal parliament and a place for representing the provinces.\n\"This event helps sort out the problems and challenges and seek measures for solution at all levels. National Assembly's role on it will also be whetted,” said Chairman Dahal. The major problems and possibilities of Gandaki Province had been clear. \"If we can move forward with utmost cooperation, we can also accelerate the law-making process,\" he hoped.\nThe event was attended by National Assembly members hailing from Gandaki Province, Gandaki Province Assembly Speaker Krishna Prasad Dhital, provincial ministers, and mayor/deputy mayor and chairs/vice chairs of various local levels in the province.\n",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-07065a3e1077cf2d808a0518374b7aecab466edb622dc0300c68486a3c80d6cc"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-05T17:04:20+05:45",
+          "latest_update_npt": "2026-12-05T17:04:20+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports Reuters",
+          "related": [
+            {
+              "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-05T17:04:20+05:45"
+            },
+            {
+              "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd09PUzMtZmpPN1hLVXhWcXg1V2ZabV95QXlzeUQyQ05wUnV5TkZETHhZUmFyREhMUm0zQ1Jwa1hsdHloUW5iVFZ3QlR3YkZvc3JwQXRSWl8waUVjcDdweFpHSFRVUTJvaEUzbnlWdmhTbDYtNXRxWDVqV3Fhb2ZSQ3pLMVB4c3RoT0ZiX1hUdFRsSXpGUjlSd3FfajA1YkoyYzA4NDZoZDNXV3hvcFE?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-05T16:15:14+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-c0150c011e76201b5c1ec9535f7def2e3c67308c50de6935f0bb2e62dbcff694",
+          "source_url": "https://www.youtube.com/watch?v=QQntqYj04yQ",
+          "video_title": "Cuba turtle-poaching spikes as fuel shortage grounds patrol boats",
+          "matched_story_id": "pol-int-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "मोटरसाइकल दुर्घटनामा एक युवकको मृत्यु",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609812/a-young-man-died-in-a-motorcycle-accident",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-05T22:46:32+05:45",
+          "latest_update_npt": "2026-12-05T22:46:32+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "जनकपुरधाम । जनकपुरधाम–ढल्केवर सडक खण्डअन्तर्गत धनुषाको मिथिला नगरपालिका–२ स्थित हजार चोक र विश्वकर्मा चोकबिच शनिबार साँझ मोटरसाइकल दुर्घटना हुँदा एक युवकको मृत्यु भएको छ । जनकपुरबाट ढल्केवरतर्फ जाँदै गरेको मधेस प्रदेश ०४–००१ प ३७८३ नम्बरको मोटरसाइकल",
+          "related": [
+            {
+              "title": "मोटरसाइकल दुर्घटनामा एक युवकको मृत्यु",
+              "url": "https://khabarhub.com/2026/05/1054975/",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-05T21:35:26+05:45"
+            },
+            {
+              "title": "मोटरसाइकल दुर्घटनामा एक युवकको मृत्यु",
+              "url": "https://www.onlinekhabar.com/2026/12/2071220/a-young-man-died-in-a-motorcycle-accident",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-05T21:01:09+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 1013,
+          "text_excerpt": "मोटरसाइकल दुर्घटनामा एक युवकको मृत्यु\nसारांश\n- जनकपुर–ढल्केवर सडकमा मोटरसाइकल दुर्घटनामा एक युवकको मृत्यु भएको छ।\n- दुर्घटनामा २८ वर्षीय राकेश महासेठको उपचारका क्रममा मृत्यु भएको हो।\n- प्रहरीले दुर्घटनामा परेको मोटरसाइकल नियन्त्रणमा लिएको छ।\nजनकपुरधाम । जनकपुरधाम–ढल्केवर सडक खण्डअन्तर्गत धनुषाको मिथिला नगरपालिका–२ स्थित हजार चोक र विश्वकर्मा चोकबिच शनिबार साँझ मोटरसाइकल दुर्घटना हुँदा एक युवकको मृत्यु भएको छ ।\nजनकपुरबाट ढल्केवरतर्फ जाँदै गरेको मधेस प्रदेश ०४–००१ प ३७८३ नम्बरको मोटरसाइकल आफैँ अनियन्त्रित भई दुर्घटना हुँदा चालक धनुषाधाम नगरपालिका–६ हरिपुर निवासी २८ वर्षीय राकेश महासेठको मृत्यु भएको जिल्ला प्रहरी कार्यालय धनुषाका प्रवक्ता प्रहरी नायब उपरीक्षक ओमप्रकाश खनालले जानकारी दिए ।\nदुर्घटनामा गम्भीर घाइते महासेठलाई उपचारका लागि धनुषाको रमदैयास्थित जानकी मेडिकल कलेज लगिएको थियो । उपचारका क्रममा चिकित्सकले साँझ ७ः१० बजे उनलाई मृत घोषणा गरेको प्रहरी नायब उपरीक्षक खनालले बताए । मृतकको शव हाल अस्पतालमै राखिएको छ भने दुर्घटनामा परेको मोटरसाइकल इलाका प्रहरी कार्यालय महेन्द्रनगरको नियन्त्रणमा रहेको छ ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-da24482b6abf8b187fac4e0344ed6ac2ab329f96e1a73fdfb790d54e7917b789"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "कस्तो रहला तपाईँको यो साता ? हेर्नुहोस् साप्ताहिक राशिफल",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609818/how-was-your-week-check-out-your-weekly-horoscope",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-06T04:58:58+05:45",
+          "latest_update_npt": "2026-12-06T04:58:58+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "मंसिर २० गते आईतबारदेखि २६ गते शनिबारसम्मको साप्ताहिक राशिफल । मेष(चू,चे,चो,ला,लि,लू,ले,लो,अ) साताको सुरु र अन्तको समय राम्रो रहेकोले फेन्सी तथा बिलासी वस्तुको व्यापारबाट मनग्गे आम्दानी हुनेछ । एकल तथा साझेदारी व्यवसायमा लगानी बढाई आम्दानी गर्न सकिनेछ",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 10424,
+          "text_excerpt": "साप्ताहिक राशिफल\n                                                \n                            कस्तो रहला तपाईँको यो साता ? हेर्नुहोस् साप्ताहिक राशिफल\n                        \nसारांश\n- मेष राशिको लागि साताको सुरु र अन्तको समय राम्रो छ, जसले गर्दा फेन्सी तथा बिलासी वस्तुको व्यापारबाट मनग्गे आम्दानी हुनेछ ।\n- वृष राशिलाई विवाद तथा प्रतिस्पर्धामा अरूभन्दा एक कदम अगाडी बढ्न सकिनेछ र शत्रु परास्त हुनेछन् ।\n- मिथुन राशिलाई बौद्धिकताको प्रयोग गरी आफ्नो क्षमतालाई निखार्ने अवसर प्राप्त हुनेछ ।\nमंसिर २० गते आईतबारदेखि २६ गते शनिबारसम्मको साप्ताहिक राशिफल ।\n- मेष(चू,चे,चो,ला,लि,लू,ले,लो,अ) साताको सुरु र अन्तको समय राम्रो रहेकोले फेन्सी तथा बिलासी वस्तुको व्यापारबाट मनग्गे आम्दानी हुनेछ । एकल तथा साझेदारी व्यवसायमा लगानी बढाई आम्दानी गर्न सकिनेछ । शेयर बजार तथा औद्योगिक क्षेत्रमा गरिले लगानीबाट नाफा कमाउन सकिनेछ । व्यापारकै सिलसिलामा लामो दुरीको यात्रा हुनेछ । साथीसंगी तथा नजिकका आफन्तबाट उपहार प्राप्त हुनेछ । माया प्रेममा नजिक हुन सकिने तथा पति पत्नी बिच विश्वासको वातावरण बढेर जानेछ । पढाइ लेखाइमा मन जाने तथा अरूलाई पछि पार्दै नतिजा आफूतिर ल्याउन सकिनेछ । मन्दिर तथा धार्मिक प्रतिष्ठान तिरको यात्राको तय हुनेछ । राजनीति तथा सामाजिक क्षेत्रमा जनतासँगै रहेर जनताको समस्या बुझ्न पाउँदा मन प्रसन्न हुनेछ । यात्रा, बैठक, भेटघाट तथा प्रचारमा समय व्यातित हुनेछ । तर पनि आफन्त तथा चेली माइती बिच बैमानस्यता बढ्ने ग्रहयोग रहेको छ सचेत रहनुहोला । समय तथा परिस्थिति अनुसार नचल्नाले दुःख पाइनेछ । सामान्य स्वास्थ्यमा समस्या आई उपचार खर्च बढेर जानेछ ।\n- वृष (ई,ऊ,ए,ओ,वा,वी,वू,वे,वो) विवाद तथा प्रतिस्पर्धामा ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d92d82684d92c326cc2a560b923772d73daa86cd7ad721b9ba9b72f88e189731"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "दाङमा बस र मोटरसाइकल ठोक्किँदा तीन जना घाइते",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609807/three-injured-in-dang-bus-motorcycle-collision",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-05T22:16:09+05:45",
+          "latest_update_npt": "2026-12-05T22:16:09+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "दाङ । अमिलिया–तुलसीपुर सडक खण्डमा बस र मोटरसाइकल एक आपसमा ठोक्किँदा तीन जना घाइते भएका छन् । तुलसीपुरबाट बर्दियातर्फ जाँदै गरेको भे १ ख ३२१० नम्बरको बस र अमिलियाबाट तुलसीपुरतर्फ आउँदै गरेको लु प्र ०२–००२",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 1055,
+          "text_excerpt": "दाङमा बस र मोटरसाइकल ठोक्किँदा तीन जना घाइते\nसारांश\n- दाङको अमिलिया–तुलसीपुर सडक खण्डमा बस र मोटरसाइकल ठोक्किँदा तीन जना घाइते भएका छन् ।\n- तुलसीपुरबाट बर्दियातर्फ जाँदै गरेको बस र अमिलियाबाट तुलसीपुरतर्फ आउँदै गरेको मोटरसाइकल एक आपसमा ठोक्किएका हुन् ।\n- घाइते तीनै जनालाई उपचारका लागि कोहलपुर मेडिकल कलेज पठाइएको छ र उनीहरूको अवस्था मध्यम रहेको छ ।\nदाङ । अमिलिया–तुलसीपुर सडक खण्डमा बस र मोटरसाइकल एक आपसमा ठोक्किँदा तीन जना घाइते भएका छन् । तुलसीपुरबाट बर्दियातर्फ जाँदै गरेको भे १ ख ३२१० नम्बरको बस र अमिलियाबाट तुलसीपुरतर्फ आउँदै गरेको लु प्र ०२–००२ प ७६८८ नम्बरको मोटरसाइकल शनिबार साँझ ठोक्किएका हुन् ।\nजिल्ला प्रहरी कार्यालय दाङका अनुसार दुर्घटनामा तुलसीपुर उपमहानगरपालिका–१३ का २७ वर्षीय दीपक केसी, २९ वर्षीय श्रीधर न्यौपाने र १५ वर्षीय चन्द्रलाल केसी घाइते भएका छन् ।\nसाँझ करिब ६ बजे अमिलियाबाट ५–६ किलोमिटर उत्तरतर्फ दुर्घटना भएको प्रहरीले जनाएको छ । घाइते तीनै जनालाई उपचारका लागि कोहलपुर मेडिकल कलेज पठाइएको छ । उनीहरूको अवस्था मध्यम रहेको प्रहरीले जनाएको छ ।\nदुर्घटनामा संलग्न बस र चालकलाई इलाका प्रहरी कार्यालय अमिलियाले नियन्त्रणमा लिएको छ ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-b39ab708ad1a5474c6823599e8e961358cfcfda2768c51ee7d5fdc5099ebe1a9"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "माथिल्लो डोल्पामा सौर्य ऊर्जाको उज्यालो",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2071045/solar-energy-shines-in-upper-dolpa",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-05T21:45:53+05:45",
+          "latest_update_npt": "2026-12-05T21:45:53+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "राष्ट्रिय विद्युत् प्रसारण लाइनको पहुँच पुग्न नसकेको हिमाली भूगोलमा सौर्य मिनिग्रिड स्थानीय बासिन्दाका लागि विद्युत् बाल्ने माध्यम मात्रै बनेको छैन, दैनिक जीवन सहज बनाउने आशाको उज्यालोसमेत बनेको छ ।",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-4.txt",
+          "text_chars": 4191,
+          "text_excerpt": "१९ मंसिर, सुर्खेत । वर्षमा छ महिनाभन्दा लामो समय हिउँले ढाकिने, सडक सञ्जाल नपुगेको र सामान्य निर्माण सामग्रीसमेत पुर्‍याउन कठिन हुने माथिल्लो डोल्पाका बस्तीमा सौर्य ऊर्जाले उज्यालो छरेको छ ।\nराष्ट्रिय विद्युत् प्रसारण लाइनको पहुँच पुग्न नसकेको हिमाली भूगोलमा सौर्य मिनिग्रिड स्थानीय बासिन्दाका लागि विद्युत् बाल्ने माध्यम मात्रै बनेको छैन, दैनिक जीवन सहज बनाउने आशाको उज्यालोसमेत बनेको छ ।\nभौगोलिक विकटता, लामो हिमपात र यातायातको अभावका कारण माथिल्लो डोल्पामा विकास निर्माणका काम गर्नसमेत सहज छैन । विद्युत् उत्पादन तथा वितरणका लागि आवश्यक उपकरण, सोलार प्यानल, ब्याट्री र अन्य सामग्री ढुवानी गर्नु यहाँका लागि ठूलो चुनौती हो ।\nसडक नहुँदा सामान पुर्‍याउन जनशक्ति र उपलब्ध ढुवानीका साधनमा निर्भर हुनुपर्ने अवस्था छ । हिउँ परेपछि आवतजावतसमेत प्रभावित हुने भएकाले सामान्य पूर्वाधार निर्माण पनि चुनौतीपूर्ण बन्ने गरेको छ ।\nयस्तो कठिन भूगोलमा राष्ट्रिय प्रसारण लाइन विस्तार तत्काल सहज नभएपछि सौर्य मिनीग्रिड यहाँका बासिन्दाका लागि उपयुक्त विकल्प बनेको छ । स्थानीय स्तरमै सूर्यको प्रकाशबाट विद्युत् उत्पादन गरी वितरण गर्न सकिने भएकाले हिमाली बस्तीमा यसले विद्युत् पहुँच विस्तारको नयाँ सम्भावना देखाएको छ ।\nडोल्पोबुद्ध गाउँपालिकाका बासिन्दा ग्याल्पो भोटे सौर्य ऊर्जाबाट विद्युत् उत्पादन हुन थालेपछि दैनिक कामकाज गर्न सहज भएको बताउँछन् । उनका अनुसार यहाँको भौगोलिक अवस्था र यातायातको कठिनाइ हेर्दा सौर्य ऊर्जा नै विद्युत् उपलब्ध गराउने सबैभन्दा उपयुक्त माध्यम हो ।\n‘सौर्य ऊर्जाबाट उत्पादन भएको विद्युत्ले काम गर्न निकै सहज भएको छ । यहाँको अवस्था हेर्दा विद्युत् उपलब्ध गराउने सबैभन्दा उपयुक्त माध्यम पनि यही ह",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-59855a781d911313378adb9a680a205e88ad12c20ab38d2138893a66a0bed783"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "सुन्दरसँगै किन सफासुग्घर पनि छ जिरी ?",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2071057/why-is-jiri-so-clean-and-beautiful",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-05T21:38:07+05:45",
+          "latest_update_npt": "2026-12-05T21:38:07+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "१९ मंसिर, दोलखा । दोलखाको पूर्वी भेगमा रहेको जिरी प्राकृतिक सौन्दर्य र सांस्कृतिक विविधताका लागि मात्र होइन, सफा र सुन्दर सडकका लागि पनि चिनिन्छ। खावाडाँडामा पाइला राख्नासाथ देखिने यो सफा सडकले आगन्तुकलाई ‘यो जिरी हो’ भन्ने सङ्केत दिन्छ। वैतेश्वरको सिमाना काटेर खावाडाँडा उक्लिनेबित्तिकै चिल्लो कालोपत्रे, दुवै किनारमा हरियाली र फोहोररहित फराकिलो सडकले आगन्तुकलाई स्वागत गर्छ। […]",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-5.txt",
+          "text_chars": 5423,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- दोलखाको जिरी खावाडाँडादेखि लिंकन बजारसम्मको करिब १३ किलोमिटर सफा, हरित र व्यवस्थित सडकका कारण चिनिन्छ।\n- नगरपालिकाले ‘क्लिन जिरी, ग्रीन जिरी, अर्गानिक जिरी’ अभियान चलाएर नियमित सरसफाइ, सडक हेरालु र डस्टबिनको व्यवस्था गरेको छ।\n- जिरीमा कम भारी सवारी आवतजावत, टोल विकास समितिको सक्रियता र नागरिकको अपनत्वले सडक सफा राख्न सहयोग पुगेको स्थानीयले बताएका छन्।\n१९ मंसिर, दोलखा । दोलखाको पूर्वी भेगमा रहेको जिरी प्राकृतिक सौन्दर्य र सांस्कृतिक विविधताका लागि मात्र होइन, सफा र सुन्दर सडकका लागि पनि चिनिन्छ। खावाडाँडामा पाइला राख्नासाथ देखिने यो सफा सडकले आगन्तुकलाई ‘यो जिरी हो’ भन्ने सङ्केत दिन्छ।\nवैतेश्वरको सिमाना काटेर खावाडाँडा उक्लिनेबित्तिकै चिल्लो कालोपत्रे, दुवै किनारमा हरियाली र फोहोररहित फराकिलो सडकले आगन्तुकलाई स्वागत गर्छ। काठमाडौँबाट १८८ किलोमिटर पूर्वको ‘नेपालको स्विट्जरल्यान्ड’ जिरीका सडक अरू सहरभन्दा कसरी यति सफा, शान्त र व्यवस्थित छन् ?\nयहाँ तस्वीरहरूसँगै सुनाउनेछु यसको रहस्य ।\nदोलखाको वैतेश्वर गाउँपालिकाको सिमाना पार गरेर खावाडाँडा उक्लिनेबित्तिकै यात्राको लय फेरिन्छ। चिल्लो कालोपत्रे, दुवै किनारमा लहलहाउँदा बिरुवा र फोहोरको कणसमेत नदेखिने फराकिलो सडकले आगन्तुकलाई आफैँ सङ्केत गरिदिन्छ- अब जिरी आइपुगियो।\nखावाडाँडादेखि लिंकन बजारसम्मको करिब १३ किलोमिटर सडकखण्ड जिरीको सडक सभ्यता र सौन्दर्यको जीवन्त परिचय हो।\nकाठमाडौँबाट करिब १८८ किलोमिटर र दोलखा सदरमुकाम चरिकोटबाट ५५ किलोमिटर पूर्वमा अवस्थित जिरी प्राकृतिक सौन्दर्य, सांस्कृतिक विविधता र ऐतिहासिक पहिचान बोकेको नगरपालिका हो। सात गाउँपालिका र दुई नगरपालिका (भीमेश्वर र जिर",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-3dad41a42e30ea8dacbf48241fe7250dcb33a166bed67cd605a19e07a70b3115"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-e8fc9681c3c90a863d484aba2f23f2673f27442a5d3827af8c716f6ec30f3036",
+          "source_url": "https://www.youtube.com/watch?v=uKpk8vK9oWk",
+          "video_title": "करोड करोड हालेर बनाइयो बसपार्क तर जानै मान्दैनन् गाडी, किन ? | Kantipur Samachar",
+          "matched_story_id": "eco-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "Naturgy Energy Group, S.A. (GAS.MU) | Stock Price & Latest News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXNXB2MF9MOWJ6eG1EY0JCM1E5Zm1GNW16azBZbUk5enhRd0ZmVUdnX2V6WG1kWVR1ME9RRHJCQUh0QWFoMGF6c0pSN3JhalhhSkRhcWxUZ1BzM3F3Q0oyZHJnanNtdm9lb0U2NUZB?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-05T22:57:57+05:45",
+          "latest_update_npt": "2026-12-05T22:57:57+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Naturgy Energy Group, S.A. (GAS.MU) | Stock Price & Latest News Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Naturgy Energy Group, S.A. (GAS.MU) | Stock Price & Latest News Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "Ghalegaun emerges as a thriving rural tourism destination",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/05/578081/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-05T15:12:18+05:45",
+          "latest_update_npt": "2026-12-05T15:12:18+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "LAMJUNG: Nestled in the lap of the Himalayas, Ghalegaun is a picturesque village in Lamjung district, renowned for its rich Gurung culture, scenic beauty and warm hospitality. Once known as a place of migration, the village has gradually transformed into a thriving rural tourism destination. The homestay programme, which initially began with just 12 households, […]",
+          "related": [],
+          "text_file": "facts/articles/eco-int-2.txt",
+          "text_chars": 769,
+          "text_excerpt": "LAMJUNG: Nestled in the lap of the Himalayas, Ghalegaun is a picturesque village in Lamjung district, renowned for its rich Gurung culture, scenic beauty and warm hospitality.\nOnce known as a place of migration, the village has gradually transformed into a thriving rural tourism destination. The homestay programme, which initially began with just 12 households, has now expanded to include 45 households.\nWelcoming around 35,000 tourists annually, Ghalegaun has demonstrated how villages can achieve economic prosperity by blending their natural beauty and cultural heritage with tourism.\nBy learning from other destinations while developing its own distinct identity, Ghalegaun has emerged as an inspiring example of successful community-based rural tourism.\nComment",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "Fukuvi Chemical Industry Co Ltd (7871.T) | Stock Price & Latest News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nb0lIZG5Dc2ozUnJjaDVOV2pvVUFRVml3UWFfZkNZUG5EWG9jNi1sQk5kekQxbjNMc3dtMVhtbHNwMzFwVnZDaEtNU3BkOHdnTUFFT2ZfTGNIQ2VsTE55LXJGR0xKYlotZ0M0?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-05T06:16:27+05:45",
+          "latest_update_npt": "2026-12-05T06:16:27+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Fukuvi Chemical Industry Co Ltd (7871.T) | Stock Price & Latest News Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Fukuvi Chemical Industry Co Ltd (7871.T) | Stock Price & Latest News Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-0303f4338d23e1c13349fe8beee6f8cb94d7717ef9679fab626e7aa302c826b5",
+          "source_url": "https://www.youtube.com/shorts/AbuNgeySyCI",
+          "video_title": "🦸 Brazilian comic artists shine at Sao Paulo's Comic Con",
+          "matched_story_id": "eco-int-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "World Bank Targets $100 Billion Funding for Poorest Nations",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOenBuWUVzekl4alJwVW4xazh6UmE4WERvZzVMZm5XSjhpTUN1OEdPaGhNNnhrVGg0N1JRTkJjQUZHcFVJMU1aUm5rdmJKWmRMQ3JrZW00RHlNeW9WWEluRmRibHlhX3I2RGtnMlNsT3pQa2l4cFpkMjhkQXg5aklIU192NzA?oc=5",
+          "outlet": "Voice of Nigeria",
+          "tier": 3,
+          "published_npt": "2026-12-05T19:44:33+05:45",
+          "latest_update_npt": "2026-12-05T19:44:33+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "The Economic Times",
+            "Voice of Nigeria",
+            "Wisevoter"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "World Bank Targets $100 Billion Funding for Poorest Nations Voice of Nigeria",
+          "related": [
+            {
+              "title": "World Bank targets $100 billion funding for poorest nations",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWxzZDFHXzZXS01LdmFjcUloUWI0ZTl0cFdDTkhyNzF1SmEySTJtSFRDT3VnbkF2MHo3dVhvYUR4b0YzdVFrU05MdFJpNG5tNjJ6b09GMVFUajJQNXBUY2R3QnN2R2twNlN1eUtjRm5hSy1za095M3huY2N1X0hPbGxkRFRlaE5LRVVabjY3eEFxSVhncm5jMks5RHRVeTJfVnZNNFFWTFN0YUMyT3E1dTMtOGR6MzVoeWdFMTJYSVFCblZpUUNwMG9yV1BvNTR3TjVFN3V4T1RvZ9IB3wFBVV95cUxOZ1VmdGJaZTZEZDg4MVFpZUd0cnV4dHRQTXJ1MHhXOHRlNkJCTHhYcHlzcmozbEpRSmFoQklxZ2hsczYtU3BEUEZlTGhoUEJRbFdEeDFmYXNoOWl5ajNvWWxxYlZibmt4R0Y2WlRZZmg0X0dOTDFPZll1clotVDZkWUhqVFRyS3hOb3p0bjBRd2VkLW5hOFpFMmNDQVo2SFE0dmxoMDNCeTAwaVFvLXZqRnFzenVVN0tZb1RBclF1MnRXNXoxYWh5NThqQnVsazF6R2lpQzhWRmV6blY0NWxv?oc=5",
+              "outlet": "The Economic Times",
+              "tier": 3,
+              "published_npt": "2026-12-05T19:04:52+05:45"
+            },
+            {
+              "title": "World Bank Targets $100 Billion for Poorest Nations",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMndRMEJ6bXhSdVZMYm5nUVB2Yl9jeWwtZWxBQXIzLUlRTVNhUjh6RUNZS2RNM2hVbDdQNnlVQm1hZVZNZHlJUGZZQUJDVmJjLXNaUk1SSkVYaFVVMTFndnozWGdSRFNwaGxNYmFSLURUbzgzZFJ4eWFCam9TTzJ1eHh1TzlGcDNYVTJ6MzBvclQ?oc=5",
+              "outlet": "Wisevoter",
+              "tier": 3,
+              "published_npt": "2026-12-05T18:12:00+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "World Bank Targets $100 Billion Funding for Poorest Nations Voice of Nigeria",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "World Bank aims to match record US$100bil funding round for poorest nations",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWDVHRWVnVlNSTENFaDlEYjV4aXF1WkFLejFLRXpDWjJiaXBTbmxhcDRNaE1Lb2RFNHg3Tlh6VWFyZXlPejlDOHNaeWNiTVBTMUVublRuWnREQVNhUE8zd3dDWkRVMEFfY1gxbU1kVnpzSGZfNjZ4Z0diQ2kxWTU1ZE9KbEo1bWthOUVBeXZDVTlLQ0RaTDJZdVhram9FLTltbTVSazlaMUVmd3VudW1qQUpobWdoQmZkajFrNnBTYkFKY3Z5eWtaeEpVZE5NY3FEaXJkLQ?oc=5",
+          "outlet": "Free Malaysia Today",
+          "tier": 3,
+          "published_npt": "2026-12-05T20:02:44+05:45",
+          "latest_update_npt": "2026-12-05T20:02:44+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Free Malaysia Today",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "World Bank aims to match record US$100bil funding round for poorest nations Free Malaysia Today",
+          "related": [
+            {
+              "title": "World Bank aims to match record $100 billion funding round for poorest nations",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-05T17:48:36+05:45"
+            },
+            {
+              "title": "World Bank aims to match record $100 billion funding round for poorest nations",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-05T17:48:36+05:45"
+            },
+            {
+              "title": "World Bank aims to match record $100 billion funding round for poorest nations",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-05T17:48:36+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "World Bank aims to match record US$100bil funding round for poorest nations Free Malaysia Today",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "World Bank targets $100 billion funding package for poorest nations despite donor constraints",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOEVtTDRyYnQ4SVdQSjNKVGVlRjBaZHlzcXFsdGxkd2xNS1M5YjlRbHE4bnltRXJGcUc1aDd0Q2l3dkpvR1pZUEptQ2ZmRUJFUmp0dUxPM2tqVVdpZVZjcmpmNjdMSEFHMWtJaFZzZ1haaC1LYk5uc3lKVWU0UHM4MVBFaTV0UXhabkQwdmNSQzBrNWpIdTl1Q0wtRjl3U25DTUQ0ZU5JbEpfTXFjUmlxamwzU0Y0WFdGeDZvd2ZkOVNaaDN1Zmc?oc=5",
+          "outlet": "MyIndMakers",
+          "tier": 3,
+          "published_npt": "2026-12-05T19:45:22+05:45",
+          "latest_update_npt": "2026-12-05T19:45:22+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Fortune India",
+            "MyIndMakers"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "World Bank targets $100 billion funding package for poorest nations despite donor constraints MyIndMakers",
+          "related": [
+            {
+              "title": "World Bank targets $100 billion funding package for poorest nations despite donor budget pressures: Report",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRC1iTTBGZEtia29IQjZXOEdnVl9ZdV9seDBoZUk3UG5KSFdqQ0tLMUF2Zi1yWWNpYk94YUJVdTU3SkNrdXNQTVRvdm1UcENqOHVGZTdTNDV5MU81eENqVFp0NWc2QjRkQm51TFVUQXJyeFBnaDBjTVloSFNuaFY4U0dVeDl1M0Rrd0hpSWs4MjBKQTI0WFdBc0N4dG9ycEh5NVhpUnpUTTBvV0ZNOF9ZUW4zNFl0UC1YZy1UVkNGb09hNmZ6ZEhfSnprd1g4UXh0a3JiYUdXa2ZjbzZtSTJ2SGRLOHgyUHk1dHfSAfcBQVVfeXFMUDctWTJIM3hHUjZ4UWNJUUVFLXY3NXlPU1RZZ2FqOVdvLVVvVkF5WThEN3pFSW9kQ3JDV2xrYkFjVWNkRWtzOUtaSFhQMVJpZHZRa2tSMy16SC1keGtMOS15Z0JSYnhKNXBsV0lrMDhpdl9hREtOVXJZRW45emRsc2ZzNk9QekhIampvUXpxMU1ZUjVCaGEtVXljd2VtTVhFQURBdjNSeG1kVm1vOGdmYnBMSGpxWEJxaEVaVTg1bU9aV0EyRjNXUVo1MFZ0aVRxX2JSdGdPeDhNamRrUHg3SGZvcEdoMEMyUW5XdGxpeF9ic2hrNlRWdw?oc=5",
+              "outlet": "Fortune India",
+              "tier": 3,
+              "published_npt": "2026-12-05T19:04:36+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "World Bank targets $100 billion funding package for poorest nations despite donor constraints MyIndMakers",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "Nine Nations Sign Defence Bank Charter",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1RHMXVhUTRmTlEtbmltaHgyLTlmbFg1NU9xR0ZIVW9VN21FRU9RWUtJcXJYaURuN3UwSmxsYzVBWHQ1eERYS1hPVXBRZmNfSjhLV05tMTR1Y1poQjF3NEFUQXhxckE3d1FIYm1pUWU3YWYzZXFuQk5jWEQ3MVN5T1lVZ1lPaElHcmVnM2ZYQjE4TUhYZlZDajIydEphdw?oc=5",
+          "outlet": "Wisevoter",
+          "tier": 3,
+          "published_npt": "2026-12-06T02:02:00+05:45",
+          "latest_update_npt": "2026-12-06T02:02:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Wisevoter"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Nine Nations Sign Defence Bank Charter Wisevoter",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nine Nations Sign Defence Bank Charter Wisevoter",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "Finalists emerge for Zenith Bank / Delta Principals’ Cup",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFVmTF9aUVZqTnBxS0xyenFLZlcwSkdnbDIzdGJZYUp2V21kbXBNMzV4dGlQT1RRY0VoQzJTQUU1b3hFLVRTSklVRGU5LTU1VEhDM0VOWFZzU3lCbm9QTG9yaEJtN19iczZMclpkcUtpR2NkeGMzZmRabVFGY3FZb3ZOaXJELVZUSVoyZtIBkgFBVV95cUxQdm5OelpYMmFCem4wamZ2ZGkzb1FFeW1NeFpBZExyVVlUNk8xMHBGUFFaMWQydUFWbjBORUU4eEZPSkNSRWt6eFJrcmdpUW5TazB1R0EwV01GLTkyek1RN3NNWndRLWZ2bmVwUDRJZF9kWkNleDJaT0dvWjRrZEFWamdLY2RjekdEelZmWlR3WDNRQQ?oc=5",
+          "outlet": "The Nation Newspaper",
+          "tier": 3,
+          "published_npt": "2026-12-06T01:46:59+05:45",
+          "latest_update_npt": "2026-12-06T01:46:59+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "The Nation Newspaper"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Finalists emerge for Zenith Bank / Delta Principals’ Cup The Nation Newspaper",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Finalists emerge for Zenith Bank / Delta Principals’ Cup The Nation Newspaper",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "Australian, South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-06T04:39:37+05:45",
+          "latest_update_npt": "2026-12-06T04:39:37+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-06T02:04:59+05:45"
+            },
+            {
+              "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-06T02:04:59+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 7486,
+          "text_excerpt": "By Asif Shahzad, Ariba Shahid and Mubasher Bukhari\nISLAMABAD, Dec 5 (Reuters) - Three foreigners and five Pakistanis were killed after separatist militants attacked Barrick Mining’s huge Reko Diq copper-gold mine project in southwestern Pakistan and took dozens of hostages, authorities said on Saturday.\nPakistan’s Foreign Ministry said the foreigners were an Australian and two South Africans killed in the attack, claimed by the separatist Baloch Liberation Front, a great setback to Islamabad’s military-led efforts to seek international investment in the volatile region’s mines and mineral sectors.\nAll seven attackers and a Pakistani soldier were also killed in a military rescue operation that was launched after the militants attacked the project camp, said a Pakistani government statement. The operation was over after a standoff of about 24 hours, it added.\nBarrick Mining said on Saturday it suspended all operations at its Reko Diq project in Pakistan after confirming eight fatalities. The company said it is working to secure personnel and added that injured colleagues are receiving medical care.\nThe mine, like the region’s deep-water Gwadar port, is guarded by special forces led by Pakistani military troops, officials said.\nAustralia’s Foreign Minister Penny Wong condemned the \"appalling terrorist attack\", in which one citizen was killed.\n\"The Pakistani Government has confirmed that a number of other Australians affected by the attack are now safe,\" Wong said in a statement.",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-06T00:33:24+05:45",
+          "latest_update_npt": "2026-12-06T01:43:12+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-06T01:43:12+05:45"
+            },
+            {
+              "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-06T01:43:12+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 2071,
+          "text_excerpt": "Dec 5 (Reuters) - Anthropic and OpenAI said on Saturday they are speeding up implementation of safeguards on their commercially available and internal AI models to prevent them from being used to attack the cryptography that protects the internet.\nThe move comes after the companies in testing discovered weaknesses in the cryptography, the encoding that keeps data secure.\nIn line with US government guidance, the companies said in a joint statement they strongly support a move to new standards of cryptography called post-quantum cryptography that rely on different math principles and do not share the weaknesses. The weaknesses pose no immediate threat to the public, they said.\nAnthropic and OpenAI said they \"are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.\"\nEarlier this week, the US National Security Agency warned that recent discoveries by leading AI companies posed a \"significant threat\" to cryptographic systems that protect sensitive information across a wide range of digital services.\nOther measures the companies are taking include restricting access to their cryptographic research, tightening security around their most advanced models and withholding details about the methods used to uncover the weaknesses.\nA coalition of major US technology companies, including OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare, called for speedier adoption of advanc",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-05T19:45:22+05:45",
+          "latest_update_npt": "2026-12-05T20:20:46+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-05T20:20:46+05:45"
+            },
+            {
+              "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-05T20:20:46+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-3.txt",
+          "text_chars": 5434,
+          "text_excerpt": "By David Shepardson, Karen Freifeld and Courtney Rozen\nWASHINGTON, Dec 4 (Reuters) - Pressed by skeptical lawmakers about the diversion of advanced AI chips to China, Nvidia CEO Jensen Huang said \"I do not recall\" 138 times and \"I don’t know\" 122 times during closed-door testimony in Congress this week, lawmakers said on Friday as a transcript was released.\nHouse Foreign Affairs Committee Chairman Brian Mast and Select Committee on China Chairman John Moolenaar provided the counts in a statement accompanying the transcript of Tuesday’s interview, which was lightly redacted.\nThe 253-page transcript included 113 references to Alice Huang, a former executive of Singaporean cloud firm Megaspeed with whom Jensen Huang has acknowledged having an affair. US officials have accused her of having links to Chinese intelligence, an allegation Beijing denies. Reuters has been unable to reach her for comment.\nThe lack of answers stood out for Huang, who founded Nvidia in 1993 and has built it into one of the world’s most valuable companies, suggesting he did not have a detailed view of his company’s dealings or was possibly unwilling to discuss them under oath.\nLawmakers are weighing whether Nvidia’s conduct and the flow of its AI chips to China despite US export restrictions warrant tougher controls on the company’s business. Nvidia is a key player in the US-China race to develop advanced AI because its chips power many leading AI systems.\nDespite decades leading the chipmaker and oversee",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-4",
+          "rank": 4,
+          "headline": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-05T20:15:21+05:45",
+          "latest_update_npt": "2026-12-05T20:19:28+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-05T20:19:28+05:45"
+            },
+            {
+              "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdlhrUk1LMmZsTE0zbDVVZzQzNlhRTmVBNE5QVkVnd3VlS1RCSXBKYnRhOXlnUGhmWWpzWGZhajRzM0JXOUVrM19uVnJCeVp3aWJkR2xTM1N4NVpuZHdLSktiOXRfaWhXX1RLVE5sTVZLbks4OU5aSEt2UWt4UWtIWEJzZ2t2alV3eXJTUHlBd1VhZnlQSU1EMVJKeVdlc0hhTXBOVFpUdG1aZ1EtaGlONHk5Z1pwSWd6RW85RUxudnZOVlk?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-05T20:19:28+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-4.txt",
+          "text_chars": 4269,
+          "text_excerpt": "By Raphael Satter\nWASHINGTON, Dec 5 (Reuters) - Web browser makers Google and Mozilla announced on Friday they were in the process of ditching a widely used cryptographic standard following an enigmatic warning from the US National Security Agency that unspecified AI-driven discoveries posed a \"significant threat\" to encryption.\nThe standard is based on elliptic-curve cryptography, which harnesses the mathematical properties of elliptic curves to protect data from eavesdropping or impersonation.\nAlphabet -owned Google, which runs the Chrome browser, said in a blog post that after March 15 any users navigating to a site that uses a digital certificate minted with the help of an elliptic curve called P-256 would be presented with a full-page warning.\nMozilla, the maker of Firefox, said in a post that it too was working to move away from certificates that use P-256, including by replacing browser components that used algorithms derived from the curve, although it provided no time frame for the changes.\nGoogle did not reply to requests for comment. Mozilla said that while it was not providing a cutoff, it was working with certificate authorities to find alternatives to P-256. It said it did not have any inside information on the underlying AI discoveries.\nExperts have looked for clues in the NSA statement, issued on Wednesday, to determine which cryptographic algorithms might be at risk.\nSeveral cryptographers, including Alfred Menezes, a professor emeritus at the University of W",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "Counterpoint Quantitative International Equity ETF (CPQI.N) | Stock Price & Latest News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iWVpPaHp1VWJwSzZ0WUR6V1ZFRU1hUzVpX1FUYWlXaU5aOWFtU0E0Y2xXOTkyNHJxbjJ3SjdUUkkyNnlrZ3RsMUI0Y0pzallDaUxTLXgxT3I?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-06T04:02:37+05:45",
+          "latest_update_npt": "2026-12-06T04:02:37+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Counterpoint Quantitative International Equity ETF (CPQI.N) | Stock Price & Latest News Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Counterpoint Quantitative International Equity ETF (CPQI.N) | Stock Price & Latest News Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "महिला हिंसाविरुद्ध अछाममा अन्तरपालिका भलिबल प्रतियोगिता",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609809/inter-municipal-volleyball-tournament-in-achham-against-violence-against-women",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-05T22:25:13+05:45",
+          "latest_update_npt": "2026-12-05T22:25:13+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "अछाम । अछामको पञ्चदेवल विनायक नगरपालिकाले लैङ्गिक हिंसाविरुद्धको १६ दिने अभियानको अवसरमा ‘अछाम जिल्ला अन्तरपालिकास्तरीय महिला भलिबल खेल’ प्रतियोगिता आयोजना गरेको छ । महिला हिंसाविरुद्धको १६ दिने अभियानका अवसरमा अछामका १० वटै पालिकामा भलिबल प्रतियोगिता",
+          "related": [
+            {
+              "title": "महिला हिंसाविरुद्ध अछाममा अन्तरपालिका महिला भलिबल प्रतियोगिता",
+              "url": "https://khabarhub.com/2026/05/1054977/",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-05T21:53:26+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-1.txt",
+          "text_chars": 2432,
+          "text_excerpt": "महिला हिंसाविरुद्ध अछाममा अन्तरपालिका भलिबल प्रतियोगिता\nसारांश\n- अछाममा महिला हिंसाविरुद्ध १६ दिने अभियानका अवसरमा भलिबल प्रतियोगिता आयोजना गरिएको छ।\n- हिंसा अन्त्यका लागि सबै तह र तप्का एकजुट हुनुपर्नेमा वक्ताहरूले जोड दिए।\n- व्यवहारिक कार्यान्वयन र सचेतनाबाटै हिंसा अन्त्य सम्भव हुने धारणा व्यक्त गरियो।\nअछाम । अछामको पञ्चदेवल विनायक नगरपालिकाले लैङ्गिक हिंसाविरुद्धको १६ दिने अभियानको अवसरमा ‘अछाम जिल्ला अन्तरपालिकास्तरीय महिला भलिबल खेल’ प्रतियोगिता आयोजना गरेको छ । महिला हिंसाविरुद्धको १६ दिने अभियानका अवसरमा अछामका १० वटै पालिकामा भलिबल प्रतियोगिता आयोजना गर्ने पूर्वनिर्धारित कार्यक्रमअनुसार यो वर्ष पञ्चदेवल विनायक नगरपालिकाले प्रतियोगिता आयोजना गरेको हो ।\nप्रतिनिधिसभा सदस्य भरतकुमार स्वारले महिला हिंसाविरुद्ध हुने हिंसा अन्त्य गर्नु हामी सबैको साझा अभियान भएकाले यसलाई सफल बनाउन समाजका सबै तह र तप्का एकजुट भएर लाग्नुपर्ने बताए । कानुन निर्माणले मात्र हिंसा अन्त्य नहुने उल्लेख गर्दै उहाँले व्यावहारिक रूपमा यो कार्यान्वयन गर्नुपर्नेमा जोड दिए । आफूले हिजोका दिनदेखि अछाममा महिला हिंसाविरुद्ध र शिक्षाको परिवर्तनका लागि खबरदारी गर्दै आएको बताउँदै उनले आगामी दिनमा पनि यसको निरन्तरता दिने प्रतिबद्धता व्यक्त गरे ।\nहाम्रो परिवार हिंसामुक्त भए मात्रै समाज हिंसामुक्त हुने भएकाले हिंसा अन्त्यका लागि सुरुवात आफैँबाट गर्नुपर्ने पञ्चदेवल विनायक नगरपालिकाका प्रमुख अम्बिका चलाउनेले बताइन् । महिला र पुरुष एउटै सिक्काका दुई पाटा भएकाले कसैले पनि हिंसा सहेर बस्नु नपर्ने धारणा राखिन्। नगरप्रमुख चलाउनेले महिला परिवर्तनको संवाहक भएकाले राज्यका हरेक तह र निकायमा महिलाको प्रभावकारी उपस्थित हुनुपर्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c8259e3fa20146f098ad3e0bfff830df00b0d2bb6581ec653e820fe768fb93fb"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "T20 International Cricket Series: Nepal ‘A’ thrash Thailand by 76 runs",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/05/578109/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-05T18:14:29+05:45",
+          "latest_update_npt": "2026-12-05T18:16:07+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Khabarhub English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "KATHMANDU: Nepal ‘A’ registered its second consecutive victory in the ongoing Gelephu Men’s T20 International Cricket Series in Bhutan, defeating Thailand by 76 runs on Saturday. Nepal had earlier defeated hosts Bhutan by 99 runs in its opening match to maintain a perfect winning record in the tournament. The defeat ended Thailand’s unbeaten run. Chasing […]",
+          "related": [
+            {
+              "title": "T20 International Cricket Series: Nepal ‘A’ thrash Thailand by 76 runs",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IREMtSmpfcWNqeWRyWXpHT1BKRDNHZ3l0TjlHRjFzN0NsaXZWcDZrQlNyMTVzRzhfdXI3LXU5eGJDNlVMLTAyR05MU1M1Z1ppakJlMmFoU2I?oc=5",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-05T18:16:07+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-2.txt",
+          "text_chars": 1110,
+          "text_excerpt": "KATHMANDU: Nepal ‘A’ registered its second consecutive victory in the ongoing Gelephu Men’s T20 International Cricket Series in Bhutan, defeating Thailand by 76 runs on Saturday.\nNepal had earlier defeated hosts Bhutan by 99 runs in its opening match to maintain a perfect winning record in the tournament. The defeat ended Thailand’s unbeaten run.\nChasing a target of 155 runs set by Nepal, Thailand were bowled out for 78 runs in 17.3 overs. For Nepal, Pratish GC, Abhishek Tiwari and Yuvraj Khatri claimed two wickets each. Rupesh Singh, Santosh Yadav and Dipesh Kandel took one wicket apiece.\nEarlier, after winning the toss and electing to bat at the Gelefu International Cricket Ground, Nepal posted 154 runs for the loss of eight wickets in its allotted 20 overs.\nBibek Kumar Yadav top-scored for Nepal with 45 runs, while Abhishek Tiwari made 24, Pratish GC scored 22 and Arjun Gharti Magar contributed 21. Yuvraj Khatri remained unbeaten on 10. Nepal ‘A’ will take on Bahrain in its third match on Tuesday. Nepal, Thailand, Bhutan, the Maldives and Bahrain are participating in the tournament.\nComment",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "कोशी प्रदेशले जित्यो पुरुष फुटबलको स्वर्ण पदक",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/05/797794/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-05T18:12:09+05:45",
+          "latest_update_npt": "2026-12-05T18:12:09+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Kathmandu Press",
+            "News of Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "जुम्ला । दशौं राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत पुरुष फुटबलको स्वर्ण पदक कोशी प्रदेशले जितेको छ । जुम्लामा भएको फाइनल खेलमा त्रिभुवन आर्मी क्लबलाई ३–१ गोलले पराजित गर्दै कोशी प्रदेशले फुटबलको स्वर्ण पदक जितेको हो । जुम्लास्थित नेपाली सेनाको खेल मैदानमा शनिबार हजारौँ दर्शकहरूको सहभागितामा फाइनल खेल सम्पन्न भएको छ । कोशी प्रदेशले आर्मीलाई ३–१ गोल अन्तरले […]",
+          "related": [
+            {
+              "title": "कोशीले जित्यो पुरुष फुटबलको स्वर्ण",
+              "url": "https://kathmandupress.com/detail/132562",
+              "outlet": "Kathmandu Press",
+              "tier": 3,
+              "published_npt": "2026-12-05T16:44:24+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-3.txt",
+          "text_chars": 1846,
+          "text_excerpt": "जुम्ला ।\nदशौं राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत पुरुष फुटबलको स्वर्ण पदक कोशी प्रदेशले जितेको छ । जुम्लामा भएको फाइनल खेलमा त्रिभुवन आर्मी क्लबलाई ३–१ गोलले पराजित गर्दै कोशी प्रदेशले फुटबलको स्वर्ण पदक जितेको हो ।\nजुम्लास्थित नेपाली सेनाको खेल मैदानमा शनिबार हजारौँ दर्शकहरूको सहभागितामा फाइनल खेल सम्पन्न भएको छ ।\nकोशी प्रदेशले आर्मीलाई ३–१ गोल अन्तरले हराउँदै स्वर्ण पदक जितेको जिल्ला खेलकुद विकास समिति जुम्लाका प्रमुख कविदत्त न्यौपानेले बताए ।\nकडा प्रतिस्पर्धात्मक खेलमा कोशी प्रदेशका लागि विमल पाण्डेले पहिलो हाफको ४३ औँ मिनेटमा पहिलो गोल गर्दै टोलीलाई अग्रता दिलाएका थिए । त्यसको ६ मिनेटपछि ४९ औँ मिनेटमा मिलन राईले गोल थप्दै कोशीको अग्रता दोब्बर बनाए ।\nदोस्रो हाफको ८०औँ मिनेटमा अमित बेसराले तेस्रो गोल गरेपछि कोशीको जित सुनिश्चित भएको थियो । यद्यपि आर्मीका लागि नवीन लामाले ६२औँ मिनेटमा पेनाल्टीमार्फत एक गोल फर्काएका थिए । सेमिफाइनलमा एपीएफलाई पराजित गर्दै दबाब बढाएको त्रिभुवन आर्मी क्लबले कोशी प्रदेश विरुद्ध कडा प्रदर्शन गर्न नसक्दा हार बेहोर्न बाध्य भयो।\nप्रतियोगिताअन्तर्गत पुरुष फुटबलका समूह चरणका खेल मंसिर ८ गतेदेखि सुर्खेतको वीरेन्द्रनगरस्थित प्रदेश रङ्गशालामा सञ्चालन भएका थिए । समूह चरणका खेल सुर्खेतमा सम्पन्न भए पनि सेमिफाइनल र फाइनल चरणका खेल भने जुम्लामा आयोजना गरिएको हो ।\nशनिबार बिहान सम्पन्न तेस्रो स्थानका लागि भएको खेलमा नेपाल पुलिस क्लबलाई पराजित गर्दै सशस्त्र प्रहरी बल (एपीएफ)ले कास्य पदक जितेको थियो ।\n यससँगै दशौं राष्ट्रिय खेलकुद प्रतियोगिताको पुरुष फुटबलतर्फ कोशी प्रदेशले स्वर्ण, आर्मीले रजत र एपीएफले कास्य पदक जितेका छन् ।\nफाइनल खेल हेर्न जुम्ला पुग्नुभएका ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-fa8980230c74020e53046b57aae3d1276ab5d6e0000d36a07525e5bb4c0865e4"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "सेल्टामाथि बार्सिलोनाको ४-१ को फराकिलो जित",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609817/barcelonas-4-1-win-over-celta",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-06T04:51:13+05:45",
+          "latest_update_npt": "2026-12-06T04:51:13+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौँ । स्पेनिस ला लिगा फुटबल अन्तर्गत आइतबार बिहान सम्पन्न खेलमा शीर्ष स्थानमा रहेको बार्सिलोनाले सेल्टामाथि ४–१ गोलको सहज जित दर्ता गरेको छ । खेलको पहिलो हाफमा बार्सिलोनाले अग्रता लिएको थियो । खेलको ४२औँ मिनेटमा गाभीले",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-4.txt",
+          "text_chars": 992,
+          "text_excerpt": "सेल्टामाथि बार्सिलोनाको ४-१ को फराकिलो जित\nसारांश\n- स्पेनिस ला लिगा फुटबलमा बार्सिलोनाले सेल्टालाई ४-१ गोलले पराजित गरेको छ ।\n- बार्सिलोनाका लागि गाभी, एन्थोनी गोर्डन, राफिन्हा (२ गोल) ले गोल गरे ।\n- यस जितसँगै बार्सिलोना शीर्ष स्थानमा यथावत रहेको छ ।\nकाठमाडौँ । स्पेनिस ला लिगा फुटबल अन्तर्गत आइतबार बिहान सम्पन्न खेलमा शीर्ष स्थानमा रहेको बार्सिलोनाले सेल्टामाथि ४–१ गोलको सहज जित दर्ता गरेको छ ।\nखेलको पहिलो हाफमा बार्सिलोनाले अग्रता लिएको थियो । खेलको ४२औँ मिनेटमा गाभीले गोल गर्दै बार्सिलोनालाई १–० को अग्रता दिलाए ।\nदोस्रो हाफमा बार्सिलोनाले थप तीन गोल गर्‍यो। खेलको ५७औँ मिनेटमा एन्थोनी गोर्डनले गोल गर्दै अग्रता दोब्बर बनाए। त्यसपछि राफिन्हाले ६८औँ र ८१औँ मिनेटमा लगातार दुई गोल गरेपछि बार्सिलोनाले ४–० को बलियो अग्रता बनायो ।\nखेल सकिन लाग्दा ८९औँ मिनेटमा सेल्टाका लागि विलियट स्वेडबर्गले एक सान्त्वना गोल फर्काए । बाँकी समयमा थप गोल नहुँदा बार्सिलोनाले ४–१ को जित सुनिश्चित गर्‍यो ।\nयो नतिजासँगै बार्सिलोना लिग तालिकाको शीर्ष स्थानमा यथावत् रहेको छ भने पराजित सेल्टा १५औँ स्थानमा छ ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-423aa1921ee50ac44a8d020a0496d759ca9b680d0626b44eabe0c500b22de813"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "Nepal v Uganda - ICC Men's Cricket World Cup Qualifier Playoff, Match 5 - Cricket Score Centre - Live Cricket Scores",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUG52b1pXdklDZG4yZEVHWGxJQ3plNFZGY2l5czRidUFSdDNMR05YZTVRSEI1MnNDNzB2T1otWFFTZmZheDVKZGhpcTg4cHJWbDdJMXlUY2ZsTXB1UVYyYnVMcnk0WWh6R1dyWF90RnkycVBiQ2lPdGZZU1RISGVFY18wN3lXZw?oc=5",
+          "outlet": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "tier": 3,
+          "published_npt": "2026-12-06T01:13:16+05:45",
+          "latest_update_npt": "2026-12-06T01:13:16+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "ABC News & Headlines – Australian Broadcasting Corporation"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Nepal v Uganda - ICC Men's Cricket World Cup Qualifier Playoff, Match 5 - Cricket Score Centre - Live Cricket Scores ABC News & Headlines – Australian Broadcasting Corporation",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nepal v Uganda - ICC Men's Cricket World Cup Qualifier Playoff, Match 5 - Cricket Score Centre - Live Cricket Scores ABC News & Headlines – Australian Broadcasting Corporation",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-439905f60bdfc95e28a3ab92e822c3a53ae058b14fb135087b8acefa139dbecf",
+          "source_url": "https://www.youtube.com/shorts/nu7ZxlJk2p0",
+          "video_title": "खिया लागेर प्वाल परे पुल, कतै फुत्केका छन् नटबोल्ट",
+          "matched_story_id": "spo-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "Leyton Orient through to third round after shootout win against Port Vale",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqgm3401ye7mo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-06T04:49:03+05:45",
+          "latest_update_npt": "2026-12-06T04:49:03+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Leyton Orient fight back from two goals down in normal time to book their place in the FA Cup third round with a thrilling penalty shootout win over Port Vale.",
+          "related": [
+            {
+              "title": "Leyton Orient through to third round after shootout win against Port Vale",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cqgm3401ye7mo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-06T04:49:03+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 379,
+          "text_excerpt": "Leyton Orient through to third round after shootout win against Port Vale\nThis content is not available in your location.\nThere was an error\nLeyton Orient fight back from two goals down in normal time to book their place in the FA Cup third round with a thrilling penalty shootout win over Port Vale.\nMATCH REPORT: FA Cup - Port Vale 2-2 Leyton Orient\nAvailable to UK users only.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-aa3ce333359bf8b3979e7a2a8e96b6858c6b7213b9d56704f48fd4b1df64f911"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "Chaos, confusion and a game that nearly didn't happen",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-06T04:43:35+05:45",
+          "latest_update_npt": "2026-12-06T04:43:35+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
+          "related": [
+            {
+              "title": "Chaos, confusion and a game that nearly didn't happen",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-06T04:43:35+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 5615,
+          "text_excerpt": "- Published\nIt was a day of confusion and chaos.\nWhen Manchester United's players arrived at Carrington on Saturday to begin preparing for their Premier League home match with Coventry, around 50 supporters were holding a vocal protest at Old Trafford.\nThose fans were voicing their opposition to the club's plans to build a £2bn stadium on land 400 yards away from their current home.\nBut if United officials were relieved at the relative lack of numbers at that event, they soon became aware of a far bigger problem seven miles away at their Carrington training ground.\nScores of fans swarmed round the complex, blocking the exit.\nHead coach Mauricio Pochettino said United's players and coaching staff were stuck on buses for three-and-a-half hours. The Argentine spoke to the fans and pleaded with them to let the players through \"out of respect to Coventry\", who had been told of an issue as they left their team hotel at 13:00 GMT. The fans refused.\nCoventry boss Frank Lampard said afterwards the game was close to being called off, as the Premier League game with Liverpool was in May 2021, when United fans broke Covid protocols by going into Old Trafford before that match to protest against the club's owners.\nEventually, police officers had to clear a path down the narrow lane leading to the training ground, and security staff had to move more protesters close to the stadium to allow the United team bus to complete its journey.\nThe game eventually started at 16:35 GMT, 95 minutes beh",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-0cd8bca5dd02176480a9403e769eb4237186e38bd545c5849da3ad67bf88c348"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "Forest and Brighton both miss chances in goalless draw",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c9p837g6pdx3o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-06T04:31:33+05:45",
+          "latest_update_npt": "2026-12-06T04:31:33+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League.",
+          "related": [
+            {
+              "title": "Forest and Brighton both miss chances in goalless draw",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c9p837g6pdx3o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-06T04:31:33+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 324,
+          "text_excerpt": "Forest and Brighton both miss chances in goalless draw\nThis content is not available in your location.\nThere was an error\nNottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League.\nMATCH REPORT: Nottingham Forest 0-0 Brighton & Hove Albion\nAvailable to UK users only.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-036d72981e5f823289a42df5d4471d284b1092fb36a893f30723365ff4e3e04c"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "Calvert-Lewin double sees Leeds overcome Ipswich",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-06T04:31:16+05:45",
+          "latest_update_npt": "2026-12-06T04:31:16+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
+          "related": [
+            {
+              "title": "Calvert-Lewin double sees Leeds overcome Ipswich",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-06T04:31:16+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 972,
+          "text_excerpt": "Up Next. Leeds fan elated after dominant victory over Coventry. Video, 00:00:45Leeds fan elated after dominant victory over Coventry\n\nFans will start to trust me when Man Utd win games - Pochettino. Video, 00:01:40Fans will start to trust me when Man Utd win games - Pochettino\n\n'A rollercoaster' - France and South Africa react to thrilling finale. Video, 00:01:47'A rollercoaster' - France and South Africa react to thrilling finale\n\nI watched every Brighton game at Dortmund - Gross. Video, 00:02:53I watched every Brighton game at Dortmund - Gross\n\nGreatest catch ever? Man on motorbike takes incredible grab. Video, 00:00:22Greatest catch ever? Man on motorbike takes incredible grab\n\nBehind the scenes at Ipswich Town's new £35m training ground. Video, 00:08:10Behind the scenes at Ipswich Town's new £35m training ground\n\nRed card must be taken into consideration for loss - Pochettino. Video, 00:01:08Red card must be taken into consideration for loss - Pochettino",
+          "extraction_via": "newspaper4k",
+          "img_ids": [
+            "img-a024d98ef9b375b13b5d48e4f41b4462b91f198f80883b64bbbc01614f42b2bc"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "Hull end Bournemouth's unbeaten run with ruthless away victory",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c64gn31kq0ywo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-06T04:30:46+05:45",
+          "latest_update_npt": "2026-12-06T04:30:46+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium.",
+          "related": [
+            {
+              "title": "Hull end Bournemouth's unbeaten run with ruthless away victory",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c64gn31kq0ywo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-06T04:30:46+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 990,
+          "text_excerpt": "Hull end Bournemouth's unbeaten run with ruthless away victory. Video, 00:08:36Hull end Bournemouth's unbeaten run with ruthless away victory\n\nUp Next. Fans will start to trust me when Man Utd win games - Pochettino. Video, 00:01:40Fans will start to trust me when Man Utd win games - Pochettino\n\n'A rollercoaster' - France and South Africa react to thrilling finale. Video, 00:01:47'A rollercoaster' - France and South Africa react to thrilling finale\n\nI watched every Brighton game at Dortmund - Gross. Video, 00:02:53I watched every Brighton game at Dortmund - Gross\n\nGreatest catch ever? Man on motorbike takes incredible grab. Video, 00:00:22Greatest catch ever? Man on motorbike takes incredible grab\n\nBehind the scenes at Ipswich Town's new £35m training ground. Video, 00:08:10Behind the scenes at Ipswich Town's new £35m training ground\n\nRed card must be taken into consideration for loss - Pochettino. Video, 00:01:08Red card must be taken into consideration for loss - Pochettino",
+          "extraction_via": "newspaper4k",
+          "img_ids": [
+            "img-74806532581e1a0d9eb000ca8083b44bd369ea9cf6a916ff9000063c2c43a638"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-d0f34be036da85d6cd8bb98e7db370d6cf96bf04e30659c045419a2cec14a0b0",
+          "source_url": "https://www.youtube.com/shorts/j9tpXGJJgTg",
+          "video_title": "भविष्यमा विश्वकप जित्ने क्रिकेटर उत्पादन गर्ने लक्ष्यसहित प्रशिक्षण केन्द्र सञ्चालनमा",
+          "matched_story_id": "spo-int-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    }
+  ]
+}
