@@ -1,0 +1,29 @@
+Nvidia shares tumble and US markets slide on ongoing AI concerns
+https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss
+
+- Published
+Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.
+The tech-heavy Nasdaq Composite Index closed down 2.4% and the S&P 500 ended the day down about 1.5%. Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.
+Several key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.
+Nvidia's fall comes after the company's chief executive Jensen Huang faced a bruising grilling by a senate committee on Capitol Hill on Thursday.
+Nvidia's shares have also been hit by reports from online news site Semafor, that the chip giant could be delaying the filing of its 10-Q quarterly financial report with the Securities and Exchange Commission, which was due on Friday.
+Later on Friday, Nvidia confirmed it would be filing the report late, citing its board's independent investigation into Huang's affair with Alice Huang, and whether there had been violations of export control rules.
+Other chipmakers also experienced large falls on Friday, with AMD down 8% and Intel down more than 7% by the end of Friday trading.
+A category of data centre companies, known as neocloud firms, saw heavy falls as well. Coreweave plunged more than 12%, while Nebius fell about 11.5%.
+These companies run large warehouses containing expensive computers, which they lease to major AI developers like Anthropic, OpenAI and Meta.
+Kit Rees, investment strategist at Quilter, said there had been plenty of nerves around the tech sector following the Democrats' midterms win last month. In current circumstances, it didn't take much to knock the sector, which then impacted broader US markets, she said.
+"The future of AI depends on whether these companies can generate returns from the amounts they're investing in its development," she said.
+"If the sales aren't coming through as projected, investors will get understandably nervous about whether this will lead to a pullback in investment.
+"There's a lot still at stake when it comes to AI and today's moves show that investors are still very much on edge," she said.
+Kathleen Brooks, research director at XTB, said the reports that OpenAI was not reaching revenue targets was a key issue for investors and highlighted the tension between AI's potential and the current negative cashflow.
+"Of course, AI won't pay off next quarter, or the quarter after that. It will take years, the same way Rome wasn't built in a day. Investors are waking up to the fact that AI is a long-term investment, and isn't a get-rich-quick scheme," she said.
+Cryptocurrencies have also taken a hit, with Bitcoin at a two-year low, after some of the world's biggest tech firms urged organisations to update their encryption systems "as soon as possible" because of concerns about the potential impact of AI.
+Brooks said investor sentiment was being weighed down in part by the fall in crypto, but also by weaker-than-expected employment figures in the US.
+There was a surprise 6,000 fall in US jobs in November, which analysts say will not make the Federal Reserve change its expected rate rise next week.
+"A combination of rate hike fears and AI concerns is causing a rotation into defensive sectors, and consumer staples is the leading performer on US stock markets today. Walmart is higher by nearly two percent as investors look beyond tech," she said.
+Earlier, some Asia stock markets closed lower. The Nikkei 225 in Japan ended trading down 2.7%, while South Korea's Kospi index fell 5%.
+But the FTSE 100 - which has far fewer tech stocks and so is less exposed to the sector's volatility - rose, passing the 11,000 point mark for the first time. It fell back slightly in the afternoon, closing below the milestone but still up on the day.
+AJ Bell said AI concerns had slowed down momentum in the tech sector, and as investors look elsewhere "the UK [was] getting a share of the action".
+Its investment director Russ Mould called the FTSE 100 "an oasis of calm amid all the chaos".
+He said the warnings this week from OpenAI, Anthropic and Cloudflare to upgrade encryption quickly had "unsettled markets", compounded by the reports of OpenAI's missed target.
+"This is exactly the fear the market currently has about the technology – namely that the enormous levels of spending are not in line with the returns it can currently generate," he said.

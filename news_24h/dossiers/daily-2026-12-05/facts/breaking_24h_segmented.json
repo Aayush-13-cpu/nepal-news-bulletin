@@ -1,0 +1,1506 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-05T05:00:44.699960+05:45",
+  "window": {
+    "hours": 24.0,
+    "start_npt": "2026-12-04T05:00:44.699960+05:45",
+    "end_npt": "2026-12-05T05:00:44.699960+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 43,
+    "ok": 43,
+    "dead": [],
+    "entries": 1373,
+    "undated_dropped": 0,
+    "outside_window_dropped": 482,
+    "in_window": 891,
+    "unclassified_dropped": 184,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "Ambassador of Philippines to Nepal pays courtesy calls on Minister Khanal",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89375",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-04T16:27:23+05:45",
+          "latest_update_npt": "2026-12-04T16:32:39+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "ShareSansar",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 4: Non-Resident Ambassador of Philippines to Nepal, Josel Francisco Ignacio, paid a courtesy call on Fore...",
+          "related": [
+            {
+              "title": "Ambassador of Philippines to Nepal pays courtesy calls on Minister Khanal",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYmw4NEpHbjNRRndPcWdCN05XTm5iSUtJaWRKdS1ULUJnd0ppT04yRDNHU3k5T1ZHS1FyaXF2aElXbGc2RnY0YUNoeWpCSlE1UWhWTFR1TU1qMk04N2tiV1o5NUtEYWppbUM1NWgybGFPNWo4ZGFVS1RXYU4tblZRc1M1Q2RKWTNkM1ZlcDRqYm1peWNEU0NhVmVzdUU2TS1SU2dkVFFONG1wSEtZZWJxVHJtMVpVM3pVX1F5N0lCMFI?oc=5",
+              "outlet": "ShareSansar",
+              "tier": 3,
+              "published_npt": "2026-12-04T16:32:39+05:45"
+            },
+            {
+              "title": "Ambassador of Philippines to Nepal pays courtesy calls on Minister Khanal",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52WlhnT3lTQU5LMWJ0THJTa2VRdy1iMnEzU2lXUHREc2ZyalVfZmJSTk5FUlN3VkgzYW9mY2NUbld6VjcyRTNBVHN1S1gzMWlD?oc=5",
+              "outlet": "The Rising Nepal",
+              "tier": 3,
+              "published_npt": "2026-12-04T16:28:58+05:45"
+            },
+            {
+              "title": "Philippine Ambassador pays courtesy call on Foreign Minister Khanal",
+              "url": "https://english.khabarhub.com/2026/04/577995/",
+              "outlet": "Khabarhub English",
+              "tier": 3,
+              "published_npt": "2026-12-04T16:13:24+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 346,
+          "text_excerpt": "Kathmandu, Dec 4: Non-Resident Ambassador of Philippines to Nepal, Josel Francisco Ignacio, paid a courtesy call on Foreign Minister Shisir Khanal.\nDuring the meeting held at the Foreign Ministry today, they exchanged the views on matters of mutual interest to further strengthen bilateral relation and cooperation between the two countries.(RSS)",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e7911feef8da7623c822e6f439ec728d13e31c028e8594d9e7b20fe8185d6fde"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "'Nepal Meteorological Department White Paper, 2026' approved",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89374",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-04T15:35:46+05:45",
+          "latest_update_npt": "2026-12-05T03:39:05+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 4: Minister for Energy, Water Resources, and Irrigation, Biraj Bhakta Shrestha, has approved the 'Nepal M...",
+          "related": [
+            {
+              "title": "'Nepal Meteorological Department White Paper, 2026' approved",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtMVlxeEluTk04MFY4dE1qSnFNQlFFbkctQXNwRnNweWJYUmF1T2tNbVFWY1VXTWFUc0l2bzVGWV9ld2dZYU1ia19CYkpEQjZK?oc=5",
+              "outlet": "The Rising Nepal",
+              "tier": 3,
+              "published_npt": "2026-12-05T03:39:05+05:45"
+            },
+            {
+              "title": "Nepal Meteorological Department White Paper, 2026 approved",
+              "url": "https://english.khabarhub.com/2026/04/577987/",
+              "outlet": "Khabarhub English",
+              "tier": 3,
+              "published_npt": "2026-12-04T15:34:27+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-2.txt",
+          "text_chars": 4219,
+          "text_excerpt": "Kathmandu, Dec 4: Minister for Energy, Water Resources, and Irrigation, Biraj Bhakta Shrestha, has approved the 'Nepal Meteorological Department White Paper, 2026'.\nThe White Paper has the objective of enhancing institutional capacity, modernizing technology, and making the DHM's service delivery more effective.\nThis paper also aims to developing the department as a modern, scientific, research-oriented, and technology-friendly institution, in the context of increasing weather and climate-related risks and the growing importance of reliable early warnings.\nAccording to Minister Shrestha, the White Paper has analyzed the current state, achievements, problems, and challenges of the department and set priorities for upcoming policies, plans, programmes, and investments.\n\"The White Paper has prioritized the expansion and modernization of the weather observation network, upgrading the numerical weather prediction system, developing high-capacity computing infrastructure, and AI-based forecasting systems,\" Minister Shrestha said, adding that a plan has been forwarded in the White Paper for gradually expanding the current three-day weather forecasting to cover seven days' forecast.\nThe national climate service framework implementation and the strengthening of the multi-hazard early warning system have been included in the white paper. This is expected to make forecasting and preparing for weather-related risks like floods, landslides, heavy rainfall, droughts, and cold waves more ef",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8a7004b532f58e287b39a195c2e36cf830276edcab7063ed50b0932ba972d7b0"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "अनुदानको नाममा ठगी आरोपमा पूर्वसांसद राजवंशी पक्राउ",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/04/797669/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-04T19:33:48+05:45",
+          "latest_update_npt": "2026-12-04T19:33:48+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "News of Nepal",
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौं । सरकारी सहुलियत तथा अनुदान मिलाइदिने भन्दै ठगी गरेको आरोपमा पूर्वसांसद अमृतलाल राजवंशी पक्राउ परेका छन्। केन्द्रीय अनुसन्धान ब्युरो (सीआईबी)का अनुसार राजवंशीलाई झापाबाट पक्राउ गरिएको हो। उनी २०७९ सालमा नेकपा एमालेबाट समानुपातिक सांसद बनेका थिए भने यसअघि नेपाली कांग्रेसबाट पनि सांसद बनेका थिए। यसअघि प्रहरीले ठगी प्रकरणमा चार जनालाई पक्राउ गरेको थियो। उनीहरूमाथि अनुसन्धान […]",
+          "related": [
+            {
+              "title": "ठगी आरोपमा पूर्वसांसद अमृतलाल राजवंशी पक्राउ",
+              "url": "https://www.onlinekhabar.com/2026/12/2070828/former-mp-amrutlal-rajbanshi-arrested-on-fraud-charges",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-04T19:03:05+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-3.txt",
+          "text_chars": 486,
+          "text_excerpt": "काठमाडौं ।\nसरकारी सहुलियत तथा अनुदान मिलाइदिने भन्दै ठगी गरेको आरोपमा पूर्वसांसद अमृतलाल राजवंशी पक्राउ परेका छन्।\nकेन्द्रीय अनुसन्धान ब्युरो (सीआईबी)का अनुसार राजवंशीलाई झापाबाट पक्राउ गरिएको हो। उनी २०७९ सालमा नेकपा एमालेबाट समानुपातिक सांसद बनेका थिए भने यसअघि नेपाली कांग्रेसबाट पनि सांसद बनेका थिए।\nयसअघि प्रहरीले ठगी प्रकरणमा चार जनालाई पक्राउ गरेको थियो। उनीहरूमाथि अनुसन्धान गर्ने क्रममा राजवंशीको समेत संलग्नता देखिएपछि पक्राउ गरिएको सीआईबीले जनाएको छ।\nतपाईंको विचार लेख्नुहोस्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-94fc46081f804bbe9f951b0bb613e58643234ad48667dd54a455c5281ccf322d"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "दोहा फोरममा सहभागी हुन परराष्ट्रमन्त्री शिशिर खनाल कतार प्रस्थान, २२ गते फर्किने",
+          "lang": "ne",
+          "url": "https://bizmandu.com/content/20261204184640.html",
+          "outlet": "Bizmandu",
+          "tier": 3,
+          "published_npt": "2026-12-04T18:46:40+05:45",
+          "latest_update_npt": "2026-12-04T18:46:40+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Bizmandu",
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौं। परराष्ट्रमन्त्री शिशिर खनाल दोहा फोरमको २४औं संस्करणमा सहभागी हुन शुक्रबार कतार गएका छन्। परराष्ट्र मन्त्रालयका अनुसार मन्त्री खनालले फोरम उद्‍घाटन समारोहमा सहभागी हुनुका साथै विश्वव्यापी तथा क्षेत्रीय शासन व्यवस्था, बहुपक्षीयता, श्रम आप्रवासन र व्यवस्थित तथा मर्यादित कामसम्बन्धी विभिन्न सत्रमा सहभागिता जनाउने तालिका छ। दोहा फोरम विश्वका राष्ट्र तथा सरकार प्रमुख, परराष्ट्रमन्त्री, कूटनीतिज्ञ, अन्तर्राष्ट्रिय संस्थाका […] The post दोहा फोरममा सहभागी हुन परराष्ट्रमन्त्री शिशिर खनाल कतार प्रस्थान, २२ गते फर्किने appeared first on BIZMANDU .",
+          "related": [
+            {
+              "title": "दोहा फोरममा सहभागी हुन परराष्ट्रमन्त्री खनाल कतार प्रस्थान",
+              "url": "https://www.onlinekhabar.com/2026/12/2070740/foreign-minister-khanal-departs-for-qatar-to-participate-in-doha-forum",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-04T17:59:30+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-4.txt",
+          "text_chars": 916,
+          "text_excerpt": "काठमाडौं। परराष्ट्रमन्त्री शिशिर खनाल दोहा फोरमको २४औं संस्करणमा सहभागी हुन शुक्रबार कतार गएका छन्।\nपरराष्ट्र मन्त्रालयका अनुसार मन्त्री खनालले फोरम उद्‍घाटन समारोहमा सहभागी हुनुका साथै विश्वव्यापी तथा क्षेत्रीय शासन व्यवस्था, बहुपक्षीयता, श्रम आप्रवासन र व्यवस्थित तथा मर्यादित कामसम्बन्धी विभिन्न सत्रमा सहभागिता जनाउने तालिका छ।\nदोहा फोरम विश्वका राष्ट्र तथा सरकार प्रमुख, परराष्ट्रमन्त्री, कूटनीतिज्ञ, अन्तर्राष्ट्रिय संस्थाका प्रतिनिधि, नीतिनिर्माता, विज्ञ तथा सञ्चारकर्मी सहभागी हुने महत्त्वपूर्ण अन्तर्राष्ट्रिय मञ्च हो। फोरममा विश्वव्यापी चुनौती र साझा सरोकारका विषयमा छलफल हुने गरेको छ।\nकतारको राजधानी दोहामा शनिबारदेखि तीन दिनसम्म चल्ने फोरम यसपालि ‘रिडिफाइनिङ ग्लोबल ट्रष्ट’ विषयमा केन्द्रित हुनेछ।\nकतार भ्रमणका क्रममा मन्त्री खनालले उच्चस्तरीय द्विपक्षीय भेटवार्ता गर्नुका साथै दोहामा रहेका नेपाली समुदायसँग अन्तरक्रिया गर्ने तालिका रहेको मन्त्रालयले जनाएको छ। मन्त्री खनाल २२ गते स्वदेश फर्कने तालिका छ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e5a0e87a6c2a05fdd73760d58100342d39305db8cc022de6d9e76bd3aeaa9fb9"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "Prachanda says foreign influence is weakening nationalism in Nepal’s education sector",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/prachanda-foreign-weakan-nationalism.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-04T17:33:54+05:45",
+          "latest_update_npt": "2026-12-04T17:33:54+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 4 Nepali Communist Party (NCP) coordinator Pushpa Kamal Dahal ‘Prachanda’ has expressed concern that growing foreign pressure and interference in Nepal’s education sector are weakening students’ sense of nationalism, patriotism and love for the country. Speaking at the inauguration of buildings at Janakalyan Secondary School in Ghartichhap and Gokule Secondary School in Mahabharat […] The post Prachanda says foreign influence is weakening nationalism in Nepal’s education sector appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Prachanda says foreign influence is weakening nationalism in Nepal’s education sector",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fa2x2WTYybWFhekpldGItWS12ZVNDTUtmN0dOYmltOFlTYmMzZUp3WjB3UjM0Nkx1NVNlcWNlalJTZzZxSWI2NlVEdXVKOGRQdDZtczB3azZuZ3dlemVQRGpKdlJyd0NpaHgyV3BaSzExOHAzOGVfVHhZSE5PNkE?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-04T17:33:54+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-5.txt",
+          "text_chars": 1760,
+          "text_excerpt": "Kathmandu, December 4\nNepali Communist Party (NCP) coordinator Pushpa Kamal Dahal ‘Prachanda’ has expressed concern that growing foreign pressure and interference in Nepal’s education sector are weakening students’ sense of nationalism, patriotism and love for the country.\nSpeaking at the inauguration of buildings at Janakalyan Secondary School in Ghartichhap and Gokule Secondary School in Mahabharat Rural Municipality of Kavrepalanchok on Friday, Prachanda accused foreign-funded schools of undermining Nepal’s national sovereignty and distinct identity instead of fostering patriotic values among students.\nHe said foreign pressure and interference in the education sector were being used to mislead students in line with various interests, stressing the need for serious attention to the issue.\nDescribing the country’s current political situation as serious and complex, Prachanda also referred to the protests of September 8 and 9, 2025, and the general elections, suggesting that both had involved foreign interference.\nHe said he was holding discussions with various political parties to address what he described as foreign intervention and attempts to mislead students.\nPrachanda said he had initiated a new round of political dialogue with leaders from the Nepali Congress, CPN-UML, Madhes-based parties and like-minded leaders within the Rastriya Swatantra Party.\nAccording to him, the discussions have focused on strengthening community and social education, while prioritising patrio",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-247a9623f6a5f5a09eaa23d0d27b53e9e7c6ca139520b17b5ff10f82b55c035a"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-05T02:59:42+05:45",
+          "latest_update_npt": "2026-12-05T02:59:42+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+          "related": [
+            {
+              "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+              "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-05T02:59:42+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-1.txt",
+          "text_chars": 4534,
+          "text_excerpt": "- Published\nNvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.\nThe tech-heavy Nasdaq Composite Index closed down 2.4% and the S&P 500 ended the day down about 1.5%. Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.\nSeveral key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.\nNvidia's fall comes after the company's chief executive Jensen Huang faced a bruising grilling by a senate committee on Capitol Hill on Thursday.\nNvidia's shares have also been hit by reports from online news site Semafor, that the chip giant could be delaying the filing of its 10-Q quarterly financial report with the Securities and Exchange Commission, which was due on Friday.\nLater on Friday, Nvidia confirmed it would be filing the report late, citing its board's independent investigation into Huang's affair with Alice Huang, and whether there had been violations of export control rules.\nOther chipmakers also experienced large falls on Friday, with AMD down 8% and Intel down more than 7% by the end of Friday trading.\nA category of data centre companies, known as neocloud firms, saw heavy falls as well. Coreweave plunged more than 12%, while Nebius fell about 11.5%.\nThese companies run large warehouses containing expensive ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-ce9d2bc56e09f2cfeb5e4a1bdf68197a960ca20a0b9eabb40df08ad386861406"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-05T02:58:36+05:45",
+          "latest_update_npt": "2026-12-05T02:58:36+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+          "related": [
+            {
+              "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-05T02:58:36+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-2.txt",
+          "text_chars": 3554,
+          "text_excerpt": "- Published\nUS President Donald Trump has issued a strong defence of Jensen Huang, the morning after the Nvidia boss was grilled by several lawmakers in Congress.\nHe said that after watching Huang's hearing with the Senate banking committee on Thursday, he saw \"nothing criminal, certainly\", adding \"I'd hate to see what would happen to Nvidia without him\".\nThe president made the comments outside the White House on his way to Arizona to visit a manufacturing plant for chips, which he called \"the most powerful weapon in the world\".\nHis support for Huang clashes with the criticism from lawmakers on Capitol Hill, where senators from across the aisle accused the tech boss of recklessly risking national security.\nHuang's appearance in Congress on Thursday was his second congressional hearing this week, after a private closed-door meeting in the House of Representatives on Tuesday.\nHe was summoned by lawmakers to answer questions about his affair with Alice Huang, a suspected Chinese spy, and what role their relationship might have played in China receiving Nvidia's most advanced chips, despite export controls.\nHuang said on Thursday that he did \"believe computers are being smuggled with our chips in it\", but argued it was a result of the complexity of the supply chain.\nTrump, who intervened to help Huang return to the helm of Nvidia after he resigned over the scandal, continued his defence of Huang, saying: \"We have to protect our brilliant people because we don't have too many of t",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-710ea4dc80d7b7d5c7c833e8ec208ca7adb0463d7f1290a4de0d031418542f25"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-04T23:47:38+05:45",
+          "latest_update_npt": "2026-12-04T23:47:38+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails Reuters",
+          "related": [
+            {
+              "title": "Iran-linked hackers steal US inmate data, send bomb threats to jails",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlI5Y3pCaWNGdjJUMk5hVDhud1o3RFJ5RmpKMlRWQUFZVFA0cTlEbXlBNzFsUUZEamoxVjJObE9FLWNqNGhWMUh1enB3eHYtX05UVURCWENUekFCX3MzNl9VOTJSQnc2NHo3YzRPelM5NjJCVTZTcUtzOVNjQXE1WWVmVTBLQUo2eUNmUlpPZDVYcFg5c2tyNk5jd0t4cUVtYlp6cHhCVmFQVVdPaFZN?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-04T20:14:41+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "President Lamichhane stresses party discipline",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89379",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-04T22:05:12+05:45",
+          "latest_update_npt": "2026-12-04T22:15:33+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Nepalnews.com",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Sunsari, Dec 4: President of the Rastriya Swatantra Party (RSP), Rabi Lamichhane, has stressed the need for discipline,...",
+          "related": [
+            {
+              "title": "President Lamichhane stresses party discipline",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRFVORlpyQWtvbHRET2RsN2FrT0RqQWtLVUZPN283d0dHRHJ2ZklKWW9Hd2xheU9uaXpBUndSbjZfODAzM2EtcFlOeXlCdlF3Ym1YNkExMXRCOEFFQkJhSVhieUVhTGpiTlN4TXcxMkxGWGFMbkF2bkVCUGZ1RC1KWk1XSURlbjRxTXA5RkJlakxoZw?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-04T22:15:33+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-4.txt",
+          "text_chars": 1125,
+          "text_excerpt": "Sunsari, Dec 4: President of the Rastriya Swatantra Party (RSP), Rabi Lamichhane, has stressed the need for discipline, good governance and political culture in RSP so that it would fulfill people's expectation.\nPresident Lamichhane said it during a two-day Koshi provincial orientation in Dharan on Friday. The words and actions of political leaders and cadres should not contradict, he said, adding that people were closely observing party activities. So, the agenda for change should be reflected in behaviour.\nAccording to Lamichhane, leadership itself requires strict adherence to discipline. The person, organization and nation lacking discipline fail to reach destination, he argued.\nGood governance and corruption control are major agenda of RSP, he said, expressing worry over non-implementation of party's past commitments. Service delivery needs to be free of hassles, he added.\nMoreover, the RSP president viewed discussion and consensus among political parties is essential to reduce election in view of nation's economy.\nHe disclosed that efforts were on to hold an all-party meeting on election spending. (RSS)",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-bf9bcfc4966880a308c18624b30e969dda9ac5b5dc7fb6364045c10ef0332d4e"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-04T20:44:42+05:45",
+          "latest_update_npt": "2026-12-04T20:44:42+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Economists had expected the economy to add 90,000 in the month.",
+          "related": [
+            {
+              "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-04T20:44:42+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-5.txt",
+          "text_chars": 2273,
+          "text_excerpt": "- Published\nThe US unexpectedly shed 6,000 jobs in November while the unemployment rate fell to 4%, according to new data.\nEconomists polled by Bloomberg and Reuters had expected the economy to add 90,000 jobs last month.\nExperts said the data painted a complicated picture of the US economy ahead of next week's Federal Reserve meeting.\nThe Fed is widely expected to raise interest rates, after holding steady last month despite high inflation.\nIn November overall, jobs were added in health care and manufacturing, while jobs were lost in transportation and warehousing and retail trade.\nWhile the fall in the unemployment rate - from 4.1% in October - was welcomed, experts said the downward revision of the number of jobs added over September and October was a concern.\nThe US economy added 78,000 fewer jobs over those two months than previously reported, according to the Bureau of Labor Statistics.\nKit Rees, investment strategist at Quilter, said that indicated \"all might not be as well with the US labour market as was previously thought, in spite of the unemployment rate paradoxically ticking down to 4%\".\nShe believes the Federal Reserve is still likely to raise interest rates at its final meeting for the year, but Friday's data \"clouds what is already a complicated picture and will give some members pause for thought\".\nThe Fed will be watching the jobs market for any signs of weakness \"incredibly closely\" from here.\n\"For now, hiring is on hold, but so are layoffs, and the Fed wil",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-3c364184a75944c269b4bcdcad3da1ce39ae83280170fbf74e89d362153c3c26"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-3446b0e93a0a48d9757974ddd4d7044a58b78842e88dc8ccf9b2d7a69d612517",
+          "source_url": "https://www.youtube.com/shorts/i6Cv2mtYlQg",
+          "video_title": "Hezbollah supporters hold 'day of rage' rally against government",
+          "matched_story_id": "pol-int-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "वीरगञ्ज महानगरले युवालाई दुई लाखसम्म ब्याज अनुदानको ऋण दिने",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/04/1054693/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-04T21:50:59+05:45",
+          "latest_update_npt": "2026-12-04T21:50:59+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "पर्सा – वीरगञ्ज महानगरपालिकाले युवालाई स्वरोजगार बनाउन दुई लाख रूपैयाँसम्म ब्याज अनुदानको सहुलियतपूर्ण ऋण उपलब्ध गराउने भएको छ । सानो पुँजी र आर्थिक अभावका कारण व्यवसाय सुरु गर्न नसकेका युवा तथा नयाँ उद्यमीलाई आफैँ उद्यमी र रोजगारदाता बन्न प्रेरित गर्ने उद्देश्यले कार्यक्रम सञ्चालन गर्न लागिएको नगरप्रमुख राजेशमान सिंहले जानकारी दिए । कार्यक्रमअन्तर्गत बिना धितो अधिकतम […]",
+          "related": [
+            {
+              "title": "वीरगञ्ज महानगरले युवालाई दुई लाखसम्म ब्याज अनुदानको ऋण दिने",
+              "url": "https://www.onlinekhabar.com/2026/12/2070902/birgunj-metropolitan-city-to-provide-interest-subsidized-loans-of-up-to-rs-200000-to-youth",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-04T21:25:08+05:45"
+            },
+            {
+              "title": "वीरगञ्ज महानगरले युवालाई दुई लाखसम्म ब्याज अनुदानको ऋण दिने",
+              "url": "https://www.ratopati.com/story/609642/birgunj-metropolitan-city-to-provide-interest-subsidized-loans-of-up-to-rs-200000-to-youth",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-04T21:08:22+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 1794,
+          "text_excerpt": "पर्सा – वीरगञ्ज महानगरपालिकाले युवालाई स्वरोजगार बनाउन दुई लाख रूपैयाँसम्म ब्याज अनुदानको सहुलियतपूर्ण ऋण उपलब्ध गराउने भएको छ ।\nसानो पुँजी र आर्थिक अभावका कारण व्यवसाय सुरु गर्न नसकेका युवा तथा नयाँ उद्यमीलाई आफैँ उद्यमी र रोजगारदाता बन्न प्रेरित गर्ने उद्देश्यले कार्यक्रम सञ्चालन गर्न लागिएको नगरप्रमुख राजेशमान सिंहले जानकारी दिए ।\nकार्यक्रमअन्तर्गत बिना धितो अधिकतम दुई लाख र धितोमा आधारित अधिकतम रु २० लाखसम्म ऋण लिन सकिनेछ । ऋणको ब्याज महानगरपालिकाले शतप्रतिशत अनुदानका रूपमा उपलब्ध गराउनेछ ।\nमहानगरपालिकाले यसका लागि ‘सहुलियतपूर्ण ऋणमा उद्यम व्यवसायका लागि ब्याज अनुदानसम्बन्धी कार्यविधि, २०८३’ तयार गरेको छ । कार्यविधिअनुसार महानगर क्षेत्रभित्र स्थायी बसोबास गर्ने इच्छुक उद्यमी तथा व्यवसायीबाट प्रस्ताव आह्वान गरी योग्य आवेदक छनोट गरिनेछ । छनोट भएका आवेदकलाई ऋणका लागि बैंकमा सिफारिस गरिनेछ ।\nनगरप्रमुख सिंहका अनुसार कृषि, पर्यटन, साना तथा मझौला उद्यम, महिला उद्यमशीलता र स्वरोजगारमूलक व्यवसाय सञ्चालन गर्न चाहनेलाई प्राथमिकता दिइनेछ । बिना धितो ऋणको अवधि अधिकतम पाँच वर्ष र धितोमा आधारित ऋणको अवधि अधिकतम १० वर्ष तोकिएको छ ।\nयसैबीच, वीरगञ्ज महानगरपालिकाले आगामी मङ्सिर २५ गतेदेखि साझा बस सेवा सञ्चालन गर्ने भएको छ । सार्वजनिक यातायातलाई व्यवस्थित, सहज र सर्वसुलभ बनाउने उद्देश्यले वीरगञ्जसहित कलैया उपमहानगरपालिका, जितपुरसिमरा उपमहानगरपालिका र परवानीपुर गाउँपालिकाको सहकार्यमा सेवा सञ्चालन गर्न लागिएको हो ।\nप्रस्तावित बस सेवा वीरगञ्जको मितेरी पुलदेखि घण्टाघरसम्म सिमरा, जितपुर, ठेडाहा, सोकनपुर, मिलनचोक, पर्सा चोक, बसडिलवा, ड्राइपोर्ट र परवानीपुर हुँदै सञ्चालन गर्ने योजना छ ।\nसेवाको दीर्",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "टिपरमा मोटरसाइकल ठोक्किँदा दाजुभाइको मृत्यु",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/04/1054690/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-04T21:20:40+05:45",
+          "latest_update_npt": "2026-12-04T21:20:40+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "सिरहा – सिरहाको मिर्चैयामा सडकमा बिग्रिएर रोकिराखेको टिपरमा दुई वटा मोटरसाइकल ठोक्किँदा दाजुभाइको मृत्यु भएको छ । दुर्घटनामा एक जना घाइते भएका छन् । शुक्रबार साँझ मिर्चैया नगरपालिका–७ स्थित बाबा पेट्रोल पम्प नजिकै कटारी–मिर्चैया सडक खण्डमा दुर्घटना भएको हो । दुर्घटनामा मिर्चैया नगरपालिका–७ का २६ वर्षीय मुस्लिम शेख र उनका भाइ २४ वर्षीय तस्लिम शेखको […]",
+          "related": [
+            {
+              "title": "टिपरमा दुई वटा मोटरसाइकल ठोक्किँदा दाजुभाइकाे मृत्यु",
+              "url": "https://www.ratopati.com/story/609636/brothers-die-after-two-motorcycles-collide-with-a-tipper",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-04T20:36:32+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 1067,
+          "text_excerpt": "सिरहा – सिरहाको मिर्चैयामा सडकमा बिग्रिएर रोकिराखेको टिपरमा दुई वटा मोटरसाइकल ठोक्किँदा दाजुभाइको मृत्यु भएको छ । दुर्घटनामा एक जना घाइते भएका छन् ।\nशुक्रबार साँझ मिर्चैया नगरपालिका–७ स्थित बाबा पेट्रोल पम्प नजिकै कटारी–मिर्चैया सडक खण्डमा दुर्घटना भएको हो । दुर्घटनामा मिर्चैया नगरपालिका–७ का २६ वर्षीय मुस्लिम शेख र उनका भाइ २४ वर्षीय तस्लिम शेखको मृत्यु भएको प्रहरीले जनाएको छ ।\nप्रहरीका अनुसार बिग्रिएर सडकमा रोकिराखेको प्रदेश २–०३–००१ ख ०२९६ नम्बरको टिपरमा पछाडिबाट कोशी प्रदेश ०५–००२ प ३९८४ र मधेस प्रदेश ०१–००४ प ५४६० नम्बरका दुई मोटरसाइकल ठोक्किएका थिए ।\nदुर्घटनामा गम्भीर घाइते भएका तीनै जनालाई उपचारका लागि नजिकैको स्वास्थ्य संस्थामा लगिएको थियो । उपचारका क्रममा मुस्लिम र तस्लिमको मृत्यु भएको प्रहरीले जनाएको छ । दुर्घटनामा अर्को मोटरसाइकलका चालक २७ वर्षीय फुलसान शेख घाइते भएका छन् । उनको स्थानीय अस्पतालमा उपचार भइरहेको छ ।\nघटनापछि आक्रोशित स्थानीयले टायर बालेर सडक अवरुद्ध गरेका छन् । सडक अवरुद्ध हुँदा दर्जनौँ सवारीसाधन रोकिएका छन् भने सयौँ यात्रु अलपत्र परेका छन् । घटनाबारे थप अनुसन्धान भइरहेको इलाका प्रहरी कार्यालय मिर्चैयाले जनाएको छ ।\nप्रतिक्रिया",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "खुला नाकाबाट केरा भित्रिँदा नेपाली किसान मर्कामा",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609637/nepali-farmers-suffer-as-bananas-enter-through-open-border-crossings",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-04T20:39:43+05:45",
+          "latest_update_npt": "2026-12-04T20:39:43+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "चितवन। केराको उत्पादनमा आत्मनिर्भर बन्दै गएको नेपालमा खुला नाकाबाट केरा भित्रिएपछि नेपाली किसान मर्कामा परेका छन्। पछिल्लो १५ दिनदेखि खुला नाकाबाट अवैध रूपमा केरा आयात भइरहेको किसानको गुनासो छ। नेपाल केरा उत्पादक महासङ्घका अध्यक्ष विष्णुहरि पन्तका",
+          "related": [
+            {
+              "title": "खुला नाकाबाट केरा भित्रिँदा नेपाली किसान मर्कामा",
+              "url": "https://www.onlinekhabar.com/2026/12/2070775/nepali-farmers-suffer-as-bananas-enter-through-open-border-crossings",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-04T18:33:12+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 2219,
+          "text_excerpt": "खुला नाकाबाट केरा भित्रिँदा नेपाली किसान मर्कामा\nचितवन। केराको उत्पादनमा आत्मनिर्भर बन्दै गएको नेपालमा खुला नाकाबाट केरा भित्रिएपछि नेपाली किसान मर्कामा परेका छन्। पछिल्लो १५ दिनदेखि खुला नाकाबाट अवैध रूपमा केरा आयात भइरहेको किसानको गुनासो छ।\nनेपाल केरा उत्पादक महासङ्घका अध्यक्ष विष्णुहरि पन्तका अनुसार त्रिवेणी नाकालगायत खुला नाकाबाट केरा भित्रिने गरेको छ । स्थानीय किसान र व्यवसायीको मिलेमतोमा केरा आयात भइरहेको उनले जानकारी दिए। “खुला नाकाबाट अवैध रूपमा केरा आयात भएको सूचना आएको छ । हामी निगरानी गरिरहेका छौँ”, उनले भने। अवैध रूपमा आयात भएको केराका कारण नेपाली केरा खेती गर्ने किसानमा जैविक सुरक्षाको चिन्ता बढेको उनको भनाइ छ।\nअहिले नेपाललाई आवश्यक पर्ने केरा स्वदेशमै उत्पादन हुँदै आएको छ। आयातित केराबाट रोग सर्न सक्ने जोखिम रहेको उनले बताए।\nकेरा उत्पादक सङ्घ चितवनका अध्यक्ष घननाथ महतोले आयातित केराका कारण नेपाली उत्पादनले बजार पाउन छाडेको बताए। उनका अनुसार अहिले स्थानीय केराको बिक्री घटेको छ ।\n“आयातित केराका कारण नेपाली केराको बजार खस्किन थालेको छ”, उनले भने। स्वदेशी केराले पहिलेको तुलनामा उचित मूल्य नपाउने र बजारसमेत खुम्चिने अवस्था आएपछि किसान चिन्तित बनेका उनले बताए।\nकेरा आयात हुँदा जैविक सुरक्षामा चुनौती थपिने भन्दै उहाँले सतर्कता अपनाउन सबैलाई आग्रह गरे। अहिले चितवनमा उत्पादित केरा जिनाइन जातको प्रतिकोसा रु तीनदेखि चार र मालभोग केरा प्रतिकोसा रु चारदेखि पाँचमा बिक्री भइरहेको छ ।\nकिसानले चिनीचम्पा केरा एक घारीको रु पाँच सयदेखि छ सयसम्ममा बिक्री गर्दै आएका छन्। एउटा घारीमा एक सयदेखि दुई सयसम्म कोसा फल्ने गर्दछ । प्रतिकोसा रु नौसम्म बिक्री हुँदै आएको केराको मूल्य पछिल्लो एक म",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-65469e93022c156ee99808145bb9e592a65887a3fd4594356d6c4094050217aa"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "The Past Foretold",
+          "lang": "en",
+          "url": "https://nepalitimes.com/the-past-foretold-3",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-04T09:29:31+05:45",
+          "latest_update_npt": "2026-12-04T09:29:31+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "As the country heads to local elections in 2027, three issues will dominate: corruption, jobs, and inflation",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-4.txt",
+          "text_chars": 3767,
+          "text_excerpt": "Before the March election and six months after the youth protest in September last year, a majority of Nepalis in a public opinion poll said Nepal was ‘heading the wrong way’.\nThe Survey of the Nepali People showed that seven in ten respondents expressed deep pessimism about the direction the country was headed. Just over 17% said Nepal was going the right way, and this was down from 65% in 2020.\nAsked about what concerned them most, respondents in January this year listed: corruption, jobs, and inflation -- in that order. \nThe Survey was conducted by Interdisciplinary Analysts and The Asia Foundation. Although the poll was conducted pre-election, its findings could be useful for parties, including the governing RSP, to gauge the public pulse before municipal and provincial elections scheduled for next year.   \nEven though this survey was carried out before the 5 March election, it carried significant political weight. When a large proportion of citizens say the country is moving in the wrong direction, the odds for an anti-incumbency vote rise sharply. The three main parties, NC, UML and the ex-Maoists had governed the country for up to 30 years, and ignored the writing on the wall, allowing RSP to win 182 of the 275 seats in Parliament.\nLOOKING AHEAD\nToday, internal power struggles within the three legacy parties and the obsolescence of their aging leadership mean that RSP retains its popularity as the country prepares for local elections.\nIn general, the level of public op",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-995f368b8c372bf2f99b6a9c25c2816e941413b3c19d0f94458c07604391b039"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "How the Nvidia scandal exposes Chinese access to US chips",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qUm5jLUE5VnRiNGxmd01XQ1RhOGt1U09sRHViZFVFSTNXcjhCTVZ0T2dmM05TajNvU1hhQXFIelFWMndJWTBOeV81U3ZqTFlmbzBKSjNFS0ppcmpEYy1aUQ?oc=5",
+          "outlet": "Technology Khabar",
+          "tier": 3,
+          "published_npt": "2026-12-05T01:29:24+05:45",
+          "latest_update_npt": "2026-12-05T01:29:24+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Technology Khabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "How the Nvidia scandal exposes Chinese access to US chips Technology Khabar",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "How the Nvidia scandal exposes Chinese access to US chips Technology Khabar",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-cd7295358fda0e7b40006cd980aeb2207346a42b6aa8c419da317e9d6768905f",
+          "source_url": "https://www.youtube.com/shorts/-qltC6X1AVg",
+          "video_title": "लगानी सम्मेलन विभिन्न मोडलमा लगानी गर्न लगानीकर्तालाई माध्यम बन्छ : विरेन्द्रराज पाण्डे",
+          "matched_story_id": "eco-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "Oil falls after US employment declines, crude inventories build",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-05T02:01:22+05:45",
+          "latest_update_npt": "2026-12-05T02:01:22+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Oil falls after US employment declines, crude inventories build Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Oil falls after US employment declines, crude inventories build Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "UK energy watchdog approves long-duration renewable power storage projects",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdFhtc0ExdEhhWXJEdHo5eU5qOHBqczc5bzJDbU1zVVFHTlRsNEl2VS10cGlaZXJ4bXljUzR3MlV4QkQ4VUt1YkRVZWszaGRab1d2b2Z2b0pLSlFpVHFCTW0zRE1tSFRDY3F2bjhpWm9zeTRtMWZvVWtvQ2puRlpGdTJVNTY1Y3RtZXZXYmxfZmp3RGVkN19OYU0tcWQ5Y0I4aHVGTVlTOUFoOVVIXy1fWWdWMkZmd29YcEFObnFpSlhjeWp3?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-05T01:12:43+05:45",
+          "latest_update_npt": "2026-12-05T01:12:43+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "UK energy watchdog approves long-duration renewable power storage projects Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "UK energy watchdog approves long-duration renewable power storage projects Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "Hungary reassesses Russian-backed Paks nuclear project amid energy shift",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQkxsa2ZDdGpIUzRHUVBGTWM3czkxb3NfbHFCVDdmZ1kyXzBkcnItUVQybkNPaVVzV3ZsS3piUV8yMjB4aFc5VUNfek5IX3BaSDdOZFVieTJLRmpRLXNtWUZwWVdIY1hjdnVOdFJjY0Fpc0dyVi1mSnVsQy1peFBWQUdFaDN2Mlh3ZXg0eVV4aUpwcDBJeHZ3LXJyMlRvYjdWZXU4TDlQMW52VVcwWUFmZDJwR004ZDBUWkZtdkxqWGxydw?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-04T23:45:42+05:45",
+          "latest_update_npt": "2026-12-04T23:45:42+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Hungary reassesses Russian-backed Paks nuclear project amid energy shift Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Hungary reassesses Russian-backed Paks nuclear project amid energy shift Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-4",
+          "rank": 4,
+          "headline": "Six EU public banks to team up to create €500 million defence infrastructure funds",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQkI3YzNhWXNoNlJ4OTEtWTdzNGp5aENFNEJ1RVpWOG4zTVlPRk1FRlBUdFNnTlFEQ1FhMG1HNm56Wl9UeVc3V1NvaHBJa0xJSzZWVWlEck9Kb3ZYZTJJR2Y2OXY3UWtyZVRaM0lJa19xZXZBM3Zsd2Q1RVVQSmw4M2hod0EwZzR6aDNybUpUY1JqN2hVRFRoUy11MHl5M1ZzdTRNclBXQjR2N19sYkxUbEZydUtwMDR0Y1Rsa1hONExQcGl4QmM0?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-04T18:14:52+05:45",
+          "latest_update_npt": "2026-12-04T18:14:52+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Six EU public banks to team up to create €500 million defence infrastructure funds Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Six EU public banks to team up to create €500 million defence infrastructure funds Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-5",
+          "rank": 5,
+          "headline": "OECD upgrades UK growth outlook but says inflation risks remain",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Business",
+          "tier": 3,
+          "published_npt": "2026-12-04T18:02:21+05:45",
+          "latest_update_npt": "2026-12-04T18:02:21+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "BBC Business"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-5.txt",
+          "text_chars": 4946,
+          "text_excerpt": "- Published\nThe UK economy will perform better than had been expected both this year and next year, according to the latest outlook from the Organisation of Economic Co-operation and Development (OECD).\nThe research organisation, which compares economic performance of the world's most advanced countries, raised its prediction for UK growth in 2027 to 1.2%, up from its 1.0% forecast in September.\nThat would still mark a slowdown compared to 2026, however, and UK inflation is expected to be amongst the highest in the G7.\nRisks for the global economy \"remain significant\", the OECD said, with the main dangers likely to be energy prices and the sustainability of the AI boom.\nThe OECD said \"shock after shock\" had added to public debt in many countries at a time when borrowing costs were increasing, and that governments should ensure support measures, such as help with energy bills, were well-targeted and included a defined end date or \"sunset clause\".\nGovernment support and the shift to alternative energy supplies had cushioned the impact of the Middle East conflict on the global economy this year, with AI investment helping to boost growth, particularly in the US. But buffers were \"now wearing thin\", it said.\n\"The next shock could be harder to absorb, so governments must prepare now by keeping inflation contained, by rebuilding fiscal buffers, by strengthening energy security, by keeping markets open and competitive,\" said OECD general secretary Mathias Cormann.\nThe organisation h",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-0a1e3d71b1538d38da536925801bebbb6b3446591fad1ff7594c5a3175658665"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-81888ccac4fda20ca92662548bbf8e525c9d8c49b0bcf9586c959af0ef64d6a2",
+          "source_url": "https://www.youtube.com/watch?v=gfUA0IhskMw",
+          "video_title": "US economy unexpectedly loses jobs; unemployment falls to 4%",
+          "matched_story_id": "eco-int-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "परिपत्र नं. ६ (क, ख, ग) २०८३/८४: नेपाल राष्ट्र बैंकबाट “क”, “ख” र “ग” वर्गका इजाजतपत्रप्राप्त संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप ।",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/bfr/%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%a8%e0%a4%82-%e0%a5%ac-%e0%a4%95-%e0%a4%96-%e0%a4%97-%e0%a5%a8%e0%a5%a6%e0%a5%ae%e0%a5%a9-%e0%a5%ae%e0%a5%aa-%e0%a4%a8/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25aa%25e0%25a4%25b0%25e0%25a4%25bf%25e0%25a4%25aa%25e0%25a4%25a4%25e0%25a5%258d%25e0%25a4%25b0-%25e0%25a4%25a8%25e0%25a4%2582-%25e0%25a5%25ac-%25e0%25a4%2595-%25e0%25a4%2596-%25e0%25a4%2597-%25e0%25a5%25a8%25e0%25a5%25a6%25e0%25a5%25ae%25e0%25a5%25a9-%25e0%25a5%25ae%25e0%25a5%25aa-%25e0%25a4%25a8",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-04T16:00:47+05:45",
+          "latest_update_npt": "2026-12-04T16:00:47+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post परिपत्र नं. ६ (क, ख, ग) २०८३/८४: नेपाल राष्ट्र बैंकबाट “क”, “ख” र “ग” वर्गका इजाजतपत्रप्राप्त संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप । appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post परिपत्र नं. ६ (क, ख, ग) २०८३/८४: नेपाल राष्ट्र बैंकबाट “क”, “ख” र “ग” वर्गका इजाजतपत्रप्राप्त संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप । appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": [
+            "doc-83dcb7f0f6bf4e4b73308878663912afc8721d6ee56654abdcb5bd8b5437b44b"
+          ]
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "परिपत्र नं. ५ (घ) ८३।८४: नेपाल राष्ट्र बैंकबाट घ वर्गका लघुवित्त वित्तीय संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप ।",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/bfr/%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%a8%e0%a4%82-%e0%a5%ab-%e0%a4%98-%e0%a5%ae%e0%a5%a9%e0%a5%a4%e0%a5%ae%e0%a5%aa-%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25aa%25e0%25a4%25b0%25e0%25a4%25bf%25e0%25a4%25aa%25e0%25a4%25a4%25e0%25a5%258d%25e0%25a4%25b0-%25e0%25a4%25a8%25e0%25a4%2582-%25e0%25a5%25ab-%25e0%25a4%2598-%25e0%25a5%25ae%25e0%25a5%25a9%25e0%25a5%25a4%25e0%25a5%25ae%25e0%25a5%25aa-%25e0%25a4%25a8%25e0%25a5%2587%25e0%25a4%25aa%25e0%25a4%25be%25e0%25a4%25b2",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-04T16:00:43+05:45",
+          "latest_update_npt": "2026-12-04T16:00:43+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post परिपत्र नं. ५ (घ) ८३।८४: नेपाल राष्ट्र बैंकबाट घ वर्गका लघुवित्त वित्तीय संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप । appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post परिपत्र नं. ५ (घ) ८३।८४: नेपाल राष्ट्र बैंकबाट घ वर्गका लघुवित्त वित्तीय संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप । appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": [
+            "doc-a596b50b603aa3445b460c86972f81f3b72e5279e331f2c679783d2901a47447"
+          ]
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/05/083/84)",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-16/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25ac%25e0%25a5%258b%25e0%25a4%25b2%25e0%25a4%25aa%25e0%25a4%25a4%25e0%25a5%258d%25e0%25a4%25b0-%25e0%25a4%25b8%25e0%25a5%258d%25e0%25a4%25b5%25e0%25a5%2580%25e0%25a4%2595%25e0%25a5%2583%25e0%25a4%25a4-%25e0%25a4%25b9%25e0%25a5%2581%25e0%25a4%25a8%25e0%25a5%2587-%25e0%25a4%2586%25e0%25a4%25b6%25e0%25a4%25af-16",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-04T15:26:41+05:45",
+          "latest_update_npt": "2026-12-04T15:26:41+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/05/083/84) appeared first on the official site of the Central Bank of Nepal .",
+          "related": [
+            {
+              "title": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/WORKS/NCB/04/083/84)",
+              "url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-15/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25ac%25e0%25a5%258b%25e0%25a4%25b2%25e0%25a4%25aa%25e0%25a4%25a4%25e0%25a5%258d%25e0%25a4%25b0-%25e0%25a4%25b8%25e0%25a5%258d%25e0%25a4%25b5%25e0%25a5%2580%25e0%25a4%2595%25e0%25a5%2583%25e0%25a4%25a4-%25e0%25a4%25b9%25e0%25a5%2581%25e0%25a4%25a8%25e0%25a5%2587-%25e0%25a4%2586%25e0%25a4%25b6%25e0%25a4%25af-15",
+              "outlet": "Nepal Rastra Bank notices",
+              "tier": 1,
+              "published_npt": "2026-12-04T15:14:50+05:45"
+            },
+            {
+              "title": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/PRESS/NCB/01/083/84)",
+              "url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-14/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25ac%25e0%25a5%258b%25e0%25a4%25b2%25e0%25a4%25aa%25e0%25a4%25a4%25e0%25a5%258d%25e0%25a4%25b0-%25e0%25a4%25b8%25e0%25a5%258d%25e0%25a4%25b5%25e0%25a5%2580%25e0%25a4%2595%25e0%25a5%2583%25e0%25a4%25a4-%25e0%25a4%25b9%25e0%25a5%2581%25e0%25a4%25a8%25e0%25a5%2587-%25e0%25a4%2586%25e0%25a4%25b6%25e0%25a4%25af-14",
+              "outlet": "Nepal Rastra Bank notices",
+              "tier": 1,
+              "published_npt": "2026-12-04T15:03:16+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/05/083/84) appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": [
+            "doc-e10d55f6d5ad4e27b5a02e5ea20ec2dda20940506e8f18d571fe44881e985c24",
+            "doc-d2818917c9a01095b1fc35f76f122fe4b396bff968321058a0d20f360261a856"
+          ]
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "APRA relief unlikely to shift the dial for bank shares",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTlNBbm1IME1SLTJoNzZVOThIOEY3QTR3ckVUYldkWFpkdVUwWnRUUWh6bUdXWFlFSkRNbWdzd1BhcUpINjB4LVM1WWRfb1dwb2JsRXlZUU4wMzVYZGwxZHh0bldlMEpZZTlfMVpoODF5SmprX1NtUUw5TVBocGRxd01Xa1pqTDJmVmJ6Q1YxMjVQRmNPc0ZqU29pclJnNVNhNmp3S2RPSE9OQXZVMVJ3Nlpiemx4TEdv?oc=5",
+          "outlet": "The Nightly",
+          "tier": 3,
+          "published_npt": "2026-12-05T02:17:51+05:45",
+          "latest_update_npt": "2026-12-05T02:17:51+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "The Nightly"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "APRA relief unlikely to shift the dial for bank shares The Nightly",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "APRA relief unlikely to shift the dial for bank shares The Nightly",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "HBL Share Price Today - Habib Bank Ltd",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBOcnBkMkVUNFdIb1lkTDNjY3VqbzE1Z1FPUTNOaERaR0V6SUNVMnV5ZEEyUURPT05ZNVBiejd0SlprTVl2N050NTJ5MFhKMGttYWN3UQ?oc=5",
+          "outlet": "Investify",
+          "tier": 3,
+          "published_npt": "2026-12-05T02:08:31+05:45",
+          "latest_update_npt": "2026-12-05T02:08:31+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investify"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "HBL Share Price Today - Habib Bank Ltd Investify",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "HBL Share Price Today - Habib Bank Ltd Investify",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push-5066896",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-05T04:39:51+05:45",
+          "latest_update_npt": "2026-12-05T04:39:51+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-05T04:37:16+05:45"
+            },
+            {
+              "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-05T04:37:16+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 4941,
+          "text_excerpt": "By Bo Erickson, Deborah Mary Sophia and Wen-Yee Lee\nPHOENIX, Dec 4 (Reuters) - Taiwanese chipmaker TSMC will invest an additional $100 billion in the US, Chief Executive C.C. Wei said on Friday at the company’s groundbreaking ceremony for the fifth phase of its sprawling chip production campus in Arizona.\nThe move, announced as US President Donald Trump joined the ceremony, takes TSMC’s total investment in the US to $365 billion and advances Washington’s drive to expand sophisticated chipmaking in the US.\nIncluding existing and planned projects, TSMC’s Arizona operations will comprise 12 chip fabrication and packaging facilities, as well as a research and development center.\nBuilding of the Phoenix campus is expected to generate 40,000 construction jobs, and the new facility should create 18,000 new jobs at TSMC such as for technicians and engineers and 20,000 indirect jobs, Wei said.\nAt the groundbreaking, Trump used a gold shovel to toss three mounds of dirt. He said: \"We’re celebrating more than a groundbreaking for a new factory. We’re celebrating a seismic shift in global power and resources back to America.\"\n\"I impose historic tariffs to reward companies who built their factories here, and to penalize companies who don’t, because when you make your product in America, your tariff rate is zero,\" he added.\nThe Trump administration has emphasized reducing US reliance on overseas production as AI drives demand for sophisticated chips, though Trump is not the first US presid",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "Latin America, Caribbean bloc says ’we have the merit’ to head UN",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/latin-america-caribbean-bloc-says-we-have-the-merit-to-head-un-5068274",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-05T04:45:40+05:45",
+          "latest_update_npt": "2026-12-05T04:45:40+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 4017,
+          "text_excerpt": "By David Brunnstrom\nDec 4 (Reuters) - The Latin American and Caribbean group at the United Nations on Friday urged a quick decision on a new UN secretary-general, saying their countries had three strong candidates and tradition dictated that the next UN chief should be from their region.\nThe call came after a 10th informal poll in the 15-member UN Security Council to find a replacement for Portugal’s Antonio Guterres, who leaves office at the year-end, saw Emirati candidate Lana Nusseibeh gain ground on Costa Rica’s Rebeca Grynspan.\nThe job traditionally rotates among regions and next in line is Latin America. There have also been widespread calls for the position to go to a woman for the first time.\n\"We have the merit. We have the regional rotation. So what is on the way?\" Uruguay’s UN ambassador, Laura Dupuy Lasserre, told reporters at UN headquarters on behalf of 29 members of the Community of Latin American and Caribbean States.\nShe noted that in the 81-year history of the UN, only one secretary-general had so far come from the region — Javier Perez de Cuellar, a Peruvian diplomat who served in the role from 1982 to 1991.\nThe Security Council picks a successor for approval by the 193-member General Assembly.\nHowever, after five months of inconclusive polling, the council remains deadlocked, creating the prospect of the world body being leaderless for only the second time in its history since Sweden’s Dag Hammarskjold died in a plane crash in 1961.\nAs well as Grynspan, two",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "Nvidia delays quarterly filing as board probes CEO Huang, export-control practices",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-likely-to-delay-its-quarterly-financial-report-semafor-reports-5067539",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-05T04:45:21+05:45",
+          "latest_update_npt": "2026-12-05T04:45:21+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-3.txt",
+          "text_chars": 5462,
+          "text_excerpt": "By Deborah Mary Sophia\nDec 4 (Reuters) - Nvidia said on Friday that it would delay filing its quarterly report with the US securities regulator by the prescribed deadline, citing the ongoing board investigation into CEO Jensen Huang and potential export-control violations.\nThe AI chipmaker said it could not submit its Form 10-Q for the quarter ended October 25 without unreasonable effort or expense because of circumstances surrounding the investigation.\nIts shares (O:NVDA) fell 2% in extended trading following an 8% decline during market hours after Semafor first reported that Nvidia was likely to delay its filing with the US Securities and Exchange Commission.\nThe company said it did not design and maintain an effective control environment, as senior management failed to \"set an appropriate tone,\" and to report their relationships as required by its code of conduct.\nNvidia is also re-evaluating some product shipments in Taiwan to comply with US export regulations and the related implications on its accounting, financial reporting and control.\nThe company is facing scrutiny from US lawmakers over its export-control practices, the alleged diversion of its AI chips to China and Huang’s relationship with Alice Huang — whom US officials accuse of having ties with Chinese intelligence, an allegation that Beijing denies.\nAn SEC spokesperson declined to comment.\nCompanies can notify the regulator of a delayed filing and provide an explanation, granting them an additional five days t",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8706c2a29b37ce747c424deb5c431daa123892fe8c366dd28c3b17fa54f31434"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-4",
+          "rank": 4,
+          "headline": "Militants take hostages at Barrick mining project in Pakistan",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-05T04:39:52+05:45",
+          "latest_update_npt": "2026-12-05T04:39:52+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-4.txt",
+          "text_chars": 3060,
+          "text_excerpt": "ISLAMABAD, Dec 5 (Reuters) - Militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province and took several people hostage, including foreign nationals, the province’s chief minister, Sarfraz Bugti, said on Saturday.\nPakistani security forces launched an operation to free the hostages, Bugti said in a social media post. \"Operation is ongoing by security forces for safe release of the hostages,\" he said.\nThe statement did not specify the number or nationalities of the hostages or whether anyone had been killed or injured. A military official said there were no civilian or foreign casualties. The militants are holding three or four hostages, the official said, speaking on the condition of anonymity.\nCanada-based Barrick Mining confirmed an attack at its Reko Diq project in Pakistan and said it was working closely with local authorities to respond.\n\"The safety of our people is our utmost priority,\" the company said.\nThe Reko Diq project is located in Balochistan’s Chagai district, near Pakistan’s borders with Afghanistan and Iran. Reko Diq is one of the world’s largest undeveloped copper-gold deposits. Barrick operates the project and owns 50%, while three Pakistani state-owned companies hold 25% between them and the Balochistan government holds the rest.\nIslamabad sees the mine as a major future source of export earnings. The project is not yet in production.\nThe government said the attack was carried out by militants linked to th",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/cheniere-energy-roivant-sciences-set-to-join-sp-500-in-quarterly-rebalance-5068266",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-05T04:34:37+05:45",
+          "latest_update_npt": "2026-12-05T04:34:37+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-5.txt",
+          "text_chars": 3165,
+          "text_excerpt": "Investing.com -- Cheniere Energy Inc (NYSE:LNG) shares climbed 4.7% in after-hours trading Friday following an announcement from S&P Dow Jones Indices that the liquefied natural gas producer will join the S&P 500 later this month. Roivant Sciences Ltd (NASDAQ:ROIV), which is also set to enter the benchmark index, saw its shares trade little changed after the bell.\nThe changes will take effect prior to the market open on Monday, December 21, coinciding with the index provider’s quarterly rebalance. Inclusion in the S&P 500 typically serves as a meaningful liquidity catalyst, as passive index-tracking funds and benchmarked institutional managers must purchase shares to mirror the updated index weightings.\nTo make room for Cheniere Energy and Roivant Sciences, S&P Dow Jones Indices will remove Alexandria Real Estate Equities Inc (NYSE:ARE) and The Mosaic Company (NYSE:MOS) from the large-cap benchmark. Both outgoing constituents will transition directly into the S&P SmallCap 600, reflecting adjustments aimed at keeping each tier aligned with its respective market capitalization range.\nIn after-hours trading, Alexandria Real Estate Equities declined 2.2% and Mosaic edged down 0.6%. Meanwhile, Roivant Sciences will vacate its spot in the S&P MidCap 400 to accommodate its promotion, opening a slot for Life Time Group Holdings Inc (NYSE:LTH).\nLife Time Group Holdings, whose shares rose 1.3% after hours, will move up from the S&P SmallCap 600 alongside TG Therapeutics Inc (NASDAQ:TGT",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "Nepal Loses to Italy by 7 Wickets in Cricket World Cup Qualifier Playoff",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORXQtTFQzOWpjVFpSTEViMFotSmhocFBibTd5amVSTFlEUVNsa1ZUd0x4bEtseDV5TTJBM2JVUlROd29fLUlMMWNvVmdrMHl1MEdRdktwQjZYYi0tWFZkTUFZSXJSUFhLcF9lRG94UDdGeDE0RHBZMGJlUmpETlQzb0ZNSGtidy0zZ0wwVGczbFA5M2hXVXkzRXI2LTlRUWZzbXYwSU84aDN1Z2VwY0oxcm00VHJWR0laQXNySGg5TWZwWXpEaWFadGxrQURBbXE0OXVnRThqTURGbEU?oc=5",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-04T20:24:57+05:45",
+          "latest_update_npt": "2026-12-04T20:24:57+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Ekantipur",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Nepal Loses to Italy by 7 Wickets in Cricket World Cup Qualifier Playoff Ratopati",
+          "related": [
+            {
+              "title": "World Cup Qualifier Playoff: Italy Gives Nepal a Cricket Lesson",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXdEdVBNQmYwRExCaGl4SFhvVHdGY0xmQk5tbWszRXZ2VUJSVTZlX0N6QWM4aG5GMjdSa0NqRWlORkhxMXlNQTlnSnRhQ0dPRkc2ZlV4eEJRYVVJenlxS3Q3aXE1NkdXeHZ4TGRIS2NJNjQxczNWeHhkRmpMTldjRnRCMVZQX1V3VC1yMjRQTEs?oc=5",
+              "outlet": "Ekantipur",
+              "tier": 3,
+              "published_npt": "2026-12-04T19:06:14+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nepal Loses to Italy by 7 Wickets in Cricket World Cup Qualifier Playoff Ratopati",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "क्रिकेट फ़ोटो सूची - शारजाह vs वाइपर्स 18th Match, ILT20 2026/27 मैच फ़ोटो",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdlpSRlQzTFVOTFdSXzBoVmFBNzlfV0FScFRKc01MUzhQblZVU3EwekdQTjF2dUp2RmVWNkpoOEZQdVBJazNDX1pEbjZfeHFUbDBpTmVTbUJqZk4zUjBpNGRvZXMwVWpzdklrZ0JNX0dqLVQ3YlR1Uzhlb3NPbVBLUk1hQUJoUDV3OEFGdlVkTldKaEJPUENEZVlzc05PcUZXd05vYnpNanFwYXlVNTFSNnRWRFlpNjBCMV9kVXhmVkF2X0JBby1xZm01QzdkMS1LTlFBRHA4Y2k1bHM?oc=5",
+          "outlet": "Cricinfo",
+          "tier": 3,
+          "published_npt": "2026-12-05T00:07:27+05:45",
+          "latest_update_npt": "2026-12-05T00:07:27+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Cricinfo"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "क्रिकेट फ़ोटो सूची - शारजाह vs वाइपर्स 18th Match, ILT20 2026/27 मैच फ़ोटो Cricinfo",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "क्रिकेट फ़ोटो सूची - शारजाह vs वाइपर्स 18th Match, ILT20 2026/27 मैच फ़ोटो Cricinfo",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "रग्बीमा एपीएफ र बागमती सेमिफाइनल",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2070923/apf-and-bagmati-reach-semi-finals-in-rugby",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-04T23:09:40+05:45",
+          "latest_update_npt": "2026-12-04T23:09:40+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "१८ मंसिर, सुर्खेत । सुर्खेत, मंसिर १८– समूहमा सतप्रतिशत नतिजासहित एपिएफसँगै बागमती प्रदेश दशौं राष्ट्रिय खेलकुदको महिला रग्बी सेभेन्सको सेमिफाइनलमा स्थान बनाएका छन् । सुर्खेतको वीरेन्द्रनगरस्थित कालिदल गण (ई) मा भएको खेलमा समूह ‘बी’ बाट एपिएफ र बागमती क्रमशः समूहविजेता र उपविजेताका रूपमा सेमिफाइनलमा पुगेका हुन् । चार टोली रहेको समूहमा एपिएफले तीन जितसहित ९ […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-3.txt",
+          "text_chars": 2251,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- दशौं राष्ट्रिय खेलकुदको महिला रग्बी सेभेन्समा एपिएफ र बागमती प्रदेश समूह ‘बी’ बाट सेमिफाइनलमा पुगेका छन् ।\n- एपिएफले सुदूरपश्चिम र कोशीलाई क्रमशः ४६–० र ४१–० ले हराउँदै तीन जितसहित ९ अंक जोडेको छ ।\n- बागमतीले कोशी र सुदूरपश्चिमलाई क्रमशः ५–० र १०–० ले हराउँदै दुई जितसहित सात अंकमा सेमिफाइनलमा स्थान बनाएको छ ।\n१८ मंसिर, सुर्खेत । सुर्खेत, मंसिर १८– समूहमा सतप्रतिशत नतिजासहित एपिएफसँगै बागमती प्रदेश दशौं राष्ट्रिय खेलकुदको महिला रग्बी सेभेन्सको सेमिफाइनलमा स्थान बनाएका छन् ।\nसुर्खेतको वीरेन्द्रनगरस्थित कालिदल गण (ई) मा भएको खेलमा समूह ‘बी’ बाट एपिएफ र बागमती क्रमशः समूहविजेता र उपविजेताका रूपमा सेमिफाइनलमा पुगेका हुन् ।\nचार टोली रहेको समूहमा एपिएफले तीन जितसहित ९ अंक जोड्यो । बागमती दुई जितसहित सात अंक जोड्दै समूहमा दोस्रो भयो । शुक्रबार एपिएफले सुदूरपश्चिम प्रदेशलाई ४६–० र कोशी प्रदेशलाई ४१–० को फराकिलो अन्तरले हरायो । सुदूरपश्चिमसँग एपिएफकी निशा घलानले पाँच ट्राइ गरिन् । साबित्रा पूर्जाको नाममा एक ट्राइ रह्यो । संगीता घिसिङले तीन कनभर्जन किक सफलता पाइन् । बागमतीले भने कोशी प्रदेशलाई ५–० र सुदूरपश्चिमलाई १०–० ले हराउँदै सेमिफाइनलमा स्थान बनाएको हो ।\nकोशीसँग बागमतीकी पूजा डंगोलले एक ट्राइ गरिन् । सुदूरपश्चिमसँग निशा रेग्मी र टाशी पाल्मो घलेले समान एक ट्राइ गरे । महिलामा नै समूह ‘ए’ बाट आर्मीले लगातार तेस्रो जितसहित सेमिफाइनल सम्भावना बलियो बनाएको छ । यस समूहबाट कर्णाली प्रदेश, मधेश र गण्डकी प्रदेश तीनै टोलीको सेमिफाइनल सम्भावना छ । चार टोली रहेको समूहमा कर्णाली र मधेशले समान सात अंक तथा गण्डकीको पाँच अंक छ । यी तीन टोलीले",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-60b0fb1bf51e268cfb523683eb22e8d04586d5d47f31e4f4272598d5af535ce8"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "ICC Player Ranking | Men's Ranking | Top 100 Batsmen",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQ2Q4clhwMEdJN1VZenEzRDZWb0JvaDhjUFIyRUpOeUVkQXZ5VDNiTy1RWTAxUG9OTUxiczJQdGhvc0xKRGlWaktyV0VWWmtieXJKeXExYmhfWnhtNHFyY3RBT3BMZFljeHJlY0YxSG0?oc=5",
+          "outlet": "Cricbuzz",
+          "tier": 3,
+          "published_npt": "2026-12-04T23:06:49+05:45",
+          "latest_update_npt": "2026-12-04T23:06:49+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Cricbuzz"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "ICC Player Ranking | Men's Ranking | Top 100 Batsmen Cricbuzz",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "ICC Player Ranking | Men's Ranking | Top 100 Batsmen Cricbuzz",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "दशौँ राष्ट्रिय खेलकुद : तेक्वान्दोमा वीर र अभिषेकलाई स्वर्ण",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2070919/10th-national-games-bir-and-abhishek-win-gold-in-taekwondo",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-04T23:04:51+05:45",
+          "latest_update_npt": "2026-12-04T23:04:51+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "१८ मंसिर, सुर्खेत । दसौं राष्ट्रिय खेलकुदअन्तर्गत तेक्वान्दोमा पुलिसकाद्वय वीरबहादुर महरा र अभिषेक बरालले शुक्रबार स्वर्ण जितेका छन् । सुर्खेतको वीरेन्द्रस्थित कर्णाली रंगशालामा रहेको मिनी कभर्डहलमा भएको पुरुष ७४ केजीमुनि फाइनलमा वीरले एपीएफका विकास विकलाई पराजित गरे । मधेशका विक्रान्त डंगोल र कोशीका प्रदिप गज्मेर तेश्रो भए । पुरुष ८० केजीमुनि फाइनलमा पुलिसका अभिषेकले आर्मीका […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-5.txt",
+          "text_chars": 1593,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- दसौं राष्ट्रिय खेलकुदअन्तर्गत तेक्वान्दोमा पुलिसका वीरबहादुर महरा र अभिषेक बरालले शुक्रबार स्वर्ण जिते।\n- पुरुष ७४ केजीमुनि वीरबहादुरले एपीएफका विकास विकलाई र पुरुष ८० केजीमुनि अभिषेकले आर्मीका विष्णु चौधरीलाई हराए।\n- पुरुष ६८ केजीमुनि आर्मीका सगुन श्रेष्ठ, महिला ५७ केजीमुनि पुलिसकी दिलिका भ्लोन, ६२ केजीमुनि आर्मीकी ममता रिजाल र ६७ केजीमुनि आर्मीकी सुस्मिता मोक्तानले स्वर्ण जिते।\n१८ मंसिर, सुर्खेत । दसौं राष्ट्रिय खेलकुदअन्तर्गत तेक्वान्दोमा पुलिसकाद्वय वीरबहादुर महरा र अभिषेक बरालले शुक्रबार स्वर्ण जितेका छन् ।\nसुर्खेतको वीरेन्द्रस्थित कर्णाली रंगशालामा रहेको मिनी कभर्डहलमा भएको पुरुष ७४ केजीमुनि फाइनलमा वीरले एपीएफका विकास विकलाई पराजित गरे । मधेशका विक्रान्त डंगोल र कोशीका प्रदिप गज्मेर तेश्रो भए ।\nपुरुष ८० केजीमुनि फाइनलमा पुलिसका अभिषेकले आर्मीका विष्णु चौधरीलाई हराए । एपीएफका मोहम्मद रफिक र सुदूरपश्चिमका सागर धामीले कांस्य हात पारे ।\nपुरुष ६८ केजीमुनि आर्मीका सगुन श्रेष्ठ पहिलो भए । उनले फाइनलमा एपीएफका सुवासचन्द्र बोहरालाई पराजित गरे । बागमतीका अर्पण लामा र मधेशका मोहम्मद सोयब अख्तरले कांस्य प्राप्त गरे ।\nमहिला ५७ केजीमुनि पुलिसकी दिलिका भ्लोन पहिलो भइन् । दिलिकाले फाइनलमा आर्मीकी श्रृष्टि विकलाई पाखा लगाइन् । गण्डकीकी रेजिना विक र मधेशकी खुशी ठाकुर तेश्रो बने ।\nमहिला ६२ केजीमुनि आर्मीकी ममता रिजालले बाजी मारिन् । ममताले फाइनलमा कोशीकी एन्जिला खड्काको चुनौती पन्छाइन् । मधेशकी नाजिया हुसे सिद्दिकी र एपीएफकी मनीषा तामाङ तेश्रो भए ।\nमहिला ६७ केजीमुनि आर्मीकी सुस्मिता मोक्तानले एपीएफकी रेनु लामालाई पराजित गर्दै स्वर्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-5281cb6d9884dbe96b57181bfdd8b53b6a7feb9010eacf772db3d8748b97b6eb"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-7ef7d12cf28c333e2c133143fc76540b48099ae967297a6d421e10ea220e2227",
+          "source_url": "https://www.youtube.com/shorts/JyLp0ov-yDw",
+          "video_title": "दशौँ राष्ट्रिय खेलकुद प्रतियोगिता अन्तर्गत फुलकोर्ट पुरुष बास्केटबलको सेमिफाइनल समीकरण पूरा",
+          "matched_story_id": "spo-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "European giants eye Donnarumma - Saturday's gossip",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-05T04:36:24+05:45",
+          "latest_update_npt": "2026-12-05T04:36:24+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
+          "related": [
+            {
+              "title": "European giants eye Donnarumma - Saturday's gossip",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-05T04:36:24+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 2060,
+          "text_excerpt": "- Published\nManchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham and Manchester United's Joshua Zirkzee.\nManchester City do not intend to sell Italy goalkeeper Gianluigi Donnarumma, 27, in January but Inter Milan, Juventus and Real Madrid are all poised should the situation change. (Teamtalk), external\nLiverpool have yet to make a decision on whether they will trigger an option to buy 27-year-old Uruguay defender Ronald Araujo from Barcelona with a decision expected later in the season. (Florian Plettenberg), external\nNapoli are interested in Aston Villa's English striker Tammy Abraham, 29, and Manchester United's 25-year-old Netherlands forward Joshua Zirkzee but can only afford to take the players on loan. (Il Mattino - subscription in Italian), external\nNewcastle, Sunderland, Brentford, Everton and Nottingham Forest have all got Strasbourg's £30m-rated Moroccan winger Gessime Yassine, 21, on their shortlists of transfer targets. (4-4-2.ch - in German), external\nArsenal will take a closer look at Monza's in-form Portuguese striker Gustavo Varela, 21, during their Serie A fixture against Cesc Fabregas' Como on Saturday. (Calciomercato - in Italian), external\nTottenham remain the frontrunners to re-sign English striker Will Lankshear, 21, from Middlesbrough despite not including a buyback clause in the deal which saw him move to Teeside last summer. (",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-1da9f5b80311ce1afa772e99671c5ee26bb480204357b14c97581774181d0073"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "Saudi official Alalshikh to revive interest in Derby takeover",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-05T03:43:19+05:45",
+          "latest_update_npt": "2026-12-05T03:43:19+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
+          "related": [
+            {
+              "title": "Saudi official Alalshikh to revive interest in Derby takeover",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-05T03:43:19+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 1249,
+          "text_excerpt": "- Published\nSaudi Arabia government official Turki Alalshikh is prepared to revive his interest in completing a takeover of Championship side Derby County.\nAlalshikh appeared to be on the verge of a buyout at Pride Park in August but he walked away from the deal.\nAlalshikh posted a cryptic social media post on Friday that read: \"I am ready if they give me the chance before the 1st of January.\"\nSources said the Saudi official's renewed interest in the Midlands club would be reliant on the deal being completed before the January transfer window, with Alalshikh prepared to invest significantly on recruiting new players.\nThe forthcoming transfer window will prove crucial for Derby with the club currently bottom of the Championship with 11 points from 18 matches.\nAlalshikh, who is renowned for his position as one of world boxing's leading powerbrokers, was in talks - through investment vehicle Lion Sport - to take a controlling stake with the Rams.\nThe deal had received approval from the English Football League and the football regulator.\nIn a statement on social media at the time, Alalshikh thanked those at Derby County for their involvement in the proposed deal, but suggested the time it took to be ratified meant he had to withdraw.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-bea3c03b5ff28c6b02f1a2258ad37ccb1ed37da8c23f652d9abe31b24e70d48c"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "Livingston come from behind to beat Raith Rovers",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-05T03:40:35+05:45",
+          "latest_update_npt": "2026-12-05T03:40:35+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
+          "related": [
+            {
+              "title": "Livingston come from behind to beat Raith Rovers",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-05T03:40:35+05:45"
+            },
+            {
+              "title": "Watch the goals as Livingston come from behind to beat Raith Rovers",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-05T03:40:35+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 132,
+          "text_excerpt": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.\n\nAvailable to UK users only.",
+          "extraction_via": "newspaper4k",
+          "img_ids": [
+            "img-9779e5bb1323f678f8a2fc26f82acee86d8699ce505ce38efdcb336c5eb0f088"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "Fans will start to trust me when Man Utd win games - Pochettino",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-05T00:34:00+05:45",
+          "latest_update_npt": "2026-12-05T00:34:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games.",
+          "related": [
+            {
+              "title": "Fans will start to trust me when Man Utd win games - Pochettino",
+              "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-05T00:34:00+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 460,
+          "text_excerpt": "Fans will start to trust me when Man Utd win games - Pochettino\nManchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games.\nWatch Mauricio Pochettino's Football Interview on Saturday 5 December from 12:30 GMT on BBC One, BBC iPlayer and the BBC Sport website & app.\nREAD MORE: Fernandes needs to show calmness and manners - Pochettino",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-202d482ab364dc9e1afea98e7090e9655fbc10211a2aeb233a01b39ea642cc21"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "No Italian scorer in Serie A - a quirk or a warning?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-04T22:11:00+05:45",
+          "latest_update_npt": "2026-12-04T22:11:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?",
+          "related": [
+            {
+              "title": "No Italian scorer in Serie A - a quirk or a warning?",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-04T22:11:00+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 4905,
+          "text_excerpt": "- Published\nLast week, Italian football set an unusual record.\nFor the first time in history there was no Italian scorer in a round of Serie A fixtures - 22 goals were scored and all were by players from different countries.\nIt is a damning statistic that has once again shone the spotlight on Italy's striker situation.\nBut there is promise in the shape of 21-year-old Inter Milan forward Pio Esposito, who is showing signs this year that he could be that elite goalscorer Italy fans have yearned for a long time.\nLack of Italians in Serie means Mancini has to 'take risks'\nThe absence of an Italian scorer in the 13th round of fixtures points to a wider issue.\nThe number of Italy-born players in Serie A has now fallen to around 30%, but ironically that may have played its part in how the country may have finally found its first proper centre-forward for years.\nRecently, Italy manager Roberto Mancini complained that the lack of Italian players in the country's top flight means he is having to take bigger risks on young talent.\n\"In Serie A, the proportion of Italian players has fallen to 30%. This is shameful,\" Mancini told Corriere dello Sport., external\n\"I cannot help but look for young players with potential and take the risk of using them in important matches.\n\"There are boys with enormous qualities, but to develop these, they need time and experience.\"\n'The best striker of his type in the world'\nEsposito is not one of the young players Mancini would regard as a risk. His talent ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-031f1c8ece55ae0794acc202f55b97f2306f4a14204444d3f6899d408742b26e"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    }
+  ]
+}
