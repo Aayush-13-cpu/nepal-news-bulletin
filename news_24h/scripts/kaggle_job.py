@@ -23,7 +23,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 KERNEL = REPO / "news_24h/kaggle/kernel.py"
 FONT_DIR = Path("/usr/share/fonts/truetype/noto")
-FONTS = ("NotoSansDevanagari-Regular.ttf", "NotoSansDevanagari-Bold.ttf")
+FONTS = ("NotoSansDevanagari-Regular.ttf", "NotoSansDevanagari-Bold.ttf", "NotoSans-Bold.ttf")   # Latin: the wordmark
 REPO_FILES = ("news_24h/scripts", "news_24h/sources", "scripts/verify_dossier.py")
 SLUG = "nepal-news-bulletin"
 VOICE_REPO, VOICE_SLUG = "ai4bharat/indic-parler-tts", "indic-parler-tts"   # kernel.py globs */indic-parler-tts*/config.json
@@ -116,12 +116,16 @@ def pull(dossier, work):
             kaggle("kernels", "output", kernel, "-p", out, check=False)   # keeps the log for diagnosis
             raise SystemExit(f"kernel failed; log in {out}")
         time.sleep(120)
+    shutil.rmtree(out, ignore_errors=True)                   # a stale MP4 from an earlier run must never pass as this one's
     kaggle("kernels", "output", kernel, "-p", out, "--force")
+    out = out / "out" if (out / "out").is_dir() else out     # newer CLIs keep the kernel's out/ prefix
     for path in out.iterdir():
         if path.name == "DAILY_BRIEF_NE.md":
             shutil.copy2(path, dossier / path.name)
         elif path.suffix in (".mp4", ".json", ".txt") and path.name != "run.json":
             shutil.copy2(path, dossier / "production" / path.name)
+        elif path.name == "audio":                           # narration, so the bulletin can be re-cut locally without the GPU
+            shutil.copytree(path, dossier / "production/audio", dirs_exist_ok=True)
     print((out / "run.json").read_text() if (out / "run.json").is_file() else "no run.json")
 
 

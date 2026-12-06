@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
-"""Phase 2: render a daily dossier's storyboard into a 1080p Nepali news bulletin MP4.
+"""Phase 2: render a daily dossier's storyboard into a 1080p Nepali news bulletin MP4 (Khullamunch Daily).
 
 render_bulletin.py <dossier_dir> [--font-dir DIR]
 
-Needs production/storyboard.json, production/audio/BEAT_xx.wav (voice_open.py) and the three manifests; PDF pages come
-pre-rendered in production/pages/ (desk_open.py plan). Per beat: visual (B-roll clip, Ken Burns image, document page or
-generated card) + Devanagari lower third + narration (+ synthesized sting on bumpers) -> one H.264 segment.
-Segments are concatenated, then the programme loudness is normalised to -16 LUFS.
-Writes production/bulletin_<date>.mp4; raw assets are only read. Only ffmpeg and Pillow (with raqm) are required.
+Needs production/storyboard.json, production/audio/BEAT_xx.wav (voice_open.py; its BEAT_xx.json sentence timings are
+used when present, else sentence gaps are found in the audio) and the three manifests; PDF pages come pre-rendered in
+production/pages/ (desk_open.py plan).
+Picture: every beat is cut on its sentences: the open shows each headline's own picture as it is read, data cards bring
+each sentence in as it is spoken, a story running over several beats keeps one continuous camera move. Lower thirds
+slide in, a ticker scrolls, and a blue/yellow brand wipe (with a whoosh) covers every change of story.
+Sound: one programme-long narration track (EQ, gentle compression) over a synthesized news bed that ducks under the
+voice, with stings on the open, segment bumpers and close; -16 LUFS. Segments are encoded silent and the single audio
+track is laid on at the end, so picture and voice stay frame-exact over the whole bulletin.
+Writes production/khullamunch_daily_<date>.mp4; raw assets are only read. Requires ffmpeg, numpy and Pillow (with raqm).
 """
 import argparse
 import json
@@ -18,33 +23,35 @@ import subprocess
 import sys
 import tempfile
 import wave
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-W, H, FPS = 1920, 1080, 25
-TAIL_SEC = 0.5                      # breath after each beat
-STING_LEAD = {"intro_sting": 1.6, "segment_sting": 0.7, "outro_sting": 0.0}   # narration starts this late over the sting
+W, H, FPS, SR = 1920, 1080, 25, 48000
+SUPER = 2                            # camera moves are cropped at 2x and scaled down: half-pixel steps, no stutter
+WIPE_IN, WIPE_OUT, XFADE = 0.45, 0.35, 0.4
 FONT_DIRS = [Path(p) for p in os.environ.get("NEWS_FONT_DIR", "").split(":") if p] + \
             [Path("/usr/share/fonts/truetype/noto"), Path("/usr/share/fonts/opentype/noto")]
 SCHEMA = Path(__file__).resolve().parent.parent / "sources/segments_schema.json"
-CHANNEL_NE = "नेपाल समाचार २४"
-NAVY, RED, WHITE, GOLD = (12, 27, 61), (200, 16, 46), (255, 255, 255), (245, 190, 60)
+BRAND = ("KHULLAMUNCH", "DAILY")
+TAGLINE_NE = "विगत २४ घण्टाका प्रमुख समाचार"
+NAVY, BLUE, YELLOW, WHITE = (4, 20, 56), (0, 56, 147), (255, 204, 0), (255, 255, 255)
 DEVANAGARI_DIGITS = str.maketrans("0123456789", "०१२३४५६७८९")
-# bell-like rising arpeggio (C5 E5 G5 C6 over a C3 root); the segment sting is its first two notes
-NOTE = "{a}*sin(2*PI*{f}*(t-{s}))*exp(-{d}*(t-{s}))*gte(t,{s})"
-STINGS = {
-    "intro_sting": ("+".join(NOTE.format(a=a, f=f, s=s, d=d) for a, f, s, d in
-                             ((0.16, 130.81, 0, 1.4), (0.22, 523.25, 0, 3), (0.2, 659.25, 0.14, 3), (0.2, 783.99, 0.28, 3), (0.24, 1046.5, 0.42, 2.4))), 2.6),
-    "segment_sting": ("+".join(NOTE.format(a=a, f=f, s=s, d=d) for a, f, s, d in ((0.2, 783.99, 0, 4), (0.24, 1046.5, 0.12, 3.5))), 1.2),
-    "outro_sting": ("+".join(NOTE.format(a=a, f=f, s=s, d=d) for a, f, s, d in
-                             ((0.24, 1046.5, 0, 2.4), (0.2, 783.99, 0.14, 3), (0.2, 659.25, 0.28, 3), (0.22, 523.25, 0.42, 2), (0.16, 130.81, 0.42, 1.2))), 3.0),
+STINGS = ("intro_sting", "segment_sting", "outro_sting")
+BEDS = {   # bpm, chords (MIDI), kick on 1 and 3
+    "bed_neutral": (100, [(50, 57, 62, 65), (46, 53, 58, 62), (53, 57, 60, 65), (48, 55, 60, 64)], False),
+    "bed_urgent": (116, [(48, 55, 60, 63), (44, 51, 56, 60), (51, 55, 58, 63), (46, 53, 58, 62)], True),
+    "bed_sports": (126, [(50, 57, 62, 66), (55, 59, 62, 67), (47, 54, 59, 62), (45, 52, 57, 61)], True),
 }
+HOLD = f"loop=loop=-1:size=1,setpts=N/({FPS}*TB)"   # decode a still once and repeat it (-loop 1 re-reads the file every frame)
+SENTENCE = re.compile(r"(?<=[।?!])\s+")        # same split as voice_open.chunks, so its timings line up
 
 
-def font(size, bold=False):
-    name = f"NotoSansDevanagari-{'Bold' if bold else 'Regular'}.ttf"
+def font(size, bold=False, latin=False):
+    name = f"NotoSans{'' if latin else 'Devanagari'}-{'Bold' if bold else 'Regular'}.ttf"
     for folder in FONT_DIRS:
         if (folder / name).is_file():
             return ImageFont.truetype(str(folder / name), size, layout_engine=ImageFont.Layout.RAQM)  # RAQM shapes Devanagari conjuncts
@@ -69,68 +76,516 @@ def wrap(text, fnt, width, max_lines):
     return lines
 
 
-def gradient(top, bottom):
-    img = Image.new("RGB", (W, H), top)
-    draw = ImageDraw.Draw(img)
-    for y in range(H):
-        t = y / H
-        draw.line([(0, y), (W, y)], fill=tuple(int(a + (b - a) * t) for a, b in zip(top, bottom)))
+def gradient(size, top, bottom):
+    col = np.linspace(0, 1, size[1])[:, None, None]
+    arr = np.array(top)[None, None] * (1 - col) + np.array(bottom)[None, None] * col
+    return Image.fromarray(np.repeat(arr, size[0], axis=1).astype(np.uint8))
+
+
+def wordmark(size):
+    f = font(size, True, latin=True)
+    pad, h = size // 3, int(size * 1.5)
+    wa, wb = int(f.getlength(BRAND[0])), int(f.getlength(BRAND[1]))
+    img = Image.new("RGBA", (wa + wb + 4 * pad, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, wa + 2 * pad, h], fill=BLUE)
+    d.rectangle([wa + 2 * pad, 0, wa + wb + 4 * pad, h], fill=YELLOW)
+    d.text((pad, h // 2), BRAND[0], font=f, fill=WHITE, anchor="lm")
+    d.text((wa + 3 * pad, h // 2), BRAND[1], font=f, fill=NAVY, anchor="lm")
     return img
 
 
-def card(title, subtitle, path):
-    """Full-screen card for bumpers and DATA_CARD beats."""
-    img = gradient(NAVY, (30, 60, 120))
-    draw = ImageDraw.Draw(img)
-    big, small = font(92, True), font(48)
-    lines = wrap(title, big, W - 300, 4)
-    y = H // 2 - len(lines) * 65 - (40 if subtitle else 0)
-    for line in lines:
-        draw.text((W // 2, y), line, font=big, fill=WHITE, anchor="mt")
-        y += 130
-    if subtitle:
-        draw.rectangle([W // 2 - 160, y + 10, W // 2 + 160, y + 16], fill=GOLD)
-        draw.text((W // 2, y + 50), subtitle, font=small, fill=GOLD, anchor="mt")
-    img.save(path)
+def big_size():
+    return int(W * 1.12) // 2 * 2 * SUPER, int(H * 1.12) // 2 * 2 * SUPER
 
 
-def overlay(beat, label, today_ne, path, lower_third=True):
-    """Transparent 1080p layer: channel bug, segment tag, date and the lower third."""
+def brand_background(path):
+    """Deep blue field with diagonal light bands and a faint wordmark; panned like a photo, so cards are never static."""
+    bw, bh = big_size()
+    img = gradient((bw, bh), NAVY, BLUE).convert("RGBA")
+    layer = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    for i, x in enumerate(range(-bh, bw, bw // 7)):
+        d.polygon([(x, bh), (x + bh, 0), (x + bh + bw // 28, 0), (x + bw // 28, bh)], fill=(255, 255, 255, 10 + 6 * (i % 2)))
+    d.rectangle([0, bh - 18 * SUPER, bw, bh], fill=(*YELLOW, 200))
+    mark = wordmark(150 * SUPER)
+    mark.putalpha(mark.getchannel("A").point(lambda a: a * 18 // 255))
+    layer.alpha_composite(mark, ((bw - mark.width) // 2, (bh - mark.height) // 2))
+    img.alpha_composite(layer)
+    img.convert("RGB").save(path)
+
+
+def prepare_still(src, path):
+    """Photo -> 1.12x frame at 2x scale; odd aspect ratios sit on a blurred copy of themselves instead of being cropped."""
+    bw, bh = big_size()
+    img = Image.open(src).convert("RGB")
+    ratio = img.width / img.height
+    cover = img.resize((bw, int(bw / ratio)) if ratio < bw / bh else (int(bh * ratio), bh), Image.LANCZOS)
+    cover = cover.crop(((cover.width - bw) // 2, (cover.height - bh) // 2, (cover.width - bw) // 2 + bw, (cover.height - bh) // 2 + bh))
+    if 1.55 <= ratio <= 2.0:
+        cover.save(path)
+        return
+    back = cover.filter(ImageFilter.GaussianBlur(40 * SUPER)).point(lambda v: v * 0.55)
+    fit = img.resize((int(bh * 0.94 * ratio), int(bh * 0.94)) if ratio < bw / bh else (int(bw * 0.94), int(bw * 0.94 / ratio)), Image.LANCZOS)
+    back.paste(fit, ((bw - fit.width) // 2, (bh - fit.height) // 2))
+    back.save(path)
+
+
+def crop_layer(img, path):
+    """Save only the drawn part of a full-frame RGBA layer -> its (x, y) on screen."""
+    box = img.getbbox() or (0, 0, 2, 2)
+    img.crop(box).save(path)
+    return box[:2]
+
+
+def draw_rich(draw, xy, line, fnt, fill, anchor="la"):
+    """Draw a line word by word; words carrying digits are highlighted in yellow."""
+    x, y = xy
+    if anchor == "ma":
+        x -= fnt.getlength(line) / 2
+    space = fnt.getlength(" ")
+    for word in line.split():
+        draw.text((x, y), word, font=fnt, fill=YELLOW if re.search(r"[0-9०-९]", word) else fill)
+        x += fnt.getlength(word) + space
+
+
+def text_layer(lines_spec, path):
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(img)
-    bug = font(40, True)
-    draw.rectangle([40, 36, 80 + int(bug.getlength(CHANNEL_NE)), 106], fill=RED)
-    draw.text((60, 71), CHANNEL_NE, font=bug, fill=WHITE, anchor="lm")
-    tag = font(34)
-    right = f"{label}  |  {today_ne}" if label else today_ne
-    tw = int(tag.getlength(right))
-    draw.rectangle([W - 80 - tw, 40, W - 40, 100], fill=(*NAVY, 220))
-    draw.text((W - 60, 70), right, font=tag, fill=WHITE, anchor="rm")
-    if lower_third and beat.get("lower_third_title_ne"):
-        title_font, src_font = font(54, True), font(36)
-        lines = wrap(beat["lower_third_title_ne"], title_font, W - 260, 2)
-        top = H - 110 - 72 * len(lines) - (52 if beat.get("lower_third_source_ne") else 0)
-        draw.rectangle([0, top, W, H - 60], fill=(*NAVY, 235))
-        draw.rectangle([0, top, 18, H - 60], fill=RED)
-        y = top + 22
+    lines_spec(ImageDraw.Draw(img))
+    return crop_layer(img, path)
+
+
+def sentence_card(text, path):
+    """Spoken sentence on a data card: big white text with a yellow rule, numbers highlighted."""
+    f = font(66, True)
+    lines = wrap(text, f, W - 420, 5)
+    top = 560 - len(lines) * 48
+
+    def paint(d):
+        d.rectangle([150, top - 10, 162, top + len(lines) * 96 - 20], fill=YELLOW)
+        for i, line in enumerate(lines):
+            draw_rich(d, (210, top + i * 96), line, f, WHITE)
+    return text_layer(paint, path)
+
+
+def heading_card(title, source, path):
+    def paint(d):
+        f, s = font(46, True), font(34)
+        t = wrap(title, f, W - 380, 1)[0]
+        d.rectangle([150, 150, 150 + int(f.getlength(t)) + 60, 236], fill=YELLOW)
+        d.text((180, 193), t, font=f, fill=NAVY, anchor="lm")
+        if source:
+            d.text((150, 868), source, font=s, fill=YELLOW)
+    return text_layer(paint, path)
+
+
+def lower_third(title, source, path):
+    def paint(d):
+        f, s = font(54, True), font(34)
+        lines = wrap(title, f, W - 300, 2)
+        bottom = H - 96
+        top = bottom - 40 - 72 * len(lines) - (50 if source else 0)
+        d.rectangle([60, top, W - 60, bottom], fill=(*BLUE, 240))
+        d.rectangle([60, top, 76, bottom], fill=YELLOW)
+        d.rectangle([60, bottom - 6, W - 60, bottom], fill=YELLOW)
+        y = top + 20
         for line in lines:
-            draw.text((70, y), line, font=title_font, fill=WHITE)
+            draw_rich(d, (110, y), line, f, WHITE)
             y += 72
-        if beat.get("lower_third_source_ne"):
-            draw.text((70, y + 4), beat["lower_third_source_ne"], font=src_font, fill=GOLD)
+        if source:
+            d.text((110, y + 2), source, font=s, fill=YELLOW)
+    return text_layer(paint, path)
+
+
+def headline_banner(text, path):
+    """Open: the headline being read, over its own picture."""
+    def paint(d):
+        tag, f = font(36, True), font(58, True)
+        lines = wrap(text, f, W - 320, 3)
+        bottom = H - 70
+        top = bottom - 40 - 80 * len(lines)
+        d.rectangle([60, top - 64, 60 + int(tag.getlength("मुख्य समाचार")) + 50, top], fill=YELLOW)
+        d.text((85, top - 32), "मुख्य समाचार", font=tag, fill=NAVY, anchor="lm")
+        d.rectangle([60, top, W - 60, bottom], fill=(*NAVY, 235))
+        for i, line in enumerate(lines):
+            draw_rich(d, (100, top + 22 + i * 80), line, f, WHITE)
+    return text_layer(paint, path)
+
+
+def title_card(title, subtitle, path, mark=False):
+    """Bumper / open / close: wordmark or segment name, a yellow rule and a subtitle."""
+    def paint(d):
+        y = H // 2 - 80
+        if mark:
+            img = wordmark(110)
+            d._image.paste(img, ((W - img.width) // 2, y - img.height + 40), img)
+        else:
+            d.text((W // 2, y), title, font=font(110, True), fill=WHITE, anchor="ms")
+        d.rectangle([W // 2 - 180, y + 40, W // 2 + 180, y + 50], fill=YELLOW)
+        if subtitle:
+            d.text((W // 2, y + 90), subtitle, font=font(50), fill=YELLOW, anchor="mt")
+    return text_layer(paint, path)
+
+
+def subtitle_card(text, path):
+    def paint(d):
+        f = font(48, True)
+        for i, line in enumerate(wrap(text, f, W - 400, 2)):
+            d.text((W // 2, H // 2 + 120 + i * 66), line, font=f, fill=WHITE, anchor="mt")
+    return text_layer(paint, path)
+
+
+def chrome(label, today_ne, path):
+    """Channel bug top left, segment and date top right, ticker label bottom left."""
+    def paint(d):
+        mark = wordmark(34)
+        d._image.paste(mark, (50, 40), mark)
+        tag = font(34)
+        right = f"{label}  |  {today_ne}" if label else today_ne
+        tw = int(tag.getlength(right))
+        d.rectangle([W - 90 - tw, 40, W - 50, 40 + mark.height], fill=(*NAVY, 220))
+        d.rectangle([W - 90 - tw, 40 + mark.height - 5, W - 50, 40 + mark.height], fill=YELLOW)
+        d.text((W - 70, 40 + mark.height // 2), right, font=tag, fill=WHITE, anchor="rm")
+        lab = font(32, True)
+        d.rectangle([0, H - 64, int(lab.getlength("ताजा समाचार")) + 60, H], fill=YELLOW)
+        d.text((30, H - 32), "ताजा समाचार", font=lab, fill=NAVY, anchor="lm")
+    return text_layer(paint, path)
+
+
+def ticker_strip(titles, path):
+    f = font(34)
+    gap = 90
+    width = int(sum(f.getlength(t) + gap for t in titles)) + gap
+    img = Image.new("RGBA", (max(width, 2), 64), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    x = gap // 2
+    for t in titles:
+        d.rectangle([x - 50, 26, x - 38, 38], fill=YELLOW)
+        d.text((x, 32), t, font=f, fill=WHITE, anchor="lm")
+        x += int(f.getlength(t)) + gap
+    img.save(path)
+    return img.width
+
+
+def wipe_panel(path):
+    pw = W + 200
+    img = Image.new("RGB", (pw, H), BLUE)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, 60, H], fill=YELLOW)
+    d.rectangle([pw - 60, 0, pw, H], fill=YELLOW)
+    d.rectangle([60, H // 2 + 90, pw - 60, H // 2 + 100], fill=YELLOW)
+    mark = wordmark(90)
+    img.paste(mark, ((pw - mark.width) // 2, (H - mark.height) // 2), mark)
     img.save(path)
 
+
+# ---------------------------------------------------------------- timing
+
+def sentences(text):
+    return [s.strip() for s in SENTENCE.split(text) if s.strip()]
+
+
+def wav_float(path):
+    out = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(out, np.float32)
+
+
+def sentence_bounds(audio, parts, sidecar=None):
+    """-> n+1 cut points (seconds in the voice) between n sentences: voice_open's timings; else, for each break the text
+    length predicts, the nearest pause shaped like voice_open's sentence gap (~0.32 s; colons and breaths run longer);
+    else that prediction."""
+    total = len(audio) / SR
+    n = len(parts)
+    if n <= 1:
+        return [0.0, total]
+    if sidecar and len(sidecar) == n:
+        return [0.0] + [(a[1] + b[0]) / 2 for a, b in zip(sidecar, sidecar[1:])] + [total]
+    weights = np.cumsum([0] + [len(p) for p in parts])
+    expected = list(weights / weights[-1] * total)
+    hop = SR // 100
+    rms = np.sqrt(np.mean(audio[: len(audio) // hop * hop].reshape(-1, hop) ** 2, axis=1))
+    quiet = np.concatenate([[0], (rms < 0.04 * (rms.max() or 1)).astype(int), [0]])
+    edges = np.flatnonzero(np.diff(quiet))
+    gaps = [((a + b) / 200, (b - a) / 100) for a, b in zip(edges[::2], edges[1::2]) if b - a >= 15 and a > 0 and b < len(rms)]
+    bounds = [0.0]
+    for i in range(1, n):
+        window = max(1.5, 0.3 * (expected[i + 1] - expected[i - 1]) / 2)
+        near = [(abs(c - expected[i]) + (0 if 0.26 <= d <= 0.4 else window), c) for c, d in gaps if bounds[-1] + 0.5 < c and abs(c - expected[i]) <= window]
+        bounds.append(min(near)[1] if near else expected[i])
+    return bounds + [total]
+
+
+def tokens(text):
+    return {w.strip("।,:;\"'‘’“”()–-") for w in text.split() if len(w) > 2}
+
+
+def plan(board, voice_len):
+    """Per beat: lead (silence/animation before the voice), length in frames, wipe in/out, and the continuous camera
+    run it belongs to (beats sharing one picture keep one camera move)."""
+    out = []
+    for i, beat in enumerate(board):
+        prev, nxt = (board[i - 1] if i else None), (board[i + 1] if i + 1 < len(board) else None)
+        same = lambda a, b: bool(a and b and a.get("asset_ref") and a.get("asset_ref") == b.get("asset_ref")
+                                 and a["visual_type"] == b["visual_type"] != "SEGMENT_BUMPER")
+        cont_in, cont_out = same(prev, beat), same(beat, nxt)
+        cue = beat["audio_cue"]
+        lead = 3.0 if cue == "intro_sting" else 1.0 if cue in STINGS else 0.15 if cont_in else 0.5
+        tail = 3.0 if nxt is None else 0.25 if cont_out else 0.5
+        frames = round((lead + voice_len[i] + tail) * FPS)
+        out.append({"lead": lead, "frames": frames, "wipe_in": i > 0 and not cont_in, "wipe_out": nxt is not None and not cont_out})
+    start = 0
+    for i, p in enumerate(out):
+        p["start"] = start / FPS
+        start += p["frames"]
+    i = 0
+    while i < len(out):          # camera runs
+        j = i
+        while j + 1 < len(out) and not out[j]["wipe_out"] and not out[j + 1]["wipe_in"]:
+            j += 1
+        run = sum(out[k]["frames"] for k in range(i, j + 1)) / FPS
+        for k in range(i, j + 1):
+            out[k].update(run=run, run_offset=out[k]["start"] - out[i]["start"], run_index=i)
+        i = j + 1
+    return out
+
+
+# ---------------------------------------------------------------- picture
+
+def ease(t0, d):
+    return f"(1-pow(1-clip((t-{t0:.3f})/{d:.3f},0,1),3))"
+
+
+def camera(n, run, offset):
+    """Slow pan across the 1.12x still; direction alternates by story."""
+    bw, bh = big_size()
+    p = f"clip((t+{offset:.3f})/{run:.3f},0,1)"
+    if n % 2:
+        p = f"(1-{p})"
+    return (f"{HOLD},crop={W * SUPER}:{H * SUPER}:x='{bw - W * SUPER}*{p}':y='{bh - H * SUPER}*{p}',"
+            f"scale={W}:{H}:flags=area,setsar=1,format=yuv420p")
+
+
+def render_segment(shots, items, p, chrome_png, ticker, panel, n, out):
+    """shots: [(start_s, still or ('clip', path))]; items: [(png, (x, y), start, end, motion)] motion: up|left|None."""
+    secs = p["frames"] / FPS
+    inputs, graph = [], []
+    for k, (t0, src) in enumerate(shots):
+        t1 = shots[k + 1][0] if k + 1 < len(shots) else secs
+        c0 = 0 if k == 0 else t0 - XFADE / 2
+        c1 = secs if k + 1 == len(shots) else t1 - XFADE / 2
+        length = c1 - c0 + (XFADE if k + 1 < len(shots) else 0)
+        if isinstance(src, tuple):   # B-roll clip
+            inputs += ["-stream_loop", "-1", "-i", str(src[1])]
+            vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,format=yuv420p"
+        else:
+            inputs += ["-i", str(src)]
+            span, off = (p["run"], p["run_offset"]) if len(shots) == 1 else (length, 0)
+            vf = camera(n + k, span, off)
+        graph.append(f"[{k}:v]{vf},trim=duration={length:.3f},setpts=PTS-STARTPTS,fps={FPS}[s{k}]")
+    acc = "s0"
+    for k in range(1, len(shots)):
+        graph.append(f"[{acc}][s{k}]xfade=transition=smoothleft:duration={XFADE}:offset={shots[k][0] - XFADE / 2:.3f}[x{k}]")
+        acc = f"x{k}"
+    idx = len(shots)
+
+    def add(png):
+        nonlocal idx
+        inputs.extend(["-i", str(png)])
+        graph.append(f"[{idx}:v]{HOLD}[L{idx}]")
+        idx += 1
+        return f"L{idx - 1}"
+
+    if ticker:
+        strip, width = ticker
+        graph.append(f"[{acc}]drawbox=x=0:y={H - 64}:w={W}:h=64:color=0x{BLUE[0]:02x}{BLUE[1]:02x}{BLUE[2]:02x}@0.95:t=fill[tb]")
+        k = add(strip)
+        graph.append(f"[tb][{k}]overlay=x='{W}-mod((t+{p['start']:.3f})*110,{width + W})':y={H - 64}:shortest=1[tk]")
+        acc = "tk"
+    if chrome_png:
+        k = add(chrome_png)
+        graph.append(f"[{acc}][{k}]overlay=0:0:shortest=1[ch]")
+        acc = "ch"
+    for m, (png, (x, y), t0, t1, motion) in enumerate(items):
+        k = add(png)
+        fades = []
+        if motion:
+            fades.append(f"fade=in:st={t0:.3f}:d=0.3:alpha=1")
+        if t1 < secs - 0.05:
+            fades.append(f"fade=out:st={t1 - 0.25:.3f}:d=0.25:alpha=1")
+        graph.append(f"[{k}]format=rgba{''.join(',' + f for f in fades)}[i{m}]")
+        ox = f"{x}-({x}+overlay_w)*(1-{ease(t0, 0.55)})" if motion == "left" else str(x)
+        oy = f"{y}+40*(1-{ease(t0, 0.45)})" if motion == "up" else str(y)
+        graph.append(f"[{acc}][i{m}]overlay=x='{ox}':y='{oy}':enable='between(t,{t0:.3f},{t1:.3f})':shortest=1[o{m}]")
+        acc = f"o{m}"
+    if panel and (p["wipe_in"] or p["wipe_out"]):
+        k = add(panel)
+        graph.append(f"[{k}]split[pa][pb]")
+        if not p["wipe_in"]:
+            graph.append("[pa]nullsink")
+        smooth = lambda t0, d: f"(clip((t-{t0:.3f})/{d:.3f},0,1)*clip((t-{t0:.3f})/{d:.3f},0,1)*(3-2*clip((t-{t0:.3f})/{d:.3f},0,1)))"
+        if p["wipe_in"]:
+            graph.append(f"[{acc}][pa]overlay=x='-100+{W + 100}*{smooth(0, WIPE_IN)}':y=0:enable='lte(t,{WIPE_IN})':shortest=1[wi]")
+            acc = "wi"
+        if p["wipe_out"]:
+            t0 = secs - WIPE_OUT
+            graph.append(f"[{acc}][pb]overlay=x='-{W + 200}+{W + 100}*{smooth(t0, WIPE_OUT)}':y=0:enable='gte(t,{t0:.3f})':shortest=1[wo]")
+            acc = "wo"
+        else:
+            graph.append("[pb]nullsink")
+    graph.append(f"[{acc}]format=yuv420p[v]")
+    run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(graph), "-map", "[v]",
+         "-frames:v", str(p["frames"]), "-r", str(FPS), "-an",
+         "-c:v", "libx264", "-preset", "fast", "-crf", "19", "-pix_fmt", "yuv420p", str(out)])
+
+
+# ---------------------------------------------------------------- sound
+
+def midi(n):
+    return 440.0 * 2 ** ((n - 69) / 12)
+
+
+def env_tone(freq, dur, decay, amp, harmonics=(1.0, 0.35, 0.12)):
+    t = np.arange(int(dur * SR)) / SR
+    wave_ = sum(a * np.sin(2 * np.pi * freq * (h + 1) * t) for h, a in enumerate(harmonics))
+    return (amp * wave_ * np.exp(-decay * t) * np.minimum(1, t / 0.004)).astype(np.float32)
+
+
+def noise_sweep(dur, f0, f1, seed=7):
+    """Noise through a one-pole low-pass whose cutoff glides f0 -> f1 (whoosh / riser body)."""
+    rng = np.random.default_rng(seed)
+    x = rng.standard_normal(int(dur * SR)).astype(np.float32)
+    cut = np.geomspace(f0, f1, len(x))
+    a = 1 - np.exp(-2 * np.pi * cut / SR)
+    y, acc = np.empty_like(x), 0.0
+    for i in range(len(x)):
+        acc += a[i] * (x[i] - acc)
+        y[i] = acc
+    return y - np.convolve(y, np.ones(48) / 48, mode="same")   # drop the rumble
+
+
+def mix_at(track, clip, at):
+    i = int(at * SR)
+    if i < 0:
+        clip, i = clip[-i:], 0
+    j = min(len(track), i + len(clip))
+    if j > i:
+        track[i:j] += clip[: j - i]
+
+
+def hit(chord, ring):
+    """Impact: falling sub boom + noise crack + chord stab with a bright top."""
+    t = np.arange(int(ring * SR)) / SR
+    boom = 0.55 * np.sin(2 * np.pi * np.cumsum(np.geomspace(95, 38, len(t))) / SR) * np.exp(-4.5 * t)
+    crack = np.random.default_rng(3).standard_normal(len(t)) * np.exp(-28 * t) * 0.18
+    out = (boom + crack).astype(np.float32)
+    for k, n in enumerate(chord):
+        mix_at(out, env_tone(midi(n), ring, 2.2 + 0.4 * k, 0.11), 0)
+    mix_at(out, env_tone(midi(chord[-1] + 12), ring, 3.5, 0.06, (1.0,)), 0.0)
+    return out
+
+
+def sting(kind):
+    """Intro: 1.2 s riser into the hit; segment: 0.35 s riser into a lighter hit; outro: hit and a falling arpeggio."""
+    if kind == "intro_sting":
+        rise = noise_sweep(1.2, 300, 9000) * np.linspace(0, 1, int(1.2 * SR)) ** 2 * 0.35
+        body = hit((50, 57, 62, 66, 69), 3.6)
+        out = np.zeros(len(rise) + len(body), np.float32)
+        mix_at(out, rise, 0)
+        mix_at(out, body, 1.2)
+        return out
+    if kind == "segment_sting":
+        rise = noise_sweep(0.35, 800, 9000) * np.linspace(0, 1, int(0.35 * SR)) ** 2 * 0.3
+        body = hit((62, 66, 69, 74), 1.8) * 0.8
+        out = np.zeros(len(rise) + len(body), np.float32)
+        mix_at(out, rise, 0)
+        mix_at(out, body, 0.35)
+        return out
+    out = hit((50, 57, 62, 66), 4.0)
+    for k, n in enumerate((74, 69, 66, 62)):
+        mix_at(out, env_tone(midi(n), 2.0, 3.0, 0.07), 0.35 + 0.18 * k)
+    return out
+
+
+def whoosh():
+    up = noise_sweep(0.8, 400, 7000, seed=11) * np.concatenate([np.linspace(0, 1, int(0.5 * SR)) ** 2, np.linspace(1, 0, int(0.3 * SR)) ** 1.5])
+    thump = env_tone(70, 0.5, 9, 0.35, (1.0,))
+    out = (up * 0.22).astype(np.float32)
+    mix_at(out, thump, 0.5)
+    return out
+
+
+def bed_loop(cue):
+    """Four bars of news bed: pumping pad, plucked arpeggio, bass, hats (+ kick for urgent/sports)."""
+    bpm, chords, kick = BEDS[cue]
+    beat = 60 / bpm
+    bar = int(4 * beat * SR)
+    out = np.zeros(bar * len(chords), np.float32)
+    rng = np.random.default_rng(5)
+    t_bar = np.arange(bar) / SR
+    pump = 0.55 + 0.45 * np.minimum(1, (t_bar % (beat / 2)) / (beat / 2) * 2.5)   # 8th-note sidechain feel
+    for b, chord in enumerate(chords):
+        o = b * bar
+        pad = sum(np.sin(2 * np.pi * midi(n + 12) * t_bar) + 0.3 * np.sin(2 * np.pi * midi(n + 12) * 1.003 * t_bar) for n in chord[1:])
+        out[o:o + bar] += (0.035 * pad * pump * np.minimum(1, t_bar / 0.08)).astype(np.float32)
+        for s in range(8):
+            mix_at(out, env_tone(midi(chord[1 + s % 3] + 24), beat, 9, 0.05), (o / SR) + s * beat / 2)
+        for s in (0, 2) if not kick else (0, 1.5, 2, 3.5):
+            mix_at(out, env_tone(midi(chord[0] - 12), beat * 1.5, 3.5, 0.16, (1.0, 0.25)), o / SR + s * beat)
+        for s in range(16):
+            hat = np.diff(rng.standard_normal(int(0.05 * SR)), prepend=0) * np.exp(-np.arange(int(0.05 * SR)) / SR * 90)
+            mix_at(out, (hat * (0.03 if s % 2 else 0.014)).astype(np.float32), o / SR + s * beat / 4)
+        if kick:
+            for s in (0, 2):
+                t = np.arange(int(0.35 * SR)) / SR
+                mix_at(out, (0.3 * np.sin(2 * np.pi * np.cumsum(np.geomspace(120, 45, len(t))) / SR) * np.exp(-9 * t)).astype(np.float32),
+                       o / SR + s * beat)
+    return out / (np.abs(out).max() or 1) * 0.5
+
+
+def soundtrack(board, plans, voices, total):
+    """-> (voice, music & effects) programme tracks at SR."""
+    n = int(total * SR) + SR
+    voice, mfx = np.zeros(n, np.float32), np.zeros(n, np.float32)
+    swoosh, loops = whoosh(), {}
+    run_start = None
+    for i, (beat, p) in enumerate(zip(board, plans)):
+        mix_at(voice, voices[i], p["start"] + p["lead"])
+        cue = beat["audio_cue"]
+        if cue in STINGS:
+            mix_at(mfx, sting(cue) * 0.9, p["start"])       # impact lands as the title item finishes sliding in
+        elif p["wipe_in"]:
+            mix_at(mfx, swoosh, p["start"] - 0.5)
+        nxt = board[i + 1]["audio_cue"] if i + 1 < len(board) else None
+        if cue in BEDS:
+            run_start = p["start"] if run_start is None else run_start
+            if nxt != cue:                        # end of a bed run: tile the loop over it with fades
+                loop = loops.setdefault(cue, bed_loop(cue))
+                a, b = int(run_start * SR), int((p["start"] + p["frames"] / FPS) * SR)
+                seg = np.resize(loop, b - a) * 0.5
+                fade = min(len(seg) // 2, int(0.8 * SR))
+                seg[:fade] *= np.linspace(0, 1, fade)
+                seg[len(seg) - fade:] *= np.linspace(1, 0, fade)
+                mfx[a:b] += seg
+                run_start = None
+    return voice, mfx
+
+
+def write_wav(path, audio):
+    with wave.open(str(path), "wb") as f:
+        f.setnchannels(1)
+        f.setsampwidth(2)
+        f.setframerate(SR)
+        f.writeframes((np.clip(audio, -1, 1) * 32767).astype("<i2").tobytes())
+
+
+# ---------------------------------------------------------------- assembly
 
 def run(cmd):
     result = subprocess.run(cmd, capture_output=True, text=True)
     if result.returncode:
-        raise RuntimeError(f"{cmd[0]} failed: {result.stderr[-800:]}")
+        raise RuntimeError(f"{cmd[0]} failed: {result.stderr[-1500:]}")
     return result.stdout
-
-
-def wav_seconds(path):
-    with wave.open(str(path)) as f:
-        return f.getnframes() / f.getframerate()
 
 
 def assets(dossier):
@@ -143,34 +598,30 @@ def assets(dossier):
     return found
 
 
-def visual_input(beat, n, files, dossier, work, label, today_ne):
-    """-> (ffmpeg input args, video filter for input 0) producing a W x H stream; {D} is replaced by the beat length."""
+def has_video(path):
+    probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=codec_type", "-of", "csv=p=0", str(path)],
+                           capture_output=True, text=True)
+    return "video" in probe.stdout
+
+
+def picture(beat, files, dossier, work, cache):
+    """-> still (or ('clip', path)) for a story beat, or None when it has no usable asset."""
     ref, kind = beat.get("asset_ref"), beat["visual_type"]
     src = files.get(ref) if ref else None
-    cover = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"
+    if kind == "BROLL_CLIP" and src and src.is_file() and has_video(src):   # an audio-only clip falls through to a card
+        return ("clip", src)
     page = dossier / "production/pages" / f"{ref}.png" if ref else None
-    if kind == "BROLL_CLIP" and src and src.is_file():
-        return ["-stream_loop", "-1", "-i", str(src)], f"{cover},fps={FPS}"
     if kind == "DOCUMENT_HIGHLIGHT" and page and page.is_file():
-        canvas = gradient((40, 40, 48), (15, 15, 20))
-        doc = Image.open(page).convert("RGB")
-        doc.thumbnail((W - 500, H - 120))
-        canvas.paste(doc, ((W - doc.width) // 2, 60))
-        still = work / f"{beat['beat_id']}_doc.png"
-        canvas.save(still)
-        return ["-loop", "1", "-i", str(still)], f"scale={W}:{H},fps={FPS}"
-    if kind in ("IMAGE_PAN", "DOCUMENT_HIGHLIGHT") and src and src.is_file() and src.suffix.lower() != ".pdf":
-        # slow Ken Burns over a 10% larger frame; direction alternates so consecutive images don't drift the same way
-        big_w, big_h = int(W * 1.1) // 2 * 2, int(H * 1.1) // 2 * 2
-        x = f"{big_w - W}*t/{{D}}" if n % 2 else f"{big_w - W}*(1-t/{{D}})"
-        return ["-loop", "1", "-i", str(src)], (f"scale={big_w}:{big_h}:force_original_aspect_ratio=increase,crop={big_w}:{big_h},"
-                                                f"fps={FPS},crop={W}:{H}:x='{x}':y='{big_h - H}*t/{{D}}'")
-    still = work / f"{beat['beat_id']}_card.png"
-    if kind == "SEGMENT_BUMPER":
-        card(label or CHANNEL_NE, today_ne if beat["segment"] in ("open", "close") else "", still)
-    else:  # DATA_CARD, or a missing asset
-        card(beat.get("lower_third_title_ne") or label or CHANNEL_NE, beat.get("lower_third_source_ne", ""), still)
-    return ["-loop", "1", "-i", str(still)], f"scale={W}:{H},fps={FPS}"
+        src = page
+    elif not (kind in ("IMAGE_PAN", "DOCUMENT_HIGHLIGHT", "BROLL_CLIP") and src and src.is_file() and src.suffix.lower() != ".pdf"):
+        return None
+    if src not in cache:
+        cache[src] = work / f"still_{len(cache)}.bmp"     # BMP: re-read every frame by -loop, so no PNG decode cost
+        try:
+            prepare_still(src, cache[src])
+        except OSError:
+            cache[src] = None
+    return cache[src]
 
 
 def render(dossier):
@@ -184,43 +635,93 @@ def render(dossier):
     day = match.group(0) if match else date.today().isoformat()
     today_ne = day.translate(DEVANAGARI_DIGITS)
     files = assets(dossier)
-    out = dossier / f"production/bulletin_{day}.mp4"
-    total = 0.0
+    out = dossier / f"production/khullamunch_daily_{day}.mp4"
+    voices = [wav_float(audio_dir / f"{b['beat_id']}.wav") for b in board]
+    plans = plan(board, [len(v) / SR for v in voices])
+    total = sum(p["frames"] for p in plans) / FPS
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp)
-        segments = []
-        for n, beat in enumerate(board, 1):
-            audio = audio_dir / f"{beat['beat_id']}.wav"
-            sting = STINGS.get(beat["audio_cue"])
-            lead = STING_LEAD.get(beat["audio_cue"], 0.0)
-            seconds = max(wav_seconds(audio) + lead + TAIL_SEC, sting[1] if sting else 0)
+        bg, panel = work / "brand.bmp", work / "wipe.png"
+        brand_background(bg)
+        wipe_panel(panel)
+        titles = list(dict.fromkeys(b["lower_third_title_ne"] for b in board
+                                    if b["visual_type"] != "SEGMENT_BUMPER" and b.get("lower_third_title_ne")))
+        strip = work / "ticker.png"
+        ticker = (strip, ticker_strip(titles, strip))
+        stills, segments, jobs = {}, [], []
+        pool = ThreadPoolExecutor(max(1, (os.cpu_count() or 2) // 2))   # one filter graph is mostly single-threaded
+        story_beats = [(b, picture(b, files, dossier, work, stills)) for b in board]
+        for n, (beat, p) in enumerate(zip(board, plans)):
+            sidecar = audio_dir / f"{beat['beat_id']}.json"
+            parts = sentences(beat["narration_text_ne"])
+            cuts = [p["lead"] + c for c in sentence_bounds(voices[n], parts, json.loads(sidecar.read_text()) if sidecar.is_file() else None)]
+            secs = p["frames"] / FPS
             label = labels.get(beat["segment"], "")
-            inputs, vf = visual_input(beat, n, files, dossier, work, label, today_ne)
-            layer = work / f"{beat['beat_id']}_overlay.png"
-            overlay(beat, label, today_ne, layer, lower_third=beat["visual_type"] not in ("SEGMENT_BUMPER", "DATA_CARD"))
-            ms = int(lead * 1000)
-            voice = f"[2:a]aresample=48000,adelay={ms}|{ms},apad[nar]"
-            if sting:
-                inputs_audio = ["-f", "lavfi", "-i", f"aevalsrc='{sting[0]}':s=48000:d={sting[1]}"]
-                mix = f"{voice};[3:a]volume=0.55,apad[st];[nar][st]amix=inputs=2:duration=longest:normalize=0[a]"
+            png = lambda tag: work / f"{beat['beat_id']}_{tag}.png"
+            kind, still = beat["visual_type"], story_beats[n][1]
+            shots, items, chrome_png, show_ticker = [(0.0, bg)], [], None, True
+            if beat["segment"] == "open":
+                show_ticker = False
+                items.append((png("mark"), title_card("", TAGLINE_NE, png("mark"), mark=True), 0.95, cuts[1] - 0.1 if len(parts) > 1 else secs, "up"))
+                for k, text in enumerate(parts[1:], 1):       # each headline over its own story's picture
+                    words = tokens(text)
+                    best = max(((len(words & tokens(b["narration_text_ne"])), pic) for b, pic in story_beats if pic and b is not beat),
+                               key=lambda s: s[0], default=(0, None))
+                    if best[0] < max(3, 0.35 * len(words)):   # shared filler words are not a match
+                        best = (0, None)
+                    headline = re.sub(r"^(.*?मुख्य समाचार\s*[:：]\s*|र,\s*)", "", text)
+                    if best[1]:
+                        shots.append((cuts[k], best[1]))
+                        items.append((png(f"h{k}"), headline_banner(headline, png(f"h{k}")), cuts[k] + 0.25, cuts[k + 1] - 0.1 if k + 1 < len(parts) else secs, "left"))
+                    else:
+                        if shots[-1][1] != bg:
+                            shots.append((cuts[k], bg))
+                        items.append((png(f"h{k}"), sentence_card(headline, png(f"h{k}")), cuts[k], cuts[k + 1] if k + 1 < len(parts) else secs, "up"))
+            elif beat["segment"] == "close":
+                show_ticker = False
+                items.append((png("mark"), title_card("", TAGLINE_NE, png("mark"), mark=True), 0.3, secs, "up"))
+            elif kind == "SEGMENT_BUMPER":
+                show_ticker = False
+                items.append((png("t"), title_card(label or beat.get("lower_third_title_ne", ""), today_ne, png("t")), 0.15, secs, "up"))
+                for k, text in enumerate(parts[1:], 1):       # "first, national politics" appears as it is said
+                    items.append((png(f"s{k}"), subtitle_card(text, png(f"s{k}")), cuts[k], secs, "up"))
+            elif still is None:                               # DATA_CARD, or a story whose picture is missing
+                chrome_png = png("chrome")
+                chrome(label, today_ne, chrome_png)
+                items.append((png("head"), heading_card(beat.get("lower_third_title_ne", ""), beat.get("lower_third_source_ne", ""), png("head")),
+                              max(0.0, p["lead"] - 0.2), secs, "left" if p["wipe_in"] else None))
+                for k, text in enumerate(parts):
+                    items.append((png(f"s{k}"), sentence_card(text, png(f"s{k}")), cuts[k] if k else max(0.0, p["lead"] - 0.1),
+                                  cuts[k + 1] if k + 1 < len(parts) else secs, "up"))
             else:
-                inputs_audio, mix = [], voice.replace("[nar]", "[a]")
+                shots = [(0.0, still)]
+                chrome_png = png("chrome")
+                chrome(label, today_ne, chrome_png)
+                prev_title = board[n - 1].get("lower_third_title_ne") if n else None
+                fresh = p["wipe_in"] or prev_title != beat.get("lower_third_title_ne")
+                if beat.get("lower_third_title_ne"):
+                    items.append((png("l3"), lower_third(beat["lower_third_title_ne"], beat.get("lower_third_source_ne", ""), png("l3")),
+                                  max(0.0, p["lead"] - 0.1) if fresh else 0.0, secs, "left" if fresh else None))
             seg = work / f"{beat['beat_id']}.mp4"
-            run(["ffmpeg", "-y", "-v", "error", *inputs, "-loop", "1", "-i", str(layer), "-i", str(audio), *inputs_audio,
-                 "-filter_complex", f"[0:v]{vf.replace('{D}', f'{seconds:.2f}')},format=yuv420p[base];"
-                                    f"[1:v]format=rgba[ov];[base][ov]overlay=0:0,format=yuv420p[v];{mix}",
-                 "-map", "[v]", "-map", "[a]", "-t", f"{seconds:.2f}", "-r", str(FPS),
-                 "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-                 "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", str(seg)])
+            jobs.append(pool.submit(render_segment, shots, items, p, chrome_png, ticker if show_ticker else None, panel, p["run_index"], seg))
             segments.append(seg)
-            total += seconds
-            print(f"  {beat['beat_id']} {beat['visual_type']:<18} {seconds:5.1f}s", flush=True)
+            print(f"  {beat['beat_id']} {kind:<18} {secs:5.1f}s  shots={len(shots)} items={len(items)}", flush=True)
+        for job in jobs:
+            job.result()                                      # re-raises the first failed segment
         listing = work / "concat.txt"
         listing.write_text("".join(f"file '{s}'\n" for s in segments), encoding="utf-8")
         joined = work / "joined.mp4"
         run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(joined)])
-        run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-c:v", "copy", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
-             "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(out)])
+        voice, mfx = soundtrack(board, plans, voices, total)
+        write_wav(work / "voice.wav", voice)
+        write_wav(work / "mfx.wav", mfx)
+        mix = ("[1:a]highpass=f=75,afftdn=nr=6:nf=-42,equalizer=f=220:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1:g=2.5,"
+               "acompressor=threshold=-20dB:ratio=3:attack=6:release=120:makeup=2,asplit=2[vo][sc];"
+               "[2:a][sc]sidechaincompress=threshold=0.02:ratio=7:attack=20:release=450[duck];"
+               "[vo][duck]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]")
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(work / "voice.wav"), "-i", str(work / "mfx.wav"),
+             "-filter_complex", mix, "-map", "0:v", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "copy",
+             "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-movflags", "+faststart", str(out)])
     print(f"Bulletin: {out} ({total / 60:.1f} min, {len(board)} beats)")
     return out, total
 
@@ -228,7 +729,7 @@ def render(dossier):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("dossier_dir", type=Path)
-    parser.add_argument("--font-dir", type=Path, help="folder holding NotoSansDevanagari-{Regular,Bold}.ttf")
+    parser.add_argument("--font-dir", type=Path, help="folder holding NotoSansDevanagari-{Regular,Bold}.ttf and NotoSans-Bold.ttf")
     args = parser.parse_args()
     if args.font_dir:
         FONT_DIRS.insert(0, args.font_dir)

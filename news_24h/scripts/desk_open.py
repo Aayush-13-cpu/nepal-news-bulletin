@@ -16,7 +16,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
 SCHEMA = HERE / "sources/segments_schema.json"
-CHANNEL_NE = "नेपाल समाचार २४"
+CHANNEL_NE = "खुल्लामञ्च डेली"   # Khullamunch Daily, as the anchor says it
 TARGET_WORDS = 2100            # ~16 min at the contract's 2.2 words/s; inside the 10-20 min window
 BEAT_WORDS = (40, 95)          # per story beat, scaled by how many stories the day has
 SOURCE_CHARS = 4500            # article text handed to the writer

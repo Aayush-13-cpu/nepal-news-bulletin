@@ -107,9 +107,43 @@ class Voice(unittest.TestCase):
             sr = 16000
             def speak(self, texts, seed):
                 return [np.full(self.sr * max(1, len(t.split())) // 2, 0.5, dtype=np.float32) for t in texts]
-        audio = v.synth_beat(Fake(), "पहिलो वाक्य हो। दोस्रो वाक्य पनि हो। तेस्रो।")
+        audio, spans = v.synth_beat(Fake(), "पहिलो वाक्य हो। दोस्रो वाक्य पनि हो। तेस्रो।")
         self.assertGreater(len(audio), Fake.sr)
+        self.assertEqual(len(spans), 3)                                   # one [start, end] per sentence, in order
+        self.assertTrue(all(a < b <= c for (a, b), (c, _) in zip(spans, spans[1:])))
         self.assertLessEqual(float(np.abs(audio).max()), 0.9)
+
+
+class Render(unittest.TestCase):
+    def test_has_video_rejects_audio_only_clip(self):
+        import subprocess
+        import tempfile
+        import render_bulletin as r
+        with tempfile.TemporaryDirectory() as tmp:
+            audio, video = Path(tmp) / "a.mp4", Path(tmp) / "v.mp4"
+            subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "anullsrc", "-t", "1", str(audio)], check=True)
+            subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "color=s=64x64", "-t", "1", str(video)], check=True)
+            self.assertFalse(r.has_video(audio))
+            self.assertTrue(r.has_video(video))
+
+    def test_sentence_bounds_cut_in_the_pause(self):
+        import numpy as np
+        import render_bulletin as r
+        tone = np.sin(np.arange(r.SR) * 0.05).astype(np.float32)
+        audio = np.concatenate([tone, np.zeros(int(0.4 * r.SR), np.float32), tone])
+        bounds = r.sentence_bounds(audio, ["एक।", "दुई।"])
+        self.assertAlmostEqual(bounds[1], 1.2, delta=0.05)
+        self.assertEqual(r.sentence_bounds(audio, ["एक।", "दुई।"], [[0, 1.0], [1.4, 2.4]])[1], 1.2)   # voice_open timings win
+
+    def test_plan_keeps_one_camera_run_per_story_and_wipes_between(self):
+        import render_bulletin as r
+        beat = lambda ref, cue="bed_neutral", kind="IMAGE_PAN": {"asset_ref": ref, "visual_type": kind, "audio_cue": cue}
+        board = [beat(None, "intro_sting", "SEGMENT_BUMPER"), beat("img-a"), beat("img-a"), beat("img-b")]
+        plans = r.plan(board, [5.0, 10.0, 8.0, 6.0])
+        self.assertEqual([p["wipe_in"] for p in plans], [False, True, False, True])
+        self.assertEqual(plans[1]["run_index"], plans[2]["run_index"])
+        self.assertAlmostEqual(plans[2]["run_offset"], plans[1]["frames"] / r.FPS)
+        self.assertEqual(plans[3]["start"], sum(p["frames"] for p in plans[:3]) / r.FPS)
 
 
 class KaggleStage(unittest.TestCase):

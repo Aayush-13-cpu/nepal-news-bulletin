@@ -63,6 +63,29 @@ class Cluster(unittest.TestCase):
         self.assertEqual(n.velocity(big)[0], 3)
         self.assertEqual(n.primary(big + [item("g", kind="google_news", tier=1)])["kind"], "rss")
 
+    def test_same_event_in_other_words_is_one_story(self):
+        a = item("World Bank targets $100 billion funding package for poorest countries", url="https://a.test/1", outlet="A")
+        b = item("World Bank Targets $100 Billion Funding for Poorest Nations as US cuts aid", url="https://b.test/2", outlet="B")
+        c = item("Why is SentinelOne stock surging today?", url="https://c.test/3", outlet="C")
+        d = item("Why is PagerDuty stock surging today?", url="https://d.test/4", outlet="D")
+        merged = n.merge_repeats(n.cluster([a, b, c, d]))
+        self.assertEqual(sorted(len(m) for m in merged), [1, 1, 2])   # look-alike templates about other companies stay apart
+
+    def test_story_covered_on_a_previous_day_is_found(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            old = Path(tmp) / "daily-2026-12-05/facts"
+            old.mkdir(parents=True)
+            story = {"headline": "Barrick halts Reko Diq copper mine after deadly attack in Balochistan", "url": "https://a.test/1",
+                     "summary": "", "related": [{"url": "https://b.test/2"}]}
+            (old / "breaking_24h_segmented.json").write_text(json.dumps({"buckets": [{"stories": [story]}]}))
+            seen = n.previous_coverage(Path(tmp) / "daily-2026-12-06", 3)
+            self.assertEqual(len(seen), 1)
+            self.assertEqual(len(n.previous_coverage(Path(tmp) / "daily-2026-12-10", 3)), 0)   # older than the window
+            same = n.cluster([item("Barrick halts Reko Diq copper mine after attack", url="https://b.test/2")])[0]   # yesterday's related URL
+            fresh = n.cluster([item("Nepal A beat Thailand by 76 runs in T20 series", url="https://c.test/3")])[0]
+            self.assertEqual(n.repeat_of(n.cluster_fingerprint(same), seen)["day"], "daily-2026-12-05")
+            self.assertIsNone(n.repeat_of(n.cluster_fingerprint(fresh), seen))
+
 
 class VerifyDaily(unittest.TestCase):
     def make(self, root, narration="[BEAT_01]\nनमस्कार\n[BEAT_02]\nसमाचार\n", ref=None):

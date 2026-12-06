@@ -46,6 +46,8 @@ SCHEMA_PATH = HERE / "sources/segments_schema.json"
 FEEDS_PATH = HERE / "sources/feeds_24h.json"
 WORKERS = 8
 SIMILARITY = 80                  # rapidfuzz token_sort_ratio threshold for "same story"
+CONTAINED, CONTAINED_MIN_WORDS = 95, 5   # token_set_ratio: one headline (>= 5 shared words) inside the other is the same report
+REPEAT_DAYS = 3                  # a story covered in any of the previous N daily dossiers is not run again
 MIN_TEXT_CHARS = 300
 IMG_TARGET_W, IMG_FLOOR_W = 600, 400
 CLIP_START, CLIP_END = "0:10", "0:40"   # 30 s, inside the 15-45 s B-roll window
@@ -165,6 +167,61 @@ def cluster(items):
         owners.append(index)
         by_url[key] = index
     return clusters
+
+
+def fingerprint(title, urls):
+    return {"headline": title, "title": normalize(title), "urls": {sh.canonical_url(u) for u in urls if u}}
+
+
+def cluster_fingerprint(members):
+    lead = primary(members)
+    return fingerprint(lead["title"], [m["url"] for m in members])
+
+
+def repeat_of(fp, seen):
+    """-> the earlier story this one repeats: a shared URL, a near-identical headline, or one headline contained in the other.
+    Deliberately literal: "same event, other words" is judged by the news desk, which reads the previous days' scripts
+    (word-overlap rules merged different stories such as "Why is SentinelOne / PagerDuty stock surging today?")."""
+    for old in seen:
+        if fp["urls"] & old["urls"] or fuzz.token_sort_ratio(fp["title"], old["title"]) >= SIMILARITY or \
+                fuzz.token_set_ratio(fp["title"], old["title"]) >= CONTAINED and \
+                len(set(fp["title"].split()) & set(old["title"].split())) >= CONTAINED_MIN_WORDS:
+            return old
+    return None
+
+
+def merge_repeats(clusters):
+    """Same day: clusters that repeat each other (see repeat_of) become one story; every outlet still counts for velocity."""
+    kept, prints = [], []
+    for members in sorted(clusters, key=len, reverse=True):
+        fp = cluster_fingerprint(members)
+        old = repeat_of(fp, prints)
+        if old is None:
+            fp["index"] = len(kept)
+            kept.append(list(members))
+            prints.append(fp)
+        else:
+            kept[old["index"]].extend(members)
+            old["urls"] |= fp["urls"]
+    return kept
+
+
+def previous_coverage(dossier, days):
+    """Fingerprints of every story in the daily dossiers of the previous `days` days (siblings named daily-YYYY-MM-DD)."""
+    match = re.search(r"\d{4}-\d{2}-\d{2}", dossier.name)
+    if not match:
+        return []
+    today, seen = datetime.strptime(match.group(0), "%Y-%m-%d").date(), []
+    for prev in dossier.parent.glob("daily-*"):
+        found = re.search(r"\d{4}-\d{2}-\d{2}", prev.name)
+        facts = prev / "facts/breaking_24h_segmented.json"
+        if not found or not 0 < (today - datetime.strptime(found.group(0), "%Y-%m-%d").date()).days <= days or not facts.is_file():
+            continue
+        for bucket in json.loads(facts.read_text(encoding="utf-8")).get("buckets", []):
+            for story in bucket.get("stories", []):
+                fp = fingerprint(story["headline"], [story["url"], *(r["url"] for r in story.get("related", []))])
+                seen.append({**fp, "day": prev.name})
+    return seen
 
 
 def primary(members):
@@ -350,7 +407,12 @@ def run(dossier, hours, max_clips):
                         "_seconds": 0.0}
                for s in schema["segment_order"] for c in schema["scope_order"]}
     ranked = {key: [] for key in buckets}
-    for members in cluster(items):
+    previous, repeats = previous_coverage(dossier, REPEAT_DAYS), []
+    for members in merge_repeats(cluster(items)):
+        old = repeat_of(cluster_fingerprint(members), previous)
+        if old:
+            repeats.append({"headline": primary(members)["title"], "covered_in": old["day"], "covered_as": old["headline"]})
+            continue
         lead = primary(members)
         key = classify(lead, rules)
         if key not in buckets:
@@ -403,11 +465,12 @@ def run(dossier, hours, max_clips):
     output = {"contract_version": 1, "generated_at_npt": now.isoformat(),
               "window": {"hours": hours, "start_npt": cutoff.isoformat(), "end_npt": now.isoformat(), "timezone": "Asia/Kathmandu (UTC+05:45)"},
               "feeds": {**stats, "disabled": [{"id": f["id"], "reason": f.get("disabled_reason", "")} for f in registry["feeds"] if not f.get("enabled", True)]},
-              "buckets": list(buckets.values())}
+              "repeats_dropped": repeats, "buckets": list(buckets.values())}
     sh.atomic_json(dossier / "facts/breaking_24h_segmented.json", output)
 
     print(f"\nFeeds {stats['ok']}/{stats['polled']} ok, {len(stats['dead'])} dead | entries {stats['entries']} -> in window {stats['in_window']} "
-          f"(undated {stats['undated_dropped']}, older {stats['outside_window_dropped']}, unclassified {stats['unclassified_dropped']})")
+          f"(undated {stats['undated_dropped']}, older {stats['outside_window_dropped']}, unclassified {stats['unclassified_dropped']})"
+          f" | {len(repeats)} stories already covered in the last {REPEAT_DAYS} days dropped")
     print(f"{'Segment':<11}| {'Scope':<14}| Stories | Images | Clips | Runtime")
     print("-" * 62)
     for segment, scope, stories, images, clips, seconds in rows:

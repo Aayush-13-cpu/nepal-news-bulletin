@@ -22,6 +22,14 @@ description: Turn a daily dossier's facts/breaking_24h_segmented.json into the N
 - `social_posts` are reaction, never a fact source: never state a post's claim as news. Only when a post is plainly about a story already in that bucket may you add one line in the brief, `सामाजिक सञ्जालमा: <short Nepali paraphrase> (<outlet>)`, and at most one narration sentence starting "सामाजिक सञ्जालमा…". No storyboard beat of its own.
 - Empty bucket: skip it in the narration and storyboard. In the brief, write `यस अवधिमा यो खण्डमा समाचार फेला परेन।` under its heading.
 
+## No repeats
+
+The scraper already drops literal repeats (same URL, near-identical headline, within the day and against the last 3 days). You catch the rest, which needs judgment:
+
+- **Same day:** two stories in the JSON about the same event (any bucket, either language) are written **once**, in the bucket where the event fits best, combining their facts and outlets.
+- **Previous days:** first read the storyboards of the last 3 days (`../daily-<date>/production/storyboard.json` beside this dossier; skip missing ones). A story already told there is dropped, unless the input carries a genuine new development (a new figure, decision, verdict, result or casualty count). Then give it one beat that leads with only the new development (`… मा नयाँ अपडेट: …`) and does not retell the background.
+- The three headlines in `BEAT_01` must be stories not already headlined in the last 3 days, when the day has enough others.
+
 ## Output 1: `<dossier>/DAILY_BRIEF_NE.md`
 
 Order: `# दैनिक समाचार सार — <date>`, then for each segment `## <segment_label_ne>` → `### <scope_label_ne>` → per story: a bold Nepali headline (plus the flag when it applies), 2–4 sentences, and `स्रोत: <outlets> | प्रकाशित: <NPT time>` with the article URL. URLs are allowed **only** here.
@@ -57,11 +65,11 @@ A JSON array of beats in playback order. Every beat has exactly these keys:
 | `audio_cue` | `intro_sting` \| `segment_sting` \| `bed_neutral` \| `bed_urgent` \| `bed_sports` \| `outro_sting` |
 
 Beat plan:
-1. `BEAT_01`: `segment: "open"`, `SEGMENT_BUMPER`, `intro_sting`, a greeting plus the 3 top headlines of the day.
+1. `BEAT_01`: `segment: "open"`, `SEGMENT_BUMPER`, `intro_sting`, a greeting that names the channel (`खुल्लामञ्च डेली`) plus the 3 top headlines of the day.
 2. Per non-empty segment: one `SEGMENT_BUMPER` (`scope: null`, `segment_sting`), then per story 1–2 beats. Visual priority: a `story_embed` clip for that story → `BROLL_CLIP`; else its first `img_id` → `IMAGE_PAN`; else its first `doc_id` → `DOCUMENT_HIGHLIGHT`; else `DATA_CARD` with `null`. A `bucket_topic` clip may be used at most once per bucket, on a second beat of its `matched_story_id`. Official notices with a `doc_id` get a second `DOCUMENT_HIGHLIGHT` beat.
 3. Audio: `bed_sports` for sports, `bed_urgent` for Tier-1 or `outlet_count >= 3` stories, otherwise `bed_neutral`.
-4. Last beat: `segment: "close"`, `SEGMENT_BUMPER`, `outro_sting`, a sign-off.
-5. Length: the bulletin runs **10–20 minutes**, so the sum of `estimated_duration_sec` must be 600–1200 (about 1,300–2,600 Nepali words). Cover every story in the JSON; give each story 2 beats of 3–5 sentences drawn from its `text_excerpt` / `text_file` (context, what happened, who said what, what comes next — all from the input). If the input is too thin to reach 600 s without inventing, stop at what the facts support and say so in your final message; never pad with invented detail.
+4. Last beat: `segment: "close"`, `SEGMENT_BUMPER`, `outro_sting`, a sign-off that names the channel (`खुल्लामञ्च डेली`).
+5. Length: the bulletin runs **10–20 minutes**, so the sum of `estimated_duration_sec` must be 600–1200 (about 1,300–2,600 Nepali words). Cover every story in the JSON except the repeats dropped above; give each story 2 beats of 3–5 sentences drawn from its `text_excerpt` / `text_file` (context, what happened, who said what, what comes next — all from the input). If the input is too thin to reach 600 s without inventing, stop at what the facts support and say so in your final message; never pad with invented detail.
 
 Copy every `asset_ref` exactly from the JSON. Never construct an id.
 

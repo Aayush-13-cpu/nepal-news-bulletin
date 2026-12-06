@@ -3,7 +3,7 @@
 Input : job.tar (from news_24h/scripts/kaggle_job.py stage) in /kaggle/input/** or the working dir.
 Steps : Gemma 3 27B (llama.cpp, CUDA) writes the Nepali bulletin -> Indic Parler-TTS voices every beat on all GPUs
         -> contract check -> 1080p render.
-Output: <work>/out/ bulletin_<date>.mp4, storyboard.json, narration_script_ne.txt, DAILY_BRIEF_NE.md, desk_gaps.txt, run.json
+Output: <work>/out/ khullamunch_daily_<date>.mp4, audio/, storyboard.json, narration_script_ne.txt, DAILY_BRIEF_NE.md, desk_gaps.txt, run.json
 """
 import glob
 import json
@@ -133,12 +133,14 @@ def collect(dossier):
     """Keep whatever was produced (even after a failed step) and drop the rest of the job dir."""
     OUT.mkdir(exist_ok=True)
     production = dossier / "production"
-    for path in [*production.glob("bulletin_*.mp4"), production / "storyboard.json", production / "narration_script_ne.txt",
+    for path in [*production.glob("khullamunch_daily_*.mp4"), production / "storyboard.json", production / "narration_script_ne.txt",
                  production / "desk_gaps.txt", dossier / "DAILY_BRIEF_NE.md"]:
         if path.is_file():
             shutil.copy2(path, OUT / path.name)
+    if (production / "audio").is_dir():                # narration + sentence timings: a local re-render needs no GPU
+        shutil.copytree(production / "audio", OUT / "audio", dirs_exist_ok=True)
     board = json.loads((production / "storyboard.json").read_text(encoding="utf-8")) if (production / "storyboard.json").is_file() else []
-    video = next(OUT.glob("bulletin_*.mp4"), None)
+    video = next(OUT.glob("khullamunch_daily_*.mp4"), None)
     (OUT / "run.json").write_text(json.dumps({"date": dossier.name.removeprefix("daily-"), "video": video.name if video else None,
                                               "beats": len(board), "minutes": round(sum(b["estimated_duration_sec"] for b in board) / 60, 1)}))
     shutil.rmtree(JOB, ignore_errors=True)            # only out/ becomes the kernel output

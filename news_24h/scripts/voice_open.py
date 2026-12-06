@@ -90,6 +90,7 @@ class Voice:
 
 
 def synth_beat(voice, text):
+    """-> (audio, [[start, end] seconds per sentence]); the renderer cuts pictures on those sentence times."""
     pieces = chunks(text)
     results = [None] * len(pieces)
     todo = list(range(len(pieces)))
@@ -105,8 +106,15 @@ def synth_beat(voice, text):
         todo = [i for i in todo if results[i] is None]
     silence = lambda s: np.zeros(int(s * voice.sr), dtype=np.float32)
     joined = np.concatenate([np.concatenate([a, silence(p)]) for a, (_, p) in zip(results, pieces)])
+    spans, t, first = [], 0.0, 0.0
+    for a, (_, p) in zip(results, pieces):
+        t += len(a) / voice.sr
+        if p == SENTENCE_PAUSE:
+            spans.append([round(first, 3), round(t, 3)])
+            first = t + p
+        t += p
     peak = np.abs(joined).max() or 1.0
-    return (joined / peak * 0.89).astype(np.float32)     # -1 dBFS peak; loudness is normalised again at render
+    return (joined / peak * 0.89).astype(np.float32), spans    # -1 dBFS peak; loudness is normalised again at render
 
 
 def write_wav(path, audio, sr):
@@ -133,7 +141,8 @@ def main():
         path = out / f"{beat['beat_id']}.wav"
         if path.is_file():
             continue                                   # resumable: a retried kernel keeps finished beats
-        audio = synth_beat(voice, beat["narration_text_ne"])
+        audio, spans = synth_beat(voice, beat["narration_text_ne"])
+        path.with_suffix(".json").write_text(json.dumps(spans))   # before the wav: a wav on disk means the beat is done
         write_wav(path, audio, voice.sr)
         print(f"  {beat['beat_id']} {len(audio) / voice.sr:5.1f}s", flush=True)
     return 0

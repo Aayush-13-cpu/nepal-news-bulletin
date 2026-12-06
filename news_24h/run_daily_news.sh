@@ -45,8 +45,8 @@ git -C "$PROJECT_DIR" commit -q -m "Bulletin dossier $DATE" -- "news_24h/dossier
 CURRENT_STAGE=render   # Kaggle GPU: Parler-TTS voice + 1080p render; pull waits for the kernel and copies the MP4 into production/
 "$PROJECT_DIR/.venv/bin/python" "$ROOT_DIR/scripts/kaggle_job.py" push "$DOSSIER_DIR"
 "$PROJECT_DIR/.venv/bin/python" "$ROOT_DIR/scripts/kaggle_job.py" pull "$DOSSIER_DIR"
-ls "$DOSSIER_DIR"/production/bulletin_*.mp4   # fails the stage if the kernel finished without a video
+ls "$DOSSIER_DIR"/production/khullamunch_daily_*.mp4   # fails the stage if the kernel finished without a video
 
 CURRENT_STAGE=backup   # private GitHub repo, history only (MP4s and Kaggle work dirs are gitignored)
 git -C "$PROJECT_DIR" push -q origin HEAD
-echo "Daily bulletin rendered: $(ls "$DOSSIER_DIR"/production/bulletin_*.mp4)"
+echo "Daily bulletin rendered: $(ls "$DOSSIER_DIR"/production/khullamunch_daily_*.mp4)"
