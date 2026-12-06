@@ -1,0 +1,34 @@
+Round-the-clock trading looms, bringing headaches and opportunities
+https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738
+
+By Anirban Sen, Gregor Stuart Hunter, Selena Li and Summer Zhen
+NEW YORK/SINGAPORE/HONG KONG, Dec 4 (Reuters) - Round-the-clock trading of stocks is nearly here. Not all of Wall Street is rolling out the red carpet.
+The shift to trading 23 hours for five days a week, or 23/5 as it is known, kicks off on Sunday at 9 p.m. ET (Monday 0200 GMT). The industry-wide effort, led by regulated US exchange operators including Nasdaq and Intercontinental Exchange unit NYSE Arca, is meant to help retail and institutional investors react more quickly to news that breaks outside US market hours.
+However, plenty on Wall Street remain skeptical about how much traction round-the-clock markets will get from institutions, according to interviews with nearly a dozen executives at banks, exchanges, market makers, hedge funds and other firms. They say the shift could disrupt off-exchange venues, make it harder for banks to manage issues with collateral or counter-parties overnight, and be a staffing headache.
+"Extended trading hours will inevitably place additional demands on market participants, particularly around operational coverage, technology resilience, liquidity and risk management," said Arthur Fan, Asia-Pacific CEO at market maker Marex.
+Currently, the US market’s regular hours are between 9:30 a.m. and 4 p.m. Extended hours offer trading until 8 p.m., but overnight trading has until now been restricted to off-exchange venues or so-called alternative trading systems, while major regulated exchanges and other market participants use that time to settle transactions, maintain systems and upgrade technology.
+The longer hours will present challenges, analysts at Rosenblatt Securities said in a December 3 note to clients, including "less liquidity, wider spreads, and greater volatility." With markets perpetually open, brokers, exchanges and clearing organizations will have to complete important tasks in one hour instead of eight, they said.
+Market participants "see it as an inevitable but not entirely welcome development rather than as an exciting new opportunity," said Hester Peirce, who serves on the US Securities and Exchange Commission, at a roundtable discussion in September.
+The overnight session is currently a fraction of overall volume, according to a recent SEC analysis, representing about 0.9% of average daily share volume, though it is growing at a rate of 359% year-over-year.
+Several of the largest US banks are reluctant to push aggressively into round‑the‑clock stock trading, Reuters has previously reported. Michael Masone, head of North America market structure at Citi, said the bank is not planning to go live with 23/5 on December 6. He said Asian retail investors are driving the move, whereas institutional demand had been "tepid."
+"Anybody who’s looking for a major spike in volume on Sunday evening is probably going to be quite disappointed," said Masone.
+The fund management industry is also skeptical. BlackRock’s global head of electronic trading and market structure Hubert De Jesus said at the roundtable he did not expect overnight markets to have sufficient liquidity or market quality for institutional trading on the first day.
+"Institutions will need time to see how overnight liquidity evolves before engaging in a bigger way," said Patrick Moley, senior research analyst at Piper Sandler.
+THE BULL CASE
+Executives at the top exchanges that are leading the 23/5 effort say the change will pay off in the long run. Foreign accounts contribute roughly 37% of overnight share volume and 24% of overnight dollar volume, both of which are increasing, according to SEC data.
+Retail brokers such as Robinhood have been offering round-the-clock trading for stocks and ETFs since 2023, relying on alternative trading systems — private marketplaces such as Bruce Markets, Blue Ocean and Moon ATS as opposed to the regulated exchanges — for overnight orders. Other brokers offering extended-hour trading include Charles Schwab, Webull and E*Trade.
+Robinhood and the other firms did not respond to requests for comment.
+Trading desks and market makers globally have been testing their systems for months. Nasdaq is working with exchange and industry partners on a coordinated test of trading systems set for December 4 and 5, said Chuck Mack, head of North American markets at Nasdaq.
+MORE FLEXIBILITY
+Some global market makers in Asia have advertised positions for jobs as the deadline looms.
+Nick Silver, BNP Paribas’ head of prime services for the Asia-Pacific region, said the volume of work for trading desks ahead of the launch has surged, comparing it to other major connectivity initiatives such as the trading link that tied together Hong Kong and mainland China’s markets in 2014.
+"The general view is that in the mid-term you’ll see some volume migrate across to US exchanges, particularly for some of these dual-listed names," said Silver.
+For retail investors, expanded trading offers them the flexibility to trade anytime from anywhere, allowing them to react more quickly to developments that take place outside regular hours.
+Executives at off-exchange operators have strongly argued that round-the-clock trading is necessary, even though some privately acknowledged that the change would cut into their market share, as they will now have to compete for volumes against regulated exchanges like Nasdaq and NYSE Arca.
+The move could eventually pave the way for total 24/7 coverage, although it is unclear if that will happen soon.
+"This will be much more of a gradual rollout, and that’s in large part because so many firms are opting not to be there, ready to trade, on day one," said Masone.
+Is NDAQ a bargain right now?
+The fastest way to find out is looking at our Fair Value estimate. It runs 17 proven valuation models on NDAQ and gives you one number, plus the upside or downside against today’s price. 
+Do the same for thousands of other stocks and you stop guessing which ones are already priced for perfection. 
+370,000+ investors rely on powerful InvestingPro tools from Investing.com to validate their trading ideas. 
+Full access now 55% off during our extended Cyber Monday sale.

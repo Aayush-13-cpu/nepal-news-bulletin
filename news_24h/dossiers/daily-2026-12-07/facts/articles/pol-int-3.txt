@@ -1,0 +1,61 @@
+Jensen Huang's Senate grilling may be just a preview for what big tech has coming
+https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss
+
+As Jensen Huang faced hours of questions from US lawmakers this week surrounding his extramarital affair with a suspected spy for China, another relationship ended up in the spotlight: Huang's with US President Donald Trump.
+Huang, a frequent presence at White House summits, was asked about Nvidia's millions of dollars in cash gifts to Trump projects. And he revealed that he and the president speak often - on the phone, and via text. (Texts that Huang frequently deletes.)
+"The president believes I'm good for Nvidia," is how Huang described the general theme of his conversations with Trump on Thursday. "He is proud of our company."
+Trump called the billionaire just a day after he resigned from Nvidia, when Huang's affair with an employee became public.
+And he openly took credit for Huang's reinstatement (which came just a week after Nvidia's board said unequivocally that he would not return to the company), along with the resulting uptick in tech stocks.
+Since Trump returned to the White House in 2025, bosses of key technology firms have seemed a constant presence around the presidency.
+Then in November came the US midterm elections, which handed Democrats a seismic win in both the House of Representatives and the Senate. A part of that victory was driven by voter ire toward data centres, the power of Big Tech, the threat of AI, and the billionaires who seem to some voters to run the entire tech industry with impunity.
+Now, these tech companies are expected to face intense scrutiny when Democrats take control of the legislative branch of the US government in January.
+At the same time, the tech companies know Trump is still president for another two years, at a time when every major tech company in the country is racing to expand its business and cash in on the growth of AI.
+Big tech's pivot
+"They have to walk a delicate line - now they're serving two masters," Chloe Autio, an AI policy adviser, says.
+With investigations on the way and new regulations possible, some tech executives are working to pivot their public image and parts of their business, according to several political and tech insiders I spoke to for this story.
+And as part of that, the public tone of some executives seems to be showing signs of a shift.
+One interesting intervention came in the days after the midterms from Palantir CEO Alex Karp.
+Speaking after the vote, he insisted he had been a lifelong Democrat and said he would possibly support a Democrat for president in 2028.
+While it is true that he donated to the presidential campaigns of Democrats Joe Biden and Kamala Harris, with him as chief executive Palantir donated to Trump's ballroom fund and Karp has praised Trump's performance on immigration.
+Elon Musk, too, has put a degree of distance himself and Trump despite having given more than any person in history to elect Republican candidates during the midterms, as well as being the largest individual donor to Trump's election campaign.
+At a New York Times event last month, the Tesla and SpaceX multi-billionaire said he was "not Maga", referring to the right-wing "Make America Great Again" movement started by Trump. "I'm not sure what Maga means," he added.
+Now, he is looking to merge Tesla and SpaceX, something that will require regulatory approval in Washington.
+Behind the scenes, many tech firms are scrutinising how involved they have been with Trump in recent years, and what the political repercussions could be. They are especially worried about congressional committees that will soon be controlled by Democrats, and their broad powers to force executives to show up for questioning and hand over internal documents and communications as they dig into a company's operations.
+"Right now, it's a lot of meetings about looking clear-eyed at how exposed they are to oversight, how often executives publicly engaged with Trump, how many events they were at, how much money did they give him," a political adviser who works exclusively with tech companies told the BBC.
+This person, like others I spoke to for this story, did so on condition of anonymity because they were not permitted to speak with the press.
+And there's a particular project that Democrats will be scrutinising, the person thinks: Trump's White House ballroom renovation, in which the East Wing of the White House was torn down and is being replaced with a building set to dwarf the size of the White House itself.
+Critics have argued that companies donated to the ballroom renovation in order to gain influence with the administration.
+Everyone leading a company that cut a cheque for that project "will be called up for an oversight hearing, at least", the source thinks.
+Companies that sent multi-million dollar sums that went towards the project include Apple, Meta, Microsoft, Google, Amazon, Nvidia, as well as Palantir.
+All of the above companies have been asked to comment for this story. SpaceX, OpenAI and Anthropic were also asked for comment - none did.
+Huang has rejected the notion that Nvidia has tried to court favour with Trump through cash donations. He told the Senate committee that Nvidia's $25m (£19.2m) gift to Trump for the ballroom was "a beautiful symbol" of the company's "honour to help upgrade" part of the White House.
+Nevertheless, Democratic politicians have told such companies to preserve records related to what I have been told are planned, but as yet unannounced, investigations.
+The questions to come
+Sessions in so-called "war rooms" are already taking place inside many large tech companies, the political adviser added, during which company executives are planning and practising how to respond to what they think are inevitable questions from lawmakers.
+"They were all shocked by the midterms, the texts were flying that night," a Silicon Valley lawyer who works and socialises with industry investors and executives says. "They thought the rightward shift they made toward Trump would make it at least four years."
+In recent weeks, a high-level staffer for a Democratic senator told me, people working with various US tech companies have suddenly called up "wanting to grab a coffee and chat, or explain the things they did not do under Trump".
+"These are the same people that ignored us or wanted nothing to do with us since last year," the staffer says.
+However, tech executives cannot simply turn all of their attention to wooing Democrats while ignoring the Trump administration for the next two years. "Given the way Trump operates, the way to have influence is still going directly to him," Autio says.
+Life post-Trump
+But within the company war rooms, already talk is turning to what will happen in the 2028 presidential election, two of the people familiar with such conversations say.
+Data centres - the water and power-hungry buildings that power AI models and tools - were a major point of contention for voters in the midterms, with dozens of Democrats using promises of slowing or stopping them as part of their election pitch.
+While Trump still holds the power to veto any proposed federal legislation on AI safety, data centres, or even limits on social media for young people, that control has a clear expiration date. What then?
+Several tech companies are starting to look at where beyond the US they can start data centre projects, say several people I spoke to.
+Mexico has quickly become an option, one person told me.
+A leader of a large Silicon Valley tech company told the BBC he thinks the industry has likely already lost the ability to grow unchecked. Maybe the reality of that will hit next year, or perhaps after the 2028 elections.
+"I'm working on the assumption that there is going to be a major whip soon, from the public and politicians who say, let's regulate... all of this," the executive says.
+Gaurab Bansal, who worked in the Obama White House and now leads the non-profit Responsible Innovation Labs, described Democrats after the midterms as "the dog that caught the car".
+He expects action, either through legislation or congressional oversight, or perhaps both, particularly around AI. "This technology will touch our safety, our jobs, our national security."
+But Democrats still need to figure out what to do with their victory. "That means more than just saying 'No'," Bansal says.
+Retribution
+Already, with Democrats coming to power, Musk is expected to be questioned in at least one public hearing led by lawmakers, but likely several, three people familiar with current conversations in Washington say.
+Likely topics of focus would be his ties to the Trump administration, along with his leadership of the Department of Government Efficiency, which oversaw the slashing of government organisations.
+Democrats are also expected to probe his involvement in the faltering functionality of his Starlink satellite system for the Ukrainian military, which complained of serious failures that made the country more vulnerable to Russian attacks.
+Musk had denied deliberately throttling Ukraine's connection but subsequently said SpaceX had restricted Ukraine's Starlink because using it to power drone strikes violated the company's terms of service.
+Palantir and its leader Alex Karp were also mentioned by insiders as almost certain targets next year for oversight committee hearings and potentially an investigation.
+The company's software underpins the major systems used by Immigration and Customs Enforcement (ICE), the federal agency that led a major push after Trump's election to arrest more people who had immigrated to the US.
+Company leaders and advisers are actively in "planning mode" for how Palantir should respond to lawmakers on factfinding missions who demand that Palantir executives appear before them, a person familiar with the company says.
+Palantir also recently hired John Tester, a former Democratic Senator for 18 years, to advise it.
+There is no doubting the political landscape has changed. As the political adviser to tech companies puts it: "Tech CEOs are going to be spending a lot of time in Washington next year."
+Top image credit: Getty
+BBC InDepth is the home on the website and app for the best analysis, with fresh perspectives that challenge assumptions and deep reporting on the biggest issues of the day. Emma Barnett and John Simpson bring their pick of the most thought-provoking deep reads and analysis, every Saturday. Sign up for the newsletter here

@@ -1,0 +1,1689 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-07T05:00:38.732847+05:45",
+  "window": {
+    "hours": 24.0,
+    "start_npt": "2026-12-06T05:00:38.732847+05:45",
+    "end_npt": "2026-12-07T05:00:38.732847+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 43,
+    "ok": 43,
+    "dead": [],
+    "entries": 1336,
+    "undated_dropped": 0,
+    "outside_window_dropped": 489,
+    "in_window": 847,
+    "unclassified_dropped": 152,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "repeats_dropped": [
+    {
+      "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "covered_in": "daily-2026-12-06",
+      "covered_as": "Three foreigners among eight killed in militant attack on Pakistan mine"
+    },
+    {
+      "headline": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+      "covered_in": "daily-2026-12-06",
+      "covered_as": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning"
+    },
+    {
+      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+      "covered_in": "daily-2026-12-06",
+      "covered_as": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'"
+    },
+    {
+      "headline": "World Bank aims to match record USD100B funding round for poorest nations",
+      "covered_in": "daily-2026-12-06",
+      "covered_as": "World Bank aims to match record US$100bil funding round for poorest nations"
+    },
+    {
+      "headline": "World Bank Targets $100 Billion Financing Package for Poorest Nations",
+      "covered_in": "daily-2026-12-06",
+      "covered_as": "World Bank Targets $100 Billion Funding for Poorest Nations"
+    }
+  ],
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "Minister Khanal, Qatari Labour Minister discuss welfare of Nepali workers",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/06/578248/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-06T19:47:28+05:45",
+          "latest_update_npt": "2026-12-06T19:47:28+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "KATHMANDU: Minister for Foreign Affairs Shisir Khanal held a meeting with Qatar’s Minister of Labour, Dr. Ali bin Saeed bin Samikh Al Marri, in Doha on Sunday. The meeting focused on strengthening bilateral cooperation in the labour sector and protecting the rights and welfare of Nepali migrant workers, according to Minister Khanal’s Secretariat. Held on […]",
+          "related": [
+            {
+              "title": "Minister Khanal, Qatari Labour Minister discuss welfare of Nepali workers",
+              "url": "https://risingnepaldaily.com/news/89453",
+              "outlet": "The Rising Nepal",
+              "tier": 3,
+              "published_npt": "2026-12-06T19:40:38+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 1177,
+          "text_excerpt": "KATHMANDU: Minister for Foreign Affairs Shisir Khanal held a meeting with Qatar’s Minister of Labour, Dr. Ali bin Saeed bin Samikh Al Marri, in Doha on Sunday.\nThe meeting focused on strengthening bilateral cooperation in the labour sector and protecting the rights and welfare of Nepali migrant workers, according to Minister Khanal’s Secretariat.\nHeld on the sidelines of the 24th Doha Forum, the meeting covered matters of mutual interest, particularly ways to enhance cooperation in ensuring the safety, security and well-being of Nepali workers in Qatar.\nDuring the meeting, Minister Khanal expressed appreciation to the Qatari government for its continued support to Nepali workers and acknowledged their contribution to the country’s workforce.\nBoth ministers reaffirmed their commitment to promoting safe, orderly and dignified labour mobility between Nepal and Qatar, the secretariat said.\nQatar has remained a major destination for Nepali migrant workers since the two countries established diplomatic relations in 1977.\nAccording to an estimate released by the Embassy of Nepal in Qatar, approximately 370,000 Nepalis were working in Qatar as of August 2025.\nComment",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "RSP President Lamichhane terms corruption as major issue",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89451",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-06T17:00:45+05:45",
+          "latest_update_npt": "2026-12-06T18:47:47+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Nepalnews.com",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 6: President of Rastriya Swatantra Party (RSP), Rabi Lamichhane, has stressed that party leaders and cadr...",
+          "related": [
+            {
+              "title": "RSP President Lamichhane terms corruption as major issue",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFFVLURCZUc2OUowY3N5TVktNHFnQ0VwaGNXUjhaX191Z0FWSDM2WTdSX3gxR0NRTGZNV3BoUlY2dUJiRGNMUlVrUTZHMnJLWEZyNUkwLWI4cEw3QWY5VWhCUVozZzM3dmFORkRKZ0ZvcXpkSjJoYUlhUGpGamxsLVBQQmFEUHVYTnlTZHVqdXZnbWJTRVA1VllwUElpOTQ?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-06T18:47:47+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-2.txt",
+          "text_chars": 2423,
+          "text_excerpt": "Kathmandu, Dec 6: President of Rastriya Swatantra Party (RSP), Rabi Lamichhane, has stressed that party leaders and cadres should stand against aberrations like corruption and unnecessary political influencing.\nAddressing a party's province-level (Bagmati) training today, the President of the ruling party made it clear that other political parties are the party's competitors not rivals.\nHe also advised the party leaders and cadres to stop spewing venom at other political parties, stressing that the RSP approach and performance be focused on winning the citizen's trust. The party's existence will be at risk if the election is considered a benchmark for the party's success.\n\"If the election is accepted as the benchmark for the party's success, it could lose our existence in future after a couple of elections,\" he said, adding that development and expansion of political characters, and not connecting politics with election alone will help further strengthening the party.\nExpressing his dissatisfaction over the trend to change the party just for securing election tickets, he said some friends quit the party just because they failed to secure tickets in the election. \"Perhaps, such trend will further increase in the upcoming elections. If some friends are just connected to the party for elections, lets' make it their final associated with the party.\"\nOn a different note, the former Deputy-Prime Minister argued that the incumbent government is being established as an entity which i",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8dedc12ee7c76e4efb8262715924e42bbad8a77734db81e0d602049b087bb5e6"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "Watch LIVE: PM Shri Narendra Modi addresses a massive public meeting in Madurai, Tamil Nadu.",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV0ZDT3gwTFJfNFFfaVZoNndKNHcta3VyeEhoQUlWb0NXeW9kbDFMRmVNLTZQQ3hNcGlzVDJMZG1McnBvS0pobXp1N2phRm8yTE1qc1dnbjNMLXBRV1F3aHdzZWlGVDIxa2s3SkZGS1d6dUkwVm5Cby13X3hDdGs4a3MzTENvYmZkUmNZRFJRN0c5RFhHby1KQWN6azB5R3FIY2F2dHM5UQ?oc=5",
+          "outlet": "Bharatiya Janata Party",
+          "tier": 3,
+          "published_npt": "2026-12-07T01:29:51+05:45",
+          "latest_update_npt": "2026-12-07T01:29:51+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Bharatiya Janata Party"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Watch LIVE: PM Shri Narendra Modi addresses a massive public meeting in Madurai, Tamil Nadu. Bharatiya Janata Party",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Watch LIVE: PM Shri Narendra Modi addresses a massive public meeting in Madurai, Tamil Nadu. Bharatiya Janata Party",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "eSARAS: Expanding Markets, Empowering Rural Women",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWHZNVGNTZVVPclc1ejVtek9NTndWQmhLS1RXb0V1ZlJmbV9EaDlURkd1RXRNQVlkdUswQjY4bDRnWEZyRmtPUGZsZGF0NG1hWjg4SWs2SzZQSnpJY1lUb3ZiWllTaFJaZGF2QW44WEJXVFdHM0xfQ2lDZ2c4Mmdfd1YtcVR5Z3M?oc=5",
+          "outlet": "pib.gov.in",
+          "tier": 3,
+          "published_npt": "2026-12-07T01:26:30+05:45",
+          "latest_update_npt": "2026-12-07T01:26:30+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "pib.gov.in"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "eSARAS: Expanding Markets, Empowering Rural Women pib.gov.in",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "eSARAS: Expanding Markets, Empowering Rural Women pib.gov.in",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "Live- BJP National President Shri Nitin Nabin's interview with News18 India | BJP",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVFFhSnpZS0U4OGtYRFJfZDhxazVheU9FRHlhSW01VnJSSGQ2OGE1WjRkZy14YzFEcnpld29EYl91MXVsYzI1LVZDSXJsWFVGQ254cllLLUJDUFNWa2FkeENsbWxhbTd6di04djNVSTlrUUd4aWF6TTdLZ05TSXdXc0hCSmJ0elBjbzVycFdxRDFfM0d4OHhXdmRrY2V5dEV4bzlkWU5ORlBlQQ?oc=5",
+          "outlet": "Bharatiya Janata Party",
+          "tier": 3,
+          "published_npt": "2026-12-07T00:33:07+05:45",
+          "latest_update_npt": "2026-12-07T00:33:07+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Bharatiya Janata Party"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Live- BJP National President Shri Nitin Nabin's interview with News18 India | BJP Bharatiya Janata Party",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Live- BJP National President Shri Nitin Nabin's interview with News18 India | BJP Bharatiya Janata Party",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-daf57f50dc6ded13a3f691132e2e13af2bca617571880e2efab3e943d5bbb38a",
+          "source_url": "https://www.youtube.com/shorts/RSEaNXv1c78",
+          "video_title": "रास्वपाले टिकटको ठेक्का कसैलाई दिएको छैन : सभापति लामिछाने | Rabi Lamichhane | Onlinekhabar",
+          "matched_story_id": "pol-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": [
+        {
+          "text": "रास्वपा सभापति लामिछाने र चिनियाँ राजदूत माओमिङबीच भेटवार्ता breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3z2qcjqb222",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-06T20:31:27+05:45"
+        },
+        {
+          "text": "आफैं म्यानपावर कम्पनी खोल्ने सरकारको तयारी breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3yyo6bjf22s",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-06T19:54:28+05:45"
+        },
+        {
+          "text": "देउवा समूहलाई कांग्रेसले भन्योः एउटै दलको दुईवटा १५औं महाधिवेशन हुँदैन breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3yquv2kic2x",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-06T17:35:03+05:45"
+        },
+        {
+          "text": "राष्ट्रपतिलाई अध्यादेश रोक्ने अधिकार छैनः असिम शाह breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3ymllwsq22q",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-06T16:18:16+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "Burnham's meetings with Man City to be published 'shortly', minister says",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Business",
+          "tier": 3,
+          "published_npt": "2026-12-06T18:43:27+05:45",
+          "latest_update_npt": "2026-12-06T18:43:27+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+          "related": [
+            {
+              "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+              "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport",
+              "tier": 3,
+              "published_npt": "2026-12-06T18:43:27+05:45"
+            },
+            {
+              "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+              "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-06T18:43:27+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-1.txt",
+          "text_chars": 2503,
+          "text_excerpt": "- Published\nDetails of meetings between Prime Minister Andy Burnham and Manchester City football club will be published \"shortly\", the business secretary has said.\nJonathan Reynolds told the BBC that Downing Street was planning to release records of previous contact between the club and Burnham when he was mayor of Greater Manchester for almost a decade until June.\nIt follows questions over any previous relations between the pair since the club was found guilty of \"systematically\" breaking Premier League rules. The club denies this and has lodged an appeal.\nAccording to the Sunday Telegraph, the document lists 14 meetings between Burnham and City figures - more than was known.\nThe newspaper said the meetings were with senior individuals at the club, external, but did not report their roles or what was discussed.\nDeclarations of Burnham's contact with the club were released in October, but confusion grew when it emerged records of two dinners Burnham had with Man City's chairman had been deleted.\nFacing accusations from his political opponents that he was seeking to cover up meetings, Burnham asked the Greater Manchester Combined Authority (GMCA) to carry out a \"manual trawl\" of \"everything\" in its records.\nThe GMCA confirmed in a statement on 12 November that it had completed this search and \"provided all the requested information that we hold to No10 North\", a government office in Manchester.\nThis has not been released to the public, but Reynolds said he \"understand[s] that'",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d536ae736bc0556112e9a7335fc7e0bc01846e2189dd546dfe11c7ed20a36af4"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-06T19:22:50+05:45",
+          "latest_update_npt": "2026-12-06T19:22:50+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "US Army executes Fort Hood shooter Nidal Hasan by firing squad Reuters",
+          "related": [
+            {
+              "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-06T19:22:50+05:45"
+            },
+            {
+              "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ0xseGVLNkc1UTFiM2JsbHJqN0pYd1dUSXJqel9ic3F4QUx4bXVGZ1VtMWVQeXBuTXk4SGhGMzlYb2VYd0s5aWMtcVBYZFlpUlA3Q1VXTU81R2xSWWVUNUlITEVsTlB5VWczOFVqeE9EY1Y3RGFhd09uVFZROGtwa084X2dhSFdJMU5tOVpoOG5HMjlzWXVWaHNGWloxVXAtOXNheUxJczk?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-06T12:01:31+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "US Army executes Fort Hood shooter Nidal Hasan by firing squad Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-06T06:49:36+05:45",
+          "latest_update_npt": "2026-12-06T06:49:36+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+          "related": [
+            {
+              "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+              "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-06T06:49:36+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-3.txt",
+          "text_chars": 10382,
+          "text_excerpt": "As Jensen Huang faced hours of questions from US lawmakers this week surrounding his extramarital affair with a suspected spy for China, another relationship ended up in the spotlight: Huang's with US President Donald Trump.\nHuang, a frequent presence at White House summits, was asked about Nvidia's millions of dollars in cash gifts to Trump projects. And he revealed that he and the president speak often - on the phone, and via text. (Texts that Huang frequently deletes.)\n\"The president believes I'm good for Nvidia,\" is how Huang described the general theme of his conversations with Trump on Thursday. \"He is proud of our company.\"\nTrump called the billionaire just a day after he resigned from Nvidia, when Huang's affair with an employee became public.\nAnd he openly took credit for Huang's reinstatement (which came just a week after Nvidia's board said unequivocally that he would not return to the company), along with the resulting uptick in tech stocks.\nSince Trump returned to the White House in 2025, bosses of key technology firms have seemed a constant presence around the presidency.\nThen in November came the US midterm elections, which handed Democrats a seismic win in both the House of Representatives and the Senate. A part of that victory was driven by voter ire toward data centres, the power of Big Tech, the threat of AI, and the billionaires who seem to some voters to run the entire tech industry with impunity.\nNow, these tech companies are expected to face intense scr",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2a19db83d9737ab0dfdc8e7d3458a0de96f34aa9af4971b8ec0f9511bd9706f9"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "Revenue at China military firms turns the corner after corruption crackdown",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtLWRFMnhST0ZBNnN6Q0RoSkJnQ1N6SUU4d3BfS3c4NzItZ09xMWhvNjNiWk41VXRyRHBZVC1IQUQxVUFmMlBKODZ0Vk5rUmJBek1rZXpiU2FEWUE5MkVVRXVyMTNTQkJMYTBJbDdPckwwOWlBLW9TNHlRUHU5QWNYUXB2ZHQ3RTNCZG5RVE12dk41OVJiSHBYdnJoNUh5Mm9JcXdyc0FaUG1GTTV3VDNhRHBDX3psYnB0b21CNmdIOA?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-07T04:48:43+05:45",
+          "latest_update_npt": "2026-12-07T04:48:43+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Revenue at China military firms turns the corner after corruption crackdown Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Revenue at China military firms turns the corner after corruption crackdown Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "Watch: What hurdles remain before a new Israeli government forms?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-07T04:36:59+05:45",
+          "latest_update_npt": "2026-12-07T04:36:59+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+          "related": [],
+          "text_file": "facts/articles/pol-int-5.txt",
+          "text_chars": 468,
+          "text_excerpt": "Watch: What hurdles remain before a new Israeli government forms?\nYashar party leader Gadi Eisenkot has told Israel's President Isaac Herzog he is ready to form a government and replace the country's longest serving Prime Minister, Benjamin Netanyahu.\nThe proposed government must now win a confidence vote in Israel's parliament, the Knesset, before Eisenkot can be sworn in as the new prime minister.\nHowever, as the BBC's Jon Donnison explains, some hurdles remain.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-76868fecb187dd985f9d5d9ed1187804dc67af61df8599e46f103fc573772382"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-c394be72f9bf169dab71b8774b0e93a8d41db73a27bc8f71c25563a00b019aed",
+          "source_url": "https://www.youtube.com/shorts/8O-nlP12McE",
+          "video_title": "'Ready, aim, fire': Reuters reporter describes seeing Fort Hood execution",
+          "matched_story_id": "pol-int-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "बाढीले अवरुद्ध बेनीघाट–लार्के सडक ६७ दिनपछि सञ्चालनमा",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609973/benighat-larke-road-blocked-by-flood-reopens-after-67-days",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-07T00:24:31+05:45",
+          "latest_update_npt": "2026-12-07T00:24:31+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "गोरखा । बूढीगण्डकीमा आएको बाढीले अवरुद्ध बेनीघाट–आरुघाट–लार्के सडकको चुमनुब्री गाउँपालिकाको पाङ्सिङसम्मको खण्ड ६७ दिनपछि सञ्चालनमा आएको छ । गत असोज २५ गते आएको बाढीले सडकका विभिन्न खण्ड बगाएपछि अवरुद्ध भएको सडक मर्मत सम्पन्न भएसँगै आइतबारदेखि सञ्चालनमा",
+          "related": [
+            {
+              "title": "बाढीले अवरुद्ध बेनीघाट-लार्के सडक ६७ दिनपछि सञ्चालनमा",
+              "url": "https://www.onlinekhabar.com/2026/12/2071663/benighat-larke-road-blocked-by-flood-reopens-after-67-days",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-06T18:10:02+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 1700,
+          "text_excerpt": "बाढीले अवरुद्ध बेनीघाट–लार्के सडक ६७ दिनपछि सञ्चालनमा\nसारांश\n- बेनीघाट–लार्के सडक ६७ दिनपछि सञ्चालनमा आएको छ।\n- बाढीले बगाएको सडक नेपाली सेनाले मर्मत गरेको छ।\n- सडक खुलेपछि पाङ्सिङसम्म सवारीसाधन चल्न थालेका छन्।\nगोरखा । बूढीगण्डकीमा आएको बाढीले अवरुद्ध बेनीघाट–आरुघाट–लार्के सडकको चुमनुब्री गाउँपालिकाको पाङ्सिङसम्मको खण्ड ६७ दिनपछि सञ्चालनमा आएको छ ।\nगत असोज २५ गते आएको बाढीले सडकका विभिन्न खण्ड बगाएपछि अवरुद्ध भएको सडक मर्मत सम्पन्न भएसँगै आइतबारदेखि सञ्चालनमा आएको हो ।\nनेपाली सेनाको सडक निर्माण कार्यदलले यारुभीर खण्डका विभिन्न स्थानमा चट्टान विस्फोट गराएर सडक मर्मत गरेपछि आइतबार अपराह्न ४ः०० बजेदेखि सवारीसाधन आवतजावत सुरु भएको जनाएको छ । सडक खुलेसँगै मालवाहक जिप, ट्र्याक्टर र ट्रक पाङ्सिङसम्म पुग्न थालेका छन् ।\nकार्यदलका प्रमुख कर्णेल रामसागर यादवले अवरुद्ध भएको दिनदेखि निरन्तर मर्मत गरी सडक सञ्चालनमा ल्याइएको जानकारी दिए । उनका अनुसार बाढीले सडकमा ठुलो क्षति पुर्‍याए लगत्तै सेनाले मर्मतको काम सुरु गरेको थियो ।\nआरुघाटको आर्खेतदेखि दोभानसम्मको सडकखण्ड गोरखा सडक योजना कार्यालयले यसअघि नै खुलाइसकेको थियो । चुमनुब्रीको सल्लेरीदेखि दोभानसम्मको सडक मर्मतको जिम्मा नेपाली सेनाले पाएको थियो ।\nसडक मर्मतका क्रममा नेपाली सेना र चुमनुब्री गाउँपालिकाका मेसिन प्रयोग गरिएको थियो । यारुभीरको जोखिमपूर्ण खण्डमा चार स्थानमा पहरा विस्फोट गराएर सडक सञ्चालनयोग्य बनाइएको कार्यदलले जनाएको छ ।\nबाढी आउनुअघि बेनीघाट–आरुघाट–लार्के सडकको पाङ्सिङसम्म सवारीसाधन चल्ने गरेका थिए । बाढीले उत्तरी गोरखाको जीवनरेखाका रूपमा रहेको उक्त सडकको आरुघाटको आर्खेतदेखि चुमनुब्रीको सल्लेरीसम्म विभिन्न स्थानमा क्षति पुर्‍या",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-eb7a059962be9bc002f0e99bfde6fbd12c94353ca2ae969ecff73d61ae658b9e"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "मेची रङ्गशाला स्तरोन्नतिका लागि बहुवर्षीय बजेट",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609966/multi-year-budget-for-mechi-stadium-upgrade",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-06T22:53:16+05:45",
+          "latest_update_npt": "2026-12-06T22:53:16+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "झापा । भद्रपुरस्थित मेची रङ्गशालाको स्तरोन्नतिका लागि सङ्घीय सरकारले बहुवर्षीय योजनाअन्तर्गत रु ३० करोड बजेट सुनिश्चित गरेको छ । झापा क्षेत्र नं ३ का प्रतिनिधिसभा सदस्य प्रकाश पाठकका अनुसार सो बजेट तीन आर्थिक वर्षमा चरणबद्ध रूपमा",
+          "related": [
+            {
+              "title": "मेची रङ्गशाला स्तरोन्नतिका लागि बहुवर्षीय बजेट",
+              "url": "https://khabarhub.com/2026/06/1055248/",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-06T21:07:01+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 2222,
+          "text_excerpt": "मेची रङ्गशाला स्तरोन्नतिका लागि बहुवर्षीय बजेट\nसारांश\n- मेची रङ्गशाला स्तरोन्नतिका लागि ३० करोड बजेट सुनिश्चित भएको छ।\n- बजेट तीन आर्थिक वर्षमा चरणबद्ध रूपमा खर्च गरिनेछ।\n- फ्लडलाइट जडानका लागि पनि त्रिपक्षीय सम्झौता भएको छ।\nझापा । भद्रपुरस्थित मेची रङ्गशालाको स्तरोन्नतिका लागि सङ्घीय सरकारले बहुवर्षीय योजनाअन्तर्गत रु ३० करोड बजेट सुनिश्चित गरेको छ ।\nझापा क्षेत्र नं ३ का प्रतिनिधिसभा सदस्य प्रकाश पाठकका अनुसार सो बजेट तीन आर्थिक वर्षमा चरणबद्ध रूपमा खर्च गरिनेछ । चालू आव २०८३/८४ मा रु तीन करोड छुट्याइएको छ भने दोस्रो वर्षमा रु १२ करोड र तेस्रो तथा अन्तिम वर्षमा रु १५ करोड विनियोजन हुनेछ ।\nपूर्वाधार विकास मन्त्रालयको सातै प्रदेशमा एक–एक वटा रङ्गशाला स्तरोन्नति गर्ने नीतिअनुरूप फुटबल र क्रिकेटलगायत खेलकुद पूर्वाधारका लागि बजेट विनियोजन गरिएको हो । सोही योजनाअन्तर्गत मेची रङ्गशालामा फुटबलमैत्री पूर्वाधार विकासका लागि बजेट उपलब्ध भएको सांसद पाठकले बताए ।\n“मेची रङ्गशाला झापाकै गौरव हो”, सांसद पाठकले भने, “रङ्गशालाको स्तरोन्नतिका लागि बजेट विनियोजन भएको छ । अब यसलाई व्यवस्थित, आधुनिक र सुविधासम्पन्न बनाइनेछ ।”\nमेची रङ्गशालाको विस्तृत परियोजना प्रतिवेदन (डिपिआर) पहिल्यै तयार भइसकेकाले काम अघि बढाउन सहज हुने उनको भनाइ छ । विनियोजित बजेट कार्यान्वयनको प्रक्रिया भद्रपुरस्थित सङ्घीय सहरी विकास तथा भवन निर्माण कार्यालयले सुरु गरिसकेको उनले जानकारी दिए ।\nयसैबिच, मेची रङ्गशालामा रात्रिकालीन खेलकुद गतिविधि सञ्चालन गर्न ‘फ्लडलाइट’ जडान अघि बढाउन कोशी प्रदेश सरकार, भद्रपुर नगरपालिका र झापा जिल्ला खेलकुद विकास समितिबिच त्रिपक्षीय सम्झौता भइसकेको छ ।\nकोशी प्रदेश सरकारले रु तीन करोड ५० लाख बजेट",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-cc4f43439489325c07b6171842b4887bcb1c1cafa3e195e0c8917794689ae51f"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "पूर्वाधार विस्तार भएसँगै पर्यटकको रोजाइमा ‘कन्याम’",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609978/kanyam-becomes-a-tourist-destination-with-infrastructure-expansion",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-07T01:30:00+05:45",
+          "latest_update_npt": "2026-12-07T01:30:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "इलाम । पूर्वाधार विस्तार तथा साना, मझौला र ठुला होटलहरू सञ्चालनमा आउन थालेपछि अहिले इलामको पर्यटकीयस्थल कन्याम आन्तरिक तथा बाह्य पर्यटकको रोजाइमा पर्न थालेको छ । पछिल्लो समय दैनिक एक हजारसम्म आन्तरिक तथा बाह्य पर्यटक",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 4055,
+          "text_excerpt": "पूर्वाधार विस्तार भएसँगै पर्यटकको रोजाइमा ‘कन्याम’\nइलाम । पूर्वाधार विस्तार तथा साना, मझौला र ठुला होटलहरू सञ्चालनमा आउन थालेपछि अहिले इलामको पर्यटकीयस्थल कन्याम आन्तरिक तथा बाह्य पर्यटकको रोजाइमा पर्न थालेको छ । पछिल्लो समय दैनिक एक हजारसम्म आन्तरिक तथा बाह्य पर्यटक यहाँ आउन थालेका छन् ।\nकोशी प्रदेश सरकारले कन्यामलाई ‘पर्यटकीय नगरी’ घोषणा गरेसँगै पूर्वाधार विस्तार हुनाका साथै प्रचारप्रसारका कारण पर्यटकको आगमन बढ्न थालेको कन्याम पर्यटन विकास समितिका अध्यक्ष दलबहादुर ज्ञाबाले बताए ।\nसूर्योदय नगरपालिका–७ मा पर्ने कन्याममा अहिले साना, मझौला र ठुला गरी २५ वटा होटलहरू सञ्चालनमा छन् भने सडक, सवारीसाधनलगायत पूर्वाधार विस्तार भएका उनले जानकारी दिए । “यतिबेला सरदरमा दैनिक एक हजार आन्तरिक र बाह्य पर्यटक कन्याम आउने गरेका छन्,” अध्यक्ष ज्ञाबाले भने, “शनिबार र आइतबार पर्यटकले यहाँका होटलहरू भरिभराउ हुन्छन् ।”\nसार्वजनिक बिदाका दिन नेपालसहित भारतका विभिन्न क्षेत्रबाट आउने पर्यटकको उपस्थिति अन्य दिनको तुलनामा बढी हुने गरेको होटल व्यावसाय गर्दै आएका टिका औडारीले बताए । उनका अनुसार कन्याममा चियाबारीमा रमाउने पर्यटक बढी भेटिन्छन् ।\nचारैतिर हरियाली चियाबारीको बुट्यानले सजिएको कन्याममा वनभोज खान, घोडचढी गर्न, फोटो र भिडियो खिच्न एवम् दृश्यावलोकनका लागि दैनिक ८००–एक हजारसम्म पर्यटकहरू आउने गरेका समितिका अध्यक्ष ज्ञाबाले बताए । उनका अनुसार यहाँको थुम्काथुमाकामा लहलह भएका चियाबारी घुम्ने, चियाको बोटमा रमाउनेहरू बढी हुने गरेका उनको भनाइ छ ।\nक्षणभरमै मौसम परिवर्तन हुने विशेषता रहेको कन्याममा परिवर्तनशील मौसमले पनि पर्यटकको मन लोभ्याउने ज्ञाबाले बताए । साथै विभिन्न जातजातिको वेशभूषामा सजिएर तस्बिर खिच",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2bc5716f3e2dfc4ef626ecda178d866fcf16b6246ba1383d5efc14601d35a219"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "हिउँदका लागि ६०० याकसहित मुस्ताङ झरे डोल्पाली",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609977/dolpali-people-arrive-in-mustang-with-600-yaks-for-winter",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-07T01:01:34+05:45",
+          "latest_update_npt": "2026-12-07T01:01:34+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "मुस्ताङ । हिउँदयामका लागि याकको मासुको सुकुटी तयार पार्न उपल्लो डोल्पाबाट यस वर्ष पनि ६०० भन्दाबढी याक मुस्ताङ ल्याइएको छ । मुस्ताङमा परम्परागत रूपमा हिउँद सुरु हुनुअघि स्थानीयवासी तथा पर्यटन व्यवसायीले याकको मासुबाट सुकुटी बनाएर भण्डारण",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-4.txt",
+          "text_chars": 2264,
+          "text_excerpt": "हिउँदका लागि ६०० याकसहित मुस्ताङ झरे डोल्पाली\nसारांश\n- हिउँदका लागि ६०० भन्दा बढी याक मुस्ताङ ल्याइएका छन्।\n- स्थानीयवासीले याकको मासुबाट सुकुटी बनाएर भण्डारण गर्ने चलन छ।\n- यसले डोल्पा र मुस्ताङबीच व्यापारिक सम्बन्धलाई निरन्तरता दिएको छ।\nमुस्ताङ । हिउँदयामका लागि याकको मासुको सुकुटी तयार पार्न उपल्लो डोल्पाबाट यस वर्ष पनि ६०० भन्दाबढी याक मुस्ताङ ल्याइएको छ ।\nमुस्ताङमा परम्परागत रूपमा हिउँद सुरु हुनुअघि स्थानीयवासी तथा पर्यटन व्यवसायीले याकको मासुबाट सुकुटी बनाएर भण्डारण गर्ने चलन छ । चिसो मौसममा खाद्यवस्तुको उपलब्धता कम हुने र हिमपातका कारण आवतजावत प्रभावित हुने भएकाले लामो समयसम्म मासु सुरक्षित राख्न सुकुटी बनाउने परम्परा बसेको स्थानीय बताउँछन् ।\nविगतमा खाद्यवस्तु भण्डारणका आधुनिक सुविधा नहुँदा मासुलाई घाम र चिसो हावामा सुकाएर राख्ने गरिन्थ्यो । विशेषगरी हिउँदमा ताजा तरकारीको उपलब्धता कम हुने र हिमपातले आवतजावत प्रभावित पार्ने भएकाले सुकुटी खाद्यवस्तुको महत्त्वपूर्ण विकल्प बन्ने गरेको थियो । पुस्तौँदेखि चल्दै आएको यो परम्परा अहिले पनि मुस्ताङमा कायम छ ।\nयाक व्यवसायी ताङदिन गुरुङका अनुसार यस वर्ष उपल्लो डोल्पाका छार्का ताङसोङ, डोल्पो बुद्ध र शे–फोक्सुण्डो गाउँपालिकाबाट करिब ६०० भन्दाबढी याक बिक्रीका लागि जोमसोम ल्याइएको हो । डोल्पा घर भई हाल जोमसोममा बसोबास गर्दै आएका गुरुङले याकलाई करिब २१ समूहमा विभाजन गरी दुई सातासम्म पैदल हिँडाएर मुस्ताङ ल्याइएको जानकारी दिए ।\nउनका अनुसार डोल्पाबाट ल्याइएका याक प्रतिगोटा रु एक लाख ४० हजारदेखि एक लाख ७० हजारसम्ममा बिक्री भइरहेका छन् । सुकुटी उत्पादनका लागि ल्याइएका याकको खरिद बिक्रीबाट यस वर्ष उल्लेख्य आर्थिक कारोबार भएको उनले बताए ।\nडोल",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-68310ef6cc64483838dc1bfe2fcb15b34eeb6b9d70485d9adb25c23cef232765"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "उत्पादन वृद्धि गर्न कृषि पकेट क्षेत्र निर्धारण",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/609965/designation-of-agricultural-pocket-areas-to-increase-production",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-06T22:45:34+05:45",
+          "latest_update_npt": "2026-12-06T22:45:34+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "कञ्चनपुर । कृषि उत्पादन वृद्धि तथा खेती प्रवर्द्धन गर्ने उद्देश्यले कृषि ज्ञान केन्द्रले जिल्लाका नौ वटै स्थानीय तहमा विभिन्न बालीको पकेट क्षेत्र निर्धारण गरेको छ । चालु आर्थिक वर्षमा स्थानीय तहमा मकै, तरकारी, आलु, दलहन, भटमास,",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-5.txt",
+          "text_chars": 1437,
+          "text_excerpt": "उत्पादन वृद्धि गर्न कृषि पकेट क्षेत्र निर्धारण\nसारांश\n- कृषि उत्पादन बढाउन नौ स्थानीय तहमा पकेट क्षेत्र तोकिएको छ।\n- मकै, तरकारी, आलु, फलफूललगायतका बाली प्रवर्द्धन गरिनेछ।\n- प्रत्येक पकेट क्षेत्रलाई २५ लाख बजेट विनियोजन गरिएको छ।\nकञ्चनपुर । कृषि उत्पादन वृद्धि तथा खेती प्रवर्द्धन गर्ने उद्देश्यले कृषि ज्ञान केन्द्रले जिल्लाका नौ वटै स्थानीय तहमा विभिन्न बालीको पकेट क्षेत्र निर्धारण गरेको छ ।\nचालु आर्थिक वर्षमा स्थानीय तहमा मकै, तरकारी, आलु, दलहन, भटमास, खाद्यान्न, मसला तथा फलफूल खेतीलाई प्रवर्द्धन गर्न पकेट क्षेत्र निर्धारण गरिएको कृषि ज्ञान केन्द्रका बाली विकास अधिकृत धर्मबहादुर साउँदले जानकारी दिए ।\nउनका अनुसार पुनर्वास नगरपालिकामा मकै, बेदकोट नगरपालिकामा तरकारी र आलु, शुक्लाफाँटा नगरपालिकामा दलहन र आलु, दोधारा–चाँदनी नगरपालिकामा भटमास, बेलौरी नगरपालिकामा खाद्यान्न बाली र आलु तथा लालझाडी गाउँपालिकामा मसला बालीको पकेट क्षेत्र निर्धारण गरिएको छ ।\nत्यसैगरी, कृष्णपुर नगरपालिकामा तरकारी र आलु, बेलौरी नगरपालिकामा मकै तथा भीमदत्त नगरपालिकामा केरा र अन्य फलफूल खेतीका लागि पकेट क्षेत्र निर्धारण गरिएको छ ।\nप्रत्येक पकेट क्षेत्रका लागि रु २५ लाख बजेट विनियोजन गरिएको बाली विकास अधिकृत साउँदले बताए । पकेट क्षेत्रमा छनोट भएका किसानलाई ज्ञान केन्द्रले अनुदान तथा प्राविधिक सहयोग उपलब्ध गराउने उनले जानकारी दिए ।\nपकेट क्षेत्रका लागि बालीअनुसार न्यूनतम पाँचदेखि १५ कट्ठासम्म खेती गरेको हुनुपर्ने मापदण्ड तोकिएको छ । कृषक समूह तथा सहकारीका हकमा भने न्यूनतम ५० देखि १५० कट्ठासम्म खेतीयोग्य क्षेत्रफल हुनुपर्ने ज्ञान केन्द्रले जनाएको छ ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-366453eeff36051498d5b298314275f1e14de63706e3771322498778b4c77f00"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-132a8adc46fba709feb620181c9ffe89612a008798b16174572b95cde0d0f9d1",
+          "source_url": "https://www.youtube.com/shorts/2b0pmOzLgyA",
+          "video_title": "जनकपुरमा पर्यटक बढाउन ४१ वटा पर्यटन सूचना बोर्ड जडान",
+          "matched_story_id": "eco-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": [
+        {
+          "text": "पूर्वाधार सम्मेलनः ३७ खर्ब बढीका ४५ परियोजना प्रस्तुत गरिने breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n3yhot3pqs2w",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-06T14:50:36+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "Experts' team conducts technical assessment of flood-hit areas",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89450",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-06T16:55:15+05:45",
+          "latest_update_npt": "2026-12-06T16:55:15+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Myagdi, Dec 6: A team, comprising experts from the Ministry for Energy, Water Resources and Irrigation, carried out a te...",
+          "related": [],
+          "text_file": "facts/articles/eco-int-1.txt",
+          "text_chars": 2172,
+          "text_excerpt": "Myagdi, Dec 6: A team, comprising experts from the Ministry for Energy, Water Resources and Irrigation, carried out a technical assessment of the areas affected by the Dhaulagiri floods.\nThe team visited the lower areas of Kaligangadaki, Myagdi and Daramkhola rivers in Myagdi, Baglung and Parbat districts.\nThe study aims to assess the losses caused by the floods and identify measures for the long-term conservation of the related areas.\nIt is said, the team comprising river training engineer Purushottam Timilsina, Ministry's experts Shashank Bhattarai, chief of Water Resources and Irrigation Management Project in Myagdi, Premhari Parajuli, carried out the study of the affected areas for three days.\nThe experts' team arrived here to study and provide technical recommendations for ensuring the sustainability of projects aimed at protecting settlements and physical infrastructures. The projects necessitated by the unprecedented rise in water levels in the Kaligandaki River and its tributaries during this year's monsoon, resulted in significant loss and damage,\" engineer Narjung Gurung said.\nIt is noted that last week, Minister for Energy, Water Resources and Irrigation, Biraj Bhakta Shrestha, visited the areas affected by the Kaligandaki floods and following his visit, the Department of Water Resources and Irrigation decided to send the experts' team to the areas. The teams had interacted with the local people's representatives and the affected communities before starting works.\n",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-3aa63cdbe34b227564871b4be73e0df8ba80a7c6b7f036457ff2e9c013c1605a"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "Syria's Aleppo to draw up to 500 MW of electricity from Turkish grid",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlRuc2RpYmNvYml0enR6b3dQNjhqZ1dNZmdDQk1GNC1RSGFJUTQwMjA3bVg2RzJUX3R4VWZESTNXRXlNbFZhZDNrd1lTM2Ezd0xzRElNZlFtSUR1Y0dpakNNVlMxUW5XRXhSdG5vNjhDNzJhOU43Wl85T0M3VlJtNE5ZN2wzczRBdEdJc2l1aUVJRFJIZ25Mc1BNd0FDdUtGMmNzMWlGc3E?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-06T16:38:25+05:45",
+          "latest_update_npt": "2026-12-06T16:38:25+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Syria's Aleppo to draw up to 500 MW of electricity from Turkish grid Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Syria's Aleppo to draw up to 500 MW of electricity from Turkish grid Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "Scottish Mortgage Investment Trust PLC (1IZ1.MU) | Stock Price & Latest News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb2wwWTRnU2ZlODlFcVpRLWhjc0RhdUxoX1hDQzlVVDd0WE1UWFNwWFdIdWp3elM3M29VdEJEX1MxVDg0QS1PMGYtMTR2dW53YzRQMzJOanlhZDJ5UFNQZ3ZkdmFwZ0J6TjhfZXFKaVE2cl83S3ROejNlOVhadE1IWQ?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-06T16:08:24+05:45",
+          "latest_update_npt": "2026-12-06T16:08:24+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Scottish Mortgage Investment Trust PLC (1IZ1.MU) | Stock Price & Latest News Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Scottish Mortgage Investment Trust PLC (1IZ1.MU) | Stock Price & Latest News Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-4",
+          "rank": 4,
+          "headline": "Technical study conducted in flood-affected areas of Dhaulagiri",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/technical-study-conducted-in-flood-affected-areas-of-dhaulagiri.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-06T13:55:15+05:45",
+          "latest_update_npt": "2026-12-06T13:55:15+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Myagdi, December 6 A team of experts from the Ministry of Energy, Water Resources and Irrigation has conducted a technical study of flood-affected areas in the Dhaulagiri region. The team inspected flood damage along the banks of the Kaligandaki, Myagdi and Daram rivers in Myagdi, Baglung and Parbat districts. The study aimed to identify solutions […] The post Technical study conducted in flood-affected areas of Dhaulagiri appeared first on OnlineKhabar English News .",
+          "related": [],
+          "text_file": "facts/articles/eco-int-4.txt",
+          "text_chars": 3479,
+          "text_excerpt": "Myagdi, December 6\nA team of experts from the Ministry of Energy, Water Resources and Irrigation has conducted a technical study of flood-affected areas in the Dhaulagiri region.\nThe team inspected flood damage along the banks of the Kaligandaki, Myagdi and Daram rivers in Myagdi, Baglung and Parbat districts. The study aimed to identify solutions for the long-term protection of the affected areas.\nA technical team comprising river training engineer Purushottam Timilsina, who has conducted flood-related studies in various countries, ministry expert consultant Shashank Bhattarai and Premhari Parajuli, chief of the Water Resources and Irrigation Management Project in Myagdi, studied the affected areas for three days, engineer Narjang Gurung said.\n“During this year’s monsoon, water levels in the Kaligandaki and its tributaries rose unexpectedly, causing extensive damage. The team of experts visited the areas to provide technical recommendations to ensure the sustainability of projects aimed at protecting settlements and physical infrastructure,” he said. “Structures to control the rivers will be designed based on the experts’ recommendations.”\nEngineer Gurung said expert assistance had been sought to identify the necessary precautions and technical requirements for preparing river control plans along the riverbanks in Farse and Lamakhet in Jaljala Rural Municipality-8 of Parbat, Beni, Tatopani, Galeshwar and Tilkenichaur in Myagdi, and areas along the Daram River flowing through",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f4e0d58377cec2582cc88d5541741af3e9545e05d75fcf071441c24d2385e2f2"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-5",
+          "rank": 5,
+          "headline": "South Manganese Investment Ltd (1091.HK) | Stock Price & Latest News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FTkI0STdBWS0yRGxjRzlFY1g3MkNadmRlS1JkZkNsMndvdEJsSTkyY1Jrc0hwTnB4eUlHVWFEM0V4WXduVGZqY1J3Wlh6YWh5VVJrbkowaHI0Z1Z0NXpYVE9wcEpoWEtNUHp4dC1idw?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-06T10:51:45+05:45",
+          "latest_update_npt": "2026-12-06T10:51:45+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "South Manganese Investment Ltd (1091.HK) | Stock Price & Latest News Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "South Manganese Investment Ltd (1091.HK) | Stock Price & Latest News Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "Bank of America's former India CEO Kaku Nakhate dies",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa1prS2VKSjlLZ2N0MUlGLTRjUnhPQ3pod1lib2ZNQVBuSXg5Y1ZYVFp0X29rZno3OGU2S0M3bU5leXRPSG9hUXpfamJ0bGJkd0ROOFdMUTBocEZ1N0hkQnNRYy00YmdhdWp0NERFTTl5dGRZT1pIYmhNeTRtbHhjUmZtdmRaUWdSNTE4S0pCd0pXU2lpeUl1QWdGcTh5VVRJYzlCdkNCa3BLNC13Y3BCanR30gG3AUFVX3lxTE4xbzE1QTFad1N2NnYwNlFaSlgwdWFIaDVucTlrRktvb2lfdk5wSVVSRFo5UWI5NUx5QzVTazdWaEhnNHpkWlFpWWtYRWNTOXk3ajgxaVF5cnNlNEd6bHNUVTJjRUNPWURROGx2bGxlRE5ma3JNY09XSzh4UmRNUXp4bjdsdERBczQ2OUZQbjlTWUh5bndwQkJIVVhNVl9wU21jWm96UkFSWThaVkV0TzY0MlUxSko3SQ?oc=5",
+          "outlet": "bfsi.economictimes.indiatimes.com",
+          "tier": 3,
+          "published_npt": "2026-12-07T02:32:26+05:45",
+          "latest_update_npt": "2026-12-07T02:32:26+05:45",
+          "velocity_score": 6,
+          "outlet_count": 6,
+          "corroborating_outlets": [
+            "Business Upturn",
+            "Ommcom News",
+            "Rediff MoneyWiz",
+            "The Economic Times",
+            "The Hindu",
+            "bfsi.economictimes.indiatimes.com"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Bank of America's former India CEO Kaku Nakhate dies bfsi.economictimes.indiatimes.com",
+          "related": [
+            {
+              "title": "Former Bank Of America’s India Chief Kaku Nakhate Dies At 59",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd0RsdEh5WDNSeWxlNWtwTkFuMnhZY1YybjJnUWdTQXJqR3lUNWVqUjF6WmV3dm5vS19aNzFmalFmNU9wMXltVnYwODhzcG0zUEhqdUxZRmlUQ1YycjRMdWdOZUdsM25hNVd1aWkwUktmVmdhNlN0SlUyZ0o1bWU0RnRYR1k2M1FiUXhlQzQ0QTU3UUU1TzhneEx3?oc=5",
+              "outlet": "Ommcom News",
+              "tier": 3,
+              "published_npt": "2026-12-06T18:04:58+05:45"
+            },
+            {
+              "title": "Bank of America's former India CEO Kaku Nakhate dies",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVhUZGVuV21leEJzcl8wempVREEtRUdRSnVObHBZSm81bHFxSDV4STZBQXlKVFByU3FWNkpEakhqeDdEd0lmeXVwNHhLaDFYWldMMjdobG5pVEpWZDdFdnRNZWh3S2ZpbXhMd045MTB0bmVZb0w0emd4Qno0bFNMTkZ2WEVEMVItOENzUzFVcUc0TGFhSzl3RzVobTMxYXhhX0N3NUh3cXTSAa8BQVVfeXFMUGwyTkg1MG11a2FaQmRIamw1S0g0TkNSbDd5aHVJdWUxbHR5N0t4eF9mUVNTdlBvdnlOamJNcENpaW1NZ2lwLVBOcXZTWUdjMjB4YkRFbVBWRjViY0lRdlVKdktob0Z6YUw3azNSbmFWbHNkY1ZhTEJKa2k4cUdMOElyWHIyRXB3b2hrWkhVR2lrVktpTWR0ZkR1OWE0OVZsenVVakU2V2tWVFI5bUwwSQ?oc=5",
+              "outlet": "The Hindu",
+              "tier": 3,
+              "published_npt": "2026-12-06T15:40:20+05:45"
+            },
+            {
+              "title": "Kaku Nakhate, former Bank of America India chief, passes away",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM3FiMW1lSjJyZmJ2ODBhUTV0ZXd6MUx0RWlrcVo2dG84cXlhVWJSVzhSREl6eFBfTDhCbzZZX0ZyTmFZa3U3SERaNzVFOXZwcHFKa2ZMQ0JhR0FieE5YVzhUakJPcTV6aktaS3N4aGxYYWNjMXpiVHc1czMyanlfd2hEaU4wWGs0LVlJdkpFSWRub3EyZ2NNelh3?oc=5",
+              "outlet": "Business Upturn",
+              "tier": 3,
+              "published_npt": "2026-12-06T15:21:33+05:45"
+            },
+            {
+              "title": "Kaku Nakhate, former Bank of America India chief, dies at 59",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS2pKNHRRc3JoSy1ZYWtURWYxeUsxT2E0dkVyZmYzNVRhVmtmRExPdVkxQlZWbHkzbng3THdYQW9uQjhhUGRsd0p6MVNFZjNaYW9rWXh6VG44V1cxLTU4dl9DOGN2QmFRUGpHTkktYkZtR2JGVHN2X2s2MUVfY1FpNnhMRlY4ak8wbFdyWkxNTUF1c3VleVBPRjJFLV9vMjliZFBCbXRHcldnbEU0Y3BYY05LUk53b03SAbwBQVVfeXFMTTFxSld0UDRLN0h0bjl1WU5RYzNjR05QaE1qY2pEdktidXVWWmg5TzFuOVN2QzBuM05LNlg3M0VGdmxaaUZiNDhMamNMUWNHZUcyUVUwaWtRekk0OVRLblJkMnFxYXU0QjJHV3FkX00tVWN1S2hYa1lNVEZPbmlLM3drYjF6dWFvMzBQSUE3TnBkVm9xY2RiNmxxR2gweldfMkpyRGNpemlySHUwc1lvSExyRTN1b0hIV0xOQWw?oc=5",
+              "outlet": "The Economic Times",
+              "tier": 3,
+              "published_npt": "2026-12-06T15:01:35+05:45"
+            },
+            {
+              "title": "Kaku Nakhate, Former Bank of America India CEO, Dies",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON2FkdGJ0dWRoeTVCdHUzcDhEZ0MwZVVudmh1RldURDlnUnJIQlZyVDUySHcxeTA3RktLYUNJak1WN0pOTnljNTRoOUFqODhVOGU3OXFBU3NlSGhVUm9VdDZHalBYcXhpN1UzRjA1djlZMG9jYl92SWttOEV1OWpLLTVOd1RVNHdyUmpPeTV5UEltWnhMSWNteWgwdmxtZjBsWU01eNIBqgFBVV95cUxQcEtkU1F2U1VWdWJNUTdrUk9NY2VHMDkyS2N5QlZBU0xlNG93REMxVEZMTTJodnZKYTNaSmFkZE4zVzdtbDhqNTl3NEZWZkFKYnAzSGgwZDA5QnhRUTVQal9uUHZ1bGVzQkhaQVpPbGJmcEpUNXJ5dGgwaXJQRnVDRXAwVV9hX0dYRUJxREF2NTRuUVBSUzdjRVRXYzhRNEI2SEx4djE5aENuZw?oc=5",
+              "outlet": "Rediff MoneyWiz",
+              "tier": 3,
+              "published_npt": "2026-12-06T14:52:13+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Bank of America's former India CEO Kaku Nakhate dies bfsi.economictimes.indiatimes.com",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "APTOPIX Israel Palestinians West Bank",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc2VGN0t0dXd0VV9kVDZwVFBBSzE1T0FONmJKWDY2YXFFTXJiZ01HNnB3UzJ1OXJPQ3NpdkloQzFnVmU4NlVfbjlWUUFBLWMxamhjWDlaRjQtclJxMm9JTWx6VVNFblg1TTdmWk1NOHMxMW5NM1VQUDZQN2h1d0tkblJ5MTFXcV9OcDJEY1FyTW51QzRHVDh0TXNkS2cydlpFenVoZkdxU3VmT2xmVzRuel9OOUJRaTNNTU54VnptbmVrUjNPVDFRYWVn?oc=5",
+          "outlet": "Dayton Daily News",
+          "tier": 3,
+          "published_npt": "2026-12-06T19:11:33+05:45",
+          "latest_update_npt": "2026-12-06T19:11:33+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Dayton Daily News",
+            "chronicleonline.com"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "APTOPIX Israel Palestinians West Bank Dayton Daily News",
+          "related": [
+            {
+              "title": "Israel Palestinians West Bank",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzF3VmNCa1ZZWm1uWThDYUw0NGVOVG4tRWNvYlVyZnVYNktjaVR6Y1EydTR2ZGd1amxZRzlYeVVEeEdkcThkaXlGWVFaRnZBSHloakcyNmlCWnhwQWVpVlk3VnVxbkw4NURUYUpYZE1aSXBzdVI4LVVVNmRIRGFrbk5DNUdFczRnUG1XdER4cklOVGlsZzdTRmVMTTFKeHo2dkswSlpMSWwxMXFNSWVQRF9XWU1qaDdVbjcteg?oc=5",
+              "outlet": "chronicleonline.com",
+              "tier": 3,
+              "published_npt": "2026-12-06T16:30:05+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "APTOPIX Israel Palestinians West Bank Dayton Daily News",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "Kaku Nakhate, former CEO of Bank of America India, passes away at 60 in Mumbai",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOU2dVSDRDdzRSQTBtZU1udUlOeXZIel9sQXlXRjFaNEwzX2wwT3Z1dXQ1MXdlNHg2djlxb1RqQW1kR2I0UDNCakwxR0lNekw0bHhCeWxKZ0RwQ3lrT21GZTZWWFZHMU01NjdSNGxPeE8xclpOZmJaRDM5Vll4QjJuMHlrUUd3LUduU254aGhDaExVWEt4N1VsV2F2VjVqdGF4bC1odng0OUVMWTRRakVmR1lOUDNzVWNxcHZJMnlqUURvZlNqNU1hd04td0FKYlVGQnJFRnRPTHZNWkNkVGQ4aUQ4UVRxakM1WDFiUVBxVzVtZ9IB9wFBVV95cUxOLUFmd2hGdFJjRXQzNEt2TU9HYjRyWlZ1MEFzc09VeWR4Z2wycFhGRUJWNUVoX0ZpY1JkbUFPMFFiLXl4eXcyb0lkU2kxZlR0eVZsaGtDZWF2enVFTlRSb0pEZEJmTTZqcTFiM0Nhc1V2QWxEaDJ2cUlRSE5vZUp6TS1pcngxMUd1Q081YmItZVg0WVdwZ2JtRDVaNzNFalZiMXNyb3hjWEJiaG1MXzNQXzJwazZlNlVmeFFEU18wb2YxVWpsUlBrVHJSZS1DeTNRdlZrWWhubmtsY19CSmt4eFBDcjAzYjV3NTBkWUpTYlNIbUk1MTI0?oc=5",
+          "outlet": "The Economic Times",
+          "tier": 3,
+          "published_npt": "2026-12-06T17:32:05+05:45",
+          "latest_update_npt": "2026-12-06T17:32:05+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Business Standard",
+            "The Economic Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kaku Nakhate, former CEO of Bank of America India, passes away at 60 in Mumbai The Economic Times",
+          "related": [
+            {
+              "title": "Bank of America's former India CEO Kaku Nakhate passes away at age of 59",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUREb19sZElJZkRXa2luTWRSNENJS05keUJEcHVuRnpnak5IUmpFMkRVTWpmeWdvU29GamlZYVdIWkRySUpvOEV5eGxFOUZjMmxiYThOZlhKSVVUZDdCTGJEZEFsZzZ1dUVvWWw1ZmVsVTJvZk5OYjl4VzFybGMtaHktOWVFTjB1Z2hXTVl5dkZGbzd6SW1VaFNpQlE2ZzktVHViaXZCZUR3bEw2azlnc09PMzdueVBRS1JpWE5oOHZmTmZvbi1OMmkyaHdiYVJwSzhTVlRPZHjSAdgBQVVfeXFMTVFERG9fbGRJSWZEV2tpbk1kUjRDSUtOZHlCRHB1bkZ6Z2pOSFJqRTJEVU1qZnlnb1NvRmppWWFXSFpEcklKbzhFeXhsRTlGYzJsYmE4TmZYSklVVGQ3QkxiRGRBbGc2dXVFb1lsNWZlbFUyb2ZOTmI5eFcxcmxjLWh5LTllRU4wdWdoV01ZeXZGRm83ekltVWhTaUJRNmc5LVR1Yml2QmVEd2xMNms5Z3NPTzM3bnlQUUtSaVhOaDh2Zk5mb24tTjJpMmh3YmFScEs4U1ZUT2R4?oc=5",
+              "outlet": "Business Standard",
+              "tier": 3,
+              "published_npt": "2026-12-06T17:03:37+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Kaku Nakhate, former CEO of Bank of America India, passes away at 60 in Mumbai The Economic Times",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "European Central Bank President Christine Lagarde Named Next World Economic Forum Chair",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NYWRyZjYwcXMtOVBtellwZ3pFdHJKcWEyeVViSEVRSnNjYXBWUDlQUGVfRW5fSWZfdTE1bjg1M0NkTVNhMkF4Q3R4bkoxYjQ?oc=5",
+          "outlet": "매일경제",
+          "tier": 3,
+          "published_npt": "2026-12-06T14:03:18+05:45",
+          "latest_update_npt": "2026-12-06T14:03:18+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "The Daily Scrum News",
+            "매일경제"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "European Central Bank President Christine Lagarde Named Next World Economic Forum Chair 매일경제",
+          "related": [
+            {
+              "title": "Christine Lagarde Offered World Economic Forum Chair Role as European Central Bank Transition Takes Shape",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeXlDZzRWVmtQSjE4M0FxZkN4Q2toN3Q2ampCTzJYekN3TllFakVUWVZNbVU5cFNsT1I3NkhYSTFCUE5MSzNCQk1qUDd3UUxZVFRMeDB5NFdDVkdZRnRGR01xNEtjWk9RR1NTTl8yZllOSVE2RmZWY3BOZ0xDSnhMMDdMeXppak93MGZ1X0FIdFk4dTlNNXd4cE9kY01TaHBtMFpRbzlscUJYWno2MHVqbjZZZEVOUWg1M1UySUFtSUk5STRQNlVmT19aQnJLeXp6QXdwVHlaTQ?oc=5",
+              "outlet": "The Daily Scrum News",
+              "tier": 3,
+              "published_npt": "2026-12-06T11:04:33+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "European Central Bank President Christine Lagarde Named Next World Economic Forum Chair 매일경제",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "Bank of Queensland shares outperformed the pack this year. Can they do it again?",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRld6Yk5YdVZsX3I0ckNsakpNMXRUSzNhT1o2ZWloVktkb0U2R2N2UDVLbjRXdzN3enZ3V2VIbUd2OUFKRmZLZFd0X05CMTFacVo4bG4yRVFxRkFYdWRLam5xQTdfUmRkR3MxTWtoaGZ0VXhVUFVtTndhcVpoTW5YaU1pTEdGYnRpTFRnWXNlQldZMVY1clN2Ymsxc1RLSkFiQ0pJVUNaUWY2YnZHS2NaUGZHU2I?oc=5",
+          "outlet": "The Motley Fool Australia",
+          "tier": 3,
+          "published_npt": "2026-12-07T04:32:38+05:45",
+          "latest_update_npt": "2026-12-07T04:32:38+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "The Motley Fool Australia"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Bank of Queensland shares outperformed the pack this year. Can they do it again? The Motley Fool Australia",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Bank of Queensland shares outperformed the pack this year. Can they do it again? The Motley Fool Australia",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "Round-the-clock trading looms, bringing headaches and opportunities",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-07T02:03:20+05:45",
+          "latest_update_npt": "2026-12-07T03:25:04+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "Round-the-clock trading debuts, bringing headaches and opportunities",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wV0N6QWFMeHk4Q0ZrZHVUOHZoUnBibW9PRGg0TGlTTHlTemoxb1F5dHUzRmx3dGpTYWU3a3UzT1FoZ0dJMWRwNW9Odk9rUHZs?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T03:25:04+05:45"
+            },
+            {
+              "title": "Round-the-clock trading debuts, bringing headaches and opportunities",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wV0N6QWFMeHk4Q0ZrZHVUOHZoUnBibW9PRGg0TGlTTHlTemoxb1F5dHUzRmx3dGpTYWU3a3UzT1FoZ0dJMWRwNW9Odk9rUHZs?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T03:25:04+05:45"
+            },
+            {
+              "title": "Round-the-clock trading debuts, bringing headaches and opportunities",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tZHc2bE03ZnhGVW5hWjhVR3NWcElZVkVRQXU0Qzg5Y2UzNTNlVU5GSjVuWXdrUEZ1RVdPcHhOOTV5LW5aSENKVFFwa3N0TW9KZnNTcU5ZcGpnQlZBQTZUMG1CeDFSaFNtYkFRUjVzN05ROVRsNFhZMVZn?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T01:57:39+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 6157,
+          "text_excerpt": "By Anirban Sen, Gregor Stuart Hunter, Selena Li and Summer Zhen\nNEW YORK/SINGAPORE/HONG KONG, Dec 4 (Reuters) - Round-the-clock trading of stocks is nearly here. Not all of Wall Street is rolling out the red carpet.\nThe shift to trading 23 hours for five days a week, or 23/5 as it is known, kicks off on Sunday at 9 p.m. ET (Monday 0200 GMT). The industry-wide effort, led by regulated US exchange operators including Nasdaq and Intercontinental Exchange unit NYSE Arca, is meant to help retail and institutional investors react more quickly to news that breaks outside US market hours.\nHowever, plenty on Wall Street remain skeptical about how much traction round-the-clock markets will get from institutions, according to interviews with nearly a dozen executives at banks, exchanges, market makers, hedge funds and other firms. They say the shift could disrupt off-exchange venues, make it harder for banks to manage issues with collateral or counter-parties overnight, and be a staffing headache.\n\"Extended trading hours will inevitably place additional demands on market participants, particularly around operational coverage, technology resilience, liquidity and risk management,\" said Arthur Fan, Asia-Pacific CEO at market maker Marex.\nCurrently, the US market’s regular hours are between 9:30 a.m. and 4 p.m. Extended hours offer trading until 8 p.m., but overnight trading has until now been restricted to off-exchange venues or so-called alternative trading systems, while major regulated",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-4a96254b71b4e6e23137571435c610610b3a042091c632336a3c6086515c9e63"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-07T02:51:19+05:45",
+          "latest_update_npt": "2026-12-07T02:51:19+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T01:30:58+05:45"
+            },
+            {
+              "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXy14TkYtVU50S1pnS3FGd2dXNHFSVWo3UkVjdkpaamdRdWtZaUlKTUJpODR0T1pFTXdUWS15RE5UU2RyakNTNk5jc01oMmNSek15bk5WbjdBUU5OVWtZLTgtWUZIaDhKWXdIRUtNZnhwQkNaVjZBWkR6UFd4Yi0yZmhyTXQwcjFiRlJDWXk0QU5rb29OVXZxdUxuZ05fLWJlOHdGTm9KeFVKSEE?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T01:30:58+05:45"
+            },
+            {
+              "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T01:08:02+05:45"
+            },
+            {
+              "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T01:08:02+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 5096,
+          "text_excerpt": "By Maayan Lubell and Steven Scheer\nJERUSALEM, Dec 6 (Reuters) - Gadi Eisenkot, the ex-military chief seeking to oust Prime Minister Benjamin Netanyahu, informed Israel’s president on Sunday that he has formed a government, with a confidence vote on the new government expected within days.\nThe confidence vote by the parliament, or Knesset, must be held within a week and will determine whether Eisenkot and his coalition of centrist, right and left-wing parties will unseat Netanyahu and his far-right partners.\nThat could set the stage for a turn in Israeli policy toward the Palestinians and in the region.\nEisenkot has pledged to crack down on surging settler violence in the occupied West Bank and vowed to cooperate with US President Donald Trump’s postwar Gaza plan. He has also stated that he does not see an imminent need to restart US-Israeli attacks on Iran, for which Netanyahu has lobbied.\nEISENKOT BETS ON MINORITY GOVERNMENT\nEisenkot was tapped to form a government after Israel’s inconclusive October 27 election, in which neither he and his allies, nor Netanyahu and his partners, won a majority in the 120-seat Knesset.\nHowever, Eisenkot is betting he can form a minority government with just the 47 seats secured by his centre-right Yashar party and its allies.\n\"We have no choice but to form a new government first — an emergency government — and then continue negotiations to broaden it from a position of stability and strength,\" Eisenkot said.\n\"We will make every effort to bro",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-1c46e7c6953d3b65a44acff031c4beb968d8a084b14750af7a086b73a9acc70b"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "Riyadh’s iconic Faisaliah Tower struck by drone in Houthi attack",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-07T02:21:18+05:45",
+          "latest_update_npt": "2026-12-07T02:21:18+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T02:16:43+05:45"
+            },
+            {
+              "title": "Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T02:16:43+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-3.txt",
+          "text_chars": 1786,
+          "text_excerpt": "By Timour Azhari\nRIYADH, Dec 6 (Reuters) - A drone struck a landmark skyscraper in a busy commercial district of Riyadh on Sunday evening, causing limited damage and no injuries, according to Saudi civil defense, in the fifth Houthi strike on an office tower in the Saudi capital since November.\nYemen’s Houthis claimed responsibility on the Iran-backed group’s Telegram channel, a day after they threatened to strike the more than 250-metre (820-foot) tower in response to a Saudi-led coalition attack on an oil installation in the Yemeni capital Sanaa.\nSaudi authorities said they had intercepted several Houthi drones launched at Riyadh on Sunday but added a projectile had hit a tower.\nA Reuters reporter saw a drone flying low over Riyadh on Sunday before exploding against the east-facing facade of the Faisaliah Tower, a monumental structure bearing a large glass orb that contains a restaurant and observation area.\nFaisaliah is Riyadh’s oldest skyscraper and hosts a mixed-use complex, including an office block and a luxury shopping mall, as well as residences.\nFighting resumed between the Houthis and the Saudi-backed, internationally recognised Yemeni government over the summer after a years-long truce, and the Iran-aligned group has made sweeping gains on the ground, while also firing at Saudi cities.\nAttacks have caused damage to five Riyadh office towers in less than a month, with the Houthis declaring Saudi airspace and business hubs military areas, while Saudi authorities aff",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-28bbc68bead9ddadf9b21e7ffd45983ebdf1575ccb2e9b622a6c52fec2cfdeda"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-4",
+          "rank": 4,
+          "headline": "Exclusive-US NSA weighing restrictions on AI-powered cryptography work",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-07T01:57:21+05:45",
+          "latest_update_npt": "2026-12-07T02:14:04+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T02:14:04+05:45"
+            },
+            {
+              "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T02:14:04+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-4.txt",
+          "text_chars": 5651,
+          "text_excerpt": "By Raphael Satter\nWASHINGTON, Dec 6 (Reuters) - The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of AI to find weaknesses in the encryption algorithms that underpin the digital economy.\nThe potential rules include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of commercial AI users to find weaknesses in cryptographic algorithms, according to the sources, who spoke on condition of anonymity.\nAs part of the effort, the NSA is considering a requirement that the spy agency get a first look at any significant findings in AI-backed code-breaking work, the sources said.\nAlphabet’s Google, OpenAI and Anthropic already have paused AI-powered cryptography research at the request of the NSA, the sources said.\nGoogle effectively brought its cryptography research to a standstill in November, the sources said. Anthropic has been in a holding pattern on such work since October, according to one of the sources.\nThe NSA has shared its proposed rules with AI companies, the sources said. Reuters could not determine whether the proposals are envisioned as formal requirements by the US government and, if so, how they would be imposed or which agency would ultimately police them. Reuters also could not establish how widely the NSA has planned to ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6d94b97183e128c9e6808631d231860eb50404206a2fc19ae42b4dccab8e9835"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/huge-car-bomb-was-used-in-pakistangold-mine-attack-regional-minister-says-5069626",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-07T00:21:22+05:45",
+          "latest_update_npt": "2026-12-07T00:21:22+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T00:20:20+05:45"
+            },
+            {
+              "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-07T00:20:20+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-5.txt",
+          "text_chars": 2725,
+          "text_excerpt": "(Corrects third bullet to say ’US’ instead of ’UK’)\nBy Mubasher Bukhari\nDec 6 (Reuters) - Militants exploded a car packed with 2,000 kg (4,500 lb) of explosives near Pakistan’s Reko Diq copper-gold mine project in Saturday’s attack, before taking over two dozen hostages, officials said on Sunday.\nThree foreigners, four Pakistani civilians and a soldier were killed when separatist militants attacked the site in the country’s southwestern Balochistan province in the early hours of Saturday.\nAt the time, there were 347 foreigners and 1,356 Pakistanis in the camp, which the militants attacked from different sides, Balochistan Chief Minister Sarfraz Bugti said.\nSpeaking at the same press conference, Pakistani Interior Minister Mohsin Naqvi said 23 mine workers were taken hostage, 19 of whom were freed by security forces.\n\"Nineteen were rescued while militants killed four including three foreigners on the first night of the incident,\" he said.\nPakistan has identified the three foreigners who died as an Australian and two South Africans. It said its military killed all of the seven attackers.\nSEPARATIST GROUP CLAIMS RESPONSIBILITY\nThe separatist Baloch Liberation Front has claimed responsibility for the attack, which is a setback to Islamabad’s efforts to seek international investment in the volatile region’s mining and mineral sectors.\nThe Pakistani government has accused both the Baloch Liberation Front and the Baloch Liberation Army of acting as proxies for India.\nIndia’s foreign",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-38d0ba0669672bcab1703ccafa9e2c6903c8f97e9018c86f31b8a1c9a8f6d941",
+          "source_url": "https://www.youtube.com/watch?v=SxElIoxiJrQ",
+          "video_title": "Round-the-clock trading debuts, bringing headaches and opportunities",
+          "matched_story_id": "fin-int-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "साबा च्याम्पियनसिपमा नेपालको लगातार दोस्रो जित",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2071837/nepals-second-consecutive-win-in-the-sabah-championship",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-07T00:23:11+05:45",
+          "latest_update_npt": "2026-12-07T00:23:11+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "HamroKhelkud",
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "२० मंसिर, काठमाडौं । भारतको चेन्नाईमा भइरहेको सातौं साबा च्याम्पियनसिप पुरुष बास्केटबलमा नेपालले आइतबार माल्दिभ्सलाई पराजित गर्दै लगातार दोस्रो जित हात पारेको छ । चेन्नाईको जवाहरलाल नेहरु इन्डोरहलमा भएको खेलमा नेपालले माल्दिभ्सलाई ६१-४२ को अन्तरले पराजित गरेको हो । यसअघि नेपालले पहिलो खेलमा भुटानलाई पराजित गरेको थियो । माल्दिभ्स विरुद्ध सुरुवात देखि नै खेलमा अग्रता […]",
+          "related": [
+            {
+              "title": "साबा च्याम्पियनसिपमा नेपालको लगातार दोस्रो जित",
+              "url": "https://www.hamrokhelkud.com/detail/175683",
+              "outlet": "HamroKhelkud",
+              "tier": 3,
+              "published_npt": "2026-12-06T22:37:20+05:45"
+            },
+            {
+              "title": "साबा च्याम्पियनसिपमा नेपालको लगातार दोस्रो जित",
+              "url": "https://www.ratopati.com/story/609961/nepals-second-consecutive-win-in-the-sabah-championship",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-06T22:18:15+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-1.txt",
+          "text_chars": 1769,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- चेन्नाईमा भइरहेको सातौं साबा च्याम्पियनसिप पुरुष बास्केटबलमा नेपालले लगातार दोस्रो जित हात पारेको छ ।\n- नेपालले पहिलो खेलमा भुटानलाई पराजित गरेको नेपालले दोस्रो खेलमा माल्दिभ्सलाई हरायो ।\n- फिफा महिला एसिया कप २०२७ डिभिजन २ साबा क्वालिफायर्समा नेपाली महिला टोलीले पहिलो खेलमै भारतसँग पराजित भएको छ ।\n२० मंसिर, काठमाडौं । भारतको चेन्नाईमा भइरहेको सातौं साबा च्याम्पियनसिप पुरुष बास्केटबलमा नेपालले आइतबार माल्दिभ्सलाई पराजित गर्दै लगातार दोस्रो जित हात पारेको छ ।\nचेन्नाईको जवाहरलाल नेहरु इन्डोरहलमा भएको खेलमा नेपालले माल्दिभ्सलाई ६१-४२ को अन्तरले पराजित गरेको हो । यसअघि नेपालले पहिलो खेलमा भुटानलाई पराजित गरेको थियो ।\nमाल्दिभ्स विरुद्ध सुरुवात देखि नै खेलमा अग्रता लिएको नेपालले अन्तिसम्म त्यसलाई कायम राख्न सफल भयो ।\nनेपालले पहिलो क्वाटर १३-९ ले आफ्नो पक्षमा पार्दै अग्रता लिएको थियो । दोस्रो क्वाटर १६-१३ ले आफ्नो पक्षमा पार्दै माल्दिभ्समा खेलमा पुनरागमन गरेको थियो । हाफ टाइमसम्म भने नेपालले २६-२५ को झिनो अग्रता लिएको थियो ।\nतर त्यसपछि नेपालले खेलमा लय लियो र तेस्रो क्वाटर २१-१२ ले आफ्नो पक्षमा पार्दै ४७-३७ को अग्रता बनायो । चौथो क्वाटर १४-५ ले जितेपछि नेपालले १० अंक अन्तरमा खेल जितेको हो ।\nदषिण एसियाका पाँच राष्ट्र सहभागि च्याम्पियनसिपमा राउण्ड रोविनका आधारमा खेलहरु भइरहेको छ । नेपालले अब तेस्रो खेलमा मंगलबार मंगलबार बंगलादेश र बुधबार भारतसँग खेल्नेछ ।\nमहिला टोली पराजित\nचेन्नाईमे आइतबारदेखि सुरु भएको फिफा महिला एसिया कप २०२७ डिभिजन २ साबा क्वालिफायर्समा भने नेपालको महिला टोली पहिलो खेलमै पराजित भएको छ ।\nदक्षिण एसियाकै बलियो म",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2aaffca8e11afb55ab3b9fc21550c0fed12bb25b5df9057682fc9120d2487acc"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "बुद्धिचालमा पुरुषोत्तमलाई दोहोरो स्वर्ण",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175682",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-06T22:26:00+05:45",
+          "latest_update_npt": "2026-12-06T22:26:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "HamroKhelkud",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "बुद्धिचालमा पुरुषोत्तमले जिते दुवै स्वर्ण",
+              "url": "https://www.ratopati.com/story/609948/purushottam-wins-both-gold-medals-in-the-intelligence-competition",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-06T20:33:38+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-2.txt",
+          "text_chars": 1200,
+          "text_excerpt": "बुद्धिचालमा पुरुषोत्तमलाई दोहोरो स्वर्ण\nसुर्खेत (हाम्रो खेलकुद)- नेपाल पुलिस क्लब पुरुषोत्तम सिलवालले दसौं राष्ट्रिय खेलकुदअन्तर्गत बुद्धिचालमा दुई स्वर्ण पदक पक्का गरेका छन् ।\nसल्यानमा जारी प्रतियोगितामा पुरुषोत्तमले ब्ल्टिज र र्यापिड दुवै स्पर्धामा एक चरणको खेल बाँकी छँदै स्वर्ण जितेका हुन् । ब्ल्टिजमा उनले ६ चरणमा शतप्रतिशत जित हात पार्दै एक खेल अगावै उपाधि पक्का गरेका छन।\n६ चरणको समाप्तिमा गण्डकीका प्रशान्त गुरुङको ५ अंक छ । गण्डकीका सुजन काफ्ले, त्रिभुवन आर्मी क्लबका रुपेश जयसवाल र आशिष फुयाँल तथा एपिएफका निकेन कुसाथको ४ अंक छ । बागमतीका नवीन तण्डुकारको पनि ४ अंक छ ।\nर्यापिडमा पनि उनले ६ चरणको खेलमा शतप्रतिशत जित हात पारेका छन् । आर्मीका आशिष फुयाँलको ५ अंक छ । एपिएफका क्षितिज भण्डारीका ४.५ अंक छ ।\nमहिलाको ब्लिट्ज भने प्रतिस्पर्धात्मक छ । कोसीकी शान्ति धिमाल, पुलिसकी इसा गिरी, एपिएफकी पूर्णिमा गुरुङको समान ५ अंक छ । अन्तिम चरणमा शान्तिले आर्मीकी सिन्दिरा जोशी, इशाले बागमतीकी ओजस्वी श्रेष्ठ र पूर्णिमाले कोसीकी कुसुम तामाङको सामना गर्ने छन् ।\nमहिलाको र्यापिडमा पनि इसा उपाधिको नजिक पुगेकी छिन् । उनी ५.५ अंक सहित शीर्ष स्थानमा छिन् । कोसीकी कृत्ति सरा अधिकारी ५ अंक सहित दोस्रो स्थानमा छिन् । आर्मीकी विनीता कपाली, बागमतीकी दिपाञ्जली नगरकोटी र एपिएफकी निहाना श्रेष्ठको समान ४ अंक छ ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-a4592863a28bc265ee5d5dbf33b706389399c997743a0ead002888c06c8723e1"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "रग्बी पुरुषमा पनि आर्मी च्याम्पियन",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2071789/army-champions-in-mens-rugby-too",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-06T21:48:16+05:45",
+          "latest_update_npt": "2026-12-06T21:48:16+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "२० मंसिर, सुर्खेत । आर्मीले दशौं राष्ट्रिय खेलकुदको पुरुष रग्बी सेभेन्स आइतबार स्वर्ण जितेको छ । सुर्खेतमा आइतबार भएको फाइनलमा आर्मीले एपिएफमाथि १९–१४ अंकको जित रच्दै स्वर्ण जित्यो । यससँगै आर्मीले महिलासँगै पुरुष रग्बी सेभेन्समा पनि स्वर्ण पदक आफ्नो बनायो । एपिएफ भने दुवै फाइनलमा पराजित पुग्यो । शनिबार भएको महिलातर्फ फाइनलमा पनि एपिएफ आर्मीसँग […]",
+          "related": [
+            {
+              "title": "रग्बीमा पुरुषतर्फ आर्मी च्याम्पियन",
+              "url": "https://www.ratopati.com/story/609949/army-champions-in-mens-rugby",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-06T20:33:33+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-3.txt",
+          "text_chars": 2044,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- दशौं राष्ट्रिय खेलकुदको पुरुष रग्बी सेभेन्सको फाइनलमा आर्मीले एपिएफलाई १९–१४ ले हराउँदै स्वर्ण जित्यो ।\n- यससँगै आर्मीले महिलापछि पुरुष रग्बी सेभेन्समा पनि स्वर्ण जित्दा एपिएफ दुवै फाइनलमा पराजित भयो ।\n- पुरुष रग्बी सेभेन्समा सहआयोजक कर्णाली प्रदेशले बागमती प्रदेशलाई १७–१५ ले हराउँदै कांस्य पदक जित्यो ।\n२० मंसिर, सुर्खेत । आर्मीले दशौं राष्ट्रिय खेलकुदको पुरुष रग्बी सेभेन्स आइतबार स्वर्ण जितेको छ । सुर्खेतमा आइतबार भएको फाइनलमा आर्मीले एपिएफमाथि १९–१४ अंकको जित रच्दै स्वर्ण जित्यो ।\nयससँगै आर्मीले महिलासँगै पुरुष रग्बी सेभेन्समा पनि स्वर्ण पदक आफ्नो बनायो । एपिएफ भने दुवै फाइनलमा पराजित पुग्यो । शनिबार भएको महिलातर्फ फाइनलमा पनि एपिएफ आर्मीसँग अतिरिक्त समयमा पराजित हुँदा उपाधिबाट बन्चित भएको थियो ।\nलिगचरणमा भने एपीएफले आर्मीलाई १४–५ अंकले हराउँदै समूह विजेता बनेको थियो । आर्मीसँग सुरुदेखि दबाबमा परेको एपिएफले चुनौती दिने प्रयास गरे पनि सफल भएन ।\nआर्मीका कपिल ठकुरी, पुजन फेवाली र चन्द्रदेव जोशीले ट्राइ गरे । नवीन दर्लामीको नाममा दुई कनभर्जन रह्यो । एपिएफका रोशन बम्जनले पेनाल्टी ट्राई (७ अंक) र रमेश चौधरीले एक ट्राइ गरे । गणेश बानियाँको नाममा एक कनभर्जन किक रह्यो । पहिलो हाफमा आर्मी १२–० ले अघि रह्यो । दोस्रो हाफमा एपिएफले १४–७ को अग्रता लिए पनि जितको लागि पर्याप्त भएन । खेलको पहिलो मिनेटमा कपिलले ट्राइ गरे । लगत्तै नवीन दर्लामी कनभर्जन गरेपछि आर्मीले ७–० को अग्रता बनायो । सातौं मिनेटमा पुजनले ट्राइ गर्दै आर्मीले १२–० को अग्रता लियो ।\nनवौं मिनेटमा आर्मीले एपिएफको ट्राइ हुने क्रममा खेलाडी रोशन बोम्जनमाथि हाइ ट्याकल गरे । य",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-85b7e0776c6489cee5072d3c29b04dea953df3c6354105d8ffda2798e6ed798b"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "दशौँ राष्ट्रिय खेलकुद : सेपाकताक्रोमा आर्मीको क्लिन स्विप",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2071783/10th-national-games-armys-clean-sweep-in-sepak-takraw",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-06T21:42:59+05:45",
+          "latest_update_npt": "2026-12-06T21:42:59+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Onlinekhabar",
+            "Setopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "२० मंसिर, सुर्खेत । दशौँ राष्ट्रिय खेलकुदअन्तर्गत सेपाकताक्रोको स्वर्णमा नेपाल आर्मीले आइतबार ‘क्लिन स्विप’ गरेको छ । छिन्छु बोर्डिङ स्कुलमा भएको प्रतियोगिताको अन्तिम दिन आइतबार आर्मीले पुरुष र महिला रेगुमा स्वर्ण जितेसंगै स्वर्णमा ‘क्लिन स्विप’ गरेको हो । ६ स्पर्धा समावेश प्रतियोगितामा यसअघि आर्मी पुरुष र महिला टोलीले डबल र क्वाड इभेन्टमा ४ स्वर्ण जितेका […]",
+          "related": [
+            {
+              "title": "दशौं राष्ट्रिय खेलकुद : सेपाकताक्रोमा आर्मीको क्लिन स्विप, ६ वटै स्वर्ण जित्यो",
+              "url": "https://www.setopati.com/sports/NationalGames/404147",
+              "outlet": "Setopati",
+              "tier": 3,
+              "published_npt": "2026-12-06T21:14:33+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-4.txt",
+          "text_chars": 1015,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- दशौँ राष्ट्रिय खेलकुदअन्तर्गत सेपाकताक्रोमा नेपाल आर्मीले पुरुष र महिला रेगुका स्वर्ण जित्दै सबै ६ स्पर्धामा स्वर्ण जितेको छ।\n- पुरुष रेगुको फाइनलमा आर्मीले बागमती प्रदेशलाई १५–१०, १२–१५, १५–१२ ले पराजित गर्‍यो।\n- महिला रेगुको फाइनलमा आर्मीले बागमती प्रदेशलाई १२–१५, १५–४, १७–१६ ले हरायो।\n२० मंसिर, सुर्खेत । दशौँ राष्ट्रिय खेलकुदअन्तर्गत सेपाकताक्रोको स्वर्णमा नेपाल आर्मीले आइतबार ‘क्लिन स्विप’ गरेको छ ।\nछिन्छु बोर्डिङ स्कुलमा भएको प्रतियोगिताको अन्तिम दिन आइतबार आर्मीले पुरुष र महिला रेगुमा स्वर्ण जितेसंगै स्वर्णमा ‘क्लिन स्विप’ गरेको हो ।\n६ स्पर्धा समावेश प्रतियोगितामा यसअघि आर्मी पुरुष र महिला टोलीले डबल र क्वाड इभेन्टमा ४ स्वर्ण जितेका थिए ।\nपुरुष रेगुको फाइनलमा आर्मीले बागमती प्रदेशलाई १५–१०, १२–१५, १५–१२ को सेटमा पराजित गर्‍यो । लुम्बिनी प्रदेश र कर्णाली प्रदेश तेश्रो भए ।\nमहिला रेगुको उपाधि भिडन्तमा आर्मीले बागमतीलाई नै २–० ले पराजित गर्‍यो । आर्मी १२–१५, १५–४, १७–१६ ले विजयी भयो । गण्डकी प्रदेश र कोशी प्रदेशले कांस्य जिते ।\nप्रतिक्रिया 4",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-03afba6be9372bb24a49f6ce368f1aecf345650369fcf18fa86f055151c22de2"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "१० खेलाडीमा सीमित रियलको एथलेटिकसँग बराबरी",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175685",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-07T01:13:56+05:45",
+          "latest_update_npt": "2026-12-07T01:13:56+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "HamroKhelkud"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-5.txt",
+          "text_chars": 1639,
+          "text_excerpt": "१० खेलाडीमा सीमित रियलको एथलेटिकसँग बराबरी\nएजेन्सी – स्पेनिस ला लिगामा रियल म्याड्रिड एथलेटिक क्लबसँग १–१ को बराबरीमा रोकिएको छ। एक खेलाडी कम भए पनि रियलले खेलको अन्तिमतिर गोल फर्काउँदै हार टारेको हो।\nएथलेटिकको मैदानमा आइतबार भएको खेलमा डिन हाइसेनले गोल गरेपछि रियलले एक अंक जोडेको हो। यो बराबरीसँगै रियल शीर्ष स्थानको बार्सिलोनाभन्दा ८ अंकले पछाडि परेको छ।\nखेलको ३३औं मिनेटमा औरेलियन चुआमेनीले बेनाट गेरेनाबारेनालाई फाउल गरेपछि सुरुमा पहेँलो कार्ड पाए। तर, भिएआरको समीक्षा पछि उनको कार्ड रातोमा परिवर्तन गरियो। त्यसपछि रियलका सहायक प्रशिक्षक सामी खेडिरा पनि रातो कार्ड पाउँदै मैदानबाट बाहिरिए।\nदोस्रो हाफमा एथलेटिकले अग्रता लियो। खेलको ५१औं मिनेटमा एलेक्स बेरेंगेयरको कर्नरमा आयमेरिक लापोर्टेले हेडरमार्फत गोल गरे।\nतर, रियलले पाँच मिनेटपछि नै बराबरी गर्‍यो। आर्दा गुलरको क्रसमा एथलेटिकका गोलरक्षक उनाइ सिमोनले बल नियन्त्रणमा लिन नसकेपछि हाइसेनले नजिकैबाट गोल गरे।\nत्यसपछि दुवै टोलीले गोलका अवसर बनाए पनि थप गोल हुन सकेन। हाइसेनले निको विलियम्सको प्रहार रोके भने रियलका गोलरक्षक थिबाउ कोर्टुवाले एथलेटिकका अन्य प्रयास विफल पारे।\nरियलका स्टार फरवार्ड केलियन एम्बाप्पे खेलको ७०औं मिनेटमा मैदान प्रवेश गरेका थिए। मांसपेशीको समस्याका कारण सुरुआती टोलीमा नरहेका एम्बाप्पेले छोटो समयमा तीन प्रहार गरेका थिए। बुधबार च्याम्पियन्स लिगमा आर्सनलसँग खेल्नुपर्ने भएकाले उनलाई सुरुदेखि खेलाइएको थिएन।\nयो बराबरीसँगै रियलको लगातार चार अवे जितको यात्रा पनि टुंगिएको छ। प्रशिक्षक जोसे मोरिन्होको रियलका लागि ला लिगामा १०० जित पूरा गर्ने प्रतीक्षा पनि लम्बिएको छ।\nरियलले १५ खेलबाट ३७ अंक जोडेको छ भने समान खेलबाट बार्सि",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c8b0315b658f9090c4986d006854413300fbf1562dae740c3854815411eea2bb"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-e8bc902a65eafd36053cc423f1d5d07c06886cc09430ae36f0279f70bb190e72",
+          "source_url": "https://www.youtube.com/watch?v=eP5xLScGJts",
+          "video_title": "दशौं राष्ट्रिय खेलकुद || Day 12 || नेपाल आर्मीलाई ३-१ ले हराउँदै कोशी प्रदेशले जित्यो स्वर्ण",
+          "matched_story_id": "spo-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "Tongue ruled out of South Africa tour",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-06T15:45:36+05:45",
+          "latest_update_npt": "2026-12-06T18:05:22+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Cricket",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.",
+          "related": [
+            {
+              "title": "Tongue ruled out of England's South Africa tour",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPckRHZk5LMTJ1cmhRTEZSYkc3VF94Nm9FZ05kM01yajR5cmhkR0s0S3FwbHo5RzJTQUFkempNN183NWZJS0t6aUVHRlpfSFlJblRFTnV3SVlpWEFjS3R1ZDJqRTFrb3FyT0RUM1pURXpFRTVzd29CZmR3WnI1WlRhd2w0NTR5TUJvaGRZRVkzQnZkZWdNTlZvYzB3?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-06T18:05:22+05:45"
+            },
+            {
+              "title": "Tongue ruled out of South Africa tour",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Cricket",
+              "tier": 3,
+              "published_npt": "2026-12-06T15:45:36+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 1137,
+          "text_excerpt": "- Published\nFast bowler Josh Tongue has been ruled out of England's tour of South Africa with a toe injury.\nTongue injured the big toe on his left foot during October's one-day tri-series in Pakistan and was sent home from the limited-overs tour of Australia last month.\nHe was due to miss the first South Africa Test to be at the birth of his second child. There is no timeline on his recovery.\nEngland will call up a replacement from the Lions, with Brydon Carse in contention.\nThe three-Test series starts on 17 December in Johannesburg, followed by three one-day internationals from 10 January.\nMeanwhile, England have added spinner Jack Leach to the Lions squad for two four-day matches in South Africa.\nLeach has not played for England since the tour of Pakistan in 2024.\nThe Lions have been in South Africa playing one-day matches and, after assessing conditions, felt they needed another left-arm spin option.\nEngland Test squad: Joe Root (captain), Jofra Archer, Gus Atkinson, Sonny Baker, Harry Brook, Sam Cook, Jordan Cox, Ben Duckett, Emilio Gay, Dan Lawrence, Ben McKinney, Liam Patterson-White, Ollie Robinson, Jamie Smith.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d79f275aed4d01895fa13129fa91d9a5a3ccc2bfcc9827396cd63bb163d519cd"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "Who has made Troy's Premier League team of the week?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-07T03:51:07+05:45",
+          "latest_update_npt": "2026-12-07T03:51:07+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+          "related": [
+            {
+              "title": "Who has made Troy's Premier League team of the week?",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-07T03:51:07+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 3557,
+          "text_excerpt": "- Published\nAfter every round of Premier League matches this season, BBC football pundit Troy Deeney will give you his team and manager of the week.\nHere are this week's choices. Do you agree? Give us your thoughts using the comments form at the bottom of this page.\nCaoimhin Kelleher (Brentford): I thought he was excellent and made some big saves. Manchester City weren't great, Brentford were good value for money and I thought Kelleher kept them in the game. Second half, they grew into it and got a result with Kelleher's help.\nSemi Ajayi (Hull): Hull are just defying the odds. Logically, you look at it and you should say they should lose every single week but they don't. It's built on people like Ajayi, stepping up from the Championship, heading, kicking, willing to put their body on the line to keep the ball out. There is total buy-in. That is also why the manager [Sergej Jakirovic] was going to be manager of the week, but, obviously with everything that has gone on with [Mauricio] Pochettino he goes in as well.\nGabriel (Arsenal): I thought Gabriel was arguably Arsenal's best player. Spurs were the better team but just didn't get the job done – really disappointing from a Spurs point of view. But from an Arsenal point of view, they've got players coming back from injury with the likes of [Bukayo] Saka still to come back. They just keep defending really well and staying in games. Gabriel got their goal with another header, the set-pieces are back – everyone can stop complaini",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e269ae631a7861dc4bdbc871d85434850cc43155f7e3ab530a2dfc90dc79a5be"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "Kroupi on Arsenal's radar - Monday's gossip",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-07T03:23:23+05:45",
+          "latest_update_npt": "2026-12-07T03:23:23+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Arsenal have Eli Junior Kroupi and Antonio Nusa on their radar, Bayern Munich are leading the race for Phil Foden, Chelsea want to keep hold of Estevao, plus more.",
+          "related": [
+            {
+              "title": "Kroupi on Arsenal's radar - Monday's gossip",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-07T03:23:23+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 1758,
+          "text_excerpt": "- Published\nArsenal target Eli Junior Kroupi and Antonio Nusa, Bayern Munich are leading the race for Phil Foden and Chelsea intend to keep hold of Estevao.\nArsenal have Bournemouth's 20-year-old French forward Eli Junior Kroupi and RB Leipzig's 21-year-old Norway winger Antonio Nusa on their radar for January. (Sun), external\nArsenal are also leading the race to sign Crystal Palace's 22-year-old England midfielder Adam Wharton. (Caught Offside, external)\nBayern Munich are at the front of a queue of clubs wanting to sign Manchester City's 26-year-old England midfielder Phil Foden in January. (Teamtalk), external\nChelsea will not let 19-year-old Brazil forward Estevao Willian leave the club in the January transfer window. (Fabrizio Romano), external\nManchester City are set to end their interest in Chelsea and France right-back Malo Gusto, 23. (Football Insider), external\nLiverpool and Bayern Munich are among clubs interested in Cruzeiro's 17-year-old Brazilian midfielder Eduardo Pape after his standout performances at the Under-17s World Cup. (AS - in Spanish), external\nAC Milan are the team pushing hardest to sign Brazil forward Endrick from Real Madrid, but they will face competition for the 20-year-old from Roma. (Calciomercato - in Italian), external\nManchester United have a seven-man shortlist for January, which includes Palmeiras' 26-year-old Argentina striker Jose Manuel Lopez. (Teamtalk), external\nAC Milan hope to sign 32-year-old Portugal midfielder Bruno Fernandes fr",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-541e195ce201b7868be35bfc40a56ed1faa09cef6fc0e5040fe2f4ef723f2256"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "Extraordinary era is over - but Arsenal set pace in throwback season",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-07T03:16:26+05:45",
+          "latest_update_npt": "2026-12-07T03:16:26+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+          "related": [
+            {
+              "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+              "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-07T03:16:26+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 5286,
+          "text_excerpt": "- Published\nArsenal's dour display to earn a fortunate draw in the north London derby at Tottenham Hotspur was far from pleasing on the eye - but may well be the latest sign an element of normality is returning to the Premier League after an extraordinary era of glorious entertainment.\nMikel Arteta's side were a tough watch, but demonstrated how they became champions by showing the resilience to secure a point even when out of sorts, as Gabriel's late header cancelled out Mohammed Kudus' spectacular strike.\nAfter Sunday's 1-1 draw, Arsenal have gone four league games without a win - but are still four points clear of Manchester City and firm favourites to retain their title.\nThere was nothing here to get the pulse racing from an Arsenal perspective, but it was just the sort of grinding result that was previously regarded as the hallmark of champions.\nAnd, while it will not please the purists or connoisseurs, it could be another sign the clock has been turned back when measuring what it needs to become champions after a decade of Pep Guardiola at Manchester City and Jurgen Klopp's Liverpool moving the dial in what was required.\nGuardiola's sweet symphony and Klopp's heavy metal football was a golden age for the Premier League - on the pitch, at least. On a day which saw further light shed on Manchester City's off-field deception, their guilty verdict over breaching financial rules remains a crucial caveat.\nNonetheless, instead of offering criticism of Arsenal, perhaps there mu",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-a0d645d18b8cda7f32344e97a3abb9f3904636f4b18d23f928187dc5791daeef"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "Belgium or Germany await Wales in Euro 2028 qualifying",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-07T02:50:30+05:45",
+          "latest_update_npt": "2026-12-07T02:50:30+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Co-hosts Wales will face the winner of the Nations League quarter-final between Belgium and Germany in Euro 2028 qualifying.",
+          "related": [
+            {
+              "title": "Belgium or Germany await Wales in Euro 2028 qualifying",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-07T02:50:30+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 3503,
+          "text_excerpt": "- Published\nCo-hosts Wales will face the winner of the Nations League quarter-final between Belgium and Germany in Euro 2028 qualifying.\nIf Belgium, it will be the third time in the past four qualification campaigns - and the fifth in the past eight - that Wales face the same opposition.\nCraig Bellamy's side will also face Georgia and Cyprus in Group F.\nPlaced in a group of four nations, Wales' qualifying campaign will not begin until September 2027.\n\"I am reasonably happy with the draw. It could be worse and it could be better,\" said Bellamy.\n\"Belgium we know and with Germany and Jurgen [Klopp], I have liked the way they've played, especially after the first few games when it was like they were getting to know one another.\n\"Now you see the intensity, the machine that's running, [they were] really impressive against the Netherlands.\n\"We play the winners and at this moment, that is difficult to call. So we will have to prepare ourselves for when that game takes place.\"\nThe group winners and eight best runners-up from the 12 groups will qualify automatically for the finals.\nHome Euros a driving factor - Bellamy\nWales will co-host the European Championships alongside England, the Republic of Ireland and Scotland, but are not guaranteed a place.\nCardiff's Principality Stadium has been confirmed as the venue for the opening fixture of the tournament on 9 June, 2027.\nBellamy said the incentive of featuring in the opening game was \"huge\".\n\"It's a huge responsibility but also a big p",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6ca7b7cd5d53744a503906c3c69df76724685135f581a4a4530234f261813e37"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-a67586a43fd9c9ba4f853354b06be5ec2a3d977f0c9b2e601a12f1308d0b581c",
+          "source_url": "https://www.youtube.com/watch?v=K0udp_TDfKQ",
+          "video_title": "",
+          "matched_story_id": "spo-int-1",
+          "match": "story_embed"
+        }
+      ],
+      "social_posts": []
+    }
+  ]
+}
