@@ -7,6 +7,7 @@ from contextlib import redirect_stdout
 from datetime import datetime, timedelta
 from io import StringIO
 from pathlib import Path
+from unittest import mock
 
 HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE / "scripts"))
@@ -15,6 +16,15 @@ import news_24h as n  # noqa: E402
 import verify_dossier as v  # noqa: E402
 
 RULES = n.compile_schema(json.loads(n.SCHEMA_PATH.read_text(encoding="utf-8")))
+# The 8 ranked titles in daily-2026-12-05..07 that the news desk had to write off as non-news (facts/error_and_gap_log.md)
+NOT_NEWS_SEEN = ["कस्तो रहला तपाईँको यो साता ? हेर्नुहोस् साप्ताहिक राशिफल",
+                 "Naturgy Energy Group, S.A. (GAS.MU) | Stock Price & Latest News",
+                 "Fukuvi Chemical Industry Co Ltd (7871.T) | Stock Price & Latest News",
+                 "Counterpoint Quantitative International Equity ETF (CPQI.N) | Stock Price & Latest News",
+                 "Nepal v Uganda - ICC Men's Cricket World Cup Qualifier Playoff, Match 5 - Cricket Score Centre - Live Cricket Scores",
+                 "Scottish Mortgage Investment Trust PLC (1IZ1.MU) | Stock Price & Latest News",
+                 "South Manganese Investment Ltd (1091.HK) | Stock Price & Latest News",
+                 "APTOPIX Israel Palestinians West Bank"]
 
 
 def item(title, url="https://x.test/a", lang="ne", segment="auto", scope="auto", tier=3, outlet="A", kind="rss", minutes=0):
@@ -39,14 +49,34 @@ class Classify(unittest.TestCase):
         self.assertEqual((dated["title"], dated["outlet"]), ("t", "Kantipur"))
 
     def test_not_news_page_titles(self):
-        # every junk lead the news desk had to reject in daily-2026-12-06/07 (facts/error_and_gap_log.md)
-        junk = ["Naturgy Energy Group, S.A. (GAS.MU) | Stock Price & Latest News", "APTOPIX Israel Palestinians West Bank",
-                "Nepal v Uganda - ICC Men's Cricket World Cup Qualifier Playoff, Match 5 - Cricket Score Centre - Live Cricket",
-                "कस्तो रहला तपाईँको यो साता ? हेर्नुहोस् साप्ताहिक राशिफल", "Weekly horoscope: what the stars say"]
+        self.assertEqual([t for t in NOT_NEWS_SEEN if not n.NOT_NEWS.search(t)], [])
         news = ["Naturgy stock price falls 5% after Spanish court ruling", "Nepal beat Uganda by 5 wickets to stay alive in qualifier",
-                "AP photographers capture West Bank raids", "नेप्से २० अंकले बढ्यो"]
-        self.assertEqual([t for t in junk if not n.NOT_NEWS.search(t)], [])
+                "AP photographers capture West Bank raids", "नेप्से २० अंकले बढ्यो",
+                "Score Centre opens at Mulpani stadium after Rs 50m upgrade", "Score center data exposes match-fixing at Nepal cricket league",
+                "Horoscope column sparks debate over Nepal media regulation", "राशिफल हेरेर निर्णय गर्ने नेताहरू"]
         self.assertEqual([t for t in news if n.NOT_NEWS.search(t)], [])
+
+    def test_run_drops_not_news_story_candidates_only(self):
+        rss = {"id": "r", "name": "R", "url": "https://x.test/rss", "kind": "rss", "tier": 3, "lang": "en", "segment": "auto", "scope": "auto"}
+        yt = {**rss, "id": "y", "kind": "youtube"}
+        real = ["Nepal beat Uganda by 5 wickets in World Cup qualifier", "नेप्से २० अंकले बढ्यो"]
+        entries = lambda titles, host: [{"title": t, "link": f"https://{host}/{i}", "published_parsed": time.gmtime()} for i, t in enumerate(titles)]
+        polled = {"r": entries(NOT_NEWS_SEEN + real, "a.test"), "y": entries(NOT_NEWS_SEEN[:1], "y.test")}
+
+        def no_network(dossier, story, members):
+            story.update(img_ids=[], _pdfs=[], _videos=[], _seconds=0.0)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            registry = Path(tmp) / "feeds.json"
+            registry.write_text(json.dumps({"google_news_templates": {}, "feeds": [rss, yt]}))
+            dossier = Path(tmp) / "daily-2026-12-08"
+            with mock.patch.multiple(n, FEEDS_PATH=registry, enrich=no_network, poll=lambda f, t, d: (f, polled[f["id"]], None)), \
+                    redirect_stdout(StringIO()):
+                n.run(dossier, 24, 0)
+            out = json.loads((dossier / "facts/breaking_24h_segmented.json").read_text(encoding="utf-8"))
+        self.assertEqual(out["feeds"]["not_news_dropped"], len(NOT_NEWS_SEEN))   # the YouTube item is not counted: B-roll pool is untouched
+        headlines = {s["headline"] for b in out["buckets"] for s in b["stories"]}
+        self.assertEqual(headlines, set(real))
 
     def test_bluesky_author_feed(self):
         body = json.dumps({"feed": [

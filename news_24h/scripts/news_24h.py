@@ -56,7 +56,8 @@ PUNCT = re.compile(r"[\"'‘’“”!?,.:;()\[\]{}|।॥–—\-/]+")
 YOUTUBE_ID = re.compile(r"(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=|shorts/)|youtu\.be/)([\w-]{11})")
 PDF_HREF = re.compile(r"""href=["']([^"'#?]+\.pdf)(?:[?#][^"']*)?["']""", re.I)
 # Page titles that are never a reportable story (quote pages, AP photo slugs, live score centres, horoscopes); each one cost a bucket slot the desk had to write off
-NOT_NEWS = re.compile(r"stock price & latest news|^aptopix\b|score ?cent(?:re|er)\b|\bhoroscopes?\b|राशिफल", re.I)
+# Anchored to the exact page-title shapes seen, so stories *about* stock prices, score centres or horoscopes still pass.
+NOT_NEWS = re.compile(r"\| stock price & latest news$|^aptopix\b|\bscore cent(?:re|er) - live\b|(?:साप्ताहिक|आजको|दैनिक|मासिक|वार्षिक) राशिफल", re.I)
 STAGE = "news_24h"
 SOCIAL_PER_BUCKET = 5
 
@@ -400,11 +401,13 @@ def run(dossier, hours, max_clips):
                 stats["undated_dropped"] += 1
             elif not cutoff <= item["published"] <= now + timedelta(minutes=15):
                 stats["outside_window_dropped"] += 1
-            elif NOT_NEWS.search(item["title"]):
-                stats["not_news_dropped"] += 1
             else:
                 stats["in_window"] += 1
-                {"youtube": videos, "bluesky": social}.get(feed["kind"], items).append(item)
+                target = {"youtube": videos, "bluesky": social}.get(feed["kind"], items)
+                if target is items and NOT_NEWS.search(item["title"]):   # story candidates only; B-roll and social pools are untouched
+                    stats["not_news_dropped"] += 1
+                else:
+                    target.append(item)
 
     buckets = {(s, c): {"segment": s, "scope": c, "segment_label_ne": schema["segments"][s]["label_ne"],
                         "scope_label_ne": schema["segments"][s]["scopes"][c]["label_ne"], "stories": [], "broll_clips": [], "social_posts": [],
