@@ -38,6 +38,16 @@ class Classify(unittest.TestCase):
                           {**feed, "kind": "google_news"})
         self.assertEqual((dated["title"], dated["outlet"]), ("t", "Kantipur"))
 
+    def test_not_news_page_titles(self):
+        # every junk lead the news desk had to reject in daily-2026-12-06/07 (facts/error_and_gap_log.md)
+        junk = ["Naturgy Energy Group, S.A. (GAS.MU) | Stock Price & Latest News", "APTOPIX Israel Palestinians West Bank",
+                "Nepal v Uganda - ICC Men's Cricket World Cup Qualifier Playoff, Match 5 - Cricket Score Centre - Live Cricket",
+                "कस्तो रहला तपाईँको यो साता ? हेर्नुहोस् साप्ताहिक राशिफल", "Weekly horoscope: what the stars say"]
+        news = ["Naturgy stock price falls 5% after Spanish court ruling", "Nepal beat Uganda by 5 wickets to stay alive in qualifier",
+                "AP photographers capture West Bank raids", "नेप्से २० अंकले बढ्यो"]
+        self.assertEqual([t for t in junk if not n.NOT_NEWS.search(t)], [])
+        self.assertEqual([t for t in news if n.NOT_NEWS.search(t)], [])
+
     def test_bluesky_author_feed(self):
         body = json.dumps({"feed": [
             {"post": {"uri": "at://did:plc:x/app.bsky.feed.post/3abc", "record": {"text": "नेप्से बढ्यो\nविस्तृत", "createdAt": "2026-12-01T03:00:00.000Z"}}},

@@ -55,6 +55,8 @@ PDF_CATEGORY = "cat_3_money_corruption_and_corporate"   # registry category that
 PUNCT = re.compile(r"[\"'‘’“”!?,.:;()\[\]{}|।॥–—\-/]+")
 YOUTUBE_ID = re.compile(r"(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=|shorts/)|youtu\.be/)([\w-]{11})")
 PDF_HREF = re.compile(r"""href=["']([^"'#?]+\.pdf)(?:[?#][^"']*)?["']""", re.I)
+# Page titles that are never a reportable story (quote pages, AP photo slugs, live score centres, horoscopes); each one cost a bucket slot the desk had to write off
+NOT_NEWS = re.compile(r"stock price & latest news|^aptopix\b|score ?cent(?:re|er)\b|\bhoroscopes?\b|राशिफल", re.I)
 STAGE = "news_24h"
 SOCIAL_PER_BUCKET = 5
 
@@ -383,7 +385,7 @@ def run(dossier, hours, max_clips):
     with ThreadPoolExecutor(WORKERS) as pool:
         polled = list(pool.map(lambda f: poll(f, registry["google_news_templates"], dossier), feeds))
     stats = {"polled": len(feeds), "ok": 0, "dead": [], "entries": 0, "undated_dropped": 0, "outside_window_dropped": 0,
-             "in_window": 0, "unclassified_dropped": 0}
+             "in_window": 0, "unclassified_dropped": 0, "not_news_dropped": 0}
     items, videos, social = [], [], []
     for feed, entries, error in polled:
         if error:
@@ -398,6 +400,8 @@ def run(dossier, hours, max_clips):
                 stats["undated_dropped"] += 1
             elif not cutoff <= item["published"] <= now + timedelta(minutes=15):
                 stats["outside_window_dropped"] += 1
+            elif NOT_NEWS.search(item["title"]):
+                stats["not_news_dropped"] += 1
             else:
                 stats["in_window"] += 1
                 {"youtube": videos, "bluesky": social}.get(feed["kind"], items).append(item)
@@ -469,7 +473,7 @@ def run(dossier, hours, max_clips):
     sh.atomic_json(dossier / "facts/breaking_24h_segmented.json", output)
 
     print(f"\nFeeds {stats['ok']}/{stats['polled']} ok, {len(stats['dead'])} dead | entries {stats['entries']} -> in window {stats['in_window']} "
-          f"(undated {stats['undated_dropped']}, older {stats['outside_window_dropped']}, unclassified {stats['unclassified_dropped']})"
+          f"(undated {stats['undated_dropped']}, older {stats['outside_window_dropped']}, not news {stats['not_news_dropped']}, unclassified {stats['unclassified_dropped']})"
           f" | {len(repeats)} stories already covered in the last {REPEAT_DAYS} days dropped")
     print(f"{'Segment':<11}| {'Scope':<14}| Stories | Images | Clips | Runtime")
     print("-" * 62)
