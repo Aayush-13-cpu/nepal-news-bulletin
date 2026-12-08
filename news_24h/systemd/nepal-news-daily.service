@@ -12,3 +12,6 @@ ExecStart="/home/sisyphus/Music/live/news channel/news_24h/run_daily_news.sh"
 # Kaggle GPU queue + voice + render
 TimeoutStartSec=6h
 Nice=5
+# 2026-12-08: the scrape hit 3.6 GB and the kernel OOM-killed the whole unit (EXIT trap never ran, no gap log).
+# Soft ceiling: above it the kernel reclaims/throttles this unit instead of killing it; browsers are also capped in fetch_engine.
+MemoryHigh=4G
