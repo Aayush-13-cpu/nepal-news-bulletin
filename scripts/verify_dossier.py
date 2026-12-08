@@ -21,8 +21,8 @@ AUDIO_CUES = ("intro_sting", "segment_sting", "bed_neutral", "bed_urgent", "bed_
 BEAT_KEYS = ("beat_id", "segment", "scope", "narration_text_ne", "estimated_duration_sec", "visual_type", "asset_ref",
              "lower_third_title_ne", "lower_third_source_ne", "audio_cue")
 def devanagari(value): return isinstance(value, str) and re.search(r"[ऀ-ॿ]", value) is not None
-REPEAT_OVERLAP, REPEAT_MIN_WORDS = 0.6, 15   # 2026-12-01..07 bulletins: different stories reached 0.60 only on 1-sentence boilerplate beats
-# and 0.52 on templated earnings stories (Veeva / PagerDuty); shortcut: word overlap misses a retold story in other words, add entity/number matching if one slips through
+REPEAT_OVERLAP, REPEAT_CONTAINED, REPEAT_MIN_WORDS = 0.6, 0.9, 15   # 2026-12-01..07 bulletins: different stories reached 0.60 only on 1-sentence boilerplate beats
+# and 0.52 on templated earnings stories (Veeva / PagerDuty), whose shorter-beat containment reached 0.78 (so 0.9 catches a retelling with extra detail); shortcut: word overlap misses a retold story in other words, add entity/number matching if one slips through
 def repeated_stories(board):
     """The same story told twice in one bulletin: two non-adjacent story beats (a story's own beats sit next to each other)
     that reuse a lower-third title or share at least REPEAT_OVERLAP of their Devanagari content words."""
@@ -33,8 +33,9 @@ def repeated_stories(board):
     for n, (i, a) in enumerate(beats):
         for j, b in beats[n + 1:]:
             if j - i == 1: continue
-            overlap = len(words[i] & words[j]) / max(1, len(words[i] | words[j]))
-            if a.get("lower_third_title_ne") == b.get("lower_third_title_ne") or (min(len(words[i]), len(words[j])) >= REPEAT_MIN_WORDS and overlap >= REPEAT_OVERLAP):
+            shared = len(words[i] & words[j])
+            overlap, contained = shared / max(1, len(words[i] | words[j])), shared / max(1, min(len(words[i]), len(words[j])))
+            if a.get("lower_third_title_ne") == b.get("lower_third_title_ne") or (min(len(words[i]), len(words[j])) >= REPEAT_MIN_WORDS and (overlap >= REPEAT_OVERLAP or contained >= REPEAT_CONTAINED)):
                 found.append(f"repeated story in one bulletin: {a.get('beat_id')} and {b.get('beat_id')} ({a.get('lower_third_title_ne')!r} / {b.get('lower_third_title_ne')!r}, {overlap:.0%} shared words); tell it once")
     return found
 def verify_daily(root, full):

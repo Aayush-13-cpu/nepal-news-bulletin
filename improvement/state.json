@@ -1,0 +1,176 @@
+{
+  "protocol": "NEWS-24-HR dual-agent continuous improvement (Claude implements, Codex reviews)",
+  "limits": {
+    "max_iterations_per_run": 20,
+    "max_repairs_per_candidate": 3,
+    "stop_after_no_gain": 3
+  },
+  "baseline_commit": "76e46e9",
+  "last_accepted_commit": null,
+  "current_iteration": 6,
+  "baseline_metrics": {
+    "tests": {
+      "news_24h/tests": 21,
+      "tests": 10,
+      "status": "all pass"
+    },
+    "dossier_replay": {
+      "dossiers": 6,
+      "saved_titles": 324
+    },
+    "desk_write_offs_2026-12-03_to_07": 17,
+    "daily-2026-12-07": {
+      "feeds_ok": "43/43",
+      "stories": 40,
+      "feed_summary_only": 13,
+      "no_image": 15,
+      "single_source_tier3": 15,
+      "video_minutes": 25.7,
+      "loudness_lufs": -16.0,
+      "lra_lu": 3.6,
+      "voice_words_per_sec": 1.6
+    }
+  },
+  "iterations": [
+    {
+      "id": "iter-01",
+      "task": "P1-not-news-titles",
+      "branch": "improve/iter-01-not-news",
+      "start_commit": "76e46e9",
+      "weakness": "Non-news page titles (Reuters quote pages, AP APTOPIX slugs, live score centres, Nepali horoscope columns) took ranked bucket slots; the news desk wrote off 8 of them in 3 days",
+      "acceptance": "8/8 evidenced junk titles filtered, 0/316 false positives on saved titles, tests fail on baseline and pass on candidate, YouTube/Bluesky pools untouched, Codex PASS",
+      "changed_files": [
+        "news_24h/scripts/news_24h.py",
+        "news_24h/tests/test_news_24h.py"
+      ],
+      "reviews": [
+        {
+          "candidate": "43c8b6a",
+          "reviewer": "codex-cli 0.153.4",
+          "verdict": "REVISE",
+          "findings": [
+            "HIGH unanchored patterns drop real stories",
+            "MED youtube/bluesky filtered",
+            "MED run() wiring untested"
+          ]
+        },
+        {
+          "candidate": "e1448ac",
+          "reviewer": "codex-cli 0.153.4",
+          "verdict": "BLOCKED",
+          "note": "codex exec hung >3h with no output; stopped; re-reviewed in batch review"
+        }
+      ],
+      "decision": "AWAITING_REVIEW (batch)",
+      "rollback": "git revert the iter-01 commits on main; no data or contract migration"
+    },
+    {
+      "id": "iter-02",
+      "task": "P0-oom-kill",
+      "commits": "414e828,46daee0",
+      "start_commit": "76e46e9",
+      "weakness": "2026-12-08 05:00 run OOM-killed at 3.6 GB: up to ~16 parallel headless Chromiums via fetch_engine tiers 2-3",
+      "acceptance": "browsers capped at FETCH_MAX_BROWSERS=2 across threads (test: 8 threads -> peak 2); MemoryHigh=4G on the unit; today's rerun completes",
+      "reviews": [
+        {
+          "reviewer": "codex-cli 0.153.4",
+          "verdict": "PENDING (batch review of 76e46e9..adc5d34)"
+        }
+      ],
+      "decision": "AWAITING_REVIEW",
+      "rollback": "git revert 414e828 46daee0"
+    },
+    {
+      "id": "iter-03",
+      "task": "P1-strict-24h",
+      "commits": "2454568",
+      "start_commit": "76e46e9",
+      "weakness": "feed date can be an 'updated' stamp; nothing checked the article page's own publish time",
+      "acceptance": "stale page dropped before asset download; live probe 8 outlets: dates on 4, all match feed (0 false drops)",
+      "reviews": [
+        {
+          "reviewer": "codex-cli 0.153.4",
+          "verdict": "PENDING (batch review of 76e46e9..adc5d34)"
+        }
+      ],
+      "decision": "AWAITING_REVIEW",
+      "rollback": "git revert 2454568"
+    },
+    {
+      "id": "iter-04",
+      "task": "P1-in-bulletin-repeats",
+      "commits": "15d86f4",
+      "start_commit": "76e46e9",
+      "weakness": "no deterministic check that the final storyboard tells each story once",
+      "acceptance": "verify_dossier daily_news fails repeats; 0 failures on 5 saved bulletins (first draft had 2 false positives, tightened)",
+      "reviews": [
+        {
+          "reviewer": "codex-cli 0.153.4",
+          "verdict": "PENDING (batch review of 76e46e9..adc5d34)"
+        }
+      ],
+      "decision": "AWAITING_REVIEW",
+      "rollback": "git revert 15d86f4"
+    },
+    {
+      "id": "iter-05",
+      "task": "P1-tts-numerals",
+      "commits": "d85e2e3",
+      "start_commit": "76e46e9",
+      "weakness": "every date/count/amount reached the TTS as raw numerals",
+      "acceptance": "0 numerals reach TTS on 2026-12-07 script; pronunciation gain unmeasured (no ASR installed)",
+      "reviews": [
+        {
+          "reviewer": "codex-cli 0.153.4",
+          "verdict": "PENDING (batch review of 76e46e9..adc5d34)"
+        }
+      ],
+      "decision": "AWAITING_REVIEW",
+      "rollback": "git revert d85e2e3"
+    },
+    {
+      "id": "iter-06",
+      "task": "P1-theme-and-pacing",
+      "commits": "adc5d34",
+      "start_commit": "76e46e9",
+      "weakness": "user brand (Khulla Manch logo) not applied; desk assumed 2.2 words/s vs measured 1.60 -> 25-min bulletin vs 10-20 target",
+      "acceptance": "palette/logo applied (preview frames checked); words/s 1.6, TARGET_WORDS 1500",
+      "reviews": [
+        {
+          "reviewer": "codex-cli 0.153.4",
+          "verdict": "PENDING (batch review of 76e46e9..adc5d34)"
+        }
+      ],
+      "decision": "AWAITING_REVIEW",
+      "rollback": "git revert adc5d34"
+    }
+  ],
+  "backlog": [
+    {
+      "id": "P1-foreign-gov-in-national",
+      "evidence": "4 desk write-offs: pib.gov.in / BJP livestream Google News items routed to political/national (daily-2026-12-05, 06)",
+      "note": "classifier/feed scope; needs feed-query inspection"
+    },
+    {
+      "id": "P1-bank-keyword-misroute",
+      "evidence": "Nigerian schools football 'Zenith Bank' item routed to financial/national (daily-2026-12-05)"
+    },
+    {
+      "id": "P1-headline-only-stories",
+      "evidence": "13/40 stories feed_summary only on 2026-12-07; ShareSansar ticker headlines (daily-2026-12-03) unwritable",
+      "note": "rank stories with readable text above headline-only ones, or fetch the Google News target"
+    },
+    {
+      "id": "P2-no-ci",
+      "evidence": "no .github/workflows; unit tests run only by hand"
+    },
+    {
+      "id": "P2-question-clickbait",
+      "evidence": "Motley Fool 'Can they do it again?' item (daily-2026-12-07)"
+    },
+    {
+      "id": "P2-tts-pronunciation-eval",
+      "evidence": "no ASR available to measure Nepali pronunciation; install faster-whisper to score WER on voiced beats"
+    }
+  ]
+}

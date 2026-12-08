@@ -53,7 +53,8 @@ class Classify(unittest.TestCase):
         news = ["Naturgy stock price falls 5% after Spanish court ruling", "Nepal beat Uganda by 5 wickets to stay alive in qualifier",
                 "AP photographers capture West Bank raids", "नेप्से २० अंकले बढ्यो",
                 "Score Centre opens at Mulpani stadium after Rs 50m upgrade", "Score center data exposes match-fixing at Nepal cricket league",
-                "Horoscope column sparks debate over Nepal media regulation", "राशिफल हेरेर निर्णय गर्ने नेताहरू"]
+                "Horoscope column sparks debate over Nepal media regulation", "राशिफल हेरेर निर्णय गर्ने नेताहरू",
+                "आजको राशिफल नमान्ने अभियान"]   # Codex review: a story about horoscopes, not a horoscope page
         self.assertEqual([t for t in news if n.NOT_NEWS.search(t)], [])
 
     def test_run_drops_not_news_story_candidates_only(self):
@@ -206,6 +207,8 @@ class VerifyDaily(unittest.TestCase):
         reused_title = [beat(1, "दुर्घटना", story), beat(2, "मौद्रिक नीति", other), beat(3, "दुर्घटना", other)]
         self.assertEqual(len(v.repeated_stories(reused_title)), 1)
         self.assertEqual(v.repeated_stories(same_story_twice[:3]), [])
+        retold = story + " उद्धार टोलीले थप तीनजनालाई गम्भीर अवस्थामा काठमाडौँ ल्याएको र सरकारले मृतकका परिवारलाई राहत घोषणा गरेको छ।"
+        self.assertEqual(len(v.repeated_stories([beat(1, "क", story), beat(2, "ख", other), beat(3, "ग", retold)])), 1)   # retold with extra detail
 
     def test_tampered_hash(self):
         with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()):

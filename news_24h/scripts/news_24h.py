@@ -57,7 +57,7 @@ YOUTUBE_ID = re.compile(r"(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=|shor
 PDF_HREF = re.compile(r"""href=["']([^"'#?]+\.pdf)(?:[?#][^"']*)?["']""", re.I)
 # Page titles that are never a reportable story (quote pages, AP photo slugs, live score centres, horoscopes); each one cost a bucket slot the desk had to write off
 # Anchored to the exact page-title shapes seen, so stories *about* stock prices, score centres or horoscopes still pass.
-NOT_NEWS = re.compile(r"\| stock price & latest news$|^aptopix\b|\bscore cent(?:re|er) - live\b|(?:साप्ताहिक|आजको|दैनिक|मासिक|वार्षिक) राशिफल", re.I)
+NOT_NEWS = re.compile(r"\| stock price & latest news$|^aptopix\b|\bscore cent(?:re|er) - live\b|(?:साप्ताहिक|आजको|दैनिक|मासिक|वार्षिक) राशिफल\s*$", re.I)
 # The article page's own publish time: a feed's date can be an *updated* stamp on an old article, so this is the strict 24h gate.
 _TAG = r"""(?:property|name|itemprop)=["'](?:article:published_time|og:published_time|datePublished)["']"""
 PAGE_DATE = [re.compile(_TAG + r"""[^>]*?content=["']([^"']+)""", re.I), re.compile(r"""content=["']([^"']+)["'][^>]*?""" + _TAG, re.I),

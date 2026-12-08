@@ -107,6 +107,7 @@ class Voice(unittest.TestCase):
         self.assertEqual(v.say_numbers("2.40 डलर"), "दुई दशमलव चार शून्य डलर")
         self.assertEqual(v.nepali_number(3_45_67_89_012), "तीन अर्ब पैँतालीस करोड सतसट्ठी लाख उनान्नब्बे हजार बाह्र")
         self.assertEqual(v.nepali_number(100), "एक सय")
+        self.assertEqual((v.nepali_number(52), v.nepali_number(54)), ("बावन्न", "चौवन्न"))   # government textbook spellings
         self.assertEqual(len(v.chunks(v.say_numbers("१। २।"))), 2)   # sentence breaks unchanged, so render cut points still line up
 
     def test_synth_beat_batches_with_a_fake_voice(self):
