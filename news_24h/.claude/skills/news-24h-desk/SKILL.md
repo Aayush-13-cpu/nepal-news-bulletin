@@ -71,7 +71,7 @@ Beat plan:
 1. `BEAT_01`: `segment: "open"`, `SEGMENT_BUMPER`, `intro_sting`, a greeting that names the channel (`खुल्ला मञ्च`) plus the 3 top headlines of the day.
 2. Per non-empty segment: one `SEGMENT_BUMPER` (`scope: null`, `story_id: null`, `segment_sting`), then per story 1–2 beats. Visual priority: an accepted clip for that exact story → `BROLL_CLIP`; else its first `img_id` → `IMAGE_PAN`; else its first `doc_id` → `DOCUMENT_HIGHLIGHT`; else `DATA_CARD` with `null`. Official notices with a `doc_id` get a second `DOCUMENT_HIGHLIGHT` beat.
 3. Audio: `bed_sports` for sports, `bed_urgent` for Tier-1 or `outlet_count >= 3` stories, otherwise `bed_neutral`.
-4. Last beat: `segment: "close"`, `SEGMENT_BUMPER`, `outro_sting`, a sign-off that names the channel (`खुल्ला मञ्च`).
+4. Last beat: `segment: "close"`, `SEGMENT_BUMPER`, `outro_sting`, a sign-off that names the channel (`खुल्ला मञ्च`) and this disclosure sentence: `यो बुलेटिनमा कृत्रिम बौद्धिकता (एआई) आवाज प्रयोग गरिएको छ।`
 5. Length: the bulletin runs **10–20 minutes**, so the sum of `estimated_duration_sec` must be 600–1200 (about 960–1,900 Nepali words; at 2,392 words the 2026-12-07 bulletin ran 25 minutes). Cover every story in the JSON except the repeats dropped above; give each story 2 beats of 3–5 sentences drawn from its `text_excerpt` / `text_file` (context, what happened, who said what, what comes next — all from the input). If the input is too thin to reach 600 s without inventing, stop at what the facts support and say so in your final message; never pad with invented detail.
 
 Copy every `asset_ref` exactly from the JSON. Never construct an id.
