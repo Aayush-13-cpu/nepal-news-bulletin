@@ -1,0 +1,18 @@
+Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report
+https://www.investing.com/news/stock-market-news/nvidia-unlikely-to-ship-rtx-pro-5500-to-china-as-chip-smuggling-shifts-to-europe--report-93CH-5072614
+
+Investing.com -- Nvidia has signalled to Chinese customers it is unlikely to ship its RTX Pro 5500 chips, even as buyers turn to smuggling routes through Europe to offset a squeeze on supply after a U.S. crackdown on south-east Asian channels, the Financial Times reported on Tuesday, citing people familiar with the matter.
+A data centre executive said Nvidia told Chinese customers the restriction on the chip, an advanced model permitted for sale to China under U.S. export controls, could be lifted after the company reassesses its China business.
+Chinese big tech groups had collectively placed about 2 million orders for it, the report said.
+Buyers ship the chips to Europe, then to Hong Kong and on to mainland China, the report said.
+They said European customers face less scrutiny than those in Asia, so sales are more easily approved.
+Smugglers began using the UK, France, Germany and Denmark at the end of last year, and the practice has intensified in recent months.
+Shipments are usually individual chips rather than the large training servers possible through south-east Asia, so buyers must reassemble the hardware in China. The European routes carry less volume and are less reliable.
+The practice violates US export controls. The UK and Europe do not automatically adopt them, but experts said the trade could breach local laws on customs fraud and on exporting dual-use technology to China without a licence.
+Prices of some high-end chips in China have doubled in six months.
+Several sellers said the price of Nvidia’s RTX 5090 rose to ¥50,000 from ¥20,000 ($3,000) over five months, an increase of 150%.
+Washington allowed licensed sales of Nvidia’s H200 from early this year, and ByteDance and Alibaba were among leading prospective buyers. Beijing has restricted imports and urged companies to switch to Chinese-made alternatives, including Huawei’s.
+The U.S. House Foreign Affairs Committee said last month the Trump administration approved nearly 900,000 Nvidia and AMD chips for Chinese companies between December 2025 and May 2026, but most were not shipped.
+Tencent and Alibaba executives have said chip shortages threaten to slow China’s AI development.
+A ByteDance cloud executive said growth in domestic AI services slowed over the past three months because customers lacked ways to make money from them. Tencent told AI teams in August to cut token use.
+This article was generated with the support of AI and reviewed by an editor. For more information see our T&C.

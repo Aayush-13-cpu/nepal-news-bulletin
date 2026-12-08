@@ -1,0 +1,1578 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-08T12:37:22.255094+05:45",
+  "window": {
+    "hours": 24.0,
+    "start_npt": "2026-12-07T12:37:22.255094+05:45",
+    "end_npt": "2026-12-08T12:37:22.255094+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 43,
+    "ok": 42,
+    "dead": [
+      {
+        "id": "arthasarokar",
+        "error": "FetchError: all fetch tiers failed: tier1: Timeout: Failed to perform, curl: (28) Operation timed out after 45004 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+      }
+    ],
+    "entries": 1387,
+    "undated_dropped": 0,
+    "outside_window_dropped": 466,
+    "in_window": 921,
+    "unclassified_dropped": 203,
+    "not_news_dropped": 0,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "repeats_dropped": [
+    {
+      "headline": "A New Chapter in India's Nuclear Journey",
+      "covered_in": "daily-2026-12-06",
+      "covered_as": "A New Chapter in India's Nuclear Journey"
+    },
+    {
+      "headline": "Bank of America's former India CEO Kaku Nakhate is no more",
+      "covered_in": "daily-2026-12-07",
+      "covered_as": "Bank of America's former India CEO Kaku Nakhate dies"
+    }
+  ],
+  "stale_dropped": [
+    {
+      "headline": "New 23-hour-a-day Wall Street trading kicks off",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "article_published_npt": "2026-12-07T08:35:03.514000+05:45"
+    }
+  ],
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "कांग्रेस महाधिवेशन : विधान र निर्वाचन प्रक्रिया टुंग्याउन शीर्ष नेताहरूको छलफल",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/08/798368/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-08T11:44:07+05:45",
+          "latest_update_npt": "2026-12-08T11:44:07+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "News of Nepal",
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौं । नेपाली कांग्रेस देउवा समूहको १५औँ महाधिवेशनअन्तर्गत विधानको मस्यौदा र निर्वाचन प्रक्रियाबारे शीर्ष नेताहरूबीच छलफल भइरहेको छ। खुलामञ्चमा सोमबार उद्घाटन भएको महाधिवेशनको बन्द सत्र नेताहरूबीचको छलफलका कारण केही समय ढिलो हुने भएको छ। महाधिवेशनमा २३ गते १५० वटा मेसिनमार्फत मतदान गर्ने तयारी गरिएको छ। शीर्ष नेताहरूको छलफल सकिएलगत्तै बन्द सत्र सुरु हुने प्रचारप्रसार समिति […]",
+          "related": [
+            {
+              "title": "कांग्रेस देउवा समूहको महाधिवेशन : विधान र निर्वाचन प्रक्रियाबारे शीर्ष नेताहरूबीच छलफल जारी",
+              "url": "https://www.onlinekhabar.com/2026/12/2072765/congress-deuba-factions-general-convention-discussions-continue-among-top-leaders-on-the-constitution-and-election-process",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-08T11:41:53+05:45"
+            },
+            {
+              "title": "कांग्रेस देउवा समूहको महाधिवेशन : विधान र निर्वाचन प्रक्रियाबारे शीर्ष नेताबिच छलफल जारी",
+              "url": "https://www.ratopati.com/story/610323/congress-deuba-faction-general-convention-discussions-continue-among-top-leaders-on-statute-and-election-process",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-08T11:35:24+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 450,
+          "text_excerpt": "काठमाडौं ।\nनेपाली कांग्रेस देउवा समूहको १५औँ महाधिवेशनअन्तर्गत विधानको मस्यौदा र निर्वाचन प्रक्रियाबारे शीर्ष नेताहरूबीच छलफल भइरहेको छ।\nखुलामञ्चमा सोमबार उद्घाटन भएको महाधिवेशनको बन्द सत्र नेताहरूबीचको छलफलका कारण केही समय ढिलो हुने भएको छ।\nमहाधिवेशनमा २३ गते १५० वटा मेसिनमार्फत मतदान गर्ने तयारी गरिएको छ। शीर्ष नेताहरूको छलफल सकिएलगत्तै बन्द सत्र सुरु हुने प्रचारप्रसार समिति संयोजक डा. प्रकाशशरण महतले जानकारी दिएका छन्।\nतपाईंको विचार लेख्नुहोस्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-a816aec3299605365c78ebb9297be20800f380809e97e9b140f9bfb42f7b982e"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "Govt commits to ending discrimination in the name of menstruation: Prime Minister Shah",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89520",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:08:15+05:45",
+          "latest_update_npt": "2026-12-08T12:21:28+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Nepalnews.com",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec. 8: Prime Minister Balendra Shah has said the government is committed to ending all forms of discriminati...",
+          "related": [
+            {
+              "title": "Govt commits to ending discrimination in the name of menstruation: Prime Minister Shah",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSWd5XzdxQ2htUjBsYlNyZFJ6NGV0VW0yaHZRVndBVkZUaEdTUzBaWl9YWnVpNktXMEVid2RsRnpsN2pBZDB1cTVXVWRiNzJDYWpqbExGOXgzcXYza1JRWFhBdUtsbGVFUXhzeTQxM3FzX0JkT0ZNbGxueGtwWUc5amVFdmNQZkVpZXhjazRFVVk4SUNUOE1la2lkX2RrLVhNVmUzQ042bm05djA2Ukd3UWF1ZHV0LU9Kcm1sWFBvd0RrbTZQcnc?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-08T12:21:28+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-2.txt",
+          "text_chars": 1325,
+          "text_excerpt": "Kathmandu, Dec. 8: Prime Minister Balendra Shah has said the government is committed to ending all forms of discrimination and harmful social beliefs associated with menstruation.\nIn a message issued today to mark the 8th International Dignified Menstruation Day, he said menstruation is a natural biological process tied to dignity, human rights, equality and social justice.\nNo discrimination or harmful beliefs related to it should have a place in society, he added. Prime Minister Shah noted that menstrual discrimination begins at home and in communities, and extends to schools, workplaces, public life and even policymaking. He said the government would work to ensure women and girls can live with dignity, confidence and without fear.\nEfforts will include developing menstrual-friendly schools, workplaces and public infrastructure, improving access to quality menstrual health products and services, and raising public awareness.\nCalling dignified menstruation a right of women and girls, PM Shah said ensuring that right is everyone’s responsibility. He urged people to take action in their respective fields to protect women’s health, dignity and rights during menstruation, and to end all forms of discrimination and harmful practices.\nThe day is being observed today in Nepal and around 70 other countries.(RSS)",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c4b8b9ff3cfa17d3bdd7896a050db36c4c67e84be883d991343cb4f6540d4658"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "युक्रेनलाई थप स्टर्म स्याडो क्षेप्यास्त्र दिने बेलायतको घोषणा",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/08/798349/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-08T10:48:07+05:45",
+          "latest_update_npt": "2026-12-08T10:48:07+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "News of Nepal",
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौं । बेलायतले युक्रेनलाई थप स्टर्म स्याडो लामो दूरीका क्रुज क्षेप्यास्त्र उपलब्ध गराउने घोषणा गरेको छ। बेलायती प्रधानमन्त्री एन्डी बर्नहमले युक्रेनी राष्ट्रपति भोलोदिमिर जेलेन्स्कीसँगको भेटपछि युक्रेनलाई निरन्तर सैन्य सहयोग गर्ने प्रतिबद्धता जनाएका हुन्। भेटका क्रममा जेलेन्स्कीले रुसमाथि थप प्रतिबन्ध लगाउन र युक्रेनलाई प्याट्रियट हवाई प्रतिरक्षा प्रणाली उपलब्ध गराउन पश्चिमा राष्ट्रसँग आग्रह गरे। उनले रुसले युक्रेनको […]",
+          "related": [
+            {
+              "title": "युक्रेनलाई बेलायतले थप ‘स्टर्म स्याडो’ क्षेप्यास्त्र दिने, के छ यसको विशेषता ?",
+              "url": "https://www.onlinekhabar.com/2026/12/2072589/britain-will-provide-additional-storm-shadow-missiles-to-ukraine-what-are-its-features",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-08T06:39:51+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-3.txt",
+          "text_chars": 746,
+          "text_excerpt": "काठमाडौं ।\nबेलायतले युक्रेनलाई थप स्टर्म स्याडो लामो दूरीका क्रुज क्षेप्यास्त्र उपलब्ध गराउने घोषणा गरेको छ।\nबेलायती प्रधानमन्त्री एन्डी बर्नहमले युक्रेनी राष्ट्रपति भोलोदिमिर जेलेन्स्कीसँगको भेटपछि युक्रेनलाई निरन्तर सैन्य सहयोग गर्ने प्रतिबद्धता जनाएका हुन्।\nभेटका क्रममा जेलेन्स्कीले रुसमाथि थप प्रतिबन्ध लगाउन र युक्रेनलाई प्याट्रियट हवाई प्रतिरक्षा प्रणाली उपलब्ध गराउन पश्चिमा राष्ट्रसँग आग्रह गरे। उनले रुसले युक्रेनको ऊर्जा पूर्वाधारमा गरिरहेको आक्रमण रोक्न तत्काल हवाई प्रतिरक्षा आवश्यक रहेको बताए।\nयसैबीच, युक्रेन र रुसबीच यसै साता एक हजारभन्दा बढी युद्धबन्दी साटासाट गर्ने तयारी भइरहेको छ। उता, रुसी ड्रोन तथा बम आक्रमणमा युक्रेनका विभिन्न क्षेत्रमा कम्तीमा पाँच जनाको मृत्यु भएको छ भने दर्जनौँ घाइते भएका छन्।\nतपाईंको विचार लेख्नुहोस्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-045615c8af8943fcb0dca4e9ad14fc2336ab789001b9e8148b8c952eb277ff29"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "Balen Shah says government committed to ending menstrual discrimination",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/balen-shah-end-menstrual-discrimination.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-08T10:06:02+05:45",
+          "latest_update_npt": "2026-12-08T10:06:02+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 8 Prime Minister Balen Shah has said the government is committed to ending all forms of discrimination and harmful social beliefs associated with menstruation. In a message issued on Tuesday to mark the eighth International Menstrual Hygiene Day, Shah said the observance, celebrated in around 70 countries including Nepal, highlights the links between […] The post Balen Shah says government committed to ending menstrual discrimination appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Govt committed to ending menstrual discrimination: PM Shah",
+              "url": "https://english.khabarhub.com/2026/08/578422/",
+              "outlet": "Khabarhub English",
+              "tier": 3,
+              "published_npt": "2026-12-08T09:31:35+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-4.txt",
+          "text_chars": 1707,
+          "text_excerpt": "Kathmandu, December 8\nPrime Minister Balen Shah has said the government is committed to ending all forms of discrimination and harmful social beliefs associated with menstruation.\nIn a message issued on Tuesday to mark the eighth International Menstrual Hygiene Day, Shah said the observance, celebrated in around 70 countries including Nepal, highlights the links between menstruation, dignity, human rights, equality and social justice.\nEmphasising that menstruation is a natural biological process, Shah said misconceptions and discriminatory practices surrounding it should have no place in society.\nHe noted that menstrual discrimination often begins at home, within families and communities, but also extends to schools, workplaces, public life and policymaking.\nShah said the government was working to ensure that women and adolescent girls could live with dignity, self-respect and without fear.\n“The government is committed to developing menstrual-friendly schools, workplaces and public facilities, ensuring easy access to quality menstrual health products and services, and raising awareness to guarantee that every woman and adolescent girl can live in an environment of dignity, self-respect and freedom from fear. It is also committed to ending all forms of discrimination and harmful social beliefs associated with menstruation,” the message said.\nStating that dignified menstruation is a right of women and adolescent girls, Shah said ensuring that right was a shared responsibility.\n",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-85e94fd078087a049ee9624b367075129b614c2872d069fb660fc4cab7a7b5d7"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "बराह सहकारी ठगी : अध्यक्ष मानबहादुरसहित तीन जना भारतबाट पक्राउ",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/08/798389/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:32:42+05:45",
+          "latest_update_npt": "2026-12-08T12:32:42+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "News of Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौं । धरानस्थित बराह बचत तथा ऋण सहकारी संस्थाको अर्बौं रुपैयाँ अपचलन प्रकरणमा फरार रहेका संस्थाका अध्यक्ष मानबहादुर दियालीसहित तीन जना भारतबाट पक्राउ परेका छन्। प्रहरीले बचतकर्ताको रकम हिनामिना गरेको आरोपमा लामो समयदेखि फरार रहेका दियाली, ऋण उपसमिति संयोजक गङ्गाबहादुर कालीकोट र दियालीकी श्रीमती जतनमाया दियालीलाई पक्राउ गरेको हो। पक्राउ परेका तीनै जनालाई नेपाल ल्याउने […]",
+          "related": [],
+          "text_file": "facts/articles/pol-nat-5.txt",
+          "text_chars": 946,
+          "text_excerpt": "काठमाडौं ।\nधरानस्थित बराह बचत तथा ऋण सहकारी संस्थाको अर्बौं रुपैयाँ अपचलन प्रकरणमा फरार रहेका संस्थाका अध्यक्ष मानबहादुर दियालीसहित तीन जना भारतबाट पक्राउ परेका छन्। प्रहरीले बचतकर्ताको रकम हिनामिना गरेको आरोपमा लामो समयदेखि फरार रहेका दियाली, ऋण उपसमिति संयोजक गङ्गाबहादुर कालीकोट र दियालीकी श्रीमती जतनमाया दियालीलाई पक्राउ गरेको हो।\nपक्राउ परेका तीनै जनालाई नेपाल ल्याउने तथा थप कानुनी प्रक्रिया अघि बढाउने तयारी भइरहेको छ।बराह ग्रुप अफ कम्पनीका अध्यक्ष शिव लामिछानेलाई यसअघि नै प्रहरीले पक्राउ गरिसकेको छ। पछिल्लो पक्राउसँगै सहकारीको रकम अपचलन प्रकरणमा फरार रहेका अन्य सञ्चालकसमेत प्रहरीको नियन्त्रणमा आएका छन्।\nप्रहरी अनुसन्धान प्रतिवेदनअनुसार सहकारीमा कुल १० अर्ब ७३ करोड ४३ लाख ४७ हजार ९१३ रुपैयाँ अपचलन भएको निष्कर्ष निकालिएको छ। यस प्रकरणमा हजारौँ बचतकर्ताको रकम जोखिममा परेको छ। यस प्रकरणमा पक्राउ परेका सबैमाथि अनुसन्धान र न्यायिक प्रक्रिया पूरा हुन बाँकी छ। आरोप प्रमाणित नभएसम्म उनीहरूलाई दोषी मान्न मिल्दैन।\nतपाईंको विचार लेख्नुहोस्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c44ff870300874155a8991dae83cf4c2637df94f942619ddbcaa0da68630b377"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-ec5f566f8856eeb873c5d8c67ee253ee12e0e262469b3345f2e25260273822b2",
+          "source_url": "https://www.youtube.com/shorts/s-PQ3wBy23Q",
+          "video_title": "कांग्रेस महाधिवेशन : बन्दसत्र आज",
+          "matched_story_id": "pol-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": [
+        {
+          "text": "मनिटर बन्न कक्षा १ का विद्यार्थीको जुक्तिः साथीहरूलाई ‘कुरकुरे’ र इरेजर बाँडेर जिते चुनाव breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n43n573pl226",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-07T21:06:06+05:45"
+        },
+        {
+          "text": "कांग्रेस र एमाले फेरि सत्तामा फर्किने ‘ओली स्वप्न’ breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n43lof6ic226",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-07T20:39:55+05:45"
+        },
+        {
+          "text": "पर्यटन बोर्डको सीईओमा पूर्वमन्त्री श्रद्धा श्रेष्ठ नियुक्त breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n43hqp2wos26",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-07T19:29:38+05:45"
+        },
+        {
+          "text": "सभामुखले संसद् अधिवेशन आह्वान नगरे राष्ट्रपतिलाई ‘हस्ताक्षर बुझाउने’ विपक्षी दलहरूको तयारी breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n43eku2pzs26",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-07T18:32:41+05:45"
+        },
+        {
+          "text": "अध्यादेश रोक्न सरकारलाई विश्वप्रकाशको आग्रहः संसद बोलाउनुस्, विधेयक ल्याउनुस् breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n434zfuhz226",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-07T16:17:39+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "North Koreans told to use app to donate for warships",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-08T10:04:33+05:45",
+          "latest_update_npt": "2026-12-08T10:04:33+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+          "related": [
+            {
+              "title": "North Koreans told to use app to donate for warships",
+              "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-08T10:04:33+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-2.txt",
+          "text_chars": 1837,
+          "text_excerpt": "- Published\nNorth Korea wants its citizens to donate via a mobile phone app to a warship fund, according to footage aired on North Korean state broadcaster Korean Central Television (KCTV).\nAccording to the report, citizens can also donate to national defence, education and other categories via the app.\nNorth Korea officially abolished its tax system in 1974, but in practice, the government imposes fundraising contributions on its citizens.\nNorth Korean labourers who work abroad are required to donate up to 90% of their salaries to the government, while residents inside the country are also drafted several times a year to various state farming or construction projects.\nThe KCTV footage shows a girl looking at a mobile phone screen that displays different funds for warship contribution, national defence, education, railway, childcare, rural construction and sports.\nAnother shot shows a message on the screen supposedly from an eight-year-old donating to the education fund.\nPark Young-shin, chairwoman of North Korea Education Support Fund, told KCTV that education support fundraising had been taking place through electronic payment methods since 2024, according to a Yonhap report.\nShe said that donors included workers, homemakers, youth and students.\nAccording to news site Radio Free Asia citing sources in China, residents were earlier in 2023 ordered to donate $100 (£76) each to a fund that would go towards the construction of submarines and warships.\nSmartphones are a common s",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-dc2d84005cccafa45ed00b9b573be3fa47e5308042cdb0ef87ff7a322e7e487e"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-08T03:01:30+05:45",
+          "latest_update_npt": "2026-12-08T03:01:30+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+          "related": [
+            {
+              "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+              "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-08T03:01:30+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-3.txt",
+          "text_chars": 3226,
+          "text_excerpt": "- Published\nNvidia shares plunged after the chipmaker delayed its quarterly financial filing following the scandal surrounding chief executive Jensen Huang.\nNvidia shares fell Monday by nearly 6% after falling Friday by nearly 8% on expectations that the key filing with the Securities and Exchange Commission would be delayed.\nIn an SEC notice late on Friday, Nvidia said its quarterly 10-Q report could not be filed due to \"material weaknesses\" found in its internal controls over financial reporting.\nThe chipmaker said those weaknesses related to Huang's affair and other policy violations.\nNvidia said it was also re-evaluating \"certain shipments of controlled products\" in Taiwan for compliance with US regulations and laws.\nHuang faced hours of bruising questions from congressional committees last week over his affair with a woman with alleged connections to Chinese intelligence, and what he knew about Nvidia chips being smuggled into China.\nDuring his testimony, he confirmed his affair with Alice Huang, a former executive at Singaporean data centre firm Megaspeed, and an affair with a senior member of Nvidia's team.\nUnder questioning from the house committees on Tuesday, Huang said \"it never crossed my mind\" that Alice Huang (to whom he is not related) could be a Chinese spy.\nThe Nvidia chief executive will return to Capitol Hill on Thursday for a closed-door hearing with the House Intelligence Committee.\nIn its SEC notice, external, Nvidia said it had uncovered that the firm \"",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-61e4393ae5d14384f6cfa5cd066bcdd82a590efcb720751c572a837d6dc69c2f"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "Former South African football star found murdered in Johannesburg",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-07T23:01:57+05:45",
+          "latest_update_npt": "2026-12-07T23:01:57+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News World",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
+          "related": [
+            {
+              "title": "Former South Africa footballer found murdered in Johannesburg",
+              "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-07T23:01:57+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-4.txt",
+          "text_chars": 2014,
+          "text_excerpt": "- Published\nFormer South Africa international footballer Thando Mngomeni has been found murdered in Johannesburg, local police said on Monday.\nMngomeni, 43, was found naked with stab wounds along a street in the city on Monday afternoon, police added, hours after he reportedly left his home on Sunday night to visit a friend and failed to return.\nHis wife is said to have raised the alarm after being unable to reach him, according to local media reports.\nPolice confirmed they were investigating a murder case but no arrests have been made. South Africa has one of the highest murder rates in the world, with about 60 murders reported a day according to the latest crime statistics.\nMngomeni, a former midfielder for Bafana Bafana, South Africa's national team, also played for local clubs including Mamelodi Sundowns and Bidvest Wits.\nPolice, in a statement released on Monday, said \"investigations are ongoing to establish the circumstances\" around his death and \"identify those responsible\".\nSpeaking at the scene at the corner of Malibongwe drive and President Fouche road, Gauteng Deputy Police Commissioner Major General Fred Kekana said they \" will leave no stone unturned\" in uncovering the truth behind the death of the former soccer player.\n\"Formally, we never received any reports of a missing person,\" Kekana said adding that they were alerted to the presence of the body by a driver and pedestrians.\n\"A possible person of interest has already been identified by our investigators.\"\nHis",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f5c6d7edb213d42e881945e47572e285ef29d2bb102db94bbb7243baaa6ba1db"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-07T20:35:45+05:45",
+          "latest_update_npt": "2026-12-07T20:35:45+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+          "related": [
+            {
+              "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+              "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-07T20:35:45+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-5.txt",
+          "text_chars": 2466,
+          "text_excerpt": "- Published\nTesla and SpaceX, both led by Elon Musk, have ended merger talks after the two firms failed to agree on the terms for a deal.\nMusk, who is also the biggest shareholder in both companies, said in October the two firms had set up special committees to explore a tie-up.\nBut on Monday, the companies announced that they \"have been unable to reach agreement on the terms, including among other things, with respect to valuation\".\nA combination of electric carmaker Tesla and SpaceX would have marked one of the largest mergers in history with each worth more than $1 trillion.\nFollowing the announcement, Tesla's share price dropped by 11.8%. SpaceX's share price opened higher but fell back.\nMusk said a few weeks ago that he was not involved in discussions about a merger because he is a \"conflicted party\".\nHe said that even commenting on a possible combination was like \"tap dancing through a minefield\".\nNeil Wilson, investor strategist at financial firm Saxo, said that while a deal \"makes sense strategically on paper, it could be very complex and agreeing to a price was always going to be a challenge given the existing moonshot valuations\".\nAs well as holding the chief executive title at SpaceX, Musk is also the chair and chief technology officer.\nGil Luria, managing director at US investment firm DA Davidson & Co, said: \"The initiative for a combination came from SpaceX, which is controlled by Elon Musk, who no longer has a controlling stake in Tesla.\n\"That means the Tesla c",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2524ffc1e1e81fcd889337c933836bd52bbb51e03a76ca380f864da8186086dc"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-4617cd3aecafac684e36499417801c34070d397ca9084863f6edf06f3493c27f",
+          "source_url": "https://www.youtube.com/shorts/nhvwTWDbuNk",
+          "video_title": "Trump defends using TikTok money for DC arch",
+          "matched_story_id": "pol-int-2",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "Shraddha Shrestha appointed Nepal Tourism Board CEO",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/shraddha-shrestha-ntb-ceo.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-07T18:18:41+05:45",
+          "latest_update_npt": "2026-12-08T11:52:30+05:45",
+          "velocity_score": 8,
+          "outlet_count": 8,
+          "corroborating_outlets": [
+            "Ekantipur",
+            "Nepalnews.com",
+            "OnlineKhabar English News",
+            "Onlinekhabar English",
+            "The Kathmandu Post",
+            "The Tourism Times",
+            "Travel Trends Today",
+            "myRepublica"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 7 Shraddha Shrestha has been appointed chief executive officer (CEO) of the Nepal Tourism Board for a four-year term. A meeting of the board’s executive committee on Monday selected Shrestha from a shortlist of three candidates recommended by the CEO selection committee. The other candidates were Laxman Gautam and Suresh Singh Budal. Shrestha […] The post Shraddha Shrestha appointed Nepal Tourism Board CEO appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Shraddha Shrestha appointed CEO of Nepal Tourism Board",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVVlmdFVvdTMzYnpLcUx0V1I1MmkyeDdVLW81OGRfR1Q1Y1lIb1l3c1JXOWI4NzluendQRHpEV1FrRUo2NU8zTkhnUlRjNWhTRDdKSmFtMjNkX2tIa1dqQXZfck1qM2xyaXB3X2s3Q05LNk9nNDZRc2R4b0lFajRIRkdKYkg3M0FncWlqMVkzcWQ?oc=5",
+              "outlet": "Travel Trends Today",
+              "tier": 3,
+              "published_npt": "2026-12-08T11:52:30+05:45"
+            },
+            {
+              "title": "Shradha Shrestha appointed CEO of the Nepal Tourism Board",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1FVMVlYdVdTU04xNVpjVVNfNy1GNXJSZXR0WGRNNTNSUG1DUGwxc2Q5VEJaLTU4aklNR05Dd0ZEUUxtRTBpa0RmZjBvNWRGLUNIdE02b2U1eGhobTJYcXhaYlhQdUNxYmhjMUJnVDRMOHRkcDgwQktXOTZPZ0ZaRTBOdzVWUWZEcC0yMkh2cnF3TEJSWGJMd1AyRXQ4LWoxSUt1UnFRTFRKX0RJMWc?oc=5",
+              "outlet": "Ekantipur",
+              "tier": 3,
+              "published_npt": "2026-12-07T21:04:06+05:45"
+            },
+            {
+              "title": "Shradha Shrestha appointed CEO of the Nepal Tourism Board",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1FVMVlYdVdTU04xNVpjVVNfNy1GNXJSZXR0WGRNNTNSUG1DUGwxc2Q5VEJaLTU4aklNR05Dd0ZEUUxtRTBpa0RmZjBvNWRGLUNIdE02b2U1eGhobTJYcXhaYlhQdUNxYmhjMUJnVDRMOHRkcDgwQktXOTZPZ0ZaRTBOdzVWUWZEcC0yMkh2cnF3TEJSWGJMd1AyRXQ4LWoxSUt1UnFRTFRKX0RJMWc?oc=5",
+              "outlet": "Ekantipur",
+              "tier": 3,
+              "published_npt": "2026-12-07T21:04:06+05:45"
+            },
+            {
+              "title": "Shradha Shrestha appointed CEO of Nepal Tourism Board",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUjNJNkVFRFo4d3puQVJaNXpZcXEtZmYwTndrLTVkanNTUWpFaXJkbzdjcWdGRmxwNWNjOVA5WVJpNTJ5dzk3LVhOcXpDZWgtckN2dmZQZXlESVhSWmI4R284TXItS1ZMU2xISFMtaDlFbWJ6WTFFbmNvMklnel9NZDk2NHlQV3VHOF9kN1k2ZjMwYllPTTJBVWRnY1VETm5PbkdlTDZON29XSHN6?oc=5",
+              "outlet": "myRepublica",
+              "tier": 3,
+              "published_npt": "2026-12-07T18:54:45+05:45"
+            },
+            {
+              "title": "Former minister Shraddha Shrestha appointed Nepal Tourism Board CEO",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYS1SY0hoeDRnWExfWHZEMFF5NFNtWkhtbkdrcGFuZWE0dmdTZGttR3NtQ3BxckE0cjQtc1dVTTRiZ0M1NFJ5WU5ucVpLSkhCeUhTUHE0Sy13WkpuWWtNbXVYZ0J3emFvTDNUZ0J4QW1GbW1ZeDJjN1kxWjN4a1luVzJWTFV2bWtEeDU2amY3NVlEQzgxSjJZV2JYTEtFR1Rib0lIazZKUENYbHNM?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-07T18:47:00+05:45"
+            },
+            {
+              "title": "Shraddha Shrestha appointed Nepal Tourism Board CEO",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45eXRQekJhb2pzQmJPcWNfWEhlbjBXMHFlU2xEZGZVMEZlTWtFMDNDSGt4TEMtV1JkTExQZDZsTkV5cldKN0JZSC1IemN4RHktY3hUWExfV1YtLXNjTFJyVXR0eTkzdFRCa3FEbXN2RUI?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-07T18:18:41+05:45"
+            },
+            {
+              "title": "Shradha Shrestha appointed CEO of Nepal Tourism Board",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGgzdnFwaWRXQS1XZWl1aFlOaXh5OUlzN1JEalJ6NHVTY0FtUjczVGtfWU5CdEhpUVgyMDMwMmkwY0NVekcxZEhVa1lPVzlZNndac2RCaV9pOThsUEsyVUxxRWxyYW9Ka0dCM180cVlpaFlBLTBoSDJ0d1FSREF1M0xfRzJuYUpEQk1LXzd6NmlSYU9sWlhKdldiUXNmN1pLVEE?oc=5",
+              "outlet": "The Tourism Times",
+              "tier": 3,
+              "published_npt": "2026-12-07T17:45:00+05:45"
+            },
+            {
+              "title": "Shraddha Shrestha appointed Nepal Tourism Board CEO",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdTRLZHBqa0V1RlhTeHdqbVFoZDFpSG9WUkptQTkxTjRZdDZDODA0MDJRaS1uYXBYc0tMWElhb18ydFFqcnJUMEJ5SFpibXNJN3MtNVVzY2dKdDhmRzJiNThZdDVPc09qR1JaXy1YYVpMU1FNTFNnSkZwZ1lrTExBZTNyaFktSlN4VFQxQlNkYlY2bjdLYko5VGF3U2Q0QQ?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-07T17:42:50+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 890,
+          "text_excerpt": "Kathmandu, December 7\nShraddha Shrestha has been appointed chief executive officer (CEO) of the Nepal Tourism Board for a four-year term.\nA meeting of the board’s executive committee on Monday selected Shrestha from a shortlist of three candidates recommended by the CEO selection committee. The other candidates were Laxman Gautam and Suresh Singh Budal.\nShrestha is a former employee of the Tourism Board. Following the Gen Z uprising of September 8 and 9, 2025, she was appointed Minister for Women, Children and Senior Citizens.\nSpeaking to Onlinekhabar after her appointment, Shrestha said she would focus on promoting Nepal in new international tourism markets, while giving high priority to promotional activities in India and China.\nShe also said she planned to promote wellness tourism and work towards positioning Nepal as a destination offering a “once-in-a-lifetime experience”.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-0fceb06aabac097cf41339488505707991688ea9c0de8bc352b7bb46395b9d2d"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "Max Tiger Winter Winergy",
+          "lang": "en",
+          "url": "https://nepalitimes.com/max-tiger-winter-winergy",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-08T09:47:14+05:45",
+          "latest_update_npt": "2026-12-08T09:47:14+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Max Tiger Energy Drink has launched a promotional campaign 'Winter ko Win-ergy' where customers can be eligible to win BYD car, scooter, gold…",
+          "related": [
+            {
+              "title": "Max Tiger Winter Winergy",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTeDhxdjNDTXNKbm16eFVJdmV4cDdpR2FJQlNGdlNwS2tDa0J0OG00WGZLZ0VtRmpQRFF3U2VFVy1PamRNeTlQRDVWRjIyN2Npa3hHTmJhdGNhRE1r?oc=5",
+              "outlet": "Nepali Times",
+              "tier": 3,
+              "published_npt": "2026-12-08T09:47:14+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 384,
+          "text_excerpt": "Max Tiger Energy Drink has launched a promotional campaign 'Winter ko Win-ergy' where customers can be eligible to win BYD car, scooter, gold and silver coins, and a trip to Thailand. Customers can avail their gifts after opening the can and reading the details printed under the can's lid. A total of 63 lucky winners will be announced in the campaign that will run for three months.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e37b20e562aa56fbfaf1f8cc95b4b2ce19f760cf7f9d6da6cfb2dd5e3f56b6b9"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "कलंकीमा मोटरसाइकलको ठक्करबाट पैदलयात्रीको मुत्यु",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2072797/pedestrian-dies-after-being-hit-by-motorcycle-in-kalanki",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:21:11+05:45",
+          "latest_update_npt": "2026-12-08T12:21:11+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "२२ मंसिर, काठमाडौं । काठमाडौं महानगरपालिका–१४ कलंकीस्थित कलंकीमाई मन्दिर नजिक सडकमा मोटरसाइकलको ठक्करबाट एक पैदलयात्रीको मृत्यु भएको छ । बा ९१ प ५९८६ नम्बरको मोटरसाइकलको ठक्करबाट पैदलयात्री रविभवन बस्ने ६० वर्षीय श्यामसुन्दर श्रेष्‍ठको मंगलबार बिहान मृत्यु भएको हो । दुर्घटनामा गम्भीर घाइते भएका उनको राष्ट्रिय ट्रमा सेन्टरमा उपचारको क्रममा मृत्यु भएको हो । मोटरसाइकल चालकलाई […]",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 795,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- काठमाडौं महानगरपालिका–१४ कलंकीमाई मन्दिर नजिक मोटरसाइकलको ठक्करबाट पैदलयात्री ६० वर्षीय श्यामसुन्दर श्रेष्ठको मृत्यु भएको छ ।\n- बा ९१ प ५९८६ नम्बरको मोटरसाइकलले ठक्कर दिँदा गम्भीर घाइते भएका रविभवनका श्रेष्ठको राष्ट्रिय ट्रमा सेन्टरमा उपचारको क्रममा मृत्यु भएको हो ।\n- प्रहरीले मोटरसाइकल चालकलाई नियन्त्रणमा लिएको छ ।\n२२ मंसिर, काठमाडौं । काठमाडौं महानगरपालिका–१४ कलंकीस्थित कलंकीमाई मन्दिर नजिक सडकमा मोटरसाइकलको ठक्करबाट एक पैदलयात्रीको मृत्यु भएको छ ।\nबा ९१ प ५९८६ नम्बरको मोटरसाइकलको ठक्करबाट पैदलयात्री रविभवन बस्ने ६० वर्षीय श्यामसुन्दर श्रेष्‍ठको मंगलबार बिहान मृत्यु भएको हो ।\nदुर्घटनामा गम्भीर घाइते भएका उनको राष्ट्रिय ट्रमा सेन्टरमा उपचारको क्रममा मृत्यु भएको हो । मोटरसाइकल चालकलाई प्रहरीले नियन्त्रणमा लिएको छ ।\nप्रतिक्रिया 4",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-b14728871170dcbc2e5d5b9694574feec00bfc4310c5673296beae5960896352"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "खाद्य व्यवस्था कम्पनीको सीइओमा तीन जनाको सिफारिस काम लागेन, फेरि मागियो आवेदन",
+          "lang": "ne",
+          "url": "https://bizmandu.com/content/20261208115042.html",
+          "outlet": "Bizmandu",
+          "tier": 3,
+          "published_npt": "2026-12-08T11:50:42+05:45",
+          "latest_update_npt": "2026-12-08T11:50:42+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Bizmandu"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौं। खाद्य व्यवस्था तथा व्यापार कम्पनीको प्रमुख कार्यकारी अधिकृत (सीइओ)का फेरि विज्ञापन गरिएको छ। उद्योग वाणिज्य तथा आपूर्ति मन्त्रालयले गठन गरेको समितिले गरेको सिफारिस थन्क्याएर कम्पनीको सीइओका लागि मंगलबार फेरि विज्ञापन गरिएको हो। आवेदन बुझाउन २१ दिनको समय दिइएको छ। मन्त्रालयको समितिले कार्ययोजना तथा प्रस्तुतिमा सबैभन्दा बढी अंक प्राप्त गरेका आधारमा तनहुँका डिल्लीराज लम्साल, सिरहाकी […] The post खाद्य व्यवस्था कम्पनीको सीइओमा तीन जनाको सिफारिस काम लागेन, फेरि मागियो आवेदन appeared first on BIZMANDU .",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-4.txt",
+          "text_chars": 803,
+          "text_excerpt": "काठमाडौं। खाद्य व्यवस्था तथा व्यापार कम्पनीको प्रमुख कार्यकारी अधिकृत (सीइओ)का फेरि विज्ञापन गरिएको छ।\nउद्योग वाणिज्य तथा आपूर्ति मन्त्रालयले गठन गरेको समितिले गरेको सिफारिस थन्क्याएर कम्पनीको सीइओका लागि मंगलबार फेरि विज्ञापन गरिएको हो। आवेदन बुझाउन २१ दिनको समय दिइएको छ।\nमन्त्रालयको समितिले कार्ययोजना तथा प्रस्तुतिमा सबैभन्दा बढी अंक प्राप्त गरेका आधारमा तनहुँका डिल्लीराज लम्साल, सिरहाकी संगीता यादव र काठमाडौंका होमनाथ न्यौपानेको नाम गत असोज २८ गते सिफारिस गरेको थियो।\nसरकारले गत वैशाख तेस्रो साता ल्याएको अध्यादेशका कारण तत्कालीन सीइओ रमेश आचार्य पदमुक्त भएपछि मन्त्रालयले जेठ २९ गते विज्ञापन गरेकामा आचार्यसहित १६ जनाले आवेदन दिएका थिए।\nसिफारिसमा परेका तीन जनामध्येबाट एक जनालाई मन्त्रिपरिषद्‍ले सीइओ नियुक्त गर्नुपर्नेमा फेरि विज्ञापन गरिएपछि कम्पनीले नेतृत्व कहिले पाउँछ भन्ने अनिश्चित भएको छ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-89df86cc1b535468b74e703ab61b313583f1332b7bfba9312e0d41e79e328a15"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "करोडमा लगानी तर बल्लतल्ल केही लाखको कारोबार, नेपाली फिल्मलाई लागत उठाउन पनि गाह्रो",
+          "lang": "ne",
+          "url": "https://bizmandu.com/content/20261208114621.html",
+          "outlet": "Bizmandu",
+          "tier": 3,
+          "published_npt": "2026-12-08T11:46:21+05:45",
+          "latest_update_npt": "2026-12-08T11:46:21+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Bizmandu"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौं । पछिल्लो समय रिलिज भएका नेपाली फिल्महरुको व्यापार उत्साहजनक हुन सकेको छैन। केही फिल्म बाहेक अधिकांश फिल्मको कमाइले नेपाली सिने उद्योगको अवस्था राम्रो नभएको देखाउँछ। हिन्दी फिल्मको प्रभाव, सामाजिक संजालमा ससाना कुरालाई लिएर हुने विवाद, राम्रै प्रचारशैली र स्टार भएका फिल्ममा समेत दर्शक हेर्न नपुग्नु लगायतका कारण अहिले बक्सअफिसले राम्रो प्रदर्शन गर्न नसकेको जानकारहरु […] The post करोडमा लगानी तर बल्लतल्ल केही लाखको कारोबार, नेपाली फिल्मलाई लागत उठाउन पनि गाह्रो appeared first on BIZMANDU .",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-5.txt",
+          "text_chars": 2687,
+          "text_excerpt": "काठमाडौं । पछिल्लो समय रिलिज भएका नेपाली फिल्महरुको व्यापार उत्साहजनक हुन सकेको छैन। केही फिल्म बाहेक अधिकांश फिल्मको कमाइले नेपाली सिने उद्योगको अवस्था राम्रो नभएको देखाउँछ।\nहिन्दी फिल्मको प्रभाव, सामाजिक संजालमा ससाना कुरालाई लिएर हुने विवाद, राम्रै प्रचारशैली र स्टार भएका फिल्ममा समेत दर्शक हेर्न नपुग्नु लगायतका कारण अहिले बक्सअफिसले राम्रो प्रदर्शन गर्न नसकेको जानकारहरु बताउँछन्।\nफिल्म ‘हिमालयन गोल्ड’ले दर्शकहरुको राम्रो साथ पाउने अपेक्षा गरिएको थियो। हिमालयको पृष्ठभूमिमा बनेको फिल्म हिमालयन गोल्डले यार्सागुम्बा संकलनको कठिन मौसममा आशा र त्रासदीबीच संघर्ष गरिरहेकी एक युवती सोनमको कथा प्रस्तुत गर्छ।\nधीराज राजवंशी निर्देशित फिल्मले यार्सागुम्बा संकलकहरुको जीवनशैली, हिमाली क्षेत्रमा बाँच्नका लागि गर्नुपर्ने संघर्ष र लोभले निम्त्याउने विनाशकारी परिणामलाई चित्रण गरेको छ।\nफरक कथावस्तु र परिवेशमा बनेको भए पनि यो फिल्मले हलमा दर्शक तान्न सकेको छैन। करिब ३ करोड रुपैयाँको बजेटमा बनेको हिमालयन गोल्डले प्रदर्शनको पहिलो साता जम्मा १२ लाख ५७ हजार ४५५ रुपैयाँ कमाएको छ। नोभेम्बर ३० मा सार्वजनिक द फिल्म नेपालको बक्स अफिस रिपोर्टअनुसार फिल्मका ३ हजार १८९ टिकट बिक्री भएका थिए।\nफिल्मको निर्माण टोलीका लागि विशेषगरी युवा दर्शकलाई हलसम्म ल्याउनु चुनौतीपूर्ण बनेको छ। फिल्मका टिम सदस्य अरविन्द्रका अनुसार उनीहरूले युवा दर्शकलाई लक्षित गर्दै परम्परागत प्रचार शैलीभन्दा फरक रणनीति अपनाएका थिए।\nउनी भन्छन्, ’हाम्रो मार्केटिङ रणनीति पनि युवा दर्शकलाई लक्षित गरेर बनाइएको थियो। त्यसैले हामीले परम्परागत शैलीमा भौतिक पोस्टर छापेर सहरभरि टाँस्ने काम गरेनौं।’\nफिल्म टोलीले विशेषगरी इन्स्टाग्रामलगायत सामाजिक सं",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e405bf8e2a6798a0aeaad2214d52257888dc77bd87fb1920153ab675e56e0291"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-1dcc0e249dfbd67b608cf7c5c66275efde5cb55aa68688691a1b292a72088964",
+          "source_url": "https://www.youtube.com/shorts/dsIz5Kc9cCk",
+          "video_title": "BBC Nepali Sewa - Turkey pavement collapse: टर्कीमा सडकपेटी भासिँदा ३ जना खाल्डामा खसे",
+          "matched_story_id": "eco-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "नासाको रोमन दूरबिनबाट खिचेका ब्रह्माण्डका पहिलो सात तस्बिर सार्वजनिक",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/08/1055742/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:10:28+05:45",
+          "latest_update_npt": "2026-12-08T12:10:28+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "वासिङ्टन– अमेरिकी अन्तरिक्ष निकाय नासाले न्यान्सी ग्रेस रोमन अन्तरिक्ष दूरबिनले खिचेका ब्रह्माण्डका पहिलो सात तस्बिर सार्वजनिक गरेको छ । यी तस्बिरले अँध्यारो ऊर्जा, अँध्यारो पदार्थ र सौर्यमण्डलबाहिरका ग्रहबारे नयाँ अनुसन्धानका अवसर खोल्ने नासाले जनाएको छ । तस्बिर सार्वजनिक गर्दै नासाले सामाजिक सञ्जाल एक्समा लेखेको छ, “सात तस्बिर, दृश्यमा सयौँ हजार प्रकाशवर्षसम्मको क्षेत्र ।” सार्वजनिक तस्बिरमध्ये […]",
+          "related": [],
+          "text_file": "facts/articles/eco-int-1.txt",
+          "text_chars": 1393,
+          "text_excerpt": "वासिङ्टन– अमेरिकी अन्तरिक्ष निकाय नासाले न्यान्सी ग्रेस रोमन अन्तरिक्ष दूरबिनले खिचेका ब्रह्माण्डका पहिलो सात तस्बिर सार्वजनिक गरेको छ । यी तस्बिरले अँध्यारो ऊर्जा, अँध्यारो पदार्थ र सौर्यमण्डलबाहिरका ग्रहबारे नयाँ अनुसन्धानका अवसर खोल्ने नासाले जनाएको छ ।\nतस्बिर सार्वजनिक गर्दै नासाले सामाजिक सञ्जाल एक्समा लेखेको छ, “सात तस्बिर, दृश्यमा सयौँ हजार प्रकाशवर्षसम्मको क्षेत्र ।” सार्वजनिक तस्बिरमध्ये क्यारिना नेबुलाको दृश्यमा लाखौँ तारा, धुलो र ग्यासका आकर्षक संरचना देखिएका छन् ।\nअन्य तस्बिरमा लार्ज म्याजेलानिक क्लाउडको केन्द्रीय भाग, पृथ्वीबाट ११३ प्रकाशवर्ष टाढाको बेटा क्यारिने तारा, फोन्र्याक्स ए आकाशगङ्गा, ८० करोड प्रकाशवर्ष टाढाको एबेल ३१२८ आकाशगङ्गा समूह, आकाशगङ्गाको केन्द्रीय भाग र ओरायन नेबुला समावेश छन् ।\nनासाका अनुसार आकाशगङ्गाको केन्द्रीय भागको तस्बिर २८ वटा दृश्यलाई जोडेर तयार पारिएको हो । ओरायन नेबुला पृथ्वीको सबैभन्दा नजिकको विशाल तारा निर्माण क्षेत्र हो भने क्यारिना नेबुलामा २० लाखभन्दा बढी तारा छन् ।\nनासाको नयाँ पुस्ताको दूरबिनका रूपमा विकास गरिएको रोमनले अँध्यारो ऊर्जा, बाह्य ग्रह र खगोल भौतिक विज्ञानका महत्त्वपूर्ण प्रश्नको अध्ययन गर्ने लक्ष्य राखेको छ । नासाकी पहिलो प्रमुख खगोलविद् न्यान्सी ग्रेस रोमनको नाममा राखिएको यस दूरबिनको दृश्य क्षेत्र हबल अन्तरिक्ष दूरबिनको भन्दा कम्तीमा १०० गुणा फराकिलो छ ।\nसन् २०२६ अगस्ट ३० मा प्रक्षेपण गरिएको यस दूरबिनले आफ्नो सञ्चालन अवधिमा एक अर्ब आकाशगङ्गाबाट प्राप्त प्रकाशको मापन गर्न सक्ने नासाले जनाएको छ । रासस\nप्रतिक्रिया",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "Orange-eating competition to be held in Palpa",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/orange-eating-competition-to-be-held-in-palpa.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-08T11:54:11+05:45",
+          "latest_update_npt": "2026-12-08T11:54:11+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Palpa, December 8 An orange-eating competition is set to be held in Ribdikot Rural Municipality of Palpa. The third edition of the competition will take place in Batase, Palung Mainadi, Ward No. 7, with the aim of promoting locally grown oranges and developing agricultural tourism. Ward Chairperson Dan Bahadur Kunwar said the competition has been […] The post Orange-eating competition to be held in Palpa appeared first on OnlineKhabar English News .",
+          "related": [],
+          "text_file": "facts/articles/eco-int-2.txt",
+          "text_chars": 1284,
+          "text_excerpt": "Palpa, December 8\nAn orange-eating competition is set to be held in Ribdikot Rural Municipality of Palpa.\nThe third edition of the competition will take place in Batase, Palung Mainadi, Ward No. 7, with the aim of promoting locally grown oranges and developing agricultural tourism.\nWard Chairperson Dan Bahadur Kunwar said the competition has been organised annually for the past three years to promote oranges produced by local farmers.\nParticipation in the competition will be free, and prizes will be awarded to the winners.\nThe first-, second- and third-place winners will receive 10 kg, 8 kg and 6 kg of oranges, respectively.\nRibdikot Rural Municipality is considered a pocket area for orange farming due to its geographical features and favourable climate.\nMost farmers in Ward No. 7 are engaged in commercial orange farming. The juicy, high-quality oranges produced in the area are supplied to various cities across the country.\nLocal farmers say they export oranges worth more than Rs 10 million annually.\nThe organisers said farmers and orange enthusiasts from across the rural municipality and the district are expected to participate. The competition aims to connect local agricultural production with entertainment while strengthening ties between farmers and consumers.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c387f3dacc6300271bf3f19d065dc4ebbab5811d98ead0ec0af11158a0346017"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-08T07:46:09+05:45",
+          "latest_update_npt": "2026-12-08T07:46:09+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Oil extends decline as surplus concern outweighs Hormuz shipping risk Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Oil extends decline as surplus concern outweighs Hormuz shipping risk Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-4",
+          "rank": 4,
+          "headline": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-08T07:02:52+05:45",
+          "latest_update_npt": "2026-12-08T07:02:52+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Wall Street drops as AI growth worries mount, Tesla tumbles Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Wall Street drops as AI growth worries mount, Tesla tumbles Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-5",
+          "rank": 5,
+          "headline": "UK consumer spending lags inflation even as gamers flock to Grand Theft Auto",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUWpvSFpGR2V3SkZPcDdVaVV5QlRYQmtQWDM4Y0lxbk5fLWNIdkZZT2VEN01rclZGbDZ5UFdqWGR4YlkxX2xCY3ZaaUZ4VVdjeE1nOHhoWUh1MF9oaS1DVGdQZzZIQTJ0MzFNSnZ5aU9fVm5abHF3cFhIQUFBR0pMem0xSmQtZjlTa3BlUzVqbGJ5N19mckxsOWM2UHhLZFJGZk5BZkhmVTU2dkJ3SEFla0lwVnltdlR5TnZGWWdDSTZkSmVvN2d0V3JnMA?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-08T05:59:15+05:45",
+          "latest_update_npt": "2026-12-08T05:59:15+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "UK consumer spending lags inflation even as gamers flock to Grand Theft Auto Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "UK consumer spending lags inflation even as gamers flock to Grand Theft Auto Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "Invitation for Quotations for the Construction of Terrace (Shed) in Army Building",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/federal-offices/sid/invitation-for-quotations-for-the-construction-of-terrace-shed-in-army-building/?utm_source=rss&utm_medium=rss&utm_campaign=invitation-for-quotations-for-the-construction-of-terrace-shed-in-army-building",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-08T09:15:01+05:45",
+          "latest_update_npt": "2026-12-08T09:15:01+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post Invitation for Quotations for the Construction of Terrace (Shed) in Army Building appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post Invitation for Quotations for the Construction of Terrace (Shed) in Army Building appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": [
+            "doc-b19a7ea9b7a7e8954cfea848421642a359e468bcea9f1358706388bcc690e4cb"
+          ]
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "मङ्सिर २२ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a8%e0%a5%a8-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25ae%25e0%25a4%2599%25e0%25a5%258d%25e0%25a4%25b8%25e0%25a4%25bf%25e0%25a4%25b0-%25e0%25a5%25a8%25e0%25a5%25a8-%25e0%25a4%2597%25e0%25a4%25a4%25e0%25a5%2587-%25e0%25a4%25b0%25e0%25a5%2581-%25e0%25a5%25a9%25e0%25a5%25a6-%25e0%25a4%2585%25e0%25a4%25b0%25e0%25a5%258d%25e0%25a4%25ac%25e0%25a4%2595%25e0%25a5%258b",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-08T09:08:56+05:45",
+          "latest_update_npt": "2026-12-08T09:08:56+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post मङ्सिर २२ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना । appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post मङ्सिर २२ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना । appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "doc_ids": [
+            "doc-49f6314cee9c303da52cf8677ab19dc453fd659fac46f0319321e0d314099d3c"
+          ]
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "Tara Khaiju Suwal wins Nepal’s first gold at World Bodybuilding Championships",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/tara-khaiju-suwal-win-gold.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-08T10:28:52+05:45",
+          "latest_update_npt": "2026-12-08T10:28:52+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Deccember 8 Tara Khaiju Suwal has won Nepal’s first-ever gold medal at the World Bodybuilding and Physique Sports Championships, marking a historic achievement for the country in international bodybuilding. The 42-year-old athlete from Bhaktapur clinched gold in the women’s athletic physique category for athletes aged 35 and above, at the championship held in Laos, […] The post Tara Khaiju Suwal wins Nepal’s first gold at World Bodybuilding Championships appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Tara Khaiju Suwal wins Nepal’s first gold at World Bodybuilding Championships",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EVGxnY3RVMVEwUjBaMWpXRW9yd2w4NjRxdW0zWk8yZ2tkaDZic3hXQnV5S2J4cGtxcTFNMU51WHpMQV9mdWxwZkttbzIybzhjMkdBZURjU0d5eXBBRzhBRmkwXzYwS0tfVFppRmZiQ3hKZw?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-08T10:28:52+05:45"
+            },
+            {
+              "title": "Tara Khaiju Suwal wins historic gold at world bodybuilding championships",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUm5HdzRpT0lvRWJiUktXSVQ0b0w5ZjQ5WEpaQjdTSlA3Zm1BWVIwVlhPeUR2MVJyMlVoUUFmeXp3dER6V1RQbXZZTlRxUG8tYWw4dWNQTU83REgxSTdRWnp3OXBUSkdod2ZialJQbjNsZGw2akV0eXFhZU90cGE4RHVqNjJ2TkpqdWFxbHRtckZkYXVrQXZmclR4Znk5VEJJR09pUlQ4QWZMdU1aOW1QZ1VUdDRXbnJy?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-07T19:58:56+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-nat-3.txt",
+          "text_chars": 2599,
+          "text_excerpt": "Kathmandu, Deccember 8\nTara Khaiju Suwal has won Nepal’s first-ever gold medal at the World Bodybuilding and Physique Sports Championships, marking a historic achievement for the country in international bodybuilding.\nThe 42-year-old athlete from Bhaktapur clinched gold in the women’s athletic physique category for athletes aged 35 and above, at the championship held in Laos, bringing international recognition to Nepali bodybuilding.\nHer victory is the latest milestone in a sporting journey marked by determination, financial challenges and the effort to break into a discipline traditionally dominated by men.\nTara Khaiju Suwal had already made history nationally in 2025 when she became the first woman to win the women’s open bodybuilding title at the Dharmashree Bodybuilding Competition, one of Nepal’s recognised bodybuilding events.\nHer journey to the world championship was not without obstacles. To represent Nepal in Laos, she took out a loan to cover the expenses of her international competition journey.\nPreparing for a bodybuilding championship requires considerable investment in training and nutrition. Her local gym club, Desperado, supported her preparation by sponsoring essentials such as eggs and chicken to help meet the nutritional demands of the sport.\nHer husband, family and gym community also supported her pursuit of an ambition that required considerable personal and financial commitment.\nAs a mother, wife and daughter-in-law from a traditional Newar community, Ta",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8e6f6e1858a34a489881f271aea6d45d6c56949e3fe8f7d4eee0a6274689f798"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "तराईमा जाडोको कहर, बाक्लो हुस्सु र शीतलहरले जनजीवन प्रभावित (तस्बिरहरू)",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/08/1055740/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:05:07+05:45",
+          "latest_update_npt": "2026-12-08T12:05:07+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "सुनसरी– शीतलहरसँगै लागेको बाक्लो हुस्सुका कारण तराईको जनजीवन प्रभावित भएको छ । मंसिरको तेस्रो सातादेखि सुनसरीको इनरुवासहित पूर्वी तराईका विभिन्न क्षेत्रमा चिसो बढेसँगै बिहानैदेखि बाक्लो हुस्सु लाग्न थालेको छ । हुस्सुका कारण दैनिक कामकाज तथा आवागमनमा समेत कठिनाइ हुन थालेको छ । भिजिबिलिटी कम हुँदा सवारीसाधनहरू हेडलाइट र फग लाइट बालेर सुस्त गतिमा सञ्चालन भइरहेका छन् […]",
+          "related": [
+            {
+              "title": "तराईमा जाडोको कहर, बाक्लो हुस्सुले जनजीवन प्रभावित (तस्बिरहरू)",
+              "url": "https://www.ratopati.com/story/610325/winter-wreaks-havoc-in-the-terai-thick-fog-affects-normal-life-photos",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-08T11:44:13+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-nat-4.txt",
+          "text_chars": 794,
+          "text_excerpt": "सुनसरी– शीतलहरसँगै लागेको बाक्लो हुस्सुका कारण तराईको जनजीवन प्रभावित भएको छ ।\nमंसिरको तेस्रो सातादेखि सुनसरीको इनरुवासहित पूर्वी तराईका विभिन्न क्षेत्रमा चिसो बढेसँगै बिहानैदेखि बाक्लो हुस्सु लाग्न थालेको छ । हुस्सुका कारण दैनिक कामकाज तथा आवागमनमा समेत कठिनाइ हुन थालेको छ ।\nभिजिबिलिटी कम हुँदा सवारीसाधनहरू हेडलाइट र फग लाइट बालेर सुस्त गतिमा सञ्चालन भइरहेका छन् । विशेषगरी बिहानको समयमा यात्रा गर्ने सर्वसाधारण तथा कामकाजी मानिसहरू बढी प्रभावित भएका छन् ।\nबाक्लो हुस्सुसँगै चल्ने चिसो हावाले बिहान र बेलुकाको समयमा चिसो थप बढाएको छ ।\nचिसो मौसमसँगै रुघाखोकी, ज्वरो, दम तथा निमोनियाजस्ता स्वास्थ्य समस्या देखिने जोखिम बढी हुन्छ । विशेषगरी बालबालिका, ज्येष्ठ नागरिक तथा दीर्घरोगीलाई चिसोबाट जोगिन स्वास्थ्य सतर्कता अपनाउन आवश्यक देखिन्छ ।\nतस्बिर : नवीन गड्तौला/नेपाल फोटो लाइब्रेरी\nप्रतिक्रिया",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "श्री इन्भेष्टमेन्ट एण्ड फाइनान्सको लाभांश घोषणा",
+          "lang": "ne",
+          "url": "https://www.setopati.com/kinmel/banking/404263",
+          "outlet": "Setopati",
+          "tier": 3,
+          "published_npt": "2026-12-08T11:43:57+05:45",
+          "latest_update_npt": "2026-12-08T11:43:57+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Bizmandu",
+            "Setopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "फाइनान्सले हाल कायम चुक्ता पुँजीको ४ प्रतिशत नगद लाभांश (कर सहित) वितरण गर्ने घोषणा गरेको हो।",
+          "related": [
+            {
+              "title": "श्री इन्भेष्टमेन्ट एण्ड फाइनान्सको लाभांश घोषणा, सेयरधनीलाई ४ करोड बाँड्ने",
+              "url": "https://bizmandu.com/content/20261208105410.html",
+              "outlet": "Bizmandu",
+              "tier": 3,
+              "published_npt": "2026-12-08T10:54:10+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-nat-5.txt",
+          "text_chars": 412,
+          "text_excerpt": "श्री इन्भेष्टमेन्ट एण्ड फाइनान्सले गत आर्थिक वर्षको मुनाफाबाट सेयरधनीहरूलाई लाभांश वितरण गर्ने घोषणा गरेको छ।\nफाइनान्सले हाल कायम चुक्ता पुँजीको ४ प्रतिशत नगद लाभांश (कर सहित) वितरण गर्ने घोषणा गरेको हो।\nफाइनान्सको मंसिर २१ गते बसेको सञ्चालक समितिको बैठकले उक्त लाभांश वितरण गर्ने निर्णय गरेको हो।\nप्रस्तावित लाभांश नेपाल राष्ट्र बैंकबाट स्वीकृत भई फाइनान्सको आगामी वार्षिक साधारण सभाले पारित गरेपछि वितरण हुनेछ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-506e0d5a63087116b3d892e029f81e521021348703be682f2104c486fe35dfdf"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-fc0804471b6118719081945551d5c43252514e38b9ff7eb004888a283589d2d2",
+          "source_url": "https://www.youtube.com/watch?v=7lsvF5KNET8",
+          "video_title": "BBC Nepali Sewa - Nepal flood 2026: २०८३ मङ्सिर २१ गतेको 'बीबीसी हातेमालो' कार्यक्रम",
+          "matched_story_id": "fin-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "Swiss Prime Site expects disposal gains of over CHF 60 mln in 2026",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/swiss-prime-site-expects-disposal-gains-of-over-chf-60-mln-in-2026-93CH-5072630",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:17:41+05:45",
+          "latest_update_npt": "2026-12-08T12:17:41+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 2055,
+          "text_excerpt": "Investing.com -- Swiss Prime Site (SIX:SPSN) sold three properties in the second half of 2026 as part of its capital upcycling strategy, and now expects total gains on property disposals to exceed CHF 60 million for the full year.\nThis compares to gains of just under CHF 7 million recorded in the first half of 2026.\nThe largest of the three sales is a property at Route de Meyrin 49 in Geneva, which includes the approved \"Meyrin 49\" residential development. Ownership was transferred to the pension fund of the canton of Vaud (CPEV) last week. The sale price was not disclosed.\nThe \"Meyrin 49\" project involves converting a former office complex into more than 100 new apartments, along with spaces for commercial and public use.\nThe redevelopment will follow circular economy principles using the existing building structure.\nSwiss Prime Site also sold two smaller properties in Lausanne and Thun in recent days.\nThe company said the disposal gains will have a positive effect on net profit but are not included in funds from operations (FFO I).\nSwiss Prime Site maintained its FFO I guidance for 2026 at CHF 4.30 to CHF 4.35 per share.\nMarcel Kucher, CEO of Swiss Prime Site, said: \"These property sales demonstrate how targeted capital upcycling enables us to continually enhance the quality of our portfolio and realise value. Meyrin 49 also highlights our development expertise and the potential to create new housing within our cities.\"\nThis article was generated with the support of AI and ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d13c4de4077e0cdbd9073e0f207b870b9caffaa0d6d67a2d1ec04cb8b89aa196"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-unlikely-to-ship-rtx-pro-5500-to-china-as-chip-smuggling-shifts-to-europe--report-93CH-5072614",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:14:58+05:45",
+          "latest_update_npt": "2026-12-08T12:14:58+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 2494,
+          "text_excerpt": "Investing.com -- Nvidia has signalled to Chinese customers it is unlikely to ship its RTX Pro 5500 chips, even as buyers turn to smuggling routes through Europe to offset a squeeze on supply after a U.S. crackdown on south-east Asian channels, the Financial Times reported on Tuesday, citing people familiar with the matter.\nA data centre executive said Nvidia told Chinese customers the restriction on the chip, an advanced model permitted for sale to China under U.S. export controls, could be lifted after the company reassesses its China business.\nChinese big tech groups had collectively placed about 2 million orders for it, the report said.\nBuyers ship the chips to Europe, then to Hong Kong and on to mainland China, the report said.\nThey said European customers face less scrutiny than those in Asia, so sales are more easily approved.\nSmugglers began using the UK, France, Germany and Denmark at the end of last year, and the practice has intensified in recent months.\nShipments are usually individual chips rather than the large training servers possible through south-east Asia, so buyers must reassemble the hardware in China. The European routes carry less volume and are less reliable.\nThe practice violates US export controls. The UK and Europe do not automatically adopt them, but experts said the trade could breach local laws on customs fraud and on exporting dual-use technology to China without a licence.\nPrices of some high-end chips in China have doubled in six months.\nSevera",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f771644093fe9fafbd3cac98f0cca55296fca140270bdea954a1220faeb0f729"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "Galenica cuts 2026 sales growth outlook on ERP migration, keeps EBIT forecast",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/galenica-cuts-2026-sales-growth-outlook-on-erp-migration-keeps-ebit-forecast-5072613",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:12:43+05:45",
+          "latest_update_npt": "2026-12-08T12:12:43+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-3.txt",
+          "text_chars": 1087,
+          "text_excerpt": "Investing.com -- Swiss healthcare group Galenica (SIX:GALE) cut its 2026 sales growth forecast on Tuesday, saying a systems migration at its wholesale arm had curbed customer orders into the fourth quarter, but it kept its profit outlook.\nGalenica now expects group net sales growth of 4% to 6% this year, down from 5% to 7%, because of temporary one-time effects from an ERP migration in its Wholesale & Logistics division in the second half.\nGalexis completed the ERP migration at the Niederbipp site in September. Planned restrictions to the product range slowed wholesale growth in the third quarter, and growth stayed subdued in the following months as customers’ reluctance to place orders continued into the fourth quarter.\nAs wholesale is a low-margin business, Galenica said expectations for adjusted EBIT remain unchanged, projecting growth of between 6% and 8%, despite temporary declines in sales.\nFor 2027, Galenica expects a full recovery from these effects and significantly stronger growth.\nGalenica plans to pay a dividend for 2026 at least at the previous year’s level.",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-4",
+          "rank": 4,
+          "headline": "New York Times sues Musk’s SpaceXSI for copyright infringement over AI training",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-08T11:57:21+05:45",
+          "latest_update_npt": "2026-12-08T11:57:21+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-4.txt",
+          "text_chars": 1848,
+          "text_excerpt": "By Blake Brittain\nDec 7 (Reuters) - The New York Times sued SpaceXSI in San Francisco federal court on Monday, alleging Elon Musk’s company misused millions of the news organization’s articles without permission to train its AI-powered chatbot Grok.\nThe lawsuit requested billions of dollars in damages, claiming SpaceXSI infringes the Times’ copyrights and diverts its web traffic to Grok.\nThe New York Times said in the complaint that SpaceXSI specifically promotes the use of Grok as a news source and that the chatbot \"recites Times content verbatim, closely summarizes it, and mimics its expressive style.\"\n\"If AI companies can simply copy this work for free, depriving the original publishers of much-needed revenues, news organizations will be incapable of making the enormous investment required to create and publish new, expressive, original news articles,\" the complaint said.\n\"Defendant’s systematic infringement threatens The Times and the entire news publishing industry,\" it said.\nSpokespeople for SpaceXSI did not immediately respond to a request for comment on the complaint.\nThe case is the latest in a wave of lawsuits brought by news outlets, authors, music publishers and others against major tech companies over the use of their copyrighted material to train large language models to respond to human prompts.\nThe Times’ complaint appears to be the first from a US news outlet against SpaceXSI over its AI training.\nThe New York Times, other outlets and a group of prominent aut",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f282fbca4559751e3134f66bf693818c1ede6c90e7d1d2ab0d1df9e0e46f7497"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "U.S. in talks with Glencore, First Quantum on Alabama copper smelter- FT",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/us-in-talks-with-glencore-first-quantum-on-alabama-copper-smelter-ft-93CH-5072562",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-08T11:52:26+05:45",
+          "latest_update_npt": "2026-12-08T11:52:26+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-5.txt",
+          "text_chars": 1150,
+          "text_excerpt": "Investing.com -- The U.S. government is in discussions with Glencore and First Quantum Minerals to build a third copper smelter in Alabama, the Financial Times reported on Tuesday, as Washington works to reduce China’s lead in metals used for artificial intelligence and defense.\nThe two mining companies have held talks about helping to construct the new facility, which could receive funding from the U.S. Commerce Department, the FT reported, citing people familiar with the matter.\nThe U.S. currently operates only two primary copper smelters, a sharp drop from more than a dozen in the past. Both existing sites, owned by Rio Tinto and Freeport-McMoRan, are more than 100 years old.\nThe new smelter could process copper from First Quantum’s currently idle mine in Panama, or from the La Granja copper project the company is developing in Peru, the FT report said.\nSuch a facility would give the U.S. a steady supply of raw material that could be refined into high-grade copper used in data centers and other AI-related infrastructure.\nThis article was generated with the support of AI and reviewed by an editor. For more information see our T&C.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-4e0ab14cfb0040ff9e02888528c0d017834bb009ad5ce33b6d70bd53c4fe5d22"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "Xtreme Energy Drink + NFL",
+          "lang": "en",
+          "url": "https://nepalitimes.com/xtreme-energy-drink-nfl",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-08T10:01:56+05:45",
+          "latest_update_npt": "2026-12-08T10:01:56+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Xtreme Energy Drinks has become the title sponsor of the Nepal Football League(NFL) for the next 5 years. An agreement was signed between Xtreme…",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-1.txt",
+          "text_chars": 307,
+          "text_excerpt": "Xtreme Energy Drinks has become the title sponsor of the Nepal Football League(NFL) for the next 5 years. An agreement was signed between Xtreme Energy Drinks and the Nepal Football League, valued at Rs960.5 million. The agreement is expected to increase collaboration between the sports and private sector.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-b77976c142ccbe4f51e259b6a48d8af40e9cc024541f7accbdd8890ce6b1358c"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "Xtreme Drink x Atif Aslam",
+          "lang": "en",
+          "url": "https://nepalitimes.com/xtreme-drink-x-atif-aslam",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-08T09:51:57+05:45",
+          "latest_update_npt": "2026-12-08T09:51:57+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Xtreme Drink has become the title sponsor of singer Atif Aslam's concert at Itahari. The concert titled 'Eastern Echo Featuring Atif Aslam' is…",
+          "related": [
+            {
+              "title": "Xtreme Drink x Atif Aslam",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvTHplNU5BR0JoY3lqbzlPNTFVWkw4OHdPVnBGdkdsVWpCTVBUemJnbVhDVXhSU0Y2QWdxNS04V0FOejA0ZE5scEQ0NjljWEFGOUZHVVZucm5JN1phNVE?oc=5",
+              "outlet": "Nepali Times",
+              "tier": 3,
+              "published_npt": "2026-12-08T09:51:57+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-2.txt",
+          "text_chars": 231,
+          "text_excerpt": "Xtreme Drink has become the title sponsor of singer Atif Aslam's concert at Itahari. The concert titled 'Eastern Echo Featuring Atif Aslam' is organised by JYB Media Management and will take place on 19 December at Itahari Stadium.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e645e74b8a37938e1868f933ddc8831253046532b23174398c64458c85a096c8"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "मुम्बईदेखि फाप्लासम्म आमाको यात्रा : छोराको ब्याटसँगै धड्किने निर्मलाको मुटु",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/610322/a-mothers-journey-from-mumbai-to-fapla-nirmalas-heart-beats-with-her-sons-bat",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:30:00+05:45",
+          "latest_update_npt": "2026-12-08T12:30:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "धनगढी । धनगढीको फाप्ला क्रिकेट मैदान। मंसिरको पारिलो घाम। मैदानमा सुदूरपश्चिम र बागमती प्रदेशका यू–१९ टोलीबिच प्रतिस्पर्धा चलिरहेको थियो। खेलाडीहरू ब्याटिङ, बलिङ र फिल्डिङमा व्यस्त थिए। राष्ट्रियस्तरको प्रतियोगिता भए पनि मैदानवरपर दर्शकको उपस्थिति निकै पातलो थियो। तर,",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-3.txt",
+          "text_chars": 3810,
+          "text_excerpt": "मुम्बईदेखि फाप्लासम्म आमाको यात्रा : छोराको ब्याटसँगै धड्किने निर्मलाको मुटु\nसारांश\n- निर्मला जोशी फाप्ला क्रिकेट मैदानमा आफ्नो छोरा भास्कर जोशीको खेल हेर्न आइपुगेकी छिन्।\n- भास्कर, जो मुम्बईमा क्रिकेट प्रशिक्षण लिँदै थिए, अहिले सुदूरपश्चिमको यू-१९ टोलीका ओपनर ब्याटर र विकेटकिपर हुन्।\n- निर्मलाको सपना छोराले नेपालको राष्ट्रिय टोलीबाट खेल्नु हो।\nधनगढी । धनगढीको फाप्ला क्रिकेट मैदान। मंसिरको पारिलो घाम।\nमैदानमा सुदूरपश्चिम र बागमती प्रदेशका यू–१९ टोलीबिच प्रतिस्पर्धा चलिरहेको थियो। खेलाडीहरू ब्याटिङ, बलिङ र फिल्डिङमा व्यस्त थिए।\nराष्ट्रियस्तरको प्रतियोगिता भए पनि मैदानवरपर दर्शकको उपस्थिति निकै पातलो थियो। तर, मैदानको छेउमा राखिएको एउटा कुर्सीमा भने एक जोडी आँखा खेलको प्रत्येक क्षणमा एकटकले अडिएका थिए।\nती आँखा निर्मला जोशीका थिए। उनको ध्यान खेलको नतिजाभन्दा पनि सुदूरपश्चिमको जर्सीमा मैदान उत्रिएका आफ्ना कान्छा छोरा भास्कर जोशीको प्रदर्शनमा केन्द्रित थियो।\nछोराले विकेट पछाडि बल समातेको देख्दा होस् वा ब्याट घुमाउँदा, निर्मलाको मुहारमा खुसी छचल्किन्थ्यो भने आँखा हर्षले रसाउँथे।\n‘छोराको खेल हेर्न आएकी हुँ। राम्रो खेलिरहेको छ, खुसी लाग्छ,’ मैदानको छेउबाट उनले भनिन्।\nनेपाल क्रिकेट संघ (क्यान) द्वारा आयोजित स्वर्गीय नरेश श्रेष्ठ मेमोरियल यू–१९ पुरुष एकदिवसीय राष्ट्रिय क्रिकेट प्रतियोगिताका खेलहरू धनगढीको फाप्ला र कञ्चनपुरको महेन्द्रनगरमा सञ्चालन भइरहेका छन्। नयाँ प्रतिभा पहिचान गरी राष्ट्रिय टोलीका लागि खेलाडी तयार पार्ने उद्देश्यले आयोजित प्रतियोगितामा भास्कर सुदूरपश्चिम टोलीका भरपर्दा ओपनर ब्याटर तथा विकेटकिपर हुन्। प्रतियोगिताका ६ खेलमा २४७ बल सामना गर्दै २४ चौकाको मद्दतमा १४१ रन ब",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-893ac6fb7cb9971372b3e5ffcf77c5ed12a3a159472ee90d47a381a4c5fa4e57"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "एकवर्षे बालिकाको डीएनए 'म्याच' भएपछि शव बुझेर दोस्रो पटक सद्‍गत",
+          "lang": "ne",
+          "url": "https://www.bbc.com/nepali/watch/c6y8018le2zgo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Nepali",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:25:24+05:45",
+          "latest_update_npt": "2026-12-08T12:25:24+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "BBC Nepali"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "हुम्लाको सर्केगाड स्थायी घर भएका तुलाराज बुढा परिवारसहित कामका सिलसिलामा रसुवाको टिमुरेमा बस्दै आएका थिए।",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-4.txt",
+          "text_chars": 1198,
+          "text_excerpt": "एकवर्षे बालिकाको डीएनए 'म्याच' भएपछि शव बुझेर दोस्रो पटक सद्‍गत\nभोटेकोशी-त्रिशूली बाढीपछि बेपत्ता भएकी आफ्नी छोरी रियासाको शव डीएनए परीक्षणबाट चिनिएपछि तुलाराज बुढाले केही दिनअघि ती एकवर्षे बालिकाको शव बुझे।\nबाढीमा पत्नी कविता बुढा र छोरी रियासा बेपत्ता भएको करिब एक महिनापछि उनीहरू जीवित फेला पर्ने आशा मारेर उनले दुवै जनाको कुशको प्रतीक बनाएर दाहसंस्कार गरिसकेका थिए। छोरीको शव पाएपछि उनको पुनः सद्‍गत गरेको बुढाले बताएका छन्।\n\"तिम्रो आत्माले शान्ति पाओस् भन्दै फूलपाती र भेटी चढाएँ,\" बीबीसीसँगको कुराकानीमा उनले भने।\nहुम्लाको सर्केगाड स्थायी घर भएका बुढा परिवारसहित कामका सिलसिलामा रसुवाको टिमुरेमा बस्दै आएका थिए। उनी अझै बेपत्ता पत्नीबारे केही खबर आइहाल्छ कि भन्ने आशामा छन्।\nबाढीपछि जमिनमुनि गाडेर राखिएका शवहरूबाट सङ्कलित नमुना र आफन्त गुमाएका परिवारका सदस्यबाट सङ्कलित नमुना परीक्षण गर्दा डीएनए मिलेपछि शव उत्खनन गरी सम्बन्धित परिवारलाई हस्तान्तरण गर्न सुरु गरिएको छ।\nभिडिओ स्टोरी : कमल परियार\nबीबीसी न्यूज नेपाली यूट्यूबमा पनि छ। हाम्रो च्यानल सब्स्क्राइब गर्न तथा प्रकाशित भिडिओहरू हेर्न यहाँ क्लिक गर्नुहोस्। तपाईँ फेसबुक, इन्स्टाग्राम र ट्विटरमा पनि हाम्रा सामग्री हेर्न सक्नुहुन्छ। अनि बीबीसी नेपाली सेवाको कार्यक्रम बेलुकी पौने नौ बजे रेडिओमा सोमवारदेखि शुक्रवारसम्म सुन्न सक्नुहुन्छ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2951892aa6b3b6f616e13ae95beefee45e774128b8265d96f02742aec09b0abb"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "थाइल्याण्डमा भएको ‘किड्स स्टार इन्टरनेसनल’ मा नेपालका जिनियस प्रसाईं दोस्रो",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2072773/nepals-genius-prasai-wins-second-place-at-kids-star-international-in-thailand",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:01:36+05:45",
+          "latest_update_npt": "2026-12-08T12:01:36+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौं । थाइल्याण्डमा भएको ‘किड्स स्टार इन्टरनेसनल २०२६’ मा नेपालका जिनियस प्रसाईंले फर्स्ट रनर अप उपाधि जितेका छन् । सोमबार भएको फिनालेमा जिनियसले विश्वका विभिन्न देशको प्रतिनिधित्व गरेर आएका प्रतियोगिलाई पछि पर्दै दोस्रो स्थान हात पारेका हुन् । १० वर्षीय प्रसाईंले बेस्ट पर्फमर, बेस्ट कस्ट्युमको विधागत अवार्ड पनि प्राप्त गरे । ‘अवार्ड नै जित्ने लक्ष्य […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-5.txt",
+          "text_chars": 971,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- थाइल्याण्डमा भएको ‘किड्स स्टार इन्टरनेसनल २०२६’ मा नेपालका जिनियस प्रसाईंले फर्स्ट रनर अप उपाधि जिते।\nकाठमाडौं । थाइल्याण्डमा भएको ‘किड्स स्टार इन्टरनेसनल २०२६’ मा नेपालका जिनियस प्रसाईंले फर्स्ट रनर अप उपाधि जितेका छन् । सोमबार भएको फिनालेमा जिनियसले विश्वका विभिन्न देशको प्रतिनिधित्व गरेर आएका प्रतियोगिलाई पछि पर्दै दोस्रो स्थान हात पारेका हुन् ।\n१० वर्षीय प्रसाईंले बेस्ट पर्फमर, बेस्ट कस्ट्युमको विधागत अवार्ड पनि प्राप्त गरे । ‘अवार्ड नै जित्ने लक्ष्य भए पनि जे प्राप्त भयो त्यसैमा खुसी रहेको प्रसाईंले बताए । ‘यो अनुभवले आगामी दिनमा मलाई अझ राम्रो बनाउने विश्वास लिएको छु’ जिनियसले भने।\nकलाकारिता, नृत्यलगायत विभिन्न क्षेत्रमा विशेष रुचि र क्षमता प्रदर्शन गर्दै आएका जिनियसले यसअघि नेपालमा आयोजित विभिन्न प्रतियोगितामा उपाधिहरू जितिसकेका छन् । हासिल गरिसकेका छन् । जिनियस, हाँस्य कलाकार दीपेन्द्र प्रसाईका छोरा हुन् । उनले विभिन्न म्युजिक भिडियो र टेली श्रृंखलाहरूमा समेत अभिनय गरिसकेका छन् ।\nप्रतिक्रिया 4",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-58248dc2b5c576b1aec5eb5ae6b6e00df3df97094ec3ecb73d2cfaf6b44aa2ce"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-1ab82501bdd4b8e73db45ef61c4f987e2ab26ab3412dd13803a4f4de2447e829",
+          "source_url": "https://www.youtube.com/watch?v=KDTDUdszpmY",
+          "video_title": "BBC Nepali Sewa - Nepal flood victims: डीएनए परीक्षणबाट छोरीको शव भेटिएपछि…",
+          "matched_story_id": "spo-nat-1",
+          "match": "bucket_topic"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "Who am I? Plus today's other quizzes",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwx2egldd042o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:20:17+05:45",
+          "latest_update_npt": "2026-12-08T12:20:17+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "related": [
+            {
+              "title": "Who am I? Plus today's other quizzes",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwx2egldd042o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-08T12:20:17+05:45"
+            },
+            {
+              "title": "Who am I? Plus today's other quizzes",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cr930jd78dzeo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-07T12:40:24+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 481,
+          "text_excerpt": "- Published\nGuess the footballer in as few attempts as possible.\nAfter each wrong guess you unlock a new clue. The fewer clues you need to get the right answer, the more points you score.\nOnce you're done keep scrolling to beat all three of BBC Sport's daily quizzes.\nEnjoyed that quiz? Take on Five in Five\nGive us five correct answers inside five minutes.\nWill you beat our Brainteaser?\nGuess this fiendishly difficult question. You have five lives before the answer is revealed.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-bca96c04d1ac63871920a42581639cdcf297933fc2b97520904fc9762ef68e88"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:06:47+05:45",
+          "latest_update_npt": "2026-12-08T12:06:47+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including winning I'm a Celebrity... Get Me Out of Here!",
+          "related": [
+            {
+              "title": "I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-08T12:06:47+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 3496,
+          "text_excerpt": "- Published\nFormer Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year.\nAfter retiring from playing football in 2021, the 41-year-old endured a difficult career as a manager, and his private life over the years has included allegations of cheating on wife Coleen and a drink-driving conviction.\nBut having emerged as a respected pundit, before being crowned winner of ITV's I'm a Celebrity... Get Me Out of Here! he is revealing a new side of himself to the public - especially with his candour during the series about past struggles with mental health and alcohol dependency.\n\"Who'd have known that he's an intelligent, kind individual, who also can make you laugh?\" said Rooney's long-time manager, Paul Stretford.\n\"That's the Wayne that those close to him have known for years.\"\nWhitney Williams, a strategic communications and reputation expert, said that, \"for years, Rooney's public persona was defined by his performance on the pitch\", with \"negative perceptions of him off the pitch\".\nShe believes we're now seeing a \"totally different Wayne Rooney\".\nRooney made his debut as a full-time pundit on BBC Match of the Day in August 2025. Despite a shaky start, external, he was last month named pundit of the year at the Broadcast Sport Awards.\nAside from his eloquence and insight, fans have been won over by the former forward's dry sense of humour and honest takes.\nFor instance, his unflinching assessment of this summer's World Cup final half-time show - ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d8f0d47d520773f2cdbc51e89dbd09f948451b7ebfacff9654e6b0c1372c5217"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "The best goals from round two of the FA Cup",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-08T05:44:39+05:45",
+          "latest_update_npt": "2026-12-08T05:44:39+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Watch the best goals from round two of the FA Cup.",
+          "related": [
+            {
+              "title": "The best goals from round two of the FA Cup",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-08T05:44:39+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 354,
+          "text_excerpt": "The best goals from round two of the FA Cup\n\nThis content is not available in your location.\n\nThere was an error\n\nWatch the best goals from round two of the FA Cup.\n\nWATCH MORE: FA Cup action on the BBC\n\nAvailable to UK users only.\n\nRelated topics\n\nNewport County\n\nMilton Keynes Dons\n\nCheltenham Town\n\nShrewsbury Town\n\nBarrow\n\nYork City\n\nFA Cup\n\nFootball",
+          "extraction_via": "newspaper4k",
+          "img_ids": [
+            "img-f2ccb2146e33012d62dd7af11f277e6183263bdd3b9d1b1d6368cb6135f61f18"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "VAR dominates narrative in cup final dress rehearsal",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-08T05:22:34+05:45",
+          "latest_update_npt": "2026-12-08T05:22:34+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
+          "related": [
+            {
+              "title": "VAR dominates narrative in cup final dress rehearsal",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-08T05:22:34+05:45"
+            },
+            {
+              "title": "VAR dominates narrative in cup final dress rehearsal",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-08T05:22:34+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 3673,
+          "text_excerpt": "- Published\nIn a quirk of scheduling, the dress rehearsal for Sunday's Scottish League Cup final took place barely six days before the showpiece event.\nBut rather than dissecting each team's performance and what it might mean for the Hampden showpiece, the main talking points afterwards concerned VAR.\nReferee Matthew MacDermid was called to the monitor to review Jason Kerr's challenge on Emmanuel Fernandez and Rangers were awarded a penalty, which Ryan Naderi converted.\nThen, in the second half, MacDermid penalised Callum Wright after he had his hand on Djedi Gassama. Naderi's initial effort was saved, but the video assistant referee ruled goalkeeper Raphael Sallinger was off his line and the Rangers forward scored the re-take.\nAs players flooded the box in the aftermath, Sallinger and James Penrice came together and the Hibs goalkeeper was sent off. However, on review, that decision was downgraded to a yellow card.\nPenrice was later sent off for picking up a second booking and Owen Elding headed a late consolation as the match finished 2-1 to the visitors.\nThe earlier meeting of the sides also featured a VAR-awarded penalty, which Josh Campbell converted after Vanja Dragojevic was judged to have held Kerr.\nAfter seeing out Monday's 2-1 win, Derek McInnes told BBC Scotland: \"We had a really soft penalty given against us at Ibrox earlier in the season. For me, it was a such a poor decision but I thought the two of them were penalties.\n\"The only thing I would say, if the second",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8298da36692b21836585e6d46df76c78bc12d73292948274066bfc4cf8116baa"
+          ],
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "Notts County hold off Guiseley fightback to reach FA Cup third round",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-08T05:06:30+05:45",
+          "latest_update_npt": "2026-12-08T05:06:30+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Seventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round.",
+          "related": [
+            {
+              "title": "Notts County hold off Guiseley fightback to reach FA Cup third round",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-08T05:06:30+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 383,
+          "text_excerpt": "Notts County hold off Guiseley fightback to reach FA Cup third round\nThis content is not available in your location.\nThere was an error\nSeventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round.\nMATCH REPORT: Guiseley 2-4 Notts County\nAvailable to UK users only.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c1ca214f3902a9d9f7faefa64b670c11f1cd4b82e8c5502d50d0332366f7c808"
+          ],
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    }
+  ]
+}

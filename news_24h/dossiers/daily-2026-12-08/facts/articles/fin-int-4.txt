@@ -1,0 +1,14 @@
+New York Times sues Musk’s SpaceXSI for copyright infringement over AI training
+https://www.investing.com/news/stock-market-news/new-york-times-sues-musksspacexsi-for-copyright-infringement-over-ai-training-5072553
+
+By Blake Brittain
+Dec 7 (Reuters) - The New York Times sued SpaceXSI in San Francisco federal court on Monday, alleging Elon Musk’s company misused millions of the news organization’s articles without permission to train its AI-powered chatbot Grok.
+The lawsuit requested billions of dollars in damages, claiming SpaceXSI infringes the Times’ copyrights and diverts its web traffic to Grok.
+The New York Times said in the complaint that SpaceXSI specifically promotes the use of Grok as a news source and that the chatbot "recites Times content verbatim, closely summarizes it, and mimics its expressive style."
+"If AI companies can simply copy this work for free, depriving the original publishers of much-needed revenues, news organizations will be incapable of making the enormous investment required to create and publish new, expressive, original news articles," the complaint said.
+"Defendant’s systematic infringement threatens The Times and the entire news publishing industry," it said.
+Spokespeople for SpaceXSI did not immediately respond to a request for comment on the complaint.
+The case is the latest in a wave of lawsuits brought by news outlets, authors, music publishers and others against major tech companies over the use of their copyrighted material to train large language models to respond to human prompts.
+The Times’ complaint appears to be the first from a US news outlet against SpaceXSI over its AI training.
+The New York Times, other outlets and a group of prominent authors brought a similar lawsuit against OpenAI in Manhattan over its use of their work to train ChatGPT. OpenAI has denied the plaintiffs’ allegations in the ongoing case.
+Anthropic was the first to settle one of the lawsuits last year, resolving a class action lawsuit from a separate group of authors for $1.5 billion without admitting wrongdoing.

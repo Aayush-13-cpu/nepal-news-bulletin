@@ -1,0 +1,30 @@
+{
+  "documents": [
+    {
+      "doc_id": "doc-b19a7ea9b7a7e8954cfea848421642a359e468bcea9f1358706388bcc690e4cb",
+      "filename": "b19a7ea9b7a7e8954cfea848421642a359e468bcea9f1358706388bcc690e4cb.pdf",
+      "source_url": "https://nrb.org.np/federal-offices/sid/invitation-for-quotations-for-the-construction-of-terrace-shed-in-army-building",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-08T06:59:20.037362+00:00",
+      "sha256": "b19a7ea9b7a7e8954cfea848421642a359e468bcea9f1358706388bcc690e4cb",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "unicode",
+      "extracted_text_file": "b19a7ea9b7a7e8954cfea848421642a359e468bcea9f1358706388bcc690e4cb.pdf.unicode.txt"
+    },
+    {
+      "doc_id": "doc-49f6314cee9c303da52cf8677ab19dc453fd659fac46f0319321e0d314099d3c",
+      "filename": "49f6314cee9c303da52cf8677ab19dc453fd659fac46f0319321e0d314099d3c.pdf",
+      "source_url": "https://nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a8%e0%a5%a8-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-08T06:59:24.813700+00:00",
+      "sha256": "49f6314cee9c303da52cf8677ab19dc453fd659fac46f0319321e0d314099d3c",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "preeti",
+      "extracted_text_file": "49f6314cee9c303da52cf8677ab19dc453fd659fac46f0319321e0d314099d3c.pdf.unicode.txt"
+    }
+  ]
+}
