@@ -24,7 +24,7 @@ description: Turn a daily dossier's facts/breaking_24h_segmented.json into the N
 
 ## No repeats
 
-The scraper already drops literal repeats (same URL, near-identical headline, within the day and against the last 3 days). You catch the rest, which needs judgment:
+`verify_dossier.py --mode daily_news` fails a bulletin that tells one story twice (non-adjacent beats with the same lower-third title or mostly the same words); fix it by merging the beats. The scraper already drops literal repeats (same URL, near-identical headline, within the day and against the last 3 days). You catch the rest, which needs judgment:
 
 - **Same day:** two stories in the JSON about the same event (any bucket, either language) are written **once**, in the bucket where the event fits best, combining their facts and outlets.
 - **Previous days:** first read the storyboards of the last 3 days (`../daily-<date>/production/storyboard.json` beside this dossier; skip missing ones). A story already told there is dropped, unless the input carries a genuine new development (a new figure, decision, verdict, result or casualty count). Then give it one beat that leads with only the new development (`… मा नयाँ अपडेट: …`) and does not retell the background.
@@ -45,6 +45,8 @@ Pure spoken Nepali for the anchor. Each beat starts on its own line with its mar
 अब राजनीतिक समाचार। …
 ```
 
+Write for the ear: one fact per sentence and at most about 20 words (the voice rushes or loops on longer ones); lead each story with what happened and who did it, then context; foreign names in Devanagari as they are pronounced; no abbreviations the anchor cannot say (write `नेपाल राष्ट्र बैंक`, not `नेराबैं`). Numbers stay as Devanagari digits; the voice reads them as Nepali words.
+
 No URLs, no stage directions, no English, no markdown. The markers must equal the storyboard `beat_id`s one-to-one, and the spoken text must equal that beat's `narration_text_ne`.
 
 ## Output 3: `<dossier>/production/storyboard.json` — Phase 2 video contract
@@ -57,7 +59,7 @@ A JSON array of beats in playback order. Every beat has exactly these keys:
 | `segment` | `political` \| `economical` \| `financial` \| `sports`, or `open` / `close` for the opening and closing bumpers |
 | `scope` | `national` \| `international`; `null` only on `SEGMENT_BUMPER` beats |
 | `narration_text_ne` | the spoken Nepali for this beat (Devanagari, no URL) |
-| `estimated_duration_sec` | number > 0: Nepali words ÷ 2.2, rounded to 0.5, at least 3 |
+| `estimated_duration_sec` | number > 0: Nepali words ÷ 1.6 (the voice's measured pace), rounded to 0.5, at least 3 |
 | `visual_type` | `BROLL_CLIP` \| `IMAGE_PAN` \| `DOCUMENT_HIGHLIGHT` \| `DATA_CARD` \| `SEGMENT_BUMPER` |
 | `asset_ref` | `BROLL_CLIP` → a `clip_id`; `IMAGE_PAN` → an `img_id`; `DOCUMENT_HIGHLIGHT` → a `doc_id`; `null` only for `DATA_CARD` / `SEGMENT_BUMPER` |
 | `lower_third_title_ne` | short Devanagari headline (≤ 60 characters) |
@@ -65,11 +67,11 @@ A JSON array of beats in playback order. Every beat has exactly these keys:
 | `audio_cue` | `intro_sting` \| `segment_sting` \| `bed_neutral` \| `bed_urgent` \| `bed_sports` \| `outro_sting` |
 
 Beat plan:
-1. `BEAT_01`: `segment: "open"`, `SEGMENT_BUMPER`, `intro_sting`, a greeting that names the channel (`खुल्लामञ्च डेली`) plus the 3 top headlines of the day.
+1. `BEAT_01`: `segment: "open"`, `SEGMENT_BUMPER`, `intro_sting`, a greeting that names the channel (`खुल्ला मञ्च`) plus the 3 top headlines of the day.
 2. Per non-empty segment: one `SEGMENT_BUMPER` (`scope: null`, `segment_sting`), then per story 1–2 beats. Visual priority: a `story_embed` clip for that story → `BROLL_CLIP`; else its first `img_id` → `IMAGE_PAN`; else its first `doc_id` → `DOCUMENT_HIGHLIGHT`; else `DATA_CARD` with `null`. A `bucket_topic` clip may be used at most once per bucket, on a second beat of its `matched_story_id`. Official notices with a `doc_id` get a second `DOCUMENT_HIGHLIGHT` beat.
 3. Audio: `bed_sports` for sports, `bed_urgent` for Tier-1 or `outlet_count >= 3` stories, otherwise `bed_neutral`.
-4. Last beat: `segment: "close"`, `SEGMENT_BUMPER`, `outro_sting`, a sign-off that names the channel (`खुल्लामञ्च डेली`).
-5. Length: the bulletin runs **10–20 minutes**, so the sum of `estimated_duration_sec` must be 600–1200 (about 1,300–2,600 Nepali words). Cover every story in the JSON except the repeats dropped above; give each story 2 beats of 3–5 sentences drawn from its `text_excerpt` / `text_file` (context, what happened, who said what, what comes next — all from the input). If the input is too thin to reach 600 s without inventing, stop at what the facts support and say so in your final message; never pad with invented detail.
+4. Last beat: `segment: "close"`, `SEGMENT_BUMPER`, `outro_sting`, a sign-off that names the channel (`खुल्ला मञ्च`).
+5. Length: the bulletin runs **10–20 minutes**, so the sum of `estimated_duration_sec` must be 600–1200 (about 960–1,900 Nepali words; at 2,392 words the 2026-12-07 bulletin ran 25 minutes). Cover every story in the JSON except the repeats dropped above; give each story 2 beats of 3–5 sentences drawn from its `text_excerpt` / `text_file` (context, what happened, who said what, what comes next — all from the input). If the input is too thin to reach 600 s without inventing, stop at what the facts support and say so in your final message; never pad with invented detail.
 
 Copy every `asset_ref` exactly from the JSON. Never construct an id.
 

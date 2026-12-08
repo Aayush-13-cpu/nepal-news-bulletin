@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Phase 2: render a daily dossier's storyboard into a 1080p Nepali news bulletin MP4 (Khullamunch Daily).
+"""Phase 2: render a daily dossier's storyboard into a 1080p Nepali news bulletin MP4 (Khulla Manch).
 
 render_bulletin.py <dossier_dir> [--font-dir DIR]
 
@@ -36,9 +36,11 @@ WIPE_IN, WIPE_OUT, XFADE = 0.45, 0.35, 0.4
 FONT_DIRS = [Path(p) for p in os.environ.get("NEWS_FONT_DIR", "").split(":") if p] + \
             [Path("/usr/share/fonts/truetype/noto"), Path("/usr/share/fonts/opentype/noto")]
 SCHEMA = Path(__file__).resolve().parent.parent / "sources/segments_schema.json"
-BRAND = ("KHULLAMUNCH", "DAILY")
+BRAND = ("KHULLA", "MANCH")
 TAGLINE_NE = "विगत २४ घण्टाका प्रमुख समाचार"
-NAVY, BLUE, YELLOW, WHITE = (4, 20, 56), (0, 56, 147), (255, 204, 0), (255, 255, 255)
+# Khulla Manch theme, sampled from the channel logo: deep teal -> teal field, gold accents, cream text (names kept from the old palette)
+NAVY, BLUE, YELLOW, WHITE = (0, 50, 55), (1, 70, 74), (248, 173, 2), (252, 243, 223)
+LOGO = Path(__file__).resolve().parent.parent / "sources/brand/khulla_manch_logo.png"   # shipped to Kaggle with news_24h/sources
 DEVANAGARI_DIGITS = str.maketrans("0123456789", "०१२३४५६७८९")
 STINGS = ("intro_sting", "segment_sting", "outro_sting")
 BEDS = {   # bpm, chords (MIDI), kick on 1 and 3
@@ -83,16 +85,24 @@ def gradient(size, top, bottom):
 
 
 def wordmark(size):
+    """Channel bug, as in the logo: cream KHULLA MANCH on deep teal over a gold rule."""
     f = font(size, True, latin=True)
-    pad, h = size // 3, int(size * 1.5)
-    wa, wb = int(f.getlength(BRAND[0])), int(f.getlength(BRAND[1]))
-    img = Image.new("RGBA", (wa + wb + 4 * pad, h), (0, 0, 0, 0))
+    text, pad, h = " ".join(BRAND), size // 3, int(size * 1.5)
+    rule = max(2, size // 9)
+    w = int(f.getlength(text)) + 2 * pad
+    img = Image.new("RGBA", (w, h), (*NAVY, 255))
     d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, wa + 2 * pad, h], fill=BLUE)
-    d.rectangle([wa + 2 * pad, 0, wa + wb + 4 * pad, h], fill=YELLOW)
-    d.text((pad, h // 2), BRAND[0], font=f, fill=WHITE, anchor="lm")
-    d.text((wa + 3 * pad, h // 2), BRAND[1], font=f, fill=NAVY, anchor="lm")
+    d.text((pad, (h - rule) // 2), text, font=f, fill=WHITE, anchor="lm")
+    d.rectangle([pad, h - rule - pad // 2, w - pad, h - pad // 2], fill=YELLOW)
     return img
+
+
+def logo(height):
+    """The channel logo (emblem + name + gold rule) on transparency; None when the asset is missing."""
+    if not LOGO.is_file():
+        return None
+    img = Image.open(LOGO).convert("RGBA")
+    return img.resize((round(img.width * height / img.height), height), Image.LANCZOS)
 
 
 def big_size():
@@ -109,7 +119,7 @@ def brand_background(path):
         d.polygon([(x, bh), (x + bh, 0), (x + bh + bw // 28, 0), (x + bw // 28, bh)], fill=(255, 255, 255, 10 + 6 * (i % 2)))
     d.rectangle([0, bh - 18 * SUPER, bw, bh], fill=(*YELLOW, 200))
     mark = wordmark(150 * SUPER)
-    mark.putalpha(mark.getchannel("A").point(lambda a: a * 18 // 255))
+    mark.putalpha(mark.getchannel("A").point(lambda a: a * 9 // 255))   # faint: the open card shows the real logo over it
     layer.alpha_composite(mark, ((bw - mark.width) // 2, (bh - mark.height) // 2))
     img.alpha_composite(layer)
     img.convert("RGB").save(path)
@@ -216,12 +226,18 @@ def title_card(title, subtitle, path, mark=False):
     """Bumper / open / close: wordmark or segment name, a yellow rule and a subtitle."""
     def paint(d):
         y = H // 2 - 80
-        if mark:
+        emblem = logo(470) if mark else None
+        if emblem:   # the full logo carries its own gold rule; logo + subtitle centred as one block
+            top = (H - emblem.height - 110) // 2
+            d._image.paste(emblem, ((W - emblem.width) // 2, top), emblem)
+            y = top + emblem.height - 50
+        elif mark:
             img = wordmark(110)
             d._image.paste(img, ((W - img.width) // 2, y - img.height + 40), img)
         else:
             d.text((W // 2, y), title, font=font(110, True), fill=WHITE, anchor="ms")
-        d.rectangle([W // 2 - 180, y + 40, W // 2 + 180, y + 50], fill=YELLOW)
+        if not emblem:
+            d.rectangle([W // 2 - 180, y + 40, W // 2 + 180, y + 50], fill=YELLOW)
         if subtitle:
             d.text((W // 2, y + 90), subtitle, font=font(50), fill=YELLOW, anchor="mt")
     return text_layer(paint, path)

@@ -16,12 +16,12 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
 SCHEMA = HERE / "sources/segments_schema.json"
-CHANNEL_NE = "खुल्लामञ्च डेली"   # Khullamunch Daily, as the anchor says it
-TARGET_WORDS = 2100            # ~16 min at the contract's 2.2 words/s; inside the 10-20 min window
+CHANNEL_NE = "खुल्ला मञ्च"     # Khulla Manch, as the anchor says it (channel logo)
+TARGET_WORDS = 1500            # ~15.6 min at the voice's measured 1.6 words/s; inside the 10-20 min window
 BEAT_WORDS = (40, 95)          # per story beat, scaled by how many stories the day has
 SOURCE_CHARS = 4500            # article text handed to the writer
 THIN_WORDS = 60                # below this the source is a headline/summary only: one short beat, no padding
-WORDS_PER_SEC = 2.2
+WORDS_PER_SEC = 1.6            # measured: 2,392 words voiced in 1,492 s (daily-2026-12-07); 2.2 under-estimated by 37%
 DEVANAGARI_DIGITS = str.maketrans("0123456789", "०१२३४५६७८९")
 ASCII_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 SINGLE_SOURCE_LEAD = "प्रारम्भिक समाचार अनुसार,"
