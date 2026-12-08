@@ -12,3 +12,4 @@
 | 2026-12-01T07:53:27.495233+00:00 | audit_run | INTENDED_NOT_DONE | Produce DAILY_BRIEF_NE.md | DAILY_BRIEF_NE.md missing or empty | Rerun the news-desk agent |
 | 2026-12-01T07:53:27.495978+00:00 | audit_run | INTENDED_NOT_DONE | Produce production/narration_script_ne.txt | production/narration_script_ne.txt missing or empty | Rerun the news-desk agent |
 | 2026-12-01T07:53:27.496403+00:00 | audit_run | INTENDED_NOT_DONE | Produce production/storyboard.json | production/storyboard.json missing or empty | Rerun the news-desk agent |
+| 2026-12-03T19:27:08.260007+00:00 | render | WARNING | BEAT_10 B-roll clip clip-0970caac… (youtube Kc0FyT76FWg 0:10-0:40) | Clip is audio-only (2.9 s, no video stream); ffmpeg render failed on Kaggle run v7 | Renderer shows the beat's title card for audio-only clips; harvester now rejects audio-only downloads |

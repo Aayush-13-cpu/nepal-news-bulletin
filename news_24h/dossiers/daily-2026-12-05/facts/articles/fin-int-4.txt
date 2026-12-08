@@ -1,21 +1,14 @@
-Militants take hostages at Barrick mining project in Pakistan
-https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269
+China-linked hackers behind AI-powered breaches at US agencies, NYT reports
+https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924
 
-ISLAMABAD, Dec 5 (Reuters) - Militants attacked a camp at Barrick Mining’s Reko Diq copper-gold project in Pakistan’s Balochistan province and took several people hostage, including foreign nationals, the province’s chief minister, Sarfraz Bugti, said on Saturday.
-Pakistani security forces launched an operation to free the hostages, Bugti said in a social media post. "Operation is ongoing by security forces for safe release of the hostages," he said.
-The statement did not specify the number or nationalities of the hostages or whether anyone had been killed or injured. A military official said there were no civilian or foreign casualties. The militants are holding three or four hostages, the official said, speaking on the condition of anonymity.
-Canada-based Barrick Mining confirmed an attack at its Reko Diq project in Pakistan and said it was working closely with local authorities to respond.
-"The safety of our people is our utmost priority," the company said.
-The Reko Diq project is located in Balochistan’s Chagai district, near Pakistan’s borders with Afghanistan and Iran. Reko Diq is one of the world’s largest undeveloped copper-gold deposits. Barrick operates the project and owns 50%, while three Pakistani state-owned companies hold 25% between them and the Balochistan government holds the rest.
-Islamabad sees the mine as a major future source of export earnings. The project is not yet in production.
-The government said the attack was carried out by militants linked to the Baloch Liberation Army, which it accused of acting as a proxy for India.
-India’s Ministry of External Affairs did not immediately respond to a request for comment.
-Pakistan has repeatedly accused India of backing separatist militants in Balochistan, allegations that New Delhi denies. The two nuclear-armed neighbours have traded accusations of supporting militancy on each other’s soil.
-Earlier this year, at least nine people ‌were killed when gunmen attacked National Resources’ copper and gold project in Balochistan, local authorities had said.
-Balochistan is a mineral-rich, restive region in southwestern Pakistan. It has faced a decades-long insurgency by separatist militants who accuse Pakistan’s central government of exploiting the province’s resources. The region, home to mining projects and Chinese investments, has been the scene of repeated attacks on security forces and foreign nationals.
-Barrick Mining had already slowed development at Reko Diq and extended its review of it until mid-2027, citing worsening security in Pakistan and the region.
-Is B a bargain right now?
-The fastest way to find out is looking at our Fair Value estimate. It runs 17 proven valuation models on B and gives you one number, plus the upside or downside against today’s price. 
-Do the same for thousands of other stocks and you stop guessing which ones are already priced for perfection. 
-370,000+ investors rely on powerful InvestingPro tools from Investing.com to validate their trading ideas. 
-Full access now 55% off during our extended Cyber Monday sale.
+Dec 5 (Reuters) - Hackers tied to China are suspected of using advanced AI tools to carry out previously reported breaches at several US government agencies, including sensitive networks used by the CIA and FBI, the New York Times reported on Friday, citing US officials.
+The attacks involved an AI-powered hacking tool called Artex, which can automate cyberattacks and allow hackers to target multiple organizations in rapid succession, the Times report said. It is the latest sign that state-backed hackers are leveraging AI systems to boost their spy campaigns.
+Western officials and cybersecurity companies routinely accuse Chinese hackers of being behind wide-ranging cyberespionage campaigns, allegations Beijing denies. China-affiliated hackers posed the biggest espionage threat to technology companies over the past year, cybersecurity firm CrowdStrike had said in June.
+The White House and the Chinese Embassy in Washington did not immediately respond to Reuters’ requests for comment. The Cybersecurity and Infrastructure Security Agency (CISA) and the FBI declined to comment.
+Bennie Thompson, the top Democrat on the US House of Representatives’ Committee on Homeland Security, said that the news was "a call to action," calling on the administration to rebuild CISA, which has been depleted by job cuts and has not had a Senate-confirmed leader in nearly two years.
+The intrusions at the CIA and at the FBI were first reported late last month. Attribution of the hacking campaign comes amid increasing anxiety over AI’s effects on cybersecurity in general.
+The US National Security Agency said on Wednesday unspecified discoveries by leading AI companies pose a "significant threat" to encryption, although in a statement it issued with other US agencies it noted that the risk ‌was not immediate and widespread. Cyber defenders are meanwhile facing an onslaught of AI-driven hacking activity, Reuters reported on Monday.
+Anthropic Chief Science Officer Jared Kaplan warned on Friday against allowing AI systems to improve themselves without human oversight, citing uncertainties about the safety of increasingly powerful models. Kaplan also called for independent evaluators to be given access to AI developers’ internal systems to assess their models’ capabilities and safety measures.
+Separately on Friday, the Financial Times reported that Anthropic and OpenAI’s AI models remain vulnerable to sophisticated attacks by Chinese and other state-backed hackers, citing unspecified "security reviews."
+In an email, the RAND Corporation said that the newspaper appeared to be referring to work carried out by the organization in August on securing AI models’ weights. Anthropic said the assessments were made by RAND without the benefit of access to Anthropic systems. Anthropic noted that the company limits what it shares publicly about security controls to make it harder for attackers to exploit them.
+OpenAI did not return a message seeking comment.

@@ -1,19 +1,30 @@
-Surprise 6,000 fall in US jobs in November ahead of Fed rate decision
-https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss
+Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress
+https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss
 
 - Published
-The US unexpectedly shed 6,000 jobs in November while the unemployment rate fell to 4%, according to new data.
-Economists polled by Bloomberg and Reuters had expected the economy to add 90,000 jobs last month.
-Experts said the data painted a complicated picture of the US economy ahead of next week's Federal Reserve meeting.
-The Fed is widely expected to raise interest rates, after holding steady last month despite high inflation.
-In November overall, jobs were added in health care and manufacturing, while jobs were lost in transportation and warehousing and retail trade.
-While the fall in the unemployment rate - from 4.1% in October - was welcomed, experts said the downward revision of the number of jobs added over September and October was a concern.
-The US economy added 78,000 fewer jobs over those two months than previously reported, according to the Bureau of Labor Statistics.
-Kit Rees, investment strategist at Quilter, said that indicated "all might not be as well with the US labour market as was previously thought, in spite of the unemployment rate paradoxically ticking down to 4%".
-She believes the Federal Reserve is still likely to raise interest rates at its final meeting for the year, but Friday's data "clouds what is already a complicated picture and will give some members pause for thought".
-The Fed will be watching the jobs market for any signs of weakness "incredibly closely" from here.
-"For now, hiring is on hold, but so are layoffs, and the Fed will likely be comfortable with that situation going into next week," Rees said.
-Michael Field, chief equity strategist at Morningstar, said while a loss of jobs was not unprecedented, it does show that broader economic uncertainty was influencing business confidence.
-"Today's mixed readings might give the Federal Reserve pause. The US economy is still motoring along, but it's not infallible, and any interest rate hikes will have to be done carefully," he said.
-Over the past 12 months, average hourly earnings increased by 3%.
-With inflation at 3.7%, it means hourly earnings are not keeping pace with price rises - another factor that will make the Fed "less gung ho" about plans to raise interest rates, according to James Bentley, director at Financial Markets Online.
+US President Donald Trump has issued a strong defence of Jensen Huang, the morning after the Nvidia boss was grilled by several lawmakers in Congress.
+He said that after watching Huang's hearing with the Senate banking committee on Thursday, he saw "nothing criminal, certainly", adding "I'd hate to see what would happen to Nvidia without him".
+The president made the comments outside the White House on his way to Arizona to visit a manufacturing plant for chips, which he called "the most powerful weapon in the world".
+His support for Huang clashes with the criticism from lawmakers on Capitol Hill, where senators from across the aisle accused the tech boss of recklessly risking national security.
+Huang's appearance in Congress on Thursday was his second congressional hearing this week, after a private closed-door meeting in the House of Representatives on Tuesday.
+He was summoned by lawmakers to answer questions about his affair with Alice Huang, a suspected Chinese spy, and what role their relationship might have played in China receiving Nvidia's most advanced chips, despite export controls.
+Huang said on Thursday that he did "believe computers are being smuggled with our chips in it", but argued it was a result of the complexity of the supply chain.
+Trump, who intervened to help Huang return to the helm of Nvidia after he resigned over the scandal, continued his defence of Huang, saying: "We have to protect our brilliant people because we don't have too many of them."
+"I would say that I'd like to see the hearings end so he can get back to work," Trump continued, calling Nvidia "one of the most powerful and important companies of the world".
+He said that without the right leader, Nvidia could cease to exist "in a short period of time".
+He reiterated his belief that whoever wins the AI race, which Trump refers to as "super intelligence", wins global dominance, and bragged that the US remains ahead of China.
+Trump's remarks also came as Nvidia shares plunged during early trading on Friday, opening down about 7% before falling further to end the day down 8%.
+The company's shares have had a bruising month or so, with big falls following news of Huang's affairs and his resignation, followed by a surge as he returned as CEO.
+The drop in price before markets closed came after the company delayed the filing of its 10-Q quarterly financial report with the Securities and Exchange Commission, which was due on Friday.
+The notice of the delay also disclosed that Nvidia was still investigating, external Huang over whether his extramarital affair "resulted in any violation of U.S. law or its policies, including its Code of Conduct and Conflict of Interest Policy".
+It also said it was looking into a relationship that a second, now former, top executive had with a sales associate at another firm.
+In the notice Nvidia said it will be reviewing whether there were violations of export control rules as part of the probe.
+The notice said the firm had already identified internal reporting "weaknesses", including that Nvidia "did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top".
+Lawmakers have been unified in their criticism of Huang since the scandal, with critics coming from both sides of the aisle on Thursday.
+Republican Senator John Kennedy asked Huang, "do you think you can land on the sun if you go at night", emphasising his incredulity and drawing chuckles from the room.
+Democratic Senator Raphael Warnock told Huang he should "resign for good".
+Despite the multiple hearings this week, lawmakers have repeatedly said this is not the end of their questioning for Huang and others possibly implicated in the perceived national security threat.
+Huang is scheduled to appear again next week in another private meeting with the House intelligence committee.
+And at the end of the Senate hearing, the committee agreed to subpoena Commerce Secretary Howard Lutnick if he did not appear to testify on 17 December, as scheduled.
+The committee also said it had plans to subpoena the entire board at Nvidia, to learn what led to their decision to reinstate Huang after supporting his resignation.
+With additional reporting from Rachel Clun

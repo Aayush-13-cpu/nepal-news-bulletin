@@ -1,16 +1,10 @@
-Cheniere Energy, Roivant Sciences set to join S&P 500 in quarterly rebalance
-https://www.investing.com/news/stock-market-news/cheniere-energy-roivant-sciences-set-to-join-sp-500-in-quarterly-rebalance-5068266
+TSMC says it has not increased investment in Arizona factory
+https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464
 
-Investing.com -- Cheniere Energy Inc (NYSE:LNG) shares climbed 4.7% in after-hours trading Friday following an announcement from S&P Dow Jones Indices that the liquefied natural gas producer will join the S&P 500 later this month. Roivant Sciences Ltd (NASDAQ:ROIV), which is also set to enter the benchmark index, saw its shares trade little changed after the bell.
-The changes will take effect prior to the market open on Monday, December 21, coinciding with the index provider’s quarterly rebalance. Inclusion in the S&P 500 typically serves as a meaningful liquidity catalyst, as passive index-tracking funds and benchmarked institutional managers must purchase shares to mirror the updated index weightings.
-To make room for Cheniere Energy and Roivant Sciences, S&P Dow Jones Indices will remove Alexandria Real Estate Equities Inc (NYSE:ARE) and The Mosaic Company (NYSE:MOS) from the large-cap benchmark. Both outgoing constituents will transition directly into the S&P SmallCap 600, reflecting adjustments aimed at keeping each tier aligned with its respective market capitalization range.
-In after-hours trading, Alexandria Real Estate Equities declined 2.2% and Mosaic edged down 0.6%. Meanwhile, Roivant Sciences will vacate its spot in the S&P MidCap 400 to accommodate its promotion, opening a slot for Life Time Group Holdings Inc (NYSE:LTH).
-Life Time Group Holdings, whose shares rose 1.3% after hours, will move up from the S&P SmallCap 600 alongside TG Therapeutics Inc (NASDAQ:TGTX), which ticked higher by 0.2%. TG Therapeutics will replace Whirlpool Corporation (NYSE:WHR) in the mid-cap index as the appliance maker shifts down to the S&P SmallCap 600.
-The broader S&P SmallCap 600 reconstitution will also usher in five additional companies: Americold Realty Trust Inc (NYSE:COLD), Garrett Motion Inc (NASDAQ:GTX), Magnite Inc (NASDAQ:MGNI), Caredx Inc (NASDAQ:CDNA), and Figure Technology Solutions Ltd (NASDAQ:FIGR). Shares of those incoming small-cap constituents advanced in extended trading, led by Garrett Motion with a 4.8% gain, CareDx at 3.4%, Americold at 3.3%, and both Magnite and Figure Technology Solutions up 2.5%.
-Conversely, five companies deemed no longer representative of the small-cap market space will exit the S&P SmallCap 600 on December 21. QuidelOrtho Corp (NASDAQ:QDEL) fell 4.2% after hours, FMC Corporation (NYSE:FMC) dropped 1.7%, Agnt Inc (NASDAQ:AGNT) slid 1.6%, and Koppers Holdings Inc (NYSE:KOP) declined 1.2%, while Navient Holdings, Inc (NASDAQ:NAVI) will also be removed.
-Should you enter a trade in WHR right now?
-Get a plan for WHR before you enter. Swing trading WHR means hours spent flipping through daily and weekly charts, then days second-guessing the plan once you're in. 
-WarrenAI chart analysis gives you a trading plan for WHR in under 60 seconds. It reads multiple timeframes, indicators, patterns, news and fundamental data, and hands you setups with entry, stop-loss and profit targets. 
-Ask twice, get the same plan. Then it helps you stick to it. 
-Set the suggested alerts and you'll know when WHR hits your levels, without watching the screen all week. 
-Now 55% off for a limited time.
+SAN FRANCISCO, Dec 4 (Reuters) - Taiwan’s TSMC said it had not increased an investment in a chip production campus in Arizona, clarifying that the $100 billion figure announced by its chairman, CC Wei, was part of a previously disclosed total investment of $265 billion.
+Wei was joined by US President Donald Trump at a groundbreaking ceremony for the fifth phase of the campus earlier on Friday. After Wei announced that TSMC was investing an additional $100 billion in the project, Trump said that took the Taiwan company’s total investment to $365 billion.
+A spokesperson for TSMC subsequently told Reuters that Wei had previously mentioned the $100 billion investment during the Taiwanese chip contractor’s July earnings call.
+"TSMC’s official investment in Arizona remains US$265 billion," the company said in an email to Reuters.
+Responding to an email from Reuters seeking clarification on the difference between Trump’s and TSMC’s announcements, a White House official reaffirmed the $365 billion total.
+Including existing and planned projects, TSMC’s Arizona operations will comprise 12 chip fabrication and packaging facilities, as well as a research and development center.
+Building of the Phoenix campus is expected to generate 40,000 construction jobs, and the new facility should create 18,000 new jobs at TSMC, such as for technicians and engineers, and 20,000 indirect jobs, Wei said.
