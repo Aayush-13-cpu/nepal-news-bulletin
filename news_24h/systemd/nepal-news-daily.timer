@@ -1,10 +1,11 @@
 [Unit]
-Description=Run the Nepal daily news bulletin at 05:00 NPT
+Description=Build the Nepal daily news bulletin overnight (21:00 NPT) for the 05:00 upload
 
 [Timer]
-# 05:00 NPT: closes a full Nepali news day plus overnight Wall Street / European football; bulletin ready before the 6-8 AM audience
-OnCalendar=*-*-* 05:00:00 Asia/Kathmandu
-# machine asleep at 05:00 -> run on next wake/boot
+# 21:00 NPT: the Nepali news day is closed; scrape + desk take ~45 min, the Kaggle GPU queue + render 1.5-6 h,
+# so the MP4 is ready for the 05:00 upload (the dossier is named for that morning, see run_daily_news.sh)
+OnCalendar=*-*-* 21:00:00 Asia/Kathmandu
+# machine asleep at 21:00 -> run on next wake/boot (a run before 16:00 NPT names that same day)
 Persistent=true
 
 [Install]

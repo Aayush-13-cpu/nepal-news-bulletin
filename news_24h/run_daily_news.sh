@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 PROJECT_DIR=$(dirname -- "$ROOT_DIR")
 HOURS=${HOURS:-24}
-DATE=$(TZ=Asia/Kathmandu date +%Y-%m-%d)
+DATE=$(TZ=Asia/Kathmandu date -d '+8 hours' +%Y-%m-%d)   # the broadcast morning: a 21:00 run makes tomorrow's bulletin
 DOSSIER_DIR="$ROOT_DIR/dossiers/daily-$DATE"
 mkdir -p "$DOSSIER_DIR"/{documents,images,clips,facts,production} "$PROJECT_DIR/logs"
 LOG_FILE="$PROJECT_DIR/logs/daily-${DATE}_$(date -u +%Y%m%dT%H%M%SZ)_$$.log"

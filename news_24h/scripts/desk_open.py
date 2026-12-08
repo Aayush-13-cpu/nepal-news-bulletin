@@ -135,7 +135,9 @@ def plan(dossier):
     budget(beats, tasks)
     render_pdf_pages(dossier, beats)
     social = {f"{b['segment']}/{b['scope']}": b["social_posts"] for b in data["buckets"] if b["social_posts"]}
-    out = {"generated_at_npt": data["generated_at_npt"], "window": data["window"], "beats": beats, "tasks": tasks, "social": social}
+    day = re.search(r"\d{4}-\d{2}-\d{2}", dossier.name)   # the broadcast morning (run_daily_news.sh), not the scrape time
+    out = {"generated_at_npt": data["generated_at_npt"], "broadcast_date": day.group(0) if day else data["generated_at_npt"][:10],
+           "window": data["window"], "beats": beats, "tasks": tasks, "social": social}
     (dossier / "production").mkdir(parents=True, exist_ok=True)
     (dossier / "production/plan.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Plan: {len(beats)} beats, {len(tasks)} stories, ~{tasks[0]['words_per_beat'] if tasks else 0} words per story beat")
@@ -276,7 +278,7 @@ def bs_date(iso):
 def compose(plan_data, written, schema):
     labels = {k: v["label_ne"] for k, v in schema["segments"].items()}
     top = sorted((t for t in plan_data["tasks"] if t["story_id"] in written), key=lambda t: -t["velocity"])[:3]
-    intro = (f"नमस्कार, {CHANNEL_NE} मा तपाईंलाई स्वागत छ। आज वि.सं. {bs_date(plan_data['generated_at_npt'])}। "
+    intro = (f"नमस्कार, {CHANNEL_NE} मा तपाईंलाई स्वागत छ। आज वि.सं. {bs_date(plan_data.get('broadcast_date', plan_data['generated_at_npt']))}। "
              "आजका मुख्य समाचार: " + " ".join(written[t["story_id"]]["headline_ne"].rstrip("।") + "।" for t in top))
     board = []
     for b in plan_data["beats"]:
@@ -305,7 +307,7 @@ def compose(plan_data, written, schema):
 
 def brief_md(plan_data, written, schema):
     labels = {k: (v["label_ne"], {s: v["scopes"][s]["label_ne"] for s in v["scopes"]}) for k, v in schema["segments"].items()}
-    lines = [f"# दैनिक समाचार सार — वि.सं. {bs_date(plan_data['generated_at_npt'])}", ""]
+    lines = [f"# दैनिक समाचार सार — वि.सं. {bs_date(plan_data.get('broadcast_date', plan_data['generated_at_npt']))}", ""]
     for segment in schema["segment_order"]:
         lines += [f"## {labels[segment][0]}", ""]
         for scope in schema["scope_order"]:
