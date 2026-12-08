@@ -31,6 +31,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H, FPS, SR = 1920, 1080, 25, 48000
+TICKER_LABEL, AI_NOTICE, AI_NOTICE_SECS = "मुख्य समाचार", "एआई आवाज", 10.0
 TARGET_LUFS, TRUE_PEAK_DBTP = -14, -1
 SUPER = 2                            # camera moves are cropped at 2x and scaled down: half-pixel steps, no stutter
 WIPE_IN, WIPE_OUT, XFADE = 0.45, 0.35, 0.4
@@ -252,6 +253,24 @@ def subtitle_card(text, path):
     return text_layer(paint, path)
 
 
+def corner_tag(text, y, path):
+    """Small right-aligned tag under the channel chrome: media credit (तस्बिर/भिडियो: outlet) or the AI-voice notice."""
+    def paint(d):
+        f = font(28)
+        tw = int(f.getlength(text))
+        d.rectangle([W - 90 - tw, y, W - 50, y + 46], fill=(*NAVY, 200))
+        d.text((W - 70, y + 23), text, font=f, fill=WHITE, anchor="rm")
+    return text_layer(paint, path)
+
+
+def upcoming(titles, current):
+    """Ticker content for a story: the stories still to come, then the earlier ones; never the one on screen."""
+    if current not in titles:
+        return titles
+    i = titles.index(current)
+    return titles[i + 1:] + titles[:i]
+
+
 def chrome(label, today_ne, path):
     """Channel bug top left, segment and date top right, ticker label bottom left."""
     def paint(d):
@@ -264,8 +283,8 @@ def chrome(label, today_ne, path):
         d.rectangle([W - 90 - tw, 40 + mark.height - 5, W - 50, 40 + mark.height], fill=YELLOW)
         d.text((W - 70, 40 + mark.height // 2), right, font=tag, fill=WHITE, anchor="rm")
         lab = font(32, True)
-        d.rectangle([0, H - 64, int(lab.getlength("ताजा समाचार")) + 60, H], fill=YELLOW)
-        d.text((30, H - 32), "ताजा समाचार", font=lab, fill=NAVY, anchor="lm")
+        d.rectangle([0, H - 64, int(lab.getlength(TICKER_LABEL)) + 60, H], fill=YELLOW)
+        d.text((30, H - 32), TICKER_LABEL, font=lab, fill=NAVY, anchor="lm")
     return text_layer(paint, path)
 
 
@@ -663,8 +682,12 @@ def render(dossier):
         wipe_panel(panel)
         titles = list(dict.fromkeys(b["lower_third_title_ne"] for b in board
                                     if b["visual_type"] != "SEGMENT_BUMPER" and b.get("lower_third_title_ne")))
-        strip = work / "ticker.png"
-        ticker = (strip, ticker_strip(titles, strip))
+        tickers = {}
+        def ticker_for(title):                                # one strip per story; the wipe between stories hides the change
+            if title not in tickers:
+                strip = work / f"ticker_{len(tickers)}.png"
+                tickers[title] = (strip, ticker_strip(upcoming(titles, title) or titles, strip))
+            return tickers[title]
         stills, segments, jobs = {}, [], []
         pool = ThreadPoolExecutor(max(1, (os.cpu_count() or 2) // 2))   # one filter graph is mostly single-threaded
         story_beats = [(b, picture(b, files, dossier, work, stills)) for b in board]
@@ -677,9 +700,14 @@ def render(dossier):
             png = lambda tag: work / f"{beat['beat_id']}_{tag}.png"
             kind, still = beat["visual_type"], story_beats[n][1]
             shots, items, chrome_png, show_ticker = [(0.0, bg)], [], None, True
-            if beat["segment"] == "open":
+            if beat["segment"] == "open" or beat.get("role") == "recap":
                 show_ticker = False
-                items.append((png("mark"), title_card("", TAGLINE_NE, png("mark"), mark=True), 0.95, cuts[1] - 0.1 if len(parts) > 1 else secs, "up"))
+                first_end = cuts[1] - 0.1 if len(parts) > 1 else secs
+                if beat["segment"] == "open":
+                    items.append((png("mark"), title_card("", TAGLINE_NE, png("mark"), mark=True), 0.95, first_end, "up"))
+                    items.append((png("ai"), corner_tag(AI_NOTICE, 40, png("ai")), 0.5, min(secs, AI_NOTICE_SECS), None))
+                else:
+                    items.append((png("mark"), title_card(beat.get("lower_third_title_ne") or "मुख्य समाचार", today_ne, png("mark")), 0.15, first_end, "up"))
                 for k, text in enumerate(parts[1:], 1):       # each headline over its own story's picture
                     words = tokens(text)
                     best = max(((len(words & tokens(b["narration_text_ne"])), pic) for b, pic in story_beats if pic and b is not beat),
@@ -716,11 +744,16 @@ def render(dossier):
                 chrome(label, today_ne, chrome_png)
                 prev_title = board[n - 1].get("lower_third_title_ne") if n else None
                 fresh = p["wipe_in"] or prev_title != beat.get("lower_third_title_ne")
+                outlet = re.sub(r"^स्रोत:\s*", "", beat.get("lower_third_source_ne", "")).strip()
+                if outlet and kind in ("IMAGE_PAN", "BROLL_CLIP"):   # third-party media is always credited on screen
+                    credit = f"{'भिडियो' if isinstance(still, tuple) else 'तस्बिर'}: {outlet}"
+                    items.append((png("cr"), corner_tag(credit, 110, png("cr")), 0.0, secs, None))
                 if beat.get("lower_third_title_ne"):
                     items.append((png("l3"), lower_third(beat["lower_third_title_ne"], beat.get("lower_third_source_ne", ""), png("l3")),
                                   max(0.0, p["lead"] - 0.1) if fresh else 0.0, secs, "left" if fresh else None))
             seg = work / f"{beat['beat_id']}.mp4"
-            jobs.append(pool.submit(render_segment, shots, items, p, chrome_png, ticker if show_ticker else None, panel, p["run_index"], seg))
+            ticker = ticker_for(beat.get("lower_third_title_ne")) if show_ticker else None
+            jobs.append(pool.submit(render_segment, shots, items, p, chrome_png, ticker, panel, p["run_index"], seg))
             segments.append(seg)
             print(f"  {beat['beat_id']} {kind:<18} {secs:5.1f}s  shots={len(shots)} items={len(items)}", flush=True)
         for job in jobs:

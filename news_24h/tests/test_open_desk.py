@@ -158,6 +158,13 @@ class Render(unittest.TestCase):
     def test_loudness_target_and_true_peak(self):
         import render_bulletin as r
         self.assertEqual((r.TARGET_LUFS, r.TRUE_PEAK_DBTP), (-14, -1))
+    def test_ticker_shows_what_is_coming_never_the_story_on_screen(self):
+        import render_bulletin as r
+        titles = ["क", "ख", "ग", "घ"]
+        self.assertEqual(r.upcoming(titles, "ख"), ["ग", "घ", "क"])
+        self.assertEqual(r.upcoming(titles, "घ"), ["क", "ख", "ग"])
+        self.assertEqual(r.upcoming(titles, "अरू"), titles)            # bumpers and cards keep the full list
+
     def test_has_video_rejects_audio_only_clip(self):
         import subprocess
         import tempfile
