@@ -18,7 +18,7 @@ DAILY_SCHEMA = Path(__file__).resolve().parent.parent / "news_24h/sources/segmen
 ASSETS = (("documents", "documents", "doc"), ("images", "images", "img"), ("clips", "clips", "clip"))
 VISUALS = {"BROLL_CLIP": "clip", "IMAGE_PAN": "img", "DOCUMENT_HIGHLIGHT": "doc", "DATA_CARD": None, "SEGMENT_BUMPER": None}
 AUDIO_CUES = ("intro_sting", "segment_sting", "bed_neutral", "bed_urgent", "bed_sports", "outro_sting")
-BEAT_KEYS = ("beat_id", "segment", "scope", "narration_text_ne", "estimated_duration_sec", "visual_type", "asset_ref",
+BEAT_KEYS = ("beat_id", "segment", "scope", "story_id", "narration_text_ne", "estimated_duration_sec", "visual_type", "asset_ref",
              "lower_third_title_ne", "lower_third_source_ne", "audio_cue")
 def devanagari(value): return isinstance(value, str) and re.search(r"[ऀ-ॿ]", value) is not None
 REPEAT_OVERLAP, REPEAT_CONTAINED, REPEAT_MIN_WORDS = 0.6, 0.9, 15   # 2026-12-01..07 bulletins: different stories reached 0.60 only on 1-sentence boilerplate beats
@@ -61,12 +61,16 @@ def verify_daily(root, full):
         schema = load(DAILY_SCHEMA, errors) or {}
         segments = set(schema.get("segments", {})) | {"open", "close"}
         board = load(root / "production/storyboard.json", errors)
+        clip_contract = root / "facts/clip_matches.json"
+        matches = load(clip_contract, errors) if clip_contract.exists() else None
+        accepted = {(m.get("clip_id"), m.get("story_id")) for m in matches or [] if isinstance(m, dict) and m.get("decision") == "accepted"}
         beat_ids = []
         if board is not None and (not isinstance(board, list) or not board): errors.append("storyboard.json must be a non-empty JSON array")
         for i, beat in enumerate(board if isinstance(board, list) else []):
             label = f"storyboard[{i}]"
             if not isinstance(beat, dict): errors.append(f"{label} is not an object"); continue
-            missing = [k for k in BEAT_KEYS if k not in beat]
+            required_keys = BEAT_KEYS if clip_contract.exists() else tuple(k for k in BEAT_KEYS if k != "story_id")
+            missing = [k for k in required_keys if k not in beat]
             if missing: errors.append(f"{label} missing keys: {', '.join(missing)}"); continue
             visual, ref = beat["visual_type"], beat["asset_ref"]
             if not isinstance(beat["beat_id"], str) or not re.fullmatch(r"BEAT_\d{2,}", beat["beat_id"]): errors.append(f"{label} beat_id must look like BEAT_01")
@@ -84,6 +88,16 @@ def verify_daily(root, full):
                 if VISUALS[visual]: errors.append(f"{label} {visual} needs an asset_ref")
             elif ids.get(ref) is None: errors.append(f"{label} asset_ref {ref!r} not found in any manifest")
             elif VISUALS[visual] and ids[ref] != VISUALS[visual]: errors.append(f"{label} {visual} must reference a {VISUALS[visual]}_id, got {ref}")
+            if clip_contract.exists():
+                if visual == "SEGMENT_BUMPER" and beat.get("story_id") is not None: errors.append(f"{label} bumper story_id must be null")
+                elif visual != "SEGMENT_BUMPER" and not nonempty(beat.get("story_id")): errors.append(f"{label} story_id is required by clip-matching contract")
+                if visual == "BROLL_CLIP" and (ref, beat.get("story_id")) not in accepted: errors.append(f"{label} BROLL_CLIP is not an accepted clip for its story_id")
+        if clip_contract.exists() and isinstance(board, list):
+            total = sum(b.get("estimated_duration_sec", 0) for b in board if isinstance(b, dict) and type(b.get("estimated_duration_sec")) in (int, float))
+            footage = sum(b.get("estimated_duration_sec", 0) for b in board if isinstance(b, dict) and b.get("visual_type") == "BROLL_CLIP")
+            outlet_visuals = sum(b.get("estimated_duration_sec", 0) for b in board if isinstance(b, dict) and b.get("visual_type") in ("BROLL_CLIP", "IMAGE_PAN"))
+            if total and footage / total > .25: errors.append("third-party footage exceeds 25% of estimated duration")
+            if total and outlet_visuals / total > .50: errors.append("footage plus outlet photos exceeds 50% of estimated duration")
         if isinstance(board, list): errors += repeated_stories(board)
         try:
             script = (root / "production/narration_script_ne.txt").read_text(encoding="utf-8")

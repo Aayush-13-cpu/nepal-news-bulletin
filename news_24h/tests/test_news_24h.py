@@ -216,6 +216,73 @@ class VerifyDaily(unittest.TestCase):
             (Path(tmp) / "images/a.jpg").write_bytes(b"changed")
             self.assertEqual(v.main(["verify_dossier.py", "--mode", "daily_assets", tmp]), 1)
 
+    def test_clip_contract_mismatch_and_budget(self):
+        with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()) as out:
+            root = Path(tmp); self.make(root)
+            (root / "clips").mkdir(); (root / "clips/c.mp4").write_bytes(b"clip")
+            clip_id = "clip-" + v.digest(root / "clips/c.mp4")
+            (root / "clips/manifest.json").write_text(json.dumps({"clips": [{"clip_id": clip_id, "filename": "c.mp4", "sha256": clip_id[5:]}]}))
+            board = json.loads((root / "production/storyboard.json").read_text())
+            board[0]["story_id"] = None
+            board[1].update({"story_id": "wrong", "visual_type": "BROLL_CLIP", "asset_ref": clip_id, "estimated_duration_sec": 40})
+            (root / "production/storyboard.json").write_text(json.dumps(board, ensure_ascii=False))
+            (root / "facts").mkdir()
+            (root / "facts/clip_matches.json").write_text(json.dumps([{ "story_id": "right", "clip_id": clip_id, "decision": "accepted"}]))
+            self.assertEqual(v.main(["verify_dossier.py", "--mode", "daily_news", tmp]), 1)
+            self.assertIn("not an accepted clip", out.getvalue())
+
+
+class ClipMatching(unittest.TestCase):
+    def setUp(self):
+        self.story = {"story_id": "road-2", "headline": "Pokhara road accident kills three", "text_excerpt": "Three people died near Pokhara after a bus crash.",
+                      "outlet": "A", "published_npt": "2026-12-01T10:00:00+05:45"}
+
+    def test_wrong_story_similar_headline_rejected(self):
+        video = {"url": "https://youtube.test/x", "title": "Kathmandu road accident kills three", "summary": "A bus crash in Kathmandu", "outlet": "TV"}
+        proof = n.clip_proof(self.story, video, "B", [])
+        self.assertEqual(proof["decision"], "rejected:shared_names")
+
+    def test_archive_rejected_and_article_embed_accepted_without_subtitles(self):
+        archive = n.clip_proof(self.story, {"url": "https://youtube.test/a", "title": "फाइल footage Pokhara accident", "outlet": "TV"}, "A")
+        embed = n.clip_proof(self.story, {"url": "https://youtube.test/e", "title": "", "outlet": "A"}, "A")
+        self.assertEqual(archive["decision"], "rejected:archive")
+        self.assertEqual(embed["decision"], "accepted")
+
+    def test_common_words_are_not_names(self):
+        common = n.common_tokens(["सरकारले बजेट पारित गरेको छ", "सरकारले नयाँ नियम गरेको", "सरकारले कर घटाएको गरेको", "सरकारले भन्यो गरेको"])
+        self.assertEqual(common, frozenset({"सरकारले", "गरेको"}))
+        story = {**self.story, "headline": "सरकारले पोखरामा बजेट गरेको", "text_excerpt": ""}
+        video = {"url": "https://youtube.test/x", "title": "सरकारले काठमाडौंमा कर गरेको", "outlet": "TV"}
+        self.assertEqual(n.clip_proof(story, video, "B", common=common)["decision"], "rejected:fuzz")
+
+    def test_harvest_ignores_clip_ok_false_and_needs_two_transcript_hits(self):
+        import tempfile
+        from datetime import datetime
+        when = datetime.fromisoformat(self.story["published_npt"])
+        meta = {"url": "https://youtube.test/v", "title": "Pokhara bus crash Seti bridge three killed", "summary": "Pokhara Seti bridge bus crash",
+                "outlet": "TV", "published": when}
+        story = {**self.story, "headline": "Pokhara bus crash near Seti bridge kills three", "_videos": []}
+        with tempfile.TemporaryDirectory() as tmp:
+            vtt = Path(tmp) / "v.vtt"
+            vtt.write_text("WEBVTT\n\n00:00:20.000 --> 00:00:22.000\nthe Seti bridge in Pokhara\n")
+            for ok, expect_clip in ((False, False), (True, True)):
+                bucket = {"stories": [story], "broll_clips": [], "_seconds": 0, "segment": "political", "scope": "national"}
+                with mock.patch.object(n.mh, "subs", return_value=[vtt]) as subs, mock.patch.object(n.mh, "clip", return_value="clip-1") as clip, \
+                        mock.patch.object(n, "log"):
+                    rows = n.harvest_clip(Path(tmp), bucket, [{**meta, "clip_ok": ok}], "20261130")
+                self.assertEqual(clip.called, expect_clip)
+                if ok:
+                    self.assertEqual(rows[0]["decision"], "accepted")
+                    self.assertEqual(clip.call_args[0][1].start, "5")      # cue at 0:20 -> window 5..35
+                    self.assertEqual(bucket["broll_clips"][0]["matched_story_id"], "road-2")
+                else:
+                    self.assertFalse(subs.called)
+            vtt.write_text("WEBVTT\n\n00:00:20.000 --> 00:00:22.000\nweather today\n")   # transcript does not name the story
+            bucket = {"stories": [story], "broll_clips": [], "_seconds": 0, "segment": "political", "scope": "national"}
+            with mock.patch.object(n.mh, "subs", return_value=[vtt]), mock.patch.object(n.mh, "clip") as clip, mock.patch.object(n, "log"):
+                rows = n.harvest_clip(Path(tmp), bucket, [{**meta, "clip_ok": True}], "20261130")
+            self.assertFalse(clip.called)
+            self.assertEqual(rows[0]["decision"], "rejected:transcript")
 
 if __name__ == "__main__":
     unittest.main()

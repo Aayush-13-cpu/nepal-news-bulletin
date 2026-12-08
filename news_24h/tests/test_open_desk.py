@@ -85,7 +85,7 @@ class Guards(unittest.TestCase):
         d.budget(beats, tasks)
         plan_data = {"beats": beats, "tasks": tasks, "social": {}, "generated_at_npt": "2026-12-01T05:00:00+05:45"}
         board = d.compose(plan_data, {"p1": GOOD}, SCHEMA)
-        self.assertEqual(set(board[0]), {"beat_id", "segment", "scope", "narration_text_ne", "estimated_duration_sec", "visual_type",
+        self.assertEqual(set(board[0]), {"beat_id", "segment", "scope", "story_id", "narration_text_ne", "estimated_duration_sec", "visual_type",
                                          "asset_ref", "lower_third_title_ne", "lower_third_source_ne", "audio_cue"})
         self.assertIn("२०८३ मंसिर १५", board[0]["narration_text_ne"])
         self.assertNotRegex("".join(b["narration_text_ne"] for b in board), r"[0-9]")   # spoken digits are Devanagari

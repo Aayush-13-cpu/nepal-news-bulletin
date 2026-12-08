@@ -249,9 +249,31 @@ def clip(dossier, job):
         return row["clip_id"]
 
 
+def subs(dossier, job):
+    """Fetch auto subtitles only; these are derived matching evidence, never clip assets."""
+    tool = shutil.which("yt-dlp", path=f"{ROOT / '.venv/bin'}:{os.environ.get('PATH', '')}")
+    if not tool:
+        raise ValueError("yt-dlp not installed")
+    out = dossier / "facts/subs"
+    out.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        cmd = [tool, "--no-playlist", "--ignore-errors", "--retries", "5", "--skip-download",
+               "--write-auto-subs", "--sub-langs", "en,ne", "--output", str(Path(tmp) / "%(id)s.%(ext)s"), job.url]
+        run = subprocess.run(cmd, capture_output=True, text=True, timeout=CLIP_TIMEOUT_S)
+        files = sorted(list(Path(tmp).glob("*.vtt")) + list(Path(tmp).glob("*.srt")))
+        if run.returncode or not files:
+            raise ValueError(f"yt-dlp subtitles failed: {(run.stderr.strip() or run.stdout.strip())[-500:]}")
+        saved = []
+        for path in files:
+            target = out / path.name
+            shutil.copyfile(path, target)
+            saved.append(target)
+        return saved
+
+
 # ---------- batch queue ----------
 
-COMMANDS = {"doc": doc, "image": image, "screenshot": screenshot, "clip": clip}
+COMMANDS = {"doc": doc, "image": image, "screenshot": screenshot, "clip": clip, "subs": subs}
 
 
 def job_key(job):
@@ -322,6 +344,8 @@ def main():
     p = sub.add_parser("clip", help=f"download a <= {MAX_CLIP_SECONDS}s video clip into clips/")
     p.add_argument("dossier_dir", type=Path); p.add_argument("--url", required=True)
     p.add_argument("--start", required=True); p.add_argument("--end", required=True)
+    p = sub.add_parser("subs", help="download auto-subtitles only into facts/subs/")
+    p.add_argument("dossier_dir", type=Path); p.add_argument("--url", required=True)
     p = sub.add_parser("batch", help="resumable queue; state checkpointed in <dossier>/scrape_queue.json")
     p.add_argument("dossier_dir", type=Path); p.add_argument("urls_file", type=Path)
     p.add_argument("--kind", choices=sorted(COMMANDS), default="doc", help="default kind for bare URLs")

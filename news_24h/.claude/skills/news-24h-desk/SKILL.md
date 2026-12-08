@@ -9,7 +9,7 @@ description: Turn a daily dossier's facts/breaking_24h_segmented.json into the N
 
 - `<dossier>/facts/breaking_24h_segmented.json`: `buckets[]` in broadcast order (political → economical → financial → sports, each national → international). Each bucket has `segment`, `scope`, `segment_label_ne`, `scope_label_ne`, `stories[]` and `broll_clips[]`.
 - Story fields: `story_id`, `headline`, `lang`, `outlet`, `tier` (1 official, 2 analysis, 3 wire), `published_npt`, `outlet_count`, `corroborating_outlets`, `official_tier1`, `single_source_tier3`, `text_excerpt`, `text_file` (full article text, relative to the dossier), `img_ids`, `doc_ids`, `related[]`.
-- `broll_clips[]`: `clip_id`, `matched_story_id`, `match` (`story_embed` = the video is about that story; `bucket_topic` = generic topical B-roll).
+- `broll_clips[]`: `clip_id`, `matched_story_id`, `match`; every entry is a strictly story-matched accepted clip.
 - `social_posts[]` (up to 5 per bucket, newest first): `text`, `url`, `outlet`, `published_npt`. Public social-media posts (Bluesky), unverified.
 - Manifests: `images/manifest.json`, `documents/manifest.json`, `clips/manifest.json`. **Never edit them.**
 
@@ -58,6 +58,7 @@ A JSON array of beats in playback order. Every beat has exactly these keys:
 | `beat_id` | `"BEAT_01"`, `"BEAT_02"`, … (2+ digits, sequential) |
 | `segment` | `political` \| `economical` \| `financial` \| `sports`, or `open` / `close` for the opening and closing bumpers |
 | `scope` | `national` \| `international`; `null` only on `SEGMENT_BUMPER` beats |
+| `story_id` | source story id; `null` on `SEGMENT_BUMPER` beats |
 | `narration_text_ne` | the spoken Nepali for this beat (Devanagari, no URL) |
 | `estimated_duration_sec` | number > 0: Nepali words ÷ 1.6 (the voice's measured pace), rounded to 0.5, at least 3 |
 | `visual_type` | `BROLL_CLIP` \| `IMAGE_PAN` \| `DOCUMENT_HIGHLIGHT` \| `DATA_CARD` \| `SEGMENT_BUMPER` |
@@ -68,7 +69,7 @@ A JSON array of beats in playback order. Every beat has exactly these keys:
 
 Beat plan:
 1. `BEAT_01`: `segment: "open"`, `SEGMENT_BUMPER`, `intro_sting`, a greeting that names the channel (`खुल्ला मञ्च`) plus the 3 top headlines of the day.
-2. Per non-empty segment: one `SEGMENT_BUMPER` (`scope: null`, `segment_sting`), then per story 1–2 beats. Visual priority: a `story_embed` clip for that story → `BROLL_CLIP`; else its first `img_id` → `IMAGE_PAN`; else its first `doc_id` → `DOCUMENT_HIGHLIGHT`; else `DATA_CARD` with `null`. A `bucket_topic` clip may be used at most once per bucket, on a second beat of its `matched_story_id`. Official notices with a `doc_id` get a second `DOCUMENT_HIGHLIGHT` beat.
+2. Per non-empty segment: one `SEGMENT_BUMPER` (`scope: null`, `story_id: null`, `segment_sting`), then per story 1–2 beats. Visual priority: an accepted clip for that exact story → `BROLL_CLIP`; else its first `img_id` → `IMAGE_PAN`; else its first `doc_id` → `DOCUMENT_HIGHLIGHT`; else `DATA_CARD` with `null`. Official notices with a `doc_id` get a second `DOCUMENT_HIGHLIGHT` beat.
 3. Audio: `bed_sports` for sports, `bed_urgent` for Tier-1 or `outlet_count >= 3` stories, otherwise `bed_neutral`.
 4. Last beat: `segment: "close"`, `SEGMENT_BUMPER`, `outro_sting`, a sign-off that names the channel (`खुल्ला मञ्च`).
 5. Length: the bulletin runs **10–20 minutes**, so the sum of `estimated_duration_sec` must be 600–1200 (about 960–1,900 Nepali words; at 2,392 words the 2026-12-07 bulletin ran 25 minutes). Cover every story in the JSON except the repeats dropped above; give each story 2 beats of 3–5 sentences drawn from its `text_excerpt` / `text_file` (context, what happened, who said what, what comes next — all from the input). If the input is too thin to reach 600 s without inventing, stop at what the facts support and say so in your final message; never pad with invented detail.
