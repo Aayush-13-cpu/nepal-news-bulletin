@@ -28,6 +28,43 @@ ATTEMPTS = 3
 BATCH = 6
 
 
+# Nepali 0-99 are irregular words, so a table; TTS reads raw numerals (२०८३, ८.७, ५%) unreliably, the words it reads as spoken Nepali.
+UNITS = ("शून्य एक दुई तीन चार पाँच छ सात आठ नौ दश एघार बाह्र तेह्र चौध पन्ध्र सोह्र सत्र अठार उन्नाइस बीस एक्काइस बाइस तेइस चौबीस "
+         "पच्चीस छब्बीस सत्ताइस अट्ठाइस उनन्तीस तीस एकतीस बत्तीस तेत्तीस चौँतीस पैँतीस छत्तीस सैँतीस अठतीस उनन्चालीस चालीस एकचालीस "
+         "बयालीस त्रिचालीस चवालीस पैँतालीस छयालीस सतचालीस अठचालीस उनन्चास पचास एकाउन्न बाउन्न त्रिपन्न चवन्न पचपन्न छपन्न सन्ताउन्न "
+         "अन्ठाउन्न उनन्साठी साठी एकसट्ठी बयसट्ठी त्रिसट्ठी चौंसट्ठी पैंसट्ठी छयसट्ठी सतसट्ठी अठसट्ठी उनन्सत्तरी सत्तरी एकहत्तर बहत्तर "
+         "त्रिहत्तर चौहत्तर पचहत्तर छयहत्तर सतहत्तर अठहत्तर उनासी असी एकासी बयासी त्रियासी चौरासी पचासी छयासी सतासी अठासी उनान्नब्बे "
+         "नब्बे एकानब्बे बयानब्बे त्रियानब्बे चौरानब्बे पन्चानब्बे छयानब्बे सन्तानब्बे अन्ठानब्बे उनान्सय").split()
+assert len(UNITS) == 100
+SCALES = ((10 ** 11, "खर्ब"), (10 ** 9, "अर्ब"), (10 ** 7, "करोड"), (10 ** 5, "लाख"), (1000, "हजार"), (100, "सय"))
+ASCII_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
+NUMBER = re.compile(r"[0-9०-९]+(?:,[0-9०-९]+)*(?:\.[0-9०-९]+)?")
+
+
+def nepali_number(n):
+    """Integer -> Nepali words in the lakh/crore system: 2083 -> दुई हजार त्रियासी, 125000 -> एक लाख पच्चीस हजार."""
+    if n < 100:
+        return UNITS[n]
+    parts = []
+    for unit, name in SCALES:
+        q, n = divmod(n, unit)
+        if q:
+            parts.append(f"{nepali_number(q)} {name}")
+    return " ".join(parts + ([UNITS[n]] if n else []))
+
+
+def say_numbers(text):
+    """Spoken form for the TTS only (captions keep the digits): numbers -> words, decimals digit by digit, % -> प्रतिशत."""
+    def spoken(match):
+        raw = match.group(0).translate(ASCII_DIGITS).replace(",", "")
+        whole, _, frac = raw.partition(".")
+        if len(whole) > 15:   # an id or phone number, not a quantity
+            return " ".join(UNITS[int(d)] for d in whole)
+        said = nepali_number(int(whole))
+        return f"{said} दशमलव {' '.join(UNITS[int(d)] for d in frac)}" if frac else said
+    return NUMBER.sub(spoken, re.sub(r"\s*%", " प्रतिशत", text))
+
+
 def chunks(text):
     """Sentences on । ? !; overlong ones split at commas, then hard-split by words. -> [(chunk, pause_after)]."""
     out = []
@@ -91,7 +128,7 @@ class Voice:
 
 def synth_beat(voice, text):
     """-> (audio, [[start, end] seconds per sentence]); the renderer cuts pictures on those sentence times."""
-    pieces = chunks(text)
+    pieces = chunks(say_numbers(text))   # same । ? ! sentence breaks as the caption text, so the renderer's cuts still line up
     results = [None] * len(pieces)
     todo = list(range(len(pieces)))
     for attempt in range(ATTEMPTS):

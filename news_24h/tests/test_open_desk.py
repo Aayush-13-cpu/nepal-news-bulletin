@@ -99,6 +99,16 @@ class Voice(unittest.TestCase):
         self.assertTrue(all(len(p.split()) <= v.MAX_WORDS for p, _ in parts))
         self.assertEqual(parts[-1][1], v.SENTENCE_PAUSE)
 
+    def test_numbers_are_spoken_as_nepali_words(self):
+        import voice_open as v
+        self.assertEqual(v.say_numbers("आज २०८३ साल मंसिर २१ गते।"), "आज दुई हजार त्रियासी साल मंसिर एक्काइस गते।")
+        self.assertEqual(v.say_numbers("सेयर ८.७% ले घट्यो"), "सेयर आठ दशमलव सात प्रतिशत ले घट्यो")
+        self.assertEqual(v.say_numbers("१,२५,००० रुपैयाँ"), "एक लाख पच्चीस हजार रुपैयाँ")
+        self.assertEqual(v.say_numbers("2.40 डलर"), "दुई दशमलव चार शून्य डलर")
+        self.assertEqual(v.nepali_number(3_45_67_89_012), "तीन अर्ब पैँतालीस करोड सतसट्ठी लाख उनान्नब्बे हजार बाह्र")
+        self.assertEqual(v.nepali_number(100), "एक सय")
+        self.assertEqual(len(v.chunks(v.say_numbers("१। २।"))), 2)   # sentence breaks unchanged, so render cut points still line up
+
     def test_synth_beat_batches_with_a_fake_voice(self):
         import numpy as np
         import voice_open as v
