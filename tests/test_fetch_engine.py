@@ -40,6 +40,28 @@ class FetchEngineTests(unittest.TestCase):
         with self.assertRaises(fetch_engine.FetchError):
             fetch_engine.cdx_latest([])
 
+    def test_browser_tiers_are_capped_across_threads(self):
+        import threading
+        import time
+        live, peak, lock = [0], [0], threading.Lock()
+
+        def browser(url):   # stands in for a headless Chromium launch
+            with lock:
+                live[0] += 1
+                peak[0] = max(peak[0], live[0])
+            time.sleep(0.05)
+            with lock:
+                live[0] -= 1
+            return {**page(b"<html><body>" + b"word " * 50 + b"</body></html>"), "final_url": url, "ssl_verified": True}
+
+        walled = {**page(b"<title>Just a moment...</title>", 403), "final_url": "u"}
+        with mock.patch.object(fetch_engine, "tier1", return_value=walled), mock.patch.object(fetch_engine, "tier2", browser), \
+                mock.patch.object(fetch_engine, "AsyncWebCrawler", object), mock.patch.object(fetch_engine, "BROWSERS", threading.BoundedSemaphore(2)):
+            threads = [threading.Thread(target=fetch_engine.fetch, args=(f"https://x.test/{i}",)) for i in range(8)]
+            [t.start() for t in threads]
+            [t.join() for t in threads]
+        self.assertEqual(peak[0], 2)
+
     def test_dead_link_skips_browsers_and_uses_wayback(self):
         snap = {**page(b"%PDF", ctype="application/pdf"), "final_url": "https://a.gov.np/x.pdf", "wayback_url": "https://web.archive.org/web/1id_/x"}
         with mock.patch.object(fetch_engine, "tier1", return_value={**page(b"nope", 404), "final_url": "u"}), \

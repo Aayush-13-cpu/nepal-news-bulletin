@@ -7,11 +7,13 @@ where scrapling and crawl4ai are installed.
 import argparse
 import asyncio
 import json
+import os
 from pathlib import Path
 import random
 import re
 import ssl
 import sys
+import threading
 import time
 from urllib.error import HTTPError
 from urllib.parse import urlencode, urlparse
@@ -36,6 +38,9 @@ CHALLENGE = re.compile(rb"(?i)cf-chl|<title>just a moment|attention required! \|
                        rb"web page blocked!|the url you requested has been blocked|attack id:\s*\d")  # last three: FortiWeb WAF (nrb.org.np, HTTP 500)
 # shortcut: browsers render binaries as viewer HTML, so binary URLs skip tiers 2-3 and go straight to Wayback.
 BINARY_SUFFIXES = {".pdf", ".doc", ".docx", ".xls", ".xlsx", ".zip", ".jpg", ".jpeg", ".png", ".gif", ".webp", ".tif", ".tiff", ".mp4"}
+# Each tier-2/3 fetch starts a full headless Chromium (~300-500 MB). Callers fetch from 8+ threads, so without a cap
+# the 2026-12-08 05:00 run opened browsers in parallel and was OOM-killed at 3.6 GB on a 7 GB machine.
+BROWSERS = threading.BoundedSemaphore(max(1, int(os.environ.get("FETCH_MAX_BROWSERS", "2"))))
 
 
 class FetchError(ValueError):
@@ -184,7 +189,8 @@ def fetch(url, dossier=None, wayback_fallback=True):
                 attempts.append(f"tier{tier}: engine not installed (run with .venv/bin/python)")
                 continue
             try:
-                result = run(url)
+                with BROWSERS:
+                    result = run(url)
             except Exception as exc:  # browser engines raise many unrelated types
                 attempts.append(f"tier{tier}: {type(exc).__name__}: {exc}")
                 continue
