@@ -1,0 +1,20 @@
+Retail giant Woolworths and Australia Post hit by suspected cyber-attacks
+https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss
+
+- Published
+Australian retail giant Woolworths has said that it has temporarily shut down online shopping and loyalty programme services after detecting a suspected cyber-attack.
+The main Woolworths supermarket website and Big W were offline for much of Tuesday, with the company reminding customers that its physical stores remained open as usual.
+Also on Tuesday, the country's government-owned postal service was hit by a cyber-attack exposing five million customers' personal data.
+Australia Post said no banking, credit card, passport, driving licence or tax details had been accessed in the breach.
+Days earlier Woolworths, the country's biggest grocer, said a database containing the information of 14 million customers had been breached in a separate incident.
+Woolworths said hackers gained access to personal information including names, dates of birth, addresses and phone numbers. It also said on Monday that some of the data had appeared on the internet.
+"We have identified potential unauthorised activity by cyber-criminals across additional systems and as a precaution we have isolated the impacted systems," Woolworths said on Tuesday.
+"Customers are able to shop in-store as normal across Woolworths Supermarkets, BIG W and Woolworths New Zealand, but we are monitoring the impact closely."
+Woolworths also said it was working closely with agencies including the Australian Signals Directorate and National Office of Cyber Security, it added.
+The company's shares fell by more than 2.5% during Tuesday's trading session.
+In its announcement on Tuesday, Australia Post said data relating to five million customers and 335,000 current and former employees had been impacted as a result of an intruder gaining unauthorised access on 4 December.
+"The incident has been contained and there is no impact to Australia Post's operations, products or services," the company said, according to public broadcaster ABC News.
+The cyber-attacks come as businesses and other organisations are facing growing threats from cyber-criminals using increasingly powerful artificial intelligence (AI) tools.
+On Monday, South Korea's biggest battery maker LG Energy Solution suspended production at all of its plants around the world following a cyber-attack.
+The firm - which supplies Tesla, General Motors and Hyundai Motor - said the plants were gradually coming back online after security checks were completed.
+Also this week, Japanese human resources software firm WHI said it had halted plans to sell shares on the stock market so that it could focus on dealing with a cyber-attack.

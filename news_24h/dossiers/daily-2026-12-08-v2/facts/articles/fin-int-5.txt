@@ -1,0 +1,12 @@
+Largest gold ETFs by market cap: fees, returns and key differences
+https://www.investing.com/news/stock-market-news/largest-gold-etfs-by-market-cap-fees-returns-and-key-differences-93CH-5074019
+
+Investing.com -- One fund dominates. SPDR Gold Shares (GLD) holds about $125.3B in market cap, more than twice the next fund. iShares Gold Trust (IAU) comes second at $55.9B. Both track physical gold, so their returns are almost identical. The real differences are cost and size.
+The tenth result, SPDR S&P Global Natural Resources (GNR) ($5.0B), is a broad resources fund rather than a gold fund.
+Insights
+- Fees don’t follow size: GLD is the largest but charges 0.40%. SGOL (0.17%) and GLDM (0.18%) charge less than half that for the same bullion exposure.
+- Gold has lagged: The physical funds are down roughly 10% over 1 year and about 12–13% year-to-date. GLD is down 10.4% over 1 year.
+- Miners diverged: GDX is up about 4.6% over 1 year, while bullion funds fell. Miners carry operating leverage (why it matters: profits swing more than the gold price).
+- Short-term bounce: All the gold funds gained roughly 4–5% over the past week. RSI (relative strength index—why it matters: flags overbought or oversold) sits near 48 for the bullion funds, which is neutral.
+Screener values are snapshots and may lag live prices. Market caps are in USD.
+This article was generated with the support of AI and reviewed by an editor. For more information see our T&C.
