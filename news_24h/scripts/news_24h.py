@@ -58,6 +58,10 @@ PDF_HREF = re.compile(r"""href=["']([^"'#?]+\.pdf)(?:[?#][^"']*)?["']""", re.I)
 # Page titles that are never a reportable story (quote pages, AP photo slugs, live score centres, horoscopes); each one cost a bucket slot the desk had to write off
 # Anchored to the exact page-title shapes seen, so stories *about* stock prices, score centres or horoscopes still pass.
 NOT_NEWS = re.compile(r"\| stock price & latest news$|^aptopix\b|\bscore cent(?:re|er) - live\b|(?:साप्ताहिक|आजको|दैनिक|मासिक|वार्षिक) राशिफल", re.I)
+# The article page's own publish time: a feed's date can be an *updated* stamp on an old article, so this is the strict 24h gate.
+_TAG = r"""(?:property|name|itemprop)=["'](?:article:published_time|og:published_time|datePublished)["']"""
+PAGE_DATE = [re.compile(_TAG + r"""[^>]*?content=["']([^"']+)""", re.I), re.compile(r"""content=["']([^"']+)["'][^>]*?""" + _TAG, re.I),
+             re.compile(r""""datePublished"\s*:\s*"([^"]+)\"""")]
 STAGE = "news_24h"
 SOCIAL_PER_BUCKET = 5
 
@@ -261,6 +265,22 @@ def extract(url, html):
     return text.strip(), via, images
 
 
+def page_published(html):
+    """-> the page's first publish time with a clock time (head meta, then JSON-LD); None when absent or date-only."""
+    for rx in PAGE_DATE:
+        for raw in rx.findall(html):
+            raw = raw.strip()
+            try:
+                stamp = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+            except ValueError:
+                continue
+            if len(raw) <= 10:   # date only: cannot place it inside a 24h window
+                continue
+            # no offset (e.g. Ratopati JSON-LD): read it as UTC-12, its latest possible instant, so it is only "stale" in every zone
+            return stamp if stamp.tzinfo else stamp.replace(tzinfo=timezone(timedelta(hours=-12)))
+    return None
+
+
 def image_size(data):
     from PIL import Image
     with Image.open(io.BytesIO(data)) as img:
@@ -295,10 +315,11 @@ def harvest_image(dossier, story, candidates):
     return row["img_id"]
 
 
-def enrich(dossier, story, members):
-    """Text, lead image, official PDF links and embedded videos for one story. Never raises."""
+def enrich(dossier, story, members, cutoff=None):
+    """Text, lead image, official PDF links and embedded videos for one story. Never raises.
+    A story whose read article page says it was published before `cutoff` gets `_stale` and no assets."""
     started = time.monotonic()
-    text, via, images, pdfs, videos, read_url = "", "", [], [], [], ""
+    text, via, images, pdfs, videos, read_url, read_published = "", "", [], [], [], "", None
     for member in [m for m in members if m["kind"] != "google_news"][:3]:
         url = member["url"]
         try:
@@ -316,9 +337,12 @@ def enrich(dossier, story, members):
         pdfs += [u for u in (urljoin(url, h) for h in PDF_HREF.findall(html)) if is_official(u)]
         videos += [f"https://www.youtube.com/watch?v={v}" for v in YOUTUBE_ID.findall(html)]
         if len(candidate) > len(text):
-            text, via, read_url = candidate, candidate_via, url
+            text, via, read_url, read_published = candidate, candidate_via, url, page_published(html)
         if len(text) >= MIN_TEXT_CHARS:
             break
+    if cutoff and read_published and read_published < cutoff:
+        story.update(_stale=read_published.astimezone(NPT).isoformat(), _seconds=time.monotonic() - started)
+        return story
     if text:
         path = dossier / "facts/articles" / f"{story['story_id']}.txt"
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -453,10 +477,15 @@ def run(dossier, hours, max_clips):
             buckets[key]["stories"].append(story)
             work.append((key, story, members))
     with ThreadPoolExecutor(WORKERS) as pool:
-        list(pool.map(lambda w: enrich(dossier, w[1], w[2]), work))
+        list(pool.map(lambda w: enrich(dossier, w[1], w[2], cutoff), work))
+    stale = []
     for key, story, _ in work:
-        harvest_pdfs(dossier, story)   # sequential: documents/manifest.json is written by source_harvester without the manifest lock
         buckets[key]["_seconds"] += story.pop("_seconds")
+        if "_stale" in story:   # the article page itself predates the window: not last-24h news, whatever the feed date said
+            buckets[key]["stories"].remove(story)
+            stale.append({"headline": story["headline"], "url": story["url"], "article_published_npt": story["_stale"]})
+            continue
+        harvest_pdfs(dossier, story)   # sequential: documents/manifest.json is written by source_harvester without the manifest lock
 
     dateafter = (cutoff.astimezone(timezone.utc) - timedelta(days=1)).strftime("%Y%m%d")  # yt-dlp upload_date is a UTC day; RSS already enforced the exact window
     targets = [b for b in buckets.values() if b["stories"]][:max_clips]
@@ -472,12 +501,12 @@ def run(dossier, hours, max_clips):
     output = {"contract_version": 1, "generated_at_npt": now.isoformat(),
               "window": {"hours": hours, "start_npt": cutoff.isoformat(), "end_npt": now.isoformat(), "timezone": "Asia/Kathmandu (UTC+05:45)"},
               "feeds": {**stats, "disabled": [{"id": f["id"], "reason": f.get("disabled_reason", "")} for f in registry["feeds"] if not f.get("enabled", True)]},
-              "repeats_dropped": repeats, "buckets": list(buckets.values())}
+              "repeats_dropped": repeats, "stale_dropped": stale, "buckets": list(buckets.values())}
     sh.atomic_json(dossier / "facts/breaking_24h_segmented.json", output)
 
     print(f"\nFeeds {stats['ok']}/{stats['polled']} ok, {len(stats['dead'])} dead | entries {stats['entries']} -> in window {stats['in_window']} "
           f"(undated {stats['undated_dropped']}, older {stats['outside_window_dropped']}, not news {stats['not_news_dropped']}, unclassified {stats['unclassified_dropped']})"
-          f" | {len(repeats)} stories already covered in the last {REPEAT_DAYS} days dropped")
+          f" | {len(repeats)} stories already covered in the last {REPEAT_DAYS} days dropped | {len(stale)} stale article pages dropped")
     print(f"{'Segment':<11}| {'Scope':<14}| Stories | Images | Clips | Runtime")
     print("-" * 62)
     for segment, scope, stories, images, clips, seconds in rows:

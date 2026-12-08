@@ -63,7 +63,7 @@ class Classify(unittest.TestCase):
         entries = lambda titles, host: [{"title": t, "link": f"https://{host}/{i}", "published_parsed": time.gmtime()} for i, t in enumerate(titles)]
         polled = {"r": entries(NOT_NEWS_SEEN + real, "a.test"), "y": entries(NOT_NEWS_SEEN[:1], "y.test")}
 
-        def no_network(dossier, story, members):
+        def no_network(dossier, story, members, cutoff=None):
             story.update(img_ids=[], _pdfs=[], _videos=[], _seconds=0.0)
 
         with tempfile.TemporaryDirectory() as tmp:
@@ -77,6 +77,48 @@ class Classify(unittest.TestCase):
         self.assertEqual(out["feeds"]["not_news_dropped"], len(NOT_NEWS_SEEN))   # the YouTube item is not counted: B-roll pool is untouched
         headlines = {s["headline"] for b in out["buckets"] for s in b["stories"]}
         self.assertEqual(headlines, set(real))
+
+    def test_page_published(self):
+        meta = '<meta property="article:published_time" content="2026-12-06T09:00:00+05:45">'
+        self.assertEqual(n.page_published(meta).isoformat(), "2026-12-06T09:00:00+05:45")
+        self.assertEqual(n.page_published('<meta content="2026-12-06T03:15:00Z" property="og:published_time">').hour, 3)
+        self.assertEqual(n.page_published('<script type="application/ld+json">{"datePublished": "2026-12-01T10:00:00+0545"}</script>').day, 1)
+        self.assertIsNone(n.page_published('<meta property="article:published_time" content="2026-12-06">'))   # date-only: ambiguous
+        naive = n.page_published('{"datePublished": "2026-12-07 00:24:31"}')   # Ratopati: no offset -> latest possible instant
+        self.assertEqual(naive.astimezone(n.NPT).isoformat(), "2026-12-07T18:09:31+05:45")
+        self.assertIsNone(n.page_published("<p>no date</p>"))
+
+    def test_stale_article_page_is_flagged_without_assets(self):
+        cutoff = datetime.now(n.NPT) - timedelta(hours=24)
+        old = (cutoff - timedelta(days=3)).isoformat()
+        html = f'<html><head><meta property="article:published_time" content="{old}"></head><body><p>{"शब्द " * 200}</p></body></html>'
+        page = {"content": html.encode(), "content_type": "text/html"}
+        story = {"story_id": "pol-nat-1", "headline": "h", "summary": "s", "url": "https://a.test/1"}
+        with mock.patch.object(n.fetch_engine, "fetch", return_value=page), mock.patch.object(n, "extract", return_value=("x" * 400, "trafilatura", [])), \
+                mock.patch.object(n, "harvest_image") as image, mock.patch.object(n, "log"):
+            n.enrich(Path("/nonexistent"), story, [item("h", url="https://a.test/1")], cutoff)
+        self.assertIn("_stale", story)
+        image.assert_not_called()
+
+    def test_run_removes_stale_stories(self):
+        rss = {"id": "r", "name": "R", "url": "https://x.test/rss", "kind": "rss", "tier": 3, "lang": "en", "segment": "auto", "scope": "auto"}
+        titles = ["Nepal beat Uganda by 5 wickets in World Cup qualifier", "Nepal cricket team names new captain for Asia Cup"]
+        entries = [{"title": t, "link": f"https://a.test/{i}", "published_parsed": time.gmtime()} for i, t in enumerate(titles)]
+
+        def enrich(dossier, story, members, cutoff=None):
+            story.update(img_ids=[], _pdfs=[], _videos=[], _seconds=0.0)
+            if "captain" in story["headline"]:
+                story["_stale"] = "2026-12-01T10:00:00+05:45"
+
+        with tempfile.TemporaryDirectory() as tmp:
+            registry = Path(tmp) / "feeds.json"
+            registry.write_text(json.dumps({"google_news_templates": {}, "feeds": [rss]}))
+            dossier = Path(tmp) / "daily-2026-12-08"
+            with mock.patch.multiple(n, FEEDS_PATH=registry, enrich=enrich, poll=lambda f, t, d: (f, entries, None)), redirect_stdout(StringIO()):
+                n.run(dossier, 24, 0)
+            out = json.loads((dossier / "facts/breaking_24h_segmented.json").read_text(encoding="utf-8"))
+        self.assertEqual([s["headline"] for b in out["buckets"] for s in b["stories"]], titles[:1])
+        self.assertEqual([s["headline"] for s in out["stale_dropped"]], titles[1:])
 
     def test_bluesky_author_feed(self):
         body = json.dumps({"feed": [
