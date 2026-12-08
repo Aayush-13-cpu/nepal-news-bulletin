@@ -18,7 +18,7 @@ DAILY_SCHEMA = Path(__file__).resolve().parent.parent / "news_24h/sources/segmen
 ASSETS = (("documents", "documents", "doc"), ("images", "images", "img"), ("clips", "clips", "clip"))
 VISUALS = {"BROLL_CLIP": "clip", "IMAGE_PAN": "img", "DOCUMENT_HIGHLIGHT": "doc", "DATA_CARD": None, "SEGMENT_BUMPER": None}
 AUDIO_CUES = ("intro_sting", "segment_sting", "bed_neutral", "bed_urgent", "bed_sports", "outro_sting")
-BEAT_KEYS = ("beat_id", "segment", "scope", "narration_text_ne", "estimated_duration_sec", "visual_type", "asset_ref",
+BEAT_KEYS = ("beat_id", "segment", "scope", "story_id", "narration_text_ne", "estimated_duration_sec", "visual_type", "asset_ref",
              "lower_third_title_ne", "lower_third_source_ne", "audio_cue")
 def devanagari(value): return isinstance(value, str) and re.search(r"[ऀ-ॿ]", value) is not None
 REPEAT_OVERLAP, REPEAT_CONTAINED, REPEAT_MIN_WORDS = 0.6, 0.9, 15   # 2026-12-01..07 bulletins: different stories reached 0.60 only on 1-sentence boilerplate beats
@@ -38,6 +38,46 @@ def repeated_stories(board):
             if a.get("lower_third_title_ne") == b.get("lower_third_title_ne") or (min(len(words[i]), len(words[j])) >= REPEAT_MIN_WORDS and (overlap >= REPEAT_OVERLAP or contained >= REPEAT_CONTAINED)):
                 found.append(f"repeated story in one bulletin: {a.get('beat_id')} and {b.get('beat_id')} ({a.get('lower_third_title_ne')!r} / {b.get('lower_third_title_ne')!r}, {overlap:.0%} shared words); tell it once")
     return found
+ROLES, VALUE_KINDS = ("lead", "focus", "recap"), ("why", "compare", "primary", "data", "context")
+MAX_STORIES, MAX_SPORTS, MAX_FOREIGN, MIN_VALUE_SHARE, SECONDS = 16, 4, 0.4, 0.8, (480, 900)
+VICTIMS = re.compile(r"मृत्यु भए|मृत्यु भयो|ज्यान गयो|घाइते|शव|हत्या|बलात्कार|मारिए|killed|injured|dead body")
+DISCLOSURE = "कृत्रिम बौद्धिकता (एआई) आवाज"
+def sentence_count(text): return len([s for s in re.split(r"(?<=[।?!])\s+", text.strip()) if s.strip()])
+def programme_checks(board, stories):
+    """The professional running order (SKILL.md, used once a storyboard marks roles): 4-headline open, lead story by
+    news_value, caps, original value per story, recap, AI disclosure, length, no victim pictures."""
+    errors, beats = [], [b for b in board if isinstance(b, dict)]
+    by_story = {}
+    for b in beats:
+        if b.get("role") not in (None, *ROLES): errors.append(f"{b.get('beat_id')} unknown role {b.get('role')!r}")
+        if b.get("value_kind") not in (None, *VALUE_KINDS): errors.append(f"{b.get('beat_id')} unknown value_kind {b.get('value_kind')!r}")
+        if b.get("story_id"): by_story.setdefault(b["story_id"], []).append(b)
+    if len(beats) < 4: return errors + ["programme needs an open, a lead story, a recap and a close"]
+    if sentence_count(beats[0].get("narration_text_ne", "")) != 5: errors.append("BEAT_01 must be one greeting sentence plus exactly 4 headline sentences")
+    if beats[1].get("role") != "lead" or not beats[1].get("story_id"): errors.append("the lead story (role: lead) must follow BEAT_01 directly")
+    elif stories:
+        lead, best = stories.get(beats[1]["story_id"], {}).get("news_value"), max((stories.get(s, {}).get("news_value", -99) for s in by_story), default=None)
+        if lead is not None and best is not None and lead < best: errors.append(f"lead story {beats[1]['story_id']} has news_value {lead}, below the day's highest {best}")
+    if beats[-2].get("role") != "recap": errors.append("the second-last beat must be the recap (role: recap)")
+    if beats[-1].get("segment") != "close" or DISCLOSURE not in beats[-1].get("narration_text_ne", ""): errors.append("the close must carry the AI-voice disclosure sentence")
+    meta = lambda s: {"segment": by_story[s][0].get("segment"), "scope": by_story[s][0].get("scope"), **stories.get(s, {})}
+    if len(by_story) > MAX_STORIES: errors.append(f"{len(by_story)} stories; at most {MAX_STORIES}")
+    if sum(meta(s).get("segment") == "sports" for s in by_story) > MAX_SPORTS: errors.append(f"more than {MAX_SPORTS} sports stories")
+    if by_story and sum(meta(s).get("scope") == "international" for s in by_story) / len(by_story) > MAX_FOREIGN: errors.append(f"international stories exceed {MAX_FOREIGN:.0%}")
+    valued = {s for s, bs in by_story.items() if any(b.get("value_kind") for b in bs)}
+    for role in ("lead", "focus"):
+        missing = {s for s, bs in by_story.items() if any(b.get("role") == role for b in bs)} - valued
+        if missing: errors.append(f"{role} story {', '.join(sorted(missing))} needs a value_kind line")
+    if by_story and len(valued) / len(by_story) < MIN_VALUE_SHARE: errors.append(f"only {len(valued)}/{len(by_story)} stories carry a value_kind line; need {MIN_VALUE_SHARE:.0%}")
+    focus = [b for b in beats if b.get("role") == "focus"]
+    if focus and not 3 <= len(focus) <= 4: errors.append(f"the focus story needs 3-4 beats, has {len(focus)}")
+    total = sum(b.get("estimated_duration_sec", 0) for b in beats if type(b.get("estimated_duration_sec")) in (int, float))
+    if not SECONDS[0] <= total <= SECONDS[1]: errors.append(f"estimated length {total:.0f}s outside {SECONDS[0]}-{SECONDS[1]}s")
+    for s, bs in by_story.items():
+        if VICTIMS.search(" ".join(b.get("narration_text_ne", "") + " " + b.get("lower_third_title_ne", "") for b in bs)):
+            shown = [b["beat_id"] for b in bs if b.get("visual_type") in ("IMAGE_PAN", "BROLL_CLIP")]
+            if shown: errors.append(f"story {s} reports casualties: use DATA_CARD, not a photo/clip ({', '.join(shown)})")
+    return errors
 def verify_daily(root, full):
     """Daily news dossier: asset hashes always; with full=True also the Phase 2 storyboard contract and narration script."""
     errors, ids = [], {}
@@ -61,12 +101,16 @@ def verify_daily(root, full):
         schema = load(DAILY_SCHEMA, errors) or {}
         segments = set(schema.get("segments", {})) | {"open", "close"}
         board = load(root / "production/storyboard.json", errors)
+        clip_contract = root / "facts/clip_matches.json"
+        matches = load(clip_contract, errors) if clip_contract.exists() else None
+        accepted = {(m.get("clip_id"), m.get("story_id")) for m in matches or [] if isinstance(m, dict) and m.get("decision") == "accepted"}
         beat_ids = []
         if board is not None and (not isinstance(board, list) or not board): errors.append("storyboard.json must be a non-empty JSON array")
         for i, beat in enumerate(board if isinstance(board, list) else []):
             label = f"storyboard[{i}]"
             if not isinstance(beat, dict): errors.append(f"{label} is not an object"); continue
-            missing = [k for k in BEAT_KEYS if k not in beat]
+            required_keys = BEAT_KEYS if clip_contract.exists() else tuple(k for k in BEAT_KEYS if k != "story_id")
+            missing = [k for k in required_keys if k not in beat]
             if missing: errors.append(f"{label} missing keys: {', '.join(missing)}"); continue
             visual, ref = beat["visual_type"], beat["asset_ref"]
             if not isinstance(beat["beat_id"], str) or not re.fullmatch(r"BEAT_\d{2,}", beat["beat_id"]): errors.append(f"{label} beat_id must look like BEAT_01")
@@ -84,7 +128,22 @@ def verify_daily(root, full):
                 if VISUALS[visual]: errors.append(f"{label} {visual} needs an asset_ref")
             elif ids.get(ref) is None: errors.append(f"{label} asset_ref {ref!r} not found in any manifest")
             elif VISUALS[visual] and ids[ref] != VISUALS[visual]: errors.append(f"{label} {visual} must reference a {VISUALS[visual]}_id, got {ref}")
+            if clip_contract.exists():
+                if visual == "SEGMENT_BUMPER" and beat.get("story_id") is not None: errors.append(f"{label} bumper story_id must be null")
+                elif visual != "SEGMENT_BUMPER" and not nonempty(beat.get("story_id")): errors.append(f"{label} story_id is required by clip-matching contract")
+                if visual == "BROLL_CLIP" and (ref, beat.get("story_id")) not in accepted: errors.append(f"{label} BROLL_CLIP is not an accepted clip for its story_id")
+        if clip_contract.exists() and isinstance(board, list):
+            total = sum(b.get("estimated_duration_sec", 0) for b in board if isinstance(b, dict) and type(b.get("estimated_duration_sec")) in (int, float))
+            footage = sum(b.get("estimated_duration_sec", 0) for b in board if isinstance(b, dict) and b.get("visual_type") == "BROLL_CLIP")
+            outlet_visuals = sum(b.get("estimated_duration_sec", 0) for b in board if isinstance(b, dict) and b.get("visual_type") in ("BROLL_CLIP", "IMAGE_PAN"))
+            if total and footage / total > .25: errors.append("third-party footage exceeds 25% of estimated duration")
+            if total and outlet_visuals / total > .50: errors.append("footage plus outlet photos exceeds 50% of estimated duration")
         if isinstance(board, list): errors += repeated_stories(board)
+        if isinstance(board, list) and any(isinstance(b, dict) and "role" in b for b in board):   # the professional format; older boards keep the old contract
+            facts = root / "facts/breaking_24h_segmented.json"
+            data = load(facts, errors) if facts.exists() else {}
+            stories = {s["story_id"]: {**s, "segment": b["segment"], "scope": b["scope"]} for b in (data or {}).get("buckets", []) for s in b.get("stories", [])}
+            errors += programme_checks(board, stories)
         try:
             script = (root / "production/narration_script_ne.txt").read_text(encoding="utf-8")
         except OSError as exc:

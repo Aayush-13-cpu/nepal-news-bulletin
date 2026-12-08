@@ -85,7 +85,7 @@ class Guards(unittest.TestCase):
         d.budget(beats, tasks)
         plan_data = {"beats": beats, "tasks": tasks, "social": {}, "generated_at_npt": "2026-12-01T05:00:00+05:45"}
         board = d.compose(plan_data, {"p1": GOOD}, SCHEMA)
-        self.assertEqual(set(board[0]), {"beat_id", "segment", "scope", "narration_text_ne", "estimated_duration_sec", "visual_type",
+        self.assertEqual(set(board[0]), {"beat_id", "segment", "scope", "story_id", "narration_text_ne", "estimated_duration_sec", "visual_type",
                                          "asset_ref", "lower_third_title_ne", "lower_third_source_ne", "audio_cue"})
         self.assertIn("२०८३ मंसिर १५", board[0]["narration_text_ne"])
         self.assertNotRegex("".join(b["narration_text_ne"] for b in board), r"[0-9]")   # spoken digits are Devanagari
@@ -110,6 +110,35 @@ class Voice(unittest.TestCase):
         self.assertEqual((v.nepali_number(52), v.nepali_number(54)), ("बावन्न", "चौवन्न"))   # government textbook spellings
         self.assertEqual(len(v.chunks(v.say_numbers("१। २।"))), 2)   # sentence breaks unchanged, so render cut points still line up
 
+    def test_lexicon_is_tts_only_and_keeps_sentence_breaks(self):
+        import voice_open as v
+        for written, spoken in v.LEXICON.items():
+            self.assertIn(spoken, v.say_text(f"अघि {written} पछि"), written)
+        text = "डा. राम NRB मा छन्। Notts County ले २–१ जित्यो।"
+        self.assertEqual(len(v.chunks(text)), len(v.chunks(v.say_numbers(v.say_text(text)))))
+        self.assertIn("डाक्टर राम एनआरबी", v.say_text(text))
+        self.assertEqual(v.say_text("NEPSEमा NEPSE छ"), "नेप्सेमा नेप्से छ")
+        self.assertEqual(v.say_text("आर्थिक वर्ष २०८१/८२ मा ४–२ ले"), "आर्थिक वर्ष २०८१ ८२ मा ४ २ ले")   # never "प्रति"/"विरुद्ध" in a year or score
+        self.assertEqual(v.say_text("गति ६० किमी/घण्टा"), "गति ६० किमी प्रति घण्टा")
+        self.assertEqual(v.say_text("काम शुरु. अब"), "काम शुरु. अब")                       # रु. inside a word is not रुपैयाँ
+        self.assertEqual(v.say_text("मूल्य $5"), "मूल्य 5 डलर")
+
+    def test_round_trip_qc_regenerates_bad_sentence(self):
+        import numpy as np
+        import voice_open as v
+
+        class Fake:
+            sr = 16000
+            def speak(self, texts, seed):
+                return [np.full(self.sr, 0.5, dtype=np.float32) for _ in texts]
+        calls = []
+        def transcribe(audio, sr):
+            calls.append((audio, sr))
+            return "गलत" if len(calls) < 3 else "पहिलो वाक्य हो।"
+        _, _, qc = v.synth_beat(Fake(), "पहिलो वाक्य हो।", transcribe, return_qc=True)
+        self.assertEqual((qc[0]["attempts"], qc[0]["cer"]), (2, 0.0))
+        self.assertTrue(v.qc_passes([{"sentences": qc}]))
+
     def test_synth_beat_batches_with_a_fake_voice(self):
         import numpy as np
         import voice_open as v
@@ -126,6 +155,16 @@ class Voice(unittest.TestCase):
 
 
 class Render(unittest.TestCase):
+    def test_loudness_target_and_true_peak(self):
+        import render_bulletin as r
+        self.assertEqual((r.TARGET_LUFS, r.TRUE_PEAK_DBTP), (-14, -1))
+    def test_ticker_shows_what_is_coming_never_the_story_on_screen(self):
+        import render_bulletin as r
+        titles = ["क", "ख", "ग", "घ"]
+        self.assertEqual(r.upcoming(titles, "ख"), ["ग", "घ", "क"])
+        self.assertEqual(r.upcoming(titles, "घ"), ["क", "ख", "ग"])
+        self.assertEqual(r.upcoming(titles, "अरू"), titles)            # bumpers and cards keep the full list
+
     def test_has_video_rejects_audio_only_clip(self):
         import subprocess
         import tempfile
@@ -156,6 +195,17 @@ class Render(unittest.TestCase):
         self.assertAlmostEqual(plans[2]["run_offset"], plans[1]["frames"] / r.FPS)
         self.assertEqual(plans[3]["start"], sum(p["frames"] for p in plans[:3]) / r.FPS)
 
+
+class Package(unittest.TestCase):
+    def test_chapters_follow_youtube_rules(self):
+        import package_youtube as y
+        b = lambda seg, sid=None, kind="IMAGE_PAN", **kw: {"segment": seg, "story_id": sid, "visual_type": kind, "lower_third_title_ne": f"T{sid}", **kw}
+        board = [b("open", kind="SEGMENT_BUMPER"), b("political", "a", role="lead"), b("political", "a"), b("political", "b"),
+                 b("sports", "c"), b("close", kind="SEGMENT_BUMPER", role="recap"), b("close", kind="SEGMENT_BUMPER")]
+        marks = y.chapters(board, [0, 40, 70, 100, 104, 150, 190], {})
+        self.assertEqual(marks, [(0.0, "मुख्य समाचार"), (40, "Ta"), (104, "Tc"), (150, "समाचार सारांश")])   # b lasted 4 s: merged into Ta
+        self.assertEqual([y.stamp(t) for t, _ in marks], ["0:00", "0:40", "1:44", "2:30"])
+        self.assertEqual(y.stamp(3725), "1:02:05")
 
 class KaggleStage(unittest.TestCase):
     def test_storyboard_only_dossier_stages_voice_and_render(self):

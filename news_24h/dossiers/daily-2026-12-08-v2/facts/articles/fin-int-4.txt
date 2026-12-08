@@ -1,0 +1,20 @@
+Microsoft president urges mandatory safety testing for advanced AI
+https://www.investing.com/news/stock-market-news/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse-5073348
+
+By Courtney Rozen
+WASHINGTON, Dec 8 (Reuters) - Microsoft President Brad Smith on Tuesday called for the US to enact legislation that would require the most advanced AI models to undergo mandatory safety testing, adding that voluntary disclosure requirements were not enough.
+Smith’s position underscores growing concern within the technology industry that voluntary safeguards may be insufficient as AI systems become more capable of exploiting vulnerabilities in critical infrastructure.
+"Self-regulation, while vital, seldom sustains public trust as a technology becomes more powerful and potentially risky or dangerous," he said in a statement.
+In a speech in Washington later on Tuesday, Smith said Congress should give an executive branch agency the legal authority to impose safety standards, in the same way the Food and Drug Administration is responsible for vetting and approving drugs.
+That recommendation is in line with Smith’s previous statements on AI regulation. In 2023, he called for a new government agency to write rules for the AI sector and oversee "licensing" for AI models.
+Smith called for US government intervention in the AI sector days after Microsoft was part of a group of tech companies that urged global organizations to quickly adopt an advanced form of encryption over a perceived threat from AI to sensitive-information protection systems.
+The unusual joint statement followed an earlier announcement from the US National Security Agency that unspecified discoveries by leading AI companies pose "a significant threat to cryptographic systems protecting sensitive information."
+"The best time to act is before accidents happen," Smith said.
+At the urging of US President Donald Trump, tech executives from six leading AI companies agreed in September to a set of voluntary safety standards, which he described as "morally binding".
+Smith urged the US government to hire more staff with AI safety expertise to carry out mandatory safety testing.
+’KNOW YOUR CUSTOMER’ FOR CLOUD PROVIDERS
+Smith also renewed his call for the US government to require cloud providers to vet customers building AI applications on their platforms and flag potentially suspicious activity, as part of a broader push to limit malicious use of AI by US adversaries.
+That proposal for a "know your customer" mandate, if implemented, would add a new layer to US efforts to limit China’s access to advanced AI capabilities.
+As Washington tightens controls on exports of Nvidia chips, US policymakers are increasingly focused on whether Chinese firms can still obtain AI computing power through US cloud providers, which offer access to the infrastructure needed to run advanced AI systems.
+"We think it makes sense for the United States," Smith said in an interview with Reuters ahead of the Washington event. "It’s also something that we think makes sense for the world."
+The major US cloud providers are Microsoft, Amazon and Alphabet’s Google.

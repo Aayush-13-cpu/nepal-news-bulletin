@@ -47,6 +47,11 @@ CURRENT_STAGE=render   # Kaggle GPU: Parler-TTS voice + 1080p render; pull waits
 "$PROJECT_DIR/.venv/bin/python" "$ROOT_DIR/scripts/kaggle_job.py" pull "$DOSSIER_DIR"
 ls "$DOSSIER_DIR"/production/khullamunch_daily_*.mp4   # fails the stage if the kernel finished without a video
 
+CURRENT_STAGE=package   # title, description with chapters and sources, thumbnail, REVIEW.md; upload stays manual
+"$PROJECT_DIR/.venv/bin/python" "$ROOT_DIR/scripts/package_youtube.py" "$DOSSIER_DIR"
+git -C "$PROJECT_DIR" add -- "news_24h/dossiers/daily-$DATE"
+git -C "$PROJECT_DIR" commit -q -m "YouTube package $DATE" -- "news_24h/dossiers/daily-$DATE" || true   # nothing new: not an error
+
 CURRENT_STAGE=backup   # private GitHub repo, history only (MP4s and Kaggle work dirs are gitignored)
 git -C "$PROJECT_DIR" push -q origin HEAD
 echo "Daily bulletin rendered: $(ls "$DOSSIER_DIR"/production/khullamunch_daily_*.mp4)"

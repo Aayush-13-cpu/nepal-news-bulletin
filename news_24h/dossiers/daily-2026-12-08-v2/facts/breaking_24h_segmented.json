@@ -1,0 +1,1611 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-08T20:37:01.052150+05:45",
+  "window": {
+    "hours": 24.0,
+    "start_npt": "2026-12-07T20:37:01.052150+05:45",
+    "end_npt": "2026-12-08T20:37:01.052150+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 43,
+    "ok": 43,
+    "dead": [],
+    "entries": 1374,
+    "undated_dropped": 0,
+    "outside_window_dropped": 469,
+    "in_window": 905,
+    "unclassified_dropped": 178,
+    "not_news_dropped": 0,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "repeats_dropped": [
+    {
+      "headline": "BAHL Share Price Today - Bank Al-Habib Ltd",
+      "covered_in": "daily-2026-12-05",
+      "covered_as": "HBL Share Price Today - Habib Bank Ltd"
+    },
+    {
+      "headline": "A New Chapter in India's Nuclear Journey",
+      "covered_in": "daily-2026-12-06",
+      "covered_as": "A New Chapter in India's Nuclear Journey"
+    }
+  ],
+  "stale_dropped": [],
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/nitin-gadkari-arrives-kathmandu.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-08T18:27:30+05:45",
+          "latest_update_npt": "2026-12-08T20:01:37+05:45",
+          "velocity_score": 4,
+          "outlet_count": 4,
+          "corroborating_outlets": [
+            "DD News",
+            "Nepalnews.com",
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 8 Indian Minister for Road Transport and Highways Nitin Gadkari has arrived in Kathmandu to attend the Nepal Infrastructure Summit 2026, scheduled to begin on Wednesday. Gadkari will attend the summit as the keynote speaker at its opening ceremony, which will be inaugurated by Prime Minister Balendra (Balen) Shah. Indian Ambassador to Nepal […] The post India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026 appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Nitin Gadkari Arrives in Kathmandu to Attend Nepal Infrastructure Summit",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOUlFZmNNZzNjanlmMWplbUpyczFaYWUyczJZRndxalQyMGpBQkI2QzJDQ1V4UmxBTDJIZDdzekJGeVd5REJBRnRIY2pSSlhETUFZVFpoQnk1U182Z2swaThOTzNZN09sOGg2YVRnSTdJNjZpaDZwYTloUEs4NmVfandXdGFwX2Z5b2RUVEl6WThOaTJmTGRXUUZjOHlDcUE?oc=5",
+              "outlet": "DD News",
+              "tier": 3,
+              "published_npt": "2026-12-08T20:01:37+05:45"
+            },
+            {
+              "title": "Indian minister Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMHpDZjJsZ1BNanBUSVJ2dFJWbUZKR3daemE3R0ZkMTBEVm9IbHBfdVRfWURqRjBOZElTNlJiT2l2eTNRdWpQUm1jYXlMM0czb29HSllLbi1ONTctdHh4V1RQbWJ4UVp3WnVfaWRlWnI4ckpwenVuOXJWZ1ZwcEJGWHRuQi1QOHJvNWxsbVdudUVmaVQ4Z1g0ZEhMbUNHQTZ1RVZRci1OajdQdXpIS1NaWVB6MExJdXZsWmpjaWt3T0ZpVk0?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-08T19:46:42+05:45"
+            },
+            {
+              "title": "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wTjJKVUlNTDdlOEdGVEs0VzNMbU1XNW9hUzNQeHJFdlB5eUFFYXMzYjBnZEhqY1JrNjlqb2s0ZXRrNkVCZDJHcFJESmpVamh0RXhNdFNwbUNQeFpUbENaR0hDRXF5clpMalljaVBWTmg3TTJ0dnQ4dA?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-08T18:27:30+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 765,
+          "text_excerpt": "Kathmandu, December 8\nIndian Minister for Road Transport and Highways Nitin Gadkari has arrived in Kathmandu to attend the Nepal Infrastructure Summit 2026, scheduled to begin on Wednesday.\nGadkari will attend the summit as the keynote speaker at its opening ceremony, which will be inaugurated by Prime Minister Balendra (Balen) Shah.\nIndian Ambassador to Nepal Sudhakar Dalela, Secretary at the Ministry of Physical Infrastructure and Transport Padma Kumar Neupane, and Confederation of Nepalese Industries President Birendra Raj Pandey welcomed Gadkari at Tribhuvan International Airport.\nThe two-day summit is being organised by the government in coordination with the private sector. Projects worth around $25 billion are expected to be showcased at the event.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c25e44cdd407615fc359c9568d574b440609092cca7b8934ea6340bf6d0098ce"
+          ],
+          "news_value": 7,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "President Paudel issues five ordinances",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89531",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-08T18:35:54+05:45",
+          "latest_update_npt": "2026-12-08T18:41:49+05:45",
+          "velocity_score": 4,
+          "outlet_count": 4,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Nepalnews.com",
+            "Onlinekhabar English",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "By TRN Online, Kathmandu, Dec 8: President Ramchandra Paudel has issued five ordinances.According to Madan Koirala, spok...",
+          "related": [
+            {
+              "title": "President Paudel issues five different ordinances",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTm5ITDVCX0RpNk4wTGs0Y2psSXV3N1h5aUthNmNETlNod2xiS3kwU0VNSlE5RVFGZE12UmZaaEc4ajhUY2gwSnNHdUJsNWJfbHJWeS1pZENuRTB0endnREdXNUJMbkRHZUh5N0VPVzBaM0hjLWhfZ2RZZ3pzUERXbk5haTF1YVJpZXJDdlB6ZmpJdXdNLWc?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-08T18:41:49+05:45"
+            },
+            {
+              "title": "President Paudel issues five ordinances",
+              "url": "https://english.khabarhub.com/2026/08/578492/",
+              "outlet": "Khabarhub English",
+              "tier": 3,
+              "published_npt": "2026-12-08T18:02:33+05:45"
+            },
+            {
+              "title": "President Paudel issues five ordinances on investment, infrastructure and other sectors",
+              "url": "https://english.onlinekhabar.com/president-issues-five-ordinances.html",
+              "outlet": "Onlinekhabar English",
+              "tier": 3,
+              "published_npt": "2026-12-08T17:45:20+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-2.txt",
+          "text_chars": 1080,
+          "text_excerpt": "By TRN Online, Kathmandu, Dec 8: President Ramchandra Paudel has issued five ordinances.\nAccording to Madan Koirala, spokesperson of the Office of the President, President Paudel issued ordinances to amend some Acts related to investment facilitation and infrastructure development, labour and foreign employment.\nThe ordinances issued include -'Ordinance to Amend Some Nepal Acts relating to Labour and Foreign Employment for Investment Facilitation and Infrastructure Development, 2083', 'Contribution based Social Security (First Amendment) Ordinance, 2083', 'Drug (Fourth Amendment) Ordinance, 2083', 'Ordinance to Amend Some Nepal Acts relating to Good Governance, Public Procurement and Investment for Investment Facilitation and Infrastructure Development, 2083' and 'Construction Materials Management and Regulation Ordinance, 2083'.\nThe ordinances have been issued as per the recommendation of the Council of Ministers and in accordance with Article 114 (1) of the Constitution, read the press release issued by Madan Koirala, spokesperson of the Office of the President.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d94be27348de163e19e82e76a13b40d16af2e91bbedcd486c4db6fbfec77f666"
+          ],
+          "news_value": 7,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "शशांकलाई बधाई दिँदै देउवाले भने– कांग्रेसलाई बहुमत ल्याउने पार्टी बनाउनुस्",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/610468/congratulating-shashank-deuba-said-make-the-congress-the-party-that-will-win-the-majority",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-08T19:46:10+05:45",
+          "latest_update_npt": "2026-12-08T19:46:10+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Ratopati",
+            "Setopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौँ। नेपाली कांग्रेसका पूर्वसभापति शेरबहादुर देउवाले पार्टीबाट सर्वसम्मत सभापतिका लागि प्रस्तावित डा. शशांक कोइरालालाई बधाई दिँदै कांग्रेसलाई आगामी दिनमा बहुमत प्राप्त गर्ने पार्टी बनाउन आग्रह गरेका छन् । नेपाली कांग्रेस देउवा समूहको १५औँ महाधिवेशनअन्तर्गत बन्दसत्र समापन",
+          "related": [
+            {
+              "title": "शशांकलाई बधाई दिँदै देउवाले भने– कांग्रेसलाई बहुमत ल्याउने पार्टी बनाउनुस्",
+              "url": "https://www.setopati.com/politics/404313",
+              "outlet": "Setopati",
+              "tier": 3,
+              "published_npt": "2026-12-08T19:40:00+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-3.txt",
+          "text_chars": 2306,
+          "text_excerpt": "शशांकलाई बधाई दिँदै देउवाले भने– कांग्रेसलाई बहुमत ल्याउने पार्टी बनाउनुस्\nसारांश\n- पूर्वसभापति शेरबहादुर देउवाले नेपाली कांग्रेसलाई आगामी दिनमा बहुमत प्राप्त गर्ने पार्टी बनाउन डा. शशांक कोइरालालाई आग्रह गरेका छन् ।\n- देउवाले पार्टीको बृहत्तर एकताका लागि विभिन्न नेताहरूले ठूलो त्याग र योगदान गरेको बताए ।\n- देउवाले अबको मुख्य लक्ष्य नेपाली कांग्रेसलाई पुनः बहुमत प्राप्त गर्ने राजनीतिक शक्तिका रूपमा स्थापित गर्नु रहेको बताए ।\nकाठमाडौँ। नेपाली कांग्रेसका पूर्वसभापति शेरबहादुर देउवाले पार्टीबाट सर्वसम्मत सभापतिका लागि प्रस्तावित डा. शशांक कोइरालालाई बधाई दिँदै कांग्रेसलाई आगामी दिनमा बहुमत प्राप्त गर्ने पार्टी बनाउन आग्रह गरेका छन् ।\nनेपाली कांग्रेस देउवा समूहको १५औँ महाधिवेशनअन्तर्गत बन्दसत्र समापन समारोहलाई सम्बोधन गर्दै देउवाले पार्टीको बृहत्तर एकताका लागि विभिन्न नेताहरूले ठूलो त्याग र योगदान गरेको बताए । उनले डा. कोइरालासहित विमलेन्द्र निधि, प्रकाशमान सिंह, कृष्णप्रसाद सिटौला, एनपी साउद र डा . प्रकाशशरण महतलाई पार्टीका महत्वपूर्ण नेताका रूपमा उल्लेख गरे ।\nनिधिबारे बोल्दै देउवाले भने- ‘उहाँ मधेसवादी नेता मात्र होइन, देशकै नेता हो । मसँग जेल बसेको साथी हो । पार्टीको बृहत्तर एकताका लागि उहाँले ठूलो त्याग गर्नुभएको छ ।'\nदेउवाले पार्टीबाट निर्विरोध निर्वाचित भएका डा. शशांक कोइरालालाई बधाई दिँदै उनलाई सबैले साथ र सहयोग गर्ने विश्वास व्यक्त गरे ।\nपार्टीभित्र विभिन्न प्रदेशमा सहमति र निर्विरोध नेतृत्व चयनको प्रक्रिया अघि बढेको उल्लेख गर्दै देउवाले केन्द्रमा निर्विरोध नेतृत्व चयन भए त्यसले बाँकी प्रदेशमा समेत एकताका लागि सकारात्मक सन्देश दिने बताए ।\n‘मेचीदेखि महाकालीसम्म, सुदूरपश्चि",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-56d74f58137de611bbc38c04ec71248cb1dee9eeb7dc853dc073f46a90398d73"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "Nepal-India joint military exercise Surya Kiran concludes",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWU5QV1NwRzBUNXZiQnROQWxUc1pRQlNncjhsWkwtX2E2VmFhNWlfX2NHUVA3Y3FXbFRMeWFHc3VNaW04bmpQaktLTE9IZFBCTjRhejVoaUxtTUIzRlUtY09fV0pSQXBhcU90bmJPT3NhTUd3RXBhQTF5NUI1ckRERXN2S1BPMGl5dEsxUmdnOUh5Q2tfbmJHTGhFTTEzbURyY0sxZ3ZHX3ZwbURpVWZIS2l3?oc=5",
+          "outlet": "myRepublica",
+          "tier": 3,
+          "published_npt": "2026-12-08T19:35:19+05:45",
+          "latest_update_npt": "2026-12-08T19:35:19+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "The Himalayan Times",
+            "myRepublica"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Nepal-India joint military exercise Surya Kiran concludes myRepublica",
+          "related": [
+            {
+              "title": "Nepal-India joint military exercise Surya Kiran concludes in Rupandehi",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lX1JacndMNlluTkVraGlURWtuSWloZTF4amV6ZVdFU2NPSEhNc2U3YWlNdm5HWEVJUlRXd0lwS1h2TU5aaVJqbDBpeWZVSlF5c3NQVFRYcUxNWHJY0gFcQVVfeXFMTWVfUlpyd0w2WW5ORWtoaVRFa25JaWhlMXhqZXplV0VTY09ISE1zZTdhaU12bkdYRUlSVFd3SXBLWHZNTlppUmpsMGl5ZlVKUXlzc1BUVFhxTE1Yclg?oc=5",
+              "outlet": "The Himalayan Times",
+              "tier": 3,
+              "published_npt": "2026-12-08T16:26:03+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nepal-India joint military exercise Surya Kiran concludes myRepublica",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "What are the major legal reforms approved ahead of Nepal Infrastructure Summit 2026?",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/legal-reforms-infrastructure-summit.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-08T17:52:21+05:45",
+          "latest_update_npt": "2026-12-08T17:52:21+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 8 The government has approved a series of ordinances to amend various laws ahead of the Nepal Infrastructure Summit 2026, sending them to the President’s Office for issuance. President Ram Chandra Paudel has already issued five of the ordinances. The government says the amendments are intended to create an investment-friendly environment and attract […] The post What are the major legal reforms approved ahead of Nepal Infrastructure Summit 2026? appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "What are the major legal reforms approved ahead of Nepal Infrastructure Summit 2026?",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Yc1VVTmpZU2Jxd1VtXzRkSVBhWDJrNXVFdHhkSEEyS000NmRnMFBZX1h4dTV6ejg1TzZkQ2JXZHM1ME1GWE9PY24yaEcxMHBrNnhfNTMzRHpYekFwUlFaSklWT0FKdjVQTGsza0txRUNfSmtLVzVlcWdlM3Rwdw?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-08T17:52:21+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-5.txt",
+          "text_chars": 3580,
+          "text_excerpt": "Kathmandu, December 8\nThe government has approved a series of ordinances to amend various laws ahead of the Nepal Infrastructure Summit 2026, sending them to the President’s Office for issuance. President Ram Chandra Paudel has already issued five of the ordinances.\nThe government says the amendments are intended to create an investment-friendly environment and attract domestic and foreign investment to various projects. The proposals were approved by the Cabinet following consultations with representative organisations from the private sector.\nThe laws approved for amendment include the Public-Private Partnership and Investment Act 2019, Industrial Enterprises Act 2020, Companies Act 2006, Special Economic Zone Act 2016, Drugs Act 1978, Public Procurement Act 2007, Electricity Act 1992, Nepal Electricity Authority Act 1984, Land Act 1964, Income Tax Act 2002, Finance Act 2025 and Value Added Tax Act 1996.\nThe list also includes the Customs Act 2025, Banks and Financial Institutions Act 2017, Securities Act 2007, Foreign Investment and Technology Transfer Act 2019, Electronic Commerce (E-commerce) Act 2024, Consumer Protection Act 2018, Competition Promotion and Market Protection Act 2007, Forests Act 2019, Environment Protection Act 2019, National Parks and Wildlife Conservation Act 1973 and Labour Act 2017.\nOther laws slated for amendment are the Contribution-based Social Security Act 2017, Insurance Act 2022, Administrative Procedures (Regulation) Act 1956, Good Governance",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-956c157c4310ac1d2c6b2be22e8ba1440a191545daed10d3f71887639ca714bf"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "देउवा कांग्रेसको १५औं महाधिवेशनः बुधबार बिहान ८ बजेदेखि विद्युतीय मेसिनबाट मतदान breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n463tkhobk25",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-08T20:34:28+05:45"
+        },
+        {
+          "text": "‘दशैंपछि सरकार ढाल्छु’ भन्ने ओली कोशीमा आफ्नै सरकार ढाल्दै breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45yuca5p225",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-08T19:41:12+05:45"
+        },
+        {
+          "text": "रविको ताकेतापछि राष्ट्रपतिले जारी गरे ५ अध्यादेश breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45uvgl6rs25",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-08T18:30:15+05:45"
+        },
+        {
+          "text": "देउवा कांग्रेस सभापतिमा शशांक निर्विरोध breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45slguep225",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-08T17:48:52+05:45"
+        },
+        {
+          "text": "रास्वपा सभापति र मन्त्रीहरूले राष्ट्रपतिलाई भनेः ‘एकपछि अर्को अध्यादेश ल्याउने हाम्रो रहर होइन, बाध्यता हो’ breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45kshb4i225",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-08T15:29:38+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-08T17:20:44+05:45",
+          "latest_update_npt": "2026-12-08T17:20:44+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+          "related": [
+            {
+              "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+              "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-08T17:20:44+05:45"
+            },
+            {
+              "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+              "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-08T17:20:44+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-1.txt",
+          "text_chars": 2584,
+          "text_excerpt": "- Published\nAustralian retail giant Woolworths has said that it has temporarily shut down online shopping and loyalty programme services after detecting a suspected cyber-attack.\nThe main Woolworths supermarket website and Big W were offline for much of Tuesday, with the company reminding customers that its physical stores remained open as usual.\nAlso on Tuesday, the country's government-owned postal service was hit by a cyber-attack exposing five million customers' personal data.\nAustralia Post said no banking, credit card, passport, driving licence or tax details had been accessed in the breach.\nDays earlier Woolworths, the country's biggest grocer, said a database containing the information of 14 million customers had been breached in a separate incident.\nWoolworths said hackers gained access to personal information including names, dates of birth, addresses and phone numbers. It also said on Monday that some of the data had appeared on the internet.\n\"We have identified potential unauthorised activity by cyber-criminals across additional systems and as a precaution we have isolated the impacted systems,\" Woolworths said on Tuesday.\n\"Customers are able to shop in-store as normal across Woolworths Supermarkets, BIG W and Woolworths New Zealand, but we are monitoring the impact closely.\"\nWoolworths also said it was working closely with agencies including the Australian Signals Directorate and National Office of Cyber Security, it added.\nThe company's shares fell by more than ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-1aed233b6ed1be76db682e38e91755d86eed1b06759a8f657f2575bd089d56b1"
+          ],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-08T17:00:45+05:45",
+          "latest_update_npt": "2026-12-08T17:00:45+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News World",
+            "BBC Sport"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+          "related": [
+            {
+              "title": "Ethiopian athlete Gesese killed and body hidden under bed",
+              "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport",
+              "tier": 3,
+              "published_npt": "2026-12-08T17:00:45+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-2.txt",
+          "text_chars": 3201,
+          "text_excerpt": "- Published\nEthiopian athlete Frehiwot Gesese has been found dead at her home in the capital Addis Ababa.\nPolice say the main suspect in Gesese's death was her husband, an athlete and a former federal police officer, who was later found dead alongside a note reportedly admitting responsibility.\n\"See you in heaven,\" the note read, according to Addis Ababa police spokesman Thomas Ishete.\nFemale African athletes have been targeted in a string of violent attacks over recent years, which the United Nations women's agency has warned is a rising threat, external.\nEthiopian media have identified her husband as Getahun Eshetu.\nPolice found Eshetu's body on Monday after launching a search for him over the weekend.\nAccording to media reports, Eshetu reportedly called Gesese's sister on Saturday and warned her not to come to the house. Gesese's body was discovered there on Sunday.\nHer coach, Alemu Wakjira, told the BBC that her body was discovered hidden underneath her bed after she failed to return from training on Saturday.\nNeighbours had earlier told police they heard an argument between Gesese and her husband.\nPolice told the BBC that Eshetu had assured neighbours that \"the issue has been resolved\" before closing the door on them.\nHer body was taken to Menelik II Referral Hospital in Addis Ababa for a post-mortem examination.\nPolice said they expected to release the findings of a detailed investigation within a few days.\nWakjira also dismissed reports that Eshetu was an athlete, sayi",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d07b69e9a7c87e2a5c35115cccc238e16d52915b38d77cd0d2a7705575ca8c93"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSkdBaVNjbGNHWEg3N3BLTmlrdTFYNUxEbC0xUFEzbUNHY2VfbFoyN2wtWENjSGhlT0JCNjRiOUdYVElha1hrTGVxQjloMTJoRU12NnkyUEFYSElSUndWX2Ftd1dJSEhFcDhoNFhjRjFYd3hKdzA1Nk9uUkxSNGRuS05sQ3VabmZ3VWNhRGU5R0pLMTRsMEhXR0VKUjhoZmlaS0FJRGswZjVfWTNsdHVvckt1N293TVIzYjk0VV9JSQ?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-08T16:36:45+05:45",
+          "latest_update_npt": "2026-12-08T16:36:45+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers Reuters",
+          "related": [
+            {
+              "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVWxzTElMQURfNDRTMG5DYVlDQ1ZTQ1ZfbFZDUC1BQ3lTa2VRTWRLV0wxVjUyVmtMbUs3YkE2eDVGc21JdnFkV3k2NlJqaTBycnVCUTJpXzZNd1VQdlBOZ1VFSlJQWHZsTUQwQ1V5akZCTUhfRUFFdWVaVXZTVDluTk1jaFMwbjkzQ202d19QR2VyNXBSTlZpTFA2RGwyaW50MktEMnhDc0dNZUJpWVZRTjVqNENVaWE0YWctVTFqZGtLdlo1TUw4cUZqTDQ?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-08T16:26:46+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-08T16:02:17+05:45",
+          "latest_update_npt": "2026-12-08T16:02:17+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+          "related": [
+            {
+              "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+              "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-08T16:02:17+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-4.txt",
+          "text_chars": 6253,
+          "text_excerpt": "- Published\nA transcript of the testimony provided to the US Congress by Nvidia's top lawyer has been published - revealing more about a \"non-public\" agreement with Chinese regulators, and what he knew about his boss's affair with an alleged Chinese spy.\nTim Teter was questioned for hours on 2 December behind closed doors by a pair of committees on the same week that Nvidia chief executive Jensen Huang faced lawmakers himself.\nAmong other issues, the committees have been trying to get to the bottom of the question of whether and how the company's highly sought-after technology ended up in the hands of Beijing, as the US and China remain in fierce competition for supremacy in AI.\nHere are four key takeaways after the publication of the transcript.\nNvidia's deal with China included 'weird provision'\nTeter was questioned by the committees about Nvidia's acquisition of an Israeli firm, Mellanox, that did business in China - a deal that was closed in 2020.\nHe stated that his company had been required to agree to \"non-public\" conditions in order to win the approval of Chinese regulators.\nTeter said one of the provisions of the deal had been that the US firm keep the business of Mellanox in Israel. Otherwise, he explained, Chinese regulators had been concerned that \"all of a sudden Mellanox would be controlled by the US and they couldn't access whatever they were accessing from Mellanox before\".\nAsked if he felt it was strange that certain confidential terms were requested as part o",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2db4228a28a78f2be23b135d346208b2a9c81b3d940d328c552c03a30bb23b9b"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "We earn $290,000 - how our seesaw marriage has helped our careers",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-08T14:38:27+05:45",
+          "latest_update_npt": "2026-12-08T14:38:27+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+          "related": [
+            {
+              "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+              "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-08T14:38:27+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-5.txt",
+          "text_chars": 4916,
+          "text_excerpt": "- Published\nHow do you balance pursuing your career ambitions with those of your partner when you have a busy family life?\nIt's a question Molly Morse and her husband Sean seem to have the answer for - they take it in turns to focus solely on their work aspirations.\nWhen their daughter, now five, was a baby, they decided that for a few years Sean would be able to chase his dream of writing screenplays.\nThe couple, who live in Austin, Texas, agreed that Molly would put on hold her desire to set up her own business. Instead, she would continue in her steady, nine-to-five corporate job that paid $200,000 (£153,000) a year.\nMolly, now 37, would also be the main parent.\nWhile many might consider this arrangement rather unfair on Molly, given her double responsibilities, in 2024 the couple toggled.\nThat year Sean, now 42, put his screenwriting on hold so that Molly could launch her own business. And that remains the case.\nShe continues to run Recess, an online marketplace where parents can find after-school care and holiday clubs in one place. She's free to work all the hours she needs to grow the business, attend networking and investor events, and travel for meetings.\nMeanwhile, Sean is doing the parenting, and also holds down a sales job. He earns $160,000 a year, while Molly says she is currently able to pay herself the same amount.\nMolly and Sean are both high earners, giving them more freedom over their career choices that many other couples may not have.\nThis approach to lif",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f2a78abb535eabdd535980866ed3aa8fa5b392ef83c3ba394dd402aa018411d5"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "Indonesian ambassador and Industry Minister Sah discuss expanding trade and investment cooperation",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/indonesian-ambassador-minister-sah.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-08T14:51:32+05:45",
+          "latest_update_npt": "2026-12-08T14:51:32+05:45",
+          "velocity_score": 4,
+          "outlet_count": 4,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Nepalnews.com",
+            "Onlinekhabar English",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 8 Indonesia’s non-resident ambassador to Nepal, Listyowati, held a courtesy meeting with Minister for Industry, Commerce and Supplies Dipak Kumar Sah on Tuesday at the ministry in Singha Durbar. The two sides discussed expanding trade, investment and technical cooperation between the two countries. Ambassador Listyowati said the two countries could identify exportable goods […] The post Indonesian ambassador and Industry Minister Sah discuss expanding trade and investment cooperation appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Industry Minister and Indonesia discuss expanding trade, investment and technical cooperation",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTFR1X2w3OTlDQmZncmh3V1dVQ1I5NHZISVVWZ3RwMW1lM3NIVUxPWE5oUGRwbkdyUXRRTkhHckc0bENJWUg4YjhVczhKQlpfVXNWVlRVbUc2UDVwM29DVkNlOFN2Q0x4VEN1NE1TRFFDVUNLbWNZV2gyVl83N2k0aHluUW9IV2dLUkdfbF8wcFN6T1FlQ0xVNG5mX2szOTR3dFIyb0NhUkQwTHFybXozbTlZSUotMG84ZDhTU3BXOTdyN0N6N3VsMFRRbUR1My1H?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-08T14:46:15+05:45"
+            },
+            {
+              "title": "Indonesian Ambassador, Minister Sah discuss trade and investment cooperation",
+              "url": "https://english.khabarhub.com/2026/08/578467/",
+              "outlet": "Khabarhub English",
+              "tier": 3,
+              "published_npt": "2026-12-08T14:22:31+05:45"
+            },
+            {
+              "title": "Indonesian ambassador and Minister Sah discuss trade, investment cooperation",
+              "url": "https://risingnepaldaily.com/news/89523",
+              "outlet": "The Rising Nepal",
+              "tier": 3,
+              "published_npt": "2026-12-08T14:15:31+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 1523,
+          "text_excerpt": "Kathmandu, December 8\nIndonesia’s non-resident ambassador to Nepal, Listyowati, held a courtesy meeting with Minister for Industry, Commerce and Supplies Dipak Kumar Sah on Tuesday at the ministry in Singha Durbar.\nThe two sides discussed expanding trade, investment and technical cooperation between the two countries.\nAmbassador Listyowati said the two countries could identify exportable goods and cooperate in pharmaceuticals, palm oil, and food and beverages.\nShe pointed out that a joint mechanism and a consultation forum are needed to reduce the trade deficit and promote industrial cooperation. She also said Indonesia is ready to send an expert mission to Nepal’s agriculture sector and to expand technical support and investment in the energy sector.\nMinister Sah said that building a sustainable mechanism would be important for continuing bilateral discussions. He asked Chandra Prasad Dhakal, Indonesia’s honorary consul for Nepal, to prepare a list of potential areas of cooperation.\nSah also said there are plans to send a trade mission to Indonesia to study the prospects of agribusiness.\nDhakal said Nepal could benefit from joint investment and exchange of experience in commercial agriculture, tourism and energy.\nHe stressed the need for a visa-free arrangement between the two countries to expand people-to-people contact.\nThe ambassador presented her credentials to President Ramchandra Paudel on October 14 and arrived in Kathmandu on Saturday. She is scheduled to return to B",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-530e3a720ed5876e1398c9ff0484696e29295eaa795a06da3d8df98558fd1ced"
+          ],
+          "news_value": 7,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "Shradha Shrestha appointed CEO of Nepal Tourism Board",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWENpaVdKbllEUmJvZ05sNDQxcHVfVzJKeHR5c1g0OG45aExSWWZubElCeTI5MkVKR0VnZ0JtaGMtVHJQZWFFMjZBMTJ0UE9TanBKVUNKb21FUklncXJLSUpZVzh3TEt3clo0UDEwM3FaMm5wZGFwR1ZPOVlnTlh4OEp6eTk5SU12NnZXYm11QQ?oc=5",
+          "outlet": "Travel Trends Today",
+          "tier": 3,
+          "published_npt": "2026-12-08T12:28:08+05:45",
+          "latest_update_npt": "2026-12-08T12:28:08+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Ekantipur",
+            "Travel Trends Today"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Shradha Shrestha appointed CEO of Nepal Tourism Board Travel Trends Today",
+          "related": [
+            {
+              "title": "Shradha Shrestha appointed CEO of the Nepal Tourism Board",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1FVMVlYdVdTU04xNVpjVVNfNy1GNXJSZXR0WGRNNTNSUG1DUGwxc2Q5VEJaLTU4aklNR05Dd0ZEUUxtRTBpa0RmZjBvNWRGLUNIdE02b2U1eGhobTJYcXhaYlhQdUNxYmhjMUJnVDRMOHRkcDgwQktXOTZPZ0ZaRTBOdzVWUWZEcC0yMkh2cnF3TEJSWGJMd1AyRXQ4LWoxSUt1UnFRTFRKX0RJMWc?oc=5",
+              "outlet": "Ekantipur",
+              "tier": 3,
+              "published_npt": "2026-12-07T21:04:06+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Shradha Shrestha appointed CEO of Nepal Tourism Board Travel Trends Today",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "Max Tiger Winter Winergy",
+          "lang": "en",
+          "url": "https://nepalitimes.com/max-tiger-winter-winergy",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-08T09:47:14+05:45",
+          "latest_update_npt": "2026-12-08T09:47:14+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Max Tiger Energy Drink has launched a promotional campaign 'Winter ko Win-ergy' where customers can be eligible to win BYD car, scooter, gold…",
+          "related": [
+            {
+              "title": "Max Tiger Winter Winergy",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTeDhxdjNDTXNKbm16eFVJdmV4cDdpR2FJQlNGdlNwS2tDa0J0OG00WGZLZ0VtRmpQRFF3U2VFVy1PamRNeTlQRDVWRjIyN2Npa3hHTmJhdGNhRE1r?oc=5",
+              "outlet": "Nepali Times",
+              "tier": 3,
+              "published_npt": "2026-12-08T09:47:14+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 384,
+          "text_excerpt": "Max Tiger Energy Drink has launched a promotional campaign 'Winter ko Win-ergy' where customers can be eligible to win BYD car, scooter, gold and silver coins, and a trip to Thailand. Customers can avail their gifts after opening the can and reading the details printed under the can's lid. A total of 63 lucky winners will be announced in the campaign that will run for three months.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e37b20e562aa56fbfaf1f8cc95b4b2ce19f760cf7f9d6da6cfb2dd5e3f56b6b9"
+          ],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "Nepal, India discuss flood management, hydropower projects and electricity trade",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbVRYZDViX2dxQ2ctT19QdUdIaUFHN3RoNnhoci1WLW1FUER2clloV3NrNkhHb3dDVjVCaTlrVU9RWXVVMXV5UHItRHdpb3E2VHFYRWtra3VmUVJSM2JPVEpfVzdRTDhzYl83bUNjbWd3UERhSnZOQnFMMFRjVE1HQ3VfR2dpWDV1UGNKV04tT2QxeHJDQm9wVlNZX1lXMEJmcXMtT0dvNEFLQ0JGbi1DSmRfai02OE5kM1NQS25B?oc=5",
+          "outlet": "Nepalnews.com",
+          "tier": 3,
+          "published_npt": "2026-12-08T20:21:18+05:45",
+          "latest_update_npt": "2026-12-08T20:21:18+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepalnews.com"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Nepal, India discuss flood management, hydropower projects and electricity trade Nepalnews.com",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nepal, India discuss flood management, hydropower projects and electricity trade Nepalnews.com",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "Link natural heritage with tourism for development: Speaker Aryal",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89533",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-08T20:19:59+05:45",
+          "latest_update_npt": "2026-12-08T20:19:59+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Dhangadhi, Dec 8: Speaker Dol Prasad Aryal has stated that linking natural heritage with tourism would contribute to the...",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-5.txt",
+          "text_chars": 1899,
+          "text_excerpt": "Dhangadhi, Dec 8: Speaker Dol Prasad Aryal has stated that linking natural heritage with tourism would contribute to the economic development of the Sudurpaschim Province.\nSpeaking at the inauguration ceremony of the ‘Sudurpaschim Festival-2083,’ organized here on Tuesday by the Kailali Chamber of Commerce and Industry, he expressed his belief that since the Sudurpaschim Province holds immense potential for tourism, integrating its natural heritage with the tourism sector would bolster the province's economic development.\nHe cited destinations such as the Api and Saipal mountain ranges, Khaptad, Badimalika as well as Ramaroshan, Shaileshwori, Ghodaghodi, and the Seti, Mahakali, and Karnali rivers that are able to draw tourists from around the globe.\nThe Speaker emphasized that the government should prioritize the construction of the North-South Highway to foster prosperity in the Sudurpaschim region.\nChief Minister of Sudurpaschim Province, Khagaraj Bhatta, emphasized the need for strong collaboration between the government and the private sector to drive the province's economic and social transformation.\nPresident of the Kailali Chamber of Commerce and Industry, Pushkar Raj Ojha, remarked that the Sudurpaschim Festival serves as a continuous effort to amplify the voice of Sudurpaschim at the national level, highlight the region's potential, and draw the state's attention toward its development issues.\nThe 20th edition of the Sudurpaschim Festival, themed \"Agriculture, Touris",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-0d8eea28c117dd02bd11b2ff8754bab769fb3fe43983f23c0bff85767ab3428f"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "वन पैदावार उद्योग व्यवसायी महासंघको अधिवेशन तथा साधारण सभा सम्पन्न breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45pdmqk4c25",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-08T16:50:49+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "Airline profits set for extended slide on record jet fuel costs, IATA says",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUk1ndDVfM1hIa09YX3hxWm5EOXdzc1hkWW44dmFPNDl2MmJucXlNY0M3VHF0Qy0zNmVIZ1RvNXhrLUNjbUVnaTllV0xLNjl6TllWVnpPb19CcWppeW9reTJhTmRydFpsRDNBUzRoenBibG52Zzl3UkI3WFJpXzl0eFgxX2VxOV9JVHJDUEN1MTJhblZ5WVBVM2c5TFREcVNCMktxaU1rWjhESHg4ZkVKbERkUXp5eE96bXJhb2J5Z3V0Rk0?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-08T18:28:07+05:45",
+          "latest_update_npt": "2026-12-08T18:28:07+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Airline profits set for extended slide on record jet fuel costs, IATA says Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Airline profits set for extended slide on record jet fuel costs, IATA says Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "Oil prices rise as Hormuz shipping risk outweighs surplus concern",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-08T17:22:12+05:45",
+          "latest_update_npt": "2026-12-08T17:22:12+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Oil prices rise as Hormuz shipping risk outweighs surplus concern Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Oil prices rise as Hormuz shipping risk outweighs surplus concern Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "India to release bulk whisky held in trade tariff row",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Business",
+          "tier": 3,
+          "published_npt": "2026-12-08T16:58:22+05:45",
+          "latest_update_npt": "2026-12-08T16:58:22+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "BBC Business"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-3.txt",
+          "text_chars": 2243,
+          "text_excerpt": "- Published\nIndia has asked its customs officials to provisionally release bulk imports of Scotch whisky held up in a tariff row following the UK and India trade agreement.\nFollowing the trade deal which took effect in July, India halved the levy on bottled Scotch to 75%, but it had kept it at the old rate of 150% for bulk consignments.\nFor now the bulk shipments will be taxed at the lower rate, but drinks giants including Pernod Ricard and Diageo must pay the remaining duty if India prevails in the dispute.\nThe change comes in a week where UK Chancellor John Healey is due to visit India after talks over the tariff row, which India has said is in both countries' interests to resolve.\nThe UK government had called the issues with Scotch whisky imports \"unacceptable for UK businesses\".\nIndia is the world's biggest whisky market, and the UK-India trade deal, was heralded as cutting Scotch tariffs in India in half, helping to open up that vast market for UK producers.\nHowever, a dispute has broken out over whether bulk Scotch should be classified as a spirit, as importers have declared, or as an alcoholic concentrate, which carries the higher tariff.\nIndia has been taxing bulk whisky imports at 150%, which when a local tax is added gives an effective rate of 162.5%.\nThese bulk shipments are often blended with domestic whisky to supply the local market.\nImporters had been having to give the Indian authorities hefty bank guarantees or other financial securities to get their consignm",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-87ff4bc3557f1deedfc1d2580742475ad8cac3090184461cf2985c774fe5d355"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-4",
+          "rank": 4,
+          "headline": "Russia's seaborne oil exports set to rise as drone attacks curb refining",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX1RVXy1JZUNPSzZHWjZTR1hpOEdNVV9mWVNXVnZ4aHJNdUdJTmt2X0xFTHpha0pCc19lNTJBUUpLSTNPNm1sWU9sVVhqc0JyQTlia2lKU1N6RGRpVGJzNy1vX1ljakdnRXI5dU94RmFldFVpSUFZb3FMYU8tMG1yRy1JdWpLd3hjM1hhSTMwWEduQzJSRW9nVG8zQ1h3OEVtb3V3Q0Y4emQ1dFFKWDNNdXJzZ2hGdFFP?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-08T16:49:01+05:45",
+          "latest_update_npt": "2026-12-08T16:49:01+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Russia's seaborne oil exports set to rise as drone attacks curb refining Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Russia's seaborne oil exports set to rise as drone attacks curb refining Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-5",
+          "rank": 5,
+          "headline": "Japan targets 20 GW of new AI data centre capacity by 2035 under growth plan",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWF9kNko5Q2lMR2FUb1VHQ1RPdlhNWU56Y2pvY3QwX3AwVWp0LWluNjNLTk1QeTk4U1o3WUlvMmJEYzNTNkVUWE9RV3A0SDZEeXcxYWdITXJPSGVyT1ZPd0ZwZmdZRjBfaUY4SVFVYVYxQTNDSC1rTjYxR1JWOHU2RlJ1dWgyRUlWX21aLTc4NHd4cjM2VE8ydHBZNktSQVRSZ1JrYTk4cEJTVmlpNEVVZnI4LVd0MDZmelZSeQ?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-08T15:33:46+05:45",
+          "latest_update_npt": "2026-12-08T15:33:46+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Japan targets 20 GW of new AI data centre capacity by 2035 under growth plan Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Japan targets 20 GW of new AI data centre capacity by 2035 under growth plan Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "Invitation for Quotations for the Construction of Terrace (Shed) in Army Building",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/federal-offices/sid/invitation-for-quotations-for-the-construction-of-terrace-shed-in-army-building/?utm_source=rss&utm_medium=rss&utm_campaign=invitation-for-quotations-for-the-construction-of-terrace-shed-in-army-building",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-08T09:15:01+05:45",
+          "latest_update_npt": "2026-12-08T09:15:01+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post Invitation for Quotations for the Construction of Terrace (Shed) in Army Building appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post Invitation for Quotations for the Construction of Terrace (Shed) in Army Building appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 6,
+          "doc_ids": [
+            "doc-b19a7ea9b7a7e8954cfea848421642a359e468bcea9f1358706388bcc690e4cb"
+          ]
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "मङ्सिर २२ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/pdm/%e0%a4%ae%e0%a4%99%e0%a5%8d%e0%a4%b8%e0%a4%bf%e0%a4%b0-%e0%a5%a8%e0%a5%a8-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a9%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25ae%25e0%25a4%2599%25e0%25a5%258d%25e0%25a4%25b8%25e0%25a4%25bf%25e0%25a4%25b0-%25e0%25a5%25a8%25e0%25a5%25a8-%25e0%25a4%2597%25e0%25a4%25a4%25e0%25a5%2587-%25e0%25a4%25b0%25e0%25a5%2581-%25e0%25a5%25a9%25e0%25a5%25a6-%25e0%25a4%2585%25e0%25a4%25b0%25e0%25a5%258d%25e0%25a4%25ac%25e0%25a4%2595%25e0%25a5%258b",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-08T09:08:56+05:45",
+          "latest_update_npt": "2026-12-08T09:08:56+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post मङ्सिर २२ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना । appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post मङ्सिर २२ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना । appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 6,
+          "doc_ids": [
+            "doc-49f6314cee9c303da52cf8677ab19dc453fd659fac46f0319321e0d314099d3c"
+          ]
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "Stocks bounce as tech selloff eases ahead of key central bank decisions",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-08T17:57:30+05:45",
+          "latest_update_npt": "2026-12-08T17:57:30+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "Yahoo Finance"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Stocks bounce as tech selloff eases ahead of key central bank decisions Reuters",
+          "related": [
+            {
+              "title": "Stocks bounce as tech selloff eases ahead of key central bank decisions",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-08T17:57:30+05:45"
+            },
+            {
+              "title": "Stocks bounce as tech selloff eases ahead of key central bank decisions",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2tJTmRhdmtIRC1zREl2TWhYQkhxMjJrLUp2RjdrYmhaLW1IWXNmRmVwTHNTaTREcmRLMzhaMmh4eEN4c1U1Q19xZVNXVHNqOWM4N0V2RFczQ1lldjZEdFZCcUYtdlhlQlZIdXhha1h5UzdFWF9NTGgxdnozOEhSdmJOekh3TkxkTEZzNkstSQ?oc=5",
+              "outlet": "Yahoo Finance",
+              "tier": 3,
+              "published_npt": "2026-12-08T17:56:05+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Stocks bounce as tech selloff eases ahead of key central bank decisions Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "HDFC Bank Limited (HDB) stock price, news, quote and history",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfTC1tcWw1RkNEZXZBYTlreVZ3VEZPcHVNWUpyQVNFbll3clJ0X25NeU9BMUUzR3VhcEw0dm1RT3JXckhoVHJVdVZCRHg3cF85?oc=5",
+          "outlet": "Yahoo Finance Australia",
+          "tier": 3,
+          "published_npt": "2026-12-08T09:04:06+05:45",
+          "latest_update_npt": "2026-12-08T09:04:06+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Yahoo Finance Australia",
+            "Yahoo! Finance Canada"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "HDFC Bank Limited (HDB) stock price, news, quote and history Yahoo Finance Australia",
+          "related": [
+            {
+              "title": "Bank of Montreal (BMO) stock price, news, quote and history",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83dGlycG4zTXFQalJIUmc2VXI4alF1Z2hXbzRZdXVaUXFCcVRuVmE3OGpqZXhCV2FTOURyemdHT2VIZS0yOWh6MkVQR0JydndX?oc=5",
+              "outlet": "Yahoo Finance Australia",
+              "tier": 3,
+              "published_npt": "2026-12-08T05:36:33+05:45"
+            },
+            {
+              "title": "HDFC Bank Limited (HDB) Stock Price, News, Quote & History",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OR1M3THRtTERvWDhiSGhfemR6Q0xDSUQwMVFpZlNFMWh6LU1FV1RnZGlONW82UTFHVkw3bGtfVkZDRWMtSHVtYzB3QmdXSzJI?oc=5",
+              "outlet": "Yahoo! Finance Canada",
+              "tier": 3,
+              "published_npt": "2026-12-08T03:35:58+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "HDFC Bank Limited (HDB) stock price, news, quote and history Yahoo Finance Australia",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "चितवनमा सुन्तलाको उत्पादन घट्ने अनुमान",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/610477/orange-production-expected-to-decrease-in-chitwan",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-08T20:18:10+05:45",
+          "latest_update_npt": "2026-12-08T20:18:10+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "चितवन। यस वर्ष जिल्लामा लगाइएको सुन्तलाको उत्पादन घट्ने अनुमान गरिएको छ। गत वर्षको तुलनामा ४० प्रतिशत हाराहारी उत्पादन घट्ने अनुमान गरिएको हो। जिल्लाको इच्छाकामना गाउँपालिका र भरतपुर महानगरपालिकाको वडा नम्बर २९ को केही क्षेत्रमा सुन्तलाखेती हुँदै",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-5.txt",
+          "text_chars": 1278,
+          "text_excerpt": "चितवनमा सुन्तलाको उत्पादन घट्ने अनुमान\nचितवन। यस वर्ष जिल्लामा लगाइएको सुन्तलाको उत्पादन घट्ने अनुमान गरिएको छ। गत वर्षको तुलनामा ४० प्रतिशत हाराहारी उत्पादन घट्ने अनुमान गरिएको हो।\nजिल्लाको इच्छाकामना गाउँपालिका र भरतपुर महानगरपालिकाको वडा नम्बर २९ को केही क्षेत्रमा सुन्तलाखेती हुँदै आएको छ । इच्छाकामना गाउँपालिकाकी कृषि अधिकृत समीक्षा पौडेलले फूल फुल्ने समयमा आएको अशिनापानी र रोगका कारण यस वर्ष उत्पादन घट्ने अनुमान गरिएको बताइन्।\nउनका अनुसार वडा नं ३ र ५ को सुन्तलाबारीको अध्ययनका क्रममा यस्तो देखिएको हो । अझै वडा नं २ मा लगाइएको केही भागको अध्ययन बाँकी रहेको उनले जानकारी दिइन्। बेमौसमी वर्षा र वातावरणीय असरका कारण यस वर्ष सुन्तला उत्पादनमा कमी आउने भएको उनको भनाइ छ।\nकृषि अधिकृत पौडेलले बेमौसमी वर्षा वा खडेरी, रोग तथा कीराको समस्या, उचित मलजलको कमीका कारण सुन्तला उत्पादनमा कमी आएको हो। सुन्तलाको बोटमा फल लाग्न नदिने ‘सिट्रस ग्रिनिङ’ रोगको समस्या, आवश्यक समयमा मल र बोटका हेरचाहमा ढिलाइ हुँदा उत्पादनमा कमी आउने अनुमान गरिएको उनले बताइन्। अहिले उत्पादनको वास्तविक तथ्याङ्क लिने काम भइरहेको छ।\nइच्छाकामनामा ११५ हेक्टर क्षेत्रफलमा सुन्तलाखेती गरिएको छ। जसमध्ये ९२ हेक्टर क्षेत्रफलको उत्पादनशील अवस्थामा छ। गत वर्ष सोही क्षेत्रफलमा एक हजार दुई दशमलव आठ मेट्रिकटन सुन्तला उत्पादन भएको थियो । यहाँको सुन्तलालाई उच्चस्तरको हुने भएकाले बजारीकरण समस्या नभएको किसान बताउँछन्।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-97e2203377287cea993f4765af60f5d2ccdfa861c18e079c55c2106b18e7f66b"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "Why is DoorDash stock sliding today?",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-doordash-stock-sliding-today-93CH-5074035",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-08T20:30:44+05:45",
+          "latest_update_npt": "2026-12-08T20:30:44+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [
+            {
+              "title": "Why is Nebius stock sliding today?",
+              "url": "https://www.investing.com/news/stock-market-news/why-is-nebius-stock-sliding-today-93CH-5074030",
+              "outlet": "Investing.com stock market news",
+              "tier": 3,
+              "published_npt": "2026-12-08T20:27:41+05:45"
+            },
+            {
+              "title": "Why is Tesla stock sliding today?",
+              "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-sliding-today-93CH-5074024",
+              "outlet": "Investing.com stock market news",
+              "tier": 3,
+              "published_npt": "2026-12-08T20:26:18+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 2268,
+          "text_excerpt": "Investing.com -- DoorDash shares dropped 3.9% in morning trading to reach $173.61, reversing the previous session’s momentum as a fresh analyst initiation and unresolved cybersecurity concerns weighed heavily on investor sentiment. Stifel Nicolaus initiated coverage of the food delivery giant today with a \"Hold\" rating and a $185 price target, a markedly cautious stance that stands in contrast to the more than 30 \"Buy\" ratings the stock already carries from other Wall Street firms, and implies only modest upside from recent levels.\nAdding to the pressure, DoorDash continues to grapple with fallout from a significant data breach. Breach notification service Have I Been Pwned linked the company to an incident involving approximately 274 million unique email addresses, with DoorDash having disclosed in late November that unauthorized actors used AI tools to access customer information before the company shut down the access. Separately, co-founder and Director Stanley Tang sold roughly $4 million worth of shares on December 2, part of a broader pattern of insider selling that has seen insiders offload over 182,000 shares worth more than $31 million over the past three months.\nThe broader market backdrop offers little comfort to DASH bulls today. While the S&P 500, Dow Jones, and Nasdaq are all trading modestly higher — recovering from Monday’s sharp tech-led selloff driven by AI valuation fears and Nvidia governance concerns — DoorDash is bucking that recovery and stands out as ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-ebf164517662d9d7e5e7d70f27ee4805f1a0be11c387afda888e037a5746d8a3"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "Why is Microsoft stock rallying today?",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-rallying-today-93CH-5074032",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-08T20:29:16+05:45",
+          "latest_update_npt": "2026-12-08T20:29:16+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 2731,
+          "text_excerpt": "Investing.com -- Microsoft stock rallied 3.0% in morning trading to reach $472.09, bouncing firmly off its recent support zone near $450 as a cluster of company-specific catalysts converged to restore investor confidence in the battered tech giant. The most prominent driver was a sweeping AI policy proposal published today by Microsoft President Brad Smith, who called on governments to legislate limits on the most dangerous AI capabilities — including AI that could break encryption — and outlined a five-point regulatory framework covering frontier model assessments and know-your-customer rules for cloud access, a stance that many market participants view as positioning Microsoft as a likely beneficiary as AI compliance requirements tighten globally.\nAdding to the bullish tone, billionaire Louis Bacon’s Moore Capital Management disclosed on December 6 that it had raised its Microsoft share count by 710.9%, a dramatic institutional accumulation that analysts interpreted as a strong vote of confidence in the stock’s long-term value after its steep correction. Separately, a consortium formed on December 7 by Nvidia, Microsoft, and OpenAI — aimed at enabling data exchange between AI agents — bolstered expectations for broader enterprise adoption of Microsoft’s Copilot platform. On the analyst front, the consensus remains firmly positive, with the vast majority of covering analysts rating the stock a Buy and a consensus price target well above current levels.\nThe broader market is ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d0993c02a8b521055161f3c724478ff116cf73a8f18bd29329c824774ef4c743"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "TSX rises as tech rebound lifts Bay Street ahead of pivotal BoC rate decision",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/tsx-futures-steady-ahead-of-expected-backtoback-boc-hike-5073009",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-08T20:29:10+05:45",
+          "latest_update_npt": "2026-12-08T20:29:10+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-3.txt",
+          "text_chars": 3751,
+          "text_excerpt": "Investing.com - Canada’s main stock index climbed on Tuesday, recovering some ground after the previous session’s losses as a rebound in global technology shares improved investor sentiment, ahead of a closely watched Bank of Canada interest rate decision on Wednesday.\nThe S&P/TSX Composite Index was up 119.05 points, or 0.34%, at 35,417.17 in live trading.\nCanada stocks closed lower on Monday as steep losses across Healthcare, Clean Technology, and Information Technology sectors dragged the resource-heavy S&P/TSX Composite down 0.45%, or 160.71 points, to settle at 35,298.12.\nThe Canadian dollar traded largely flat near C$1.4250 per U.S. dollar - extending a three-session stretch of sideways action as traders avoided big directional bets ahead of Ottawa’s final policy verdict of 2026.\nMoney markets and all six of Canada’s major banks now treat a 25-basis-point rate hike on Wednesday as virtually locked in, with swaps implying roughly 91% odds of a move. Having already delivered its first interest rate increase in three years with an October hike to 2.5%, the Bank of Canada is poised for a second consecutive tightening step - lifting its benchmark overnight rate to 2.75%, its highest level since September 2025.\nStronger-than-expected third-quarter GDP growth - clocking in at a 2.2% annualized pace - followed by Friday’s upbeat November jobs report, which saw employers add 24,000 private-sector positions and pull the unemployment rate down to 6.4% from 6.7%, handed Governor Ti",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e08c256d4695ca3dd5d5438ade415b525189e375592e936293667a7f96ec1d49"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-4",
+          "rank": 4,
+          "headline": "Microsoft president urges mandatory safety testing for advanced AI",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse-5073348",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-08T20:27:35+05:45",
+          "latest_update_npt": "2026-12-08T20:27:35+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-4.txt",
+          "text_chars": 2952,
+          "text_excerpt": "By Courtney Rozen\nWASHINGTON, Dec 8 (Reuters) - Microsoft President Brad Smith on Tuesday called for the US to enact legislation that would require the most advanced AI models to undergo mandatory safety testing, adding that voluntary disclosure requirements were not enough.\nSmith’s position underscores growing concern within the technology industry that voluntary safeguards may be insufficient as AI systems become more capable of exploiting vulnerabilities in critical infrastructure.\n\"Self-regulation, while vital, seldom sustains public trust as a technology becomes more powerful and potentially risky or dangerous,\" he said in a statement.\nIn a speech in Washington later on Tuesday, Smith said Congress should give an executive branch agency the legal authority to impose safety standards, in the same way the Food and Drug Administration is responsible for vetting and approving drugs.\nThat recommendation is in line with Smith’s previous statements on AI regulation. In 2023, he called for a new government agency to write rules for the AI sector and oversee \"licensing\" for AI models.\nSmith called for US government intervention in the AI sector days after Microsoft was part of a group of tech companies that urged global organizations to quickly adopt an advanced form of encryption over a perceived threat from AI to sensitive-information protection systems.\nThe unusual joint statement followed an earlier announcement from the US National Security Agency that unspecified discoverie",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-414347576560507252f421ea4f3dbcc0076f9541dbd9cff8ef782b76bf7e138c"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "Largest gold ETFs by market cap: fees, returns and key differences",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/largest-gold-etfs-by-market-cap-fees-returns-and-key-differences-93CH-5074019",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-08T20:25:50+05:45",
+          "latest_update_npt": "2026-12-08T20:25:50+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-5.txt",
+          "text_chars": 1259,
+          "text_excerpt": "Investing.com -- One fund dominates. SPDR Gold Shares (GLD) holds about $125.3B in market cap, more than twice the next fund. iShares Gold Trust (IAU) comes second at $55.9B. Both track physical gold, so their returns are almost identical. The real differences are cost and size.\nThe tenth result, SPDR S&P Global Natural Resources (GNR) ($5.0B), is a broad resources fund rather than a gold fund.\nInsights\n- Fees don’t follow size: GLD is the largest but charges 0.40%. SGOL (0.17%) and GLDM (0.18%) charge less than half that for the same bullion exposure.\n- Gold has lagged: The physical funds are down roughly 10% over 1 year and about 12–13% year-to-date. GLD is down 10.4% over 1 year.\n- Miners diverged: GDX is up about 4.6% over 1 year, while bullion funds fell. Miners carry operating leverage (why it matters: profits swing more than the gold price).\n- Short-term bounce: All the gold funds gained roughly 4–5% over the past week. RSI (relative strength index—why it matters: flags overbought or oversold) sits near 48 for the bullion funds, which is neutral.\nScreener values are snapshots and may lag live prices. Market caps are in USD.\nThis article was generated with the support of AI and reviewed by an editor. For more information see our T&C.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-36c8c631cd39fe9522955fba35e38f4df47226b8d709dfb8faa9e31c7d3a36be"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "Xtreme Energy Drink + NFL",
+          "lang": "en",
+          "url": "https://nepalitimes.com/xtreme-energy-drink-nfl",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-08T10:01:56+05:45",
+          "latest_update_npt": "2026-12-08T10:01:56+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Xtreme Energy Drinks has become the title sponsor of the Nepal Football League(NFL) for the next 5 years. An agreement was signed between Xtreme…",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-1.txt",
+          "text_chars": 307,
+          "text_excerpt": "Xtreme Energy Drinks has become the title sponsor of the Nepal Football League(NFL) for the next 5 years. An agreement was signed between Xtreme Energy Drinks and the Nepal Football League, valued at Rs960.5 million. The agreement is expected to increase collaboration between the sports and private sector.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-b77976c142ccbe4f51e259b6a48d8af40e9cc024541f7accbdd8890ce6b1358c"
+          ],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "Xtreme Drink x Atif Aslam",
+          "lang": "en",
+          "url": "https://nepalitimes.com/xtreme-drink-x-atif-aslam",
+          "outlet": "Nepali Times",
+          "tier": 2,
+          "published_npt": "2026-12-08T09:51:57+05:45",
+          "latest_update_npt": "2026-12-08T09:51:57+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepali Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Xtreme Drink has become the title sponsor of singer Atif Aslam's concert at Itahari. The concert titled 'Eastern Echo Featuring Atif Aslam' is…",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-2.txt",
+          "text_chars": 231,
+          "text_excerpt": "Xtreme Drink has become the title sponsor of singer Atif Aslam's concert at Itahari. The concert titled 'Eastern Echo Featuring Atif Aslam' is organised by JYB Media Management and will take place on 19 December at Itahari Stadium.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e645e74b8a37938e1868f933ddc8831253046532b23174398c64458c85a096c8"
+          ],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "जित र कीर्तिमानभन्दा माथि उठेकी सन्तोषी, अब दौडको आनन्द लिँदै",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2073173/santoshi-who-has-risen-above-victories-and-records-is-now-enjoying-the-race",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-08T20:17:00+05:45",
+          "latest_update_npt": "2026-12-08T20:17:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "लगातार तीन राष्ट्रिय खेलकुदमा स्वर्ण, १० हजार मिटरमा आफ्नै राष्ट्रिय कीर्तिमानमा सुधार। ओलम्पिकसम्मको यात्रा तय गरेकी सन्तोषी श्रेष्ठ भन्छिन्– ‘मैले सुरुमा देखेको सपनाभन्दा धेरै उपलब्धि हासिल गरिसकेँ।",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-3.txt",
+          "text_chars": 7033,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- सन्तोषी श्रेष्ठले सुर्खेतमा जारी दशौँ राष्ट्रिय खेलकुदको महिला १० हजार मिटर ३४ मिनेट २३.४४ सेकेन्डमा पूरा गर्दै स्वर्ण र नयाँ राष्ट्रिय कीर्तिमान जितिन्।\n- उनले आफ्नै पुरानो कीर्तिमान २४ सेकेन्डभन्दा बढीले सुधार गर्दै राष्ट्रिय खेलकुदमा व्यक्तिगत स्वर्णको ह्याट्रिक पूरा गरिन्।\n- सन्तोषीले जित र कीर्तिमानको दबाबबाट मुक्त हुँदै अब नेपाली एथलेटिक्समा नयाँ पुस्ताले आफूलाई उछिनून् भन्ने चाहना व्यक्त गरिन्।\nसन्तोषी श्रेष्ठ दौडिन्छिन्, प्रायः जित्छिन् । जित्दा नयाँ कीर्तिमान पनि बनाउँछिन् । त्यसैले नेपाली एथलेटिक्समा उनको परिचय केवल सफल धाविकाको मात्र छैन, उनी कीर्तिमान र स्वर्ण पदकसँग जोडिएको नाम बनेकी छन् ।\nसन् २०१९ मा काठमाडौंमा भएको १३औँ दक्षिण एसियाली खेलकुद (साग) मा ऐतिहासिक स्वर्ण जितेपछि उनले ‘गोल्डेन गर्ल’ उपनाम पाइन् । त्यसपछि उनले पछाडि फर्केर हेर्नुपरेन । राष्ट्रियदेखि अन्तर्राष्ट्रिय प्रतियोगितासम्म उनको दौड जारी रह्यो । पदक थपिए, कीर्तिमान बने र अन्ततः ओलम्पिकसम्म पुग्ने सपना पनि पूरा भयो ।\nतर अहिले सन्तोषीको सोच केही फेरिएको छ । जित्नैपर्छ, कीर्तिमान बनाउनैपर्छ भन्ने दबाबबाट उनी विस्तारै मुक्त हुँदैछिन् । अब उनलाई दौडको परिणामभन्दा पनि दौडिनुको आनन्द महत्त्वपूर्ण लाग्न थालेको छ ।\nकर्णाली प्रदेशको सुर्खेतमा जारी दशौँ राष्ट्रिय खेलकुदमा मंगलबार १० हजार मिटर दौड जितेपछि सन्तोषीले आफ्नो यही बदलिएको सोच सुनाइन् ।\n‘म आज रेकर्ड नै बनाउँछु भनेर दौडिएकी थिइनँ । एउटा ध्यान गरेजस्तो फोकस्ड भएर दौडिएँ । मैले जितिनँ, हारेँ भने पनि फरक पर्दैन भन्ने अवस्थामा पुगिसकेकी थिएँ’ उनले भनिन् ।\nतर दौडको अन्त्यमा उनी फेरि स्वर्ण पदकसहि",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-5a56fabae0c8a77d6939521d6b5d7f0bc1bd704c8016a06ab8478625ade9febc"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "एथ्लेटिक्समा पहिलो दिन महिला खेलाडीले बनाए चार राष्ट्रिय कीर्तिमान",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2073171/women-athletes-set-four-national-records-on-the-first-day-of-athletics",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-08T19:11:12+05:45",
+          "latest_update_npt": "2026-12-08T19:11:12+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "२२ मंसिर, सुर्खेत । दशौँ राष्ट्रिय खेलकुद २०८३ अन्तर्गत एथलेटिक्सको पहिलो दिन मंगलबार ४ नयाँ राष्ट्रिय कीर्तिमान कायम भएका छन् । सुर्खेतको वीरेन्द्रनगरस्थित कर्णाली रंगशालामा ३ खेलाडीले ४ राष्ट्रिय कीर्तिमान बनाएका हुन् । सबै कीर्तिमान महिला खेलाडीको नाममा रह्यो । बागमती प्रदेशकी सन्तोषी श्रेष्ठ र लुम्बिनी प्रदेशकी निशा चौधरीले १–१ तथा नेपाल आर्मीकी जयरानी थारुले […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-4.txt",
+          "text_chars": 2884,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- दशौँ राष्ट्रिय खेलकुद २०८३ अन्तर्गत सुर्खेतमा एथलेटिक्सको पहिलो दिन तीन खेलाडीले चार राष्ट्रिय कीर्तिमान बनाएका छन् ।\n- बागमतीकी सन्तोषी श्रेष्ठले १० हजार मिटर ३४ मिनेट २३.४४ सेकेन्डमा पूरा गर्दै आफ्नै कीर्तिमान सुधारेर स्वर्ण जितिन् ।\n- लुम्बिनीकी निशा चौधरीले १ सय मिटर ११.७२ सेकेन्डमा दौडेर कीर्तिमान बनाइन् भने जयरानी थारुले ४ सय मिटर र १ सय मिटर हर्डल्समा दुई कीर्तिमान कायम गरिन् ।\n२२ मंसिर, सुर्खेत । दशौँ राष्ट्रिय खेलकुद २०८३ अन्तर्गत एथलेटिक्सको पहिलो दिन मंगलबार ४ नयाँ राष्ट्रिय कीर्तिमान कायम भएका छन् । सुर्खेतको वीरेन्द्रनगरस्थित कर्णाली रंगशालामा ३ खेलाडीले ४ राष्ट्रिय कीर्तिमान बनाएका हुन् । सबै कीर्तिमान महिला खेलाडीको नाममा रह्यो ।\nबागमती प्रदेशकी सन्तोषी श्रेष्ठ र लुम्बिनी प्रदेशकी निशा चौधरीले १–१ तथा नेपाल आर्मीकी जयरानी थारुले २ कीर्तिमान बनाए । जयरानीले दुवै कीर्तिमान हिट चरणमा बनाएकी हुन् ।\nएथ्लेटिक्सको पहिलो दिन चर्चित विधाको रुपमा रहेको १ सय मिटरको पनि दुई स्वर्णको टुङगो लागेको छ ।\nसन्तोषीले १० हजार मिटरमा दौड ३४ मिनेट २३.४४ सेकेन्डमा पूरा गर्दै कीर्तिमानी स्वर्ण जितिन् । सन्तोषीले आफ्नै नाममा रहेको ३४ मिनेट ४७.७७ सेकेन्डको कीर्तिमानमा सुधार गरेकी हुन् । सन्तोषीले उक्त कीर्तिमान भारतको राचीमा भएको दक्षिण एसियाली सिनियर एथलेटिक्स च्याम्पियनसिपमा बनाएकी थिइन् । सन्तोषीले १० हजार मिटर दौडमै सन् २०१९ मा काठमाडौंमा भएको १३ औं दक्षिण एसियाली खेलकुदमा पनि स्वर्ण जितेकी थिइन् ।\nआर्मीकी निशा सार्कीले रजत तथा आर्मीकै निर्मला केसीले कांस्य जिते ।\nयस्तै निशा चौधरीले १ सय मिटर दौड ११.७२ सेकेन्डमा तय गर्दै कीर्ति",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6d1cedffbd3c6980da68bde943b91e2f4488f175ece88899423aab35646c113b"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "महिला भलिबल : विभागीय डर्बीमा पुलिसले आर्मीलाई हरायो",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2073164/womens-volleyball-police-defeat-army-in-departmental-derby",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-08T19:10:17+05:45",
+          "latest_update_npt": "2026-12-08T19:10:17+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "२२ मंसिर, काठमाडौं । दशौँ राष्ट्रिय खेलकुद २०८३ अन्तर्गत महिला भलिबलको विभागीय डर्बीमा नेपाल पुलिस क्लबले त्रिभुवन आर्मी क्लबलाई सोझो सेटमा पराजित गरेको छ । सुर्खेत रंगशालास्थित मुख्य कभर्डहलमा मंगलबार भएको खेलमा पुलिसले आर्मीलाई ३-० को सेटमा पराजित गर्दै तीन अंक जोडेको छ । पुलिसले पहिलो सेट २५-१६ ले आफ्नो पक्षमा पार्दै अग्रता बनाएको थियो […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-5.txt",
+          "text_chars": 909,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- दशौँ राष्ट्रिय खेलकुद २०८३ अन्तर्गत महिला भलिबलमा नेपाल पुलिस क्लबले त्रिभुवन आर्मी क्लबलाई सुर्खेत रंगशालास्थित मुख्य कभर्डहलमा ३-० सेटले हराएको छ।\n- पुलिसले पहिलो सेट २५-१६ ले जितेर अग्रता लिएको थियो र दोस्रो सेट २५-९ ले जित्दै खेलमा २-० को अग्रता बनाएको थियो।\n- तेस्रो सेट पनि २५-१६ ले आफ्नो पक्षमा पारेपछि पुलिसले तीन अंक जोडेको छ।\n२२ मंसिर, काठमाडौं । दशौँ राष्ट्रिय खेलकुद २०८३ अन्तर्गत महिला भलिबलको विभागीय डर्बीमा नेपाल पुलिस क्लबले त्रिभुवन आर्मी क्लबलाई सोझो सेटमा पराजित गरेको छ ।\nसुर्खेत रंगशालास्थित मुख्य कभर्डहलमा मंगलबार भएको खेलमा पुलिसले आर्मीलाई ३-० को सेटमा पराजित गर्दै तीन अंक जोडेको छ ।\nपुलिसले पहिलो सेट २५-१६ ले आफ्नो पक्षमा पार्दै अग्रता बनाएको थियो । दोस्रो सेट एकपक्षिय रुपमा २५-९ ले जित्दै पुलिसले २-० को अग्रता बनायो ।\nत्यही लय कायम राख्दै पुलिसले तेस्रो सेट पनि २५-१६ ले आफ्नो पक्षमा पार्दै खेल जितेको हो ।\nप्रतिक्रिया 4",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-1648bc0f9f7e0a8c694e078c3bbfb1ed237e67db71887fbff026adcd6db7fc95"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "Man Utd fan group rules out protest before Leipzig game",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-08T18:52:35+05:45",
+          "latest_update_npt": "2026-12-08T18:52:35+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
+          "related": [
+            {
+              "title": "Man Utd fan group rules out protest before Leipzig game",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-08T18:52:35+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 2264,
+          "text_excerpt": "- Published\nManchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.\nUnited host RB Leipzig in the Champions League, with the match scheduled to kick off at 20:00 GMT at Old Trafford.\nLarge numbers of protesters, many wearing balaclavas and hoods, delayed United's Premier League meeting with Coventry by 95 minutes on Saturday after blocking the team bus from leaving Carrington. There were further protests at the stadium.\nMauricio Pochettino's side went on to win the delayed match 3-1 for their first league win since August.\nPolice said, external two officers were injured and a man arrested on suspicion of assaulting a police officer at Saturday's protest, which also saw Pochettino speaking to a protester from inside the training ground to try to resolve the situation.\nA school and alternative provision for children with special needs in Carrington was shut on Tuesday owing to the uncertainty around the protests, prompting RetroReds1878 to clarify their position on social media.\n\"To be absolutely clear, there are no protests planned at Carrington today,\" the group said in a statement on X.\n\"Our campaign has never been about disrupting the education of children or putting families in an uncomfortable position. Children should never be caught in the middle of a football ownership dispute.\"\nIt continued: \"Our figh",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8dcb717c0f88e0af0a16232d308cb6b855661ce4b984dbc09a917ec89b332213"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "Football's hidden climate costs - could clubs go out of business?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-08T18:39:30+05:45",
+          "latest_update_npt": "2026-12-08T18:39:30+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
+          "related": [
+            {
+              "title": "Football's hidden climate costs - could clubs go out of business?",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-08T18:39:30+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 7143,
+          "text_excerpt": "- Published\nProfessional football clubs in England could go out of business if they fail to adapt to a changing climate, sports sustainability experts have warned.\nExtreme weather, rising insurance costs and repeated fixture disruption are putting further strain on already fragile finances across the English game.\nThe warning comes as English football's new independent regulator prepares to oversee the financial sustainability of the game amid growing evidence that climate-related disruption is already carrying a cost.\n\"If you're the CEO of a football club ... it's inconceivable now that you couldn't include climate risk as part of your thought process,\" says Dom Goggins, chief executive of the British Association for Sustainable Sport (BASIS).\n\"Weather has always been a massive part of sport in Britain. But what we're seeing is an increasing level of disruption and an increasing cost. In professional sport it hurts the balance sheet.\"\nExperts say the challenge is not only reducing football's carbon footprint, but adapting to the consequences of climate change. Measures such as improved drainage, undersoil heating, more resilient infrastructure and renewable energy sources can help clubs cope with increasingly volatile weather while limiting long-term costs.\nAsked what could happen if clubs fail to take that risk seriously, Goggins' answer is blunt: \"Catastrophe.\"\nKatie Cross, founder of the research-driven charity Pledgeball, wants football's regulator to work out which club",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-70fcb59620c699fd739374f6e47ad8cf9f61e500a70a341e1a4c989c2bfb726e"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "Australia's civil war rumbles on - could they really get booed?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-08T17:10:25+05:45",
+          "latest_update_npt": "2026-12-08T17:10:25+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Cricket"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Australian cricket continues to wrestle with the ghosts of sandpapergate as the team braces itself to be booed by their own fans, writes Henry Moeran.",
+          "related": [
+            {
+              "title": "Australia's civil war rumbles on - could they really get booed?",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Cricket",
+              "tier": 3,
+              "published_npt": "2026-12-08T17:10:25+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 5941,
+          "text_excerpt": "- Published\nSince Usman Khawaja's autobiography hit the shelves, the sandpapergate scandal has been akin to a series of MobLand: explosive revelations that have threatened to blow apart the Australian cricket family.\n\"There's a twist and a turn every day. I describe it like MobLand now. It's a civil war,\" former England captain Michael Vaughan told the Test Match Special podcast.\n\"There really has been some nastiness around this situation.\"\nAlmost nine years on from the most shameful incident in the history of Australian sport, captain Pat Cummins is about to lead his team into a Test series against New Zealand knowing they could get booed on home soil.\nHow has it come to this?\nAustralia v New Zealand\nFirst Test\n9-13 December, 02:20 GMT\nListen to ABC commentary on BBC Radio 5 Sports Extra, BBC Sounds and the BBC Sport website and app (available to UK users only).\nCould Australia really be booed in Perth?\nFrom the moment Cameron Bancroft was shown to be using sandpaper on the ball during a Test match in Cape Town between South Africa and Australia in 2018, there has always been a lingering question: can only the three players held accountable (Bancroft, David Warner and Steve Smith) have known?\n\"It's almost like a horror movie where the people running Cricket Australia or Australian cricket back in 2018 thought they'd exorcised the demon, that it's never coming back,\" says Australia cricket writer Bharat Sundaresan.\n\"But you always knew one day there's going to be that knock o",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d3747810f1a7e284e0c726ece2e70e654db2fefbc53286b780311e84a889133e"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "'He changed everything' - the man who had Juve adopt Notts' black & white",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-08T16:46:45+05:45",
+          "latest_update_npt": "2026-12-08T16:46:45+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
+          "related": [
+            {
+              "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport",
+              "tier": 3,
+              "published_npt": "2026-12-08T16:46:45+05:45"
+            },
+            {
+              "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-08T16:46:45+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 9910,
+          "text_excerpt": "- Published\nNot all history is black and white.\nBut thanks to one man from Nottingham, Juventus' is exactly that.\nTom Gordon Savage is the Englishman responsible for Juve adopting their iconic stripes 125 years ago.\nIt was 1901 and the Turin side were playing in threadbare pink shirts when Juventus' first foreign player was asked if he could help source a new uniform.\nHe wrote home with his request, and back came what was likely surplus stock made for the world's oldest professional football club, Notts County.\nIt is a moment that would define the very identity of Juventus; a side set up by students that would go on to become Italy's most successful club - one that simply identifies as 'il bianconeri' - the white and blacks.\nRoberto Baggio, Cristiano Ronaldo, Zinedine Zidane, Alessandro del Piero, Paolo Rossi, Gianluca Vialli, Marco Tardelli, Michel Platini and John Charles are just a sprinkling of star names who have played in those famous stripes.\nTom Gordon Savage is not a name expected to be mentioned alongside global luminaries - and, in fact, for more than a century he was misidentified as being John Savage because his name was wrongly recorded.\nBut to some supporters, the former village cricketer and amateur footballer who made a living as a lace draftsman is a figure to be revered.\n\"The shirt is the main thing you see, it shapes who you are and you build your history on that,\" said Giorgio Zunino, a Juventus fan who helped set up the Italian Magpies supporters group a",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2a4dafa42855d5a991be8d7a0d9758846e7842a6728862da7f217a593f5361fd"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "Sandpapergate may never be resolved - Cummins",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-08T15:02:03+05:45",
+          "latest_update_npt": "2026-12-08T15:02:03+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Cricket"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Australia captain Pat Cummins believes the parties linked to the 2018 ball-tampering scandal might need to \"respectfully agree to disagree\" and \"move on\" following a month of renewed scrutiny.",
+          "related": [
+            {
+              "title": "Sandpapergate may never be resolved - Cummins",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Cricket",
+              "tier": 3,
+              "published_npt": "2026-12-08T15:02:03+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 6556,
+          "text_excerpt": "- Published\nAustralia captain Pat Cummins believes the parties linked to the 2018 ball-tampering scandal might need to \"respectfully agree to disagree\" and \"move on\" following a month of renewed scrutiny.\nRetired batter Usman Khawaja reignited the debate around 'sandpapergate' at the beginning of November, claiming in his autobiography, Sabr, that the whole team knew about the plan to tamper with the ball in the third Test against South Africa.\nHe also said Australia used the ball-tampering tactic before the infamous match in Cape Town.\nThe incident was widely condemned and led to bans for captain Steve Smith, vice-captain Davis Warner, and fellow batter Cameron Bancroft.\nKhawaja's revelations have divided former and current players, prompting Cricket Australia to launch an independent forum for players and staff involved in the scandal to share their version of events. However, no new penalties will be imposed.\nSpeaking for the first time since his marathon 68-minute news conference on 12 November, during which he dismissed Khawaja's claims the bowlers were involved as \"utter nonsense\", Cummins described the past few weeks as \"hysterical\" but said he has prioritised his family and preparing for the upcoming series against New Zealand.\n\"I don't know if some of the things that some parties want to resolve will ever be resolved,\" Cummins said.\n\"I think at some point you might just need to respectfully agree to disagree and move on. One thing I do know is the game marches on, th",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2cf9ce23571ac30a0377cd4ff55f4adb455b554fe92b8686a14ac68b40b677f1"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    }
+  ]
+}

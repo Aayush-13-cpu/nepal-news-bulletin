@@ -27,7 +27,8 @@ ASCII_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 SINGLE_SOURCE_LEAD = "प्रारम्भिक समाचार अनुसार,"
 INTERNATIONAL_LEAD = "अब अन्तर्राष्ट्रिय खबर।"
 OUTRO = (f"आजका मुख्य समाचार यति नै। {CHANNEL_NE} हेर्नुभएकोमा धन्यवाद। "
-         "थप समाचारका लागि भोलि बिहान फेरि भेटौँला। नमस्कार।")
+         "थप समाचारका लागि भोलि बिहान फेरि भेटौँला। "
+         "यो बुलेटिनमा कृत्रिम बौद्धिकता (एआई) आवाज प्रयोग गरिएको छ। नमस्कार।")
 
 
 # ---------- plan (CPU, deterministic) ----------
@@ -75,13 +76,11 @@ def build_plan(data, schema):
             continue
         beats.append(beat(segment, None, "SEGMENT_BUMPER", None, "segment_sting", part="bumper"))
         for bucket in buckets:
-            embeds = {c["matched_story_id"]: c["clip_id"] for c in bucket["broll_clips"] if c["match"] == "story_embed"}
-            topical = next(((c["matched_story_id"], c["clip_id"]) for c in bucket["broll_clips"] if c["match"] == "bucket_topic"), None)
+            embeds = {c["matched_story_id"]: c["clip_id"] for c in bucket["broll_clips"]}
             for i, story in enumerate(bucket["stories"]):
                 sid, cue = story["story_id"], audio_cue(segment, story)
                 first = visual_for(story, embeds.get(sid))
-                second_clip = topical[1] if topical and topical[0] == sid and first[1] != topical[1] else None
-                second = visual_for(story, second_clip, prefer_doc=story["official_tier1"])
+                second = visual_for(story, None, prefer_doc=story["official_tier1"])
                 lead = INTERNATIONAL_LEAD if bucket["scope"] == "international" and i == 0 and len(buckets) > 1 else ""
                 beats.append(beat(segment, bucket["scope"], *first, cue, part="story1", story_id=sid, lead=lead))
                 beats.append(beat(segment, bucket["scope"], *second, cue, part="story2", story_id=sid))
@@ -296,7 +295,7 @@ def compose(plan_data, written, schema):
             text = f"{b.get('lead', '')} {text}"
             title, source = w["headline_ne"], f"स्रोत: {w['source_ne']}"
         text = spoken(text)
-        board.append({"segment": b["segment"], "scope": b["scope"], "narration_text_ne": text,
+        board.append({"segment": b["segment"], "scope": b["scope"], "story_id": sid, "narration_text_ne": text,
                       "estimated_duration_sec": words_sec(text), "visual_type": b["visual_type"], "asset_ref": b["asset_ref"],
                       "lower_third_title_ne": spoken(title)[:60], "lower_third_source_ne": spoken(source), "audio_cue": b["audio_cue"]})
     for n, row in enumerate(board, 1):

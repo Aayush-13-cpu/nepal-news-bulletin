@@ -27,6 +27,7 @@ import json
 import re
 import tempfile
 import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from types import SimpleNamespace
@@ -50,7 +51,9 @@ CONTAINED, CONTAINED_MIN_WORDS = 95, 5   # token_set_ratio: one headline (>= 5 s
 REPEAT_DAYS = 3                  # a story covered in any of the previous N daily dossiers is not run again
 MIN_TEXT_CHARS = 300
 IMG_TARGET_W, IMG_FLOOR_W = 600, 400
-CLIP_START, CLIP_END = "0:10", "0:40"   # 30 s, inside the 15-45 s B-roll window
+CLIP_START, CLIP_END = "5", "35"   # fallback window when no subtitle cue names the story
+CLIP_STORIES_PER_BUCKET = 2   # clip attempts per bucket: its top stories
+COMMON_TITLES = 4             # a token in this many of the run's headlines is an ordinary word, not a name
 PDF_CATEGORY = "cat_3_money_corruption_and_corporate"   # registry category that approves nrb.org.np; *.gov.np is approved everywhere
 PUNCT = re.compile(r"[\"'‘’“”!?,.:;()\[\]{}|।॥–—\-/]+")
 YOUTUBE_ID = re.compile(r"(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=|shorts/)|youtu\.be/)([\w-]{11})")
@@ -64,6 +67,8 @@ PAGE_DATE = [re.compile(_TAG + r"""[^>]*?content=["']([^"']+)""", re.I), re.comp
              re.compile(r""""datePublished"\s*:\s*"([^"]+)\"""")]
 STAGE = "news_24h"
 SOCIAL_PER_BUCKET = 5
+ARCHIVE = re.compile(r"(?:\bfile footage\b|\barchive\b|फाइल)", re.I)
+NAME_STOP = {"road", "accident", "crash", "vehicle", "bus", "kills", "three", "news", "today", "the", "and", "for", "with", "सडक", "दुर्घटना", "समाचार", "आज", "भएको", "मृत्यु", "भए"}
 
 
 # ---------- feeds ----------
@@ -87,6 +92,7 @@ def to_item(entry, feed):
         title = title.removesuffix(f" - {outlet}").strip()
     return {"title": title, "url": entry["link"], "outlet": outlet, "feed_id": feed["id"], "kind": feed["kind"],
             "tier": feed["tier"], "lang": feed["lang"], "segment_hint": feed["segment"], "scope_hint": feed["scope"],
+            "clip_ok": feed.get("clip_ok", False),
             "summary": strip_html(entry.get("summary"))[:600],
             "published": datetime.fromtimestamp(calendar.timegm(stamp), timezone.utc).astimezone(NPT)}
 
@@ -155,6 +161,33 @@ def classify(item, rules):
 
 def normalize(title):
     return " ".join(PUNCT.sub(" ", title.lower()).split())
+
+
+def named_tokens(text, common=frozenset()):
+    """Distinctive tokens standing in for names: generic incident words and words in many of today's headlines
+    (\u0917\u0930\u0947\u0915\u094b, \u092a\u0928\u093f, \u0938\u0930\u0915\u093e\u0930 ...) cannot prove that two texts are about the same event."""
+    return {t for t in re.findall(r"[A-Za-z]{3,}|[\u0900-\u097f]{3,}|\d{2,}", normalize(text)) if t not in NAME_STOP and t not in common}
+
+
+def common_tokens(titles):
+    """Tokens in COMMON_TITLES or more of the run's headlines: ordinary words, not names."""
+    counts = Counter(t for title in titles for t in named_tokens(title))
+    return frozenset(t for t, n in counts.items() if n >= COMMON_TITLES)
+
+
+def transcript_text(paths):
+    return " ".join(re.sub(r"^\d\d:\d\d:\d\d[.,]\d+.*$|^\d+$|^WEBVTT.*$", " ", p.read_text(encoding="utf-8", errors="replace"), flags=re.M) for p in paths)
+
+
+def transcript_window(paths, names):
+    """First named-token subtitle cue, centred in a <=30 second window; fallback is specified window."""
+    for path in paths:
+        body = path.read_text(encoding="utf-8", errors="replace")
+        for cue in re.finditer(r"(\d\d):(\d\d):(\d\d)[.,]\d+\s+-->\s+(\d\d):(\d\d):(\d\d)[.,]\d+[^\n]*\n([^\n]+)", body):
+            if named_tokens(cue.group(7)) & names:
+                at = int(cue.group(1))*3600 + int(cue.group(2))*60 + int(cue.group(3))
+                return f"{max(0, at - 15)}:{min(max(0, at - 15) + 30, at + 15)}"
+    return CLIP_START + ":" + CLIP_END
 
 
 def cluster(items):
@@ -234,6 +267,16 @@ def previous_coverage(dossier, days):
 def primary(members):
     """Best member to read: a real article URL (not a Google News redirect), lowest tier, newest."""
     return min(members, key=lambda i: (i["kind"] == "google_news", i["tier"], -i["published"].timestamp()))
+
+
+def news_value(story, segment, scope, markers, now):
+    """Running-order score: coverage and official sources (velocity), Nepal relevance, freshness; foreign sport and
+    single-source wire copy rank lower. The desk leads with the highest score whatever its segment."""
+    text = f"{story['headline']} {story.get('summary', '')} {story.get('text_excerpt', '')}".lower()
+    nepal = 2 if scope == "national" else 1 if any(m in text for m in markers) else 0
+    age_h = (now - datetime.fromisoformat(story["published_npt"])).total_seconds() / 3600
+    return (story["velocity_score"] + nepal + (age_h < 6) - story["single_source_tier3"]
+            - 2 * (segment == "sports" and scope == "international"))
 
 
 def velocity(members):
@@ -370,26 +413,71 @@ def harvest_pdfs(dossier, story):
             log(dossier, STAGE, "ERROR", f"Ingest official PDF {url}", str(exc)[:500], "Retry with media_harvester.py doc")
 
 
-def harvest_clip(dossier, bucket, pool, dateafter):
-    """One 30 s B-roll clip per bucket: a video embedded in a top story first, then the bucket's YouTube-feed videos most similar to its lead headline."""
+def clip_proof(story, video, tier, paths=(), common=frozenset()):
+    """Proof row before downloading video. Tier A is article-attached; Tier B must prove identity."""
+    title = video.get("title", "")
+    description = video.get("summary", "")
+    source = f"{story['headline']} {story.get('text_excerpt', '')[:300]}"
+    names = named_tokens(source, common)
+    shared = sorted(names & named_tokens(f"{title} {description}", common))
+    transcript = transcript_text(paths) if paths else ""
+    hits = sorted(names & named_tokens(transcript, common))
+    score = fuzz.token_set_ratio(normalize(f"{title} {description}"), normalize(source)) if tier == "B" else None
+    row = {"story_id": story["story_id"], "clip_id": None, "source_url": video["url"], "outlet": video.get("outlet", story["outlet"]),
+           "tier": tier, "published_utc": video.get("published", story["published_npt"]).astimezone(timezone.utc).isoformat() if isinstance(video.get("published"), datetime) else story["published_npt"],
+           "fuzz": score, "shared_names": shared, "transcript_hits": hits, "window": CLIP_START + ":" + CLIP_END, "decision": ""}
+    if ARCHIVE.search(f"{title} {description} {transcript}"):
+        row["decision"] = "rejected:archive"
+    elif tier == "B" and score < 70:
+        row["decision"] = "rejected:fuzz"
+    elif tier == "B" and len(shared) < 2:
+        row["decision"] = "rejected:shared_names"
+    elif tier == "B" and paths and len(hits) < 2:
+        row["decision"] = "rejected:transcript"
+    elif tier == "B" and not paths and not (score >= 85 and len(shared) >= 3):
+        row["decision"] = "rejected:transcript"
+    else:
+        row["decision"] = "accepted"
+        if paths:
+            row["window"] = transcript_window(paths, names)
+    return row
+
+
+def harvest_clip(dossier, bucket, pool, dateafter, common=frozenset(), subs_cache=None):
+    """Strict, per-story matching. A missing clip is safer than a topical near miss."""
     started = time.monotonic()
-    lead = bucket["stories"][0]
-    candidates = [(v, s["story_id"], "story_embed") for s in bucket["stories"] for v in s["_videos"]]
-    ranked = sorted(pool, key=lambda v: (fuzz.token_set_ratio(normalize(v["title"]), normalize(lead["headline"])), v["published"]), reverse=True)
-    candidates += [(v["url"], lead["story_id"], "bucket_topic") for v in ranked]
+    matches = []
     errors = []
-    for url, story_id, match in candidates[:3]:
-        try:
-            clip_id = mh.clip(dossier, SimpleNamespace(url=url, start=CLIP_START, end=CLIP_END, dateafter=dateafter))
-            title = next((v["title"] for v in pool if v["url"] == url), "")
-            bucket["broll_clips"].append({"clip_id": clip_id, "source_url": url, "video_title": title, "matched_story_id": story_id, "match": match})
-            break
-        except Exception as exc:
-            errors.append(f"{url}: {str(exc)[-200:]}")
-    if not bucket["broll_clips"]:
-        log(dossier, STAGE, "INTENDED_NOT_DONE", f"Harvest B-roll clip for {bucket['segment']}/{bucket['scope']}",
-            "; ".join(errors) or "no video candidate in the 24h window", "Phase 2 uses IMAGE_PAN / DATA_CARD beats")
+    subs_cache = {} if subs_cache is None else subs_cache
+    for story in bucket["stories"][:CLIP_STORIES_PER_BUCKET]:
+        candidates = [({"url": url, "outlet": story["outlet"]}, "A") for url in story["_videos"]]
+        candidates += [(v, "B") for v in pool if v.get("clip_ok", False) and abs((v["published"] - datetime.fromisoformat(story["published_npt"])).total_seconds()) <= 12 * 3600]
+        accepted = False
+        for video, tier in candidates:
+            proof = clip_proof(story, video, tier, common=common)
+            if tier == "B" and proof["decision"] == "accepted" or proof["decision"] == "rejected:transcript":   # metadata passed: now the transcript must confirm
+                if video["url"] not in subs_cache:
+                    try: subs_cache[video["url"]] = mh.subs(dossier, SimpleNamespace(url=video["url"]))
+                    except Exception as exc:
+                        subs_cache[video["url"]] = []
+                        errors.append(f"subtitles {video['url']}: {str(exc)[-120:]}")
+                proof = clip_proof(story, video, tier, subs_cache[video["url"]], common)
+            if proof["decision"] != "accepted":
+                matches.append(proof); continue
+            try:
+                start, end = proof["window"].split(":", 1)
+                clip_id = mh.clip(dossier, SimpleNamespace(url=video["url"], start=start, end=end, dateafter=dateafter))
+                proof["clip_id"] = clip_id
+                bucket["broll_clips"].append({"clip_id": clip_id, "source_url": video["url"], "video_title": video.get("title", ""),
+                                              "matched_story_id": story["story_id"], "match": "story_embed" if tier == "A" else "outlet_match"})
+                matches.append(proof); accepted = True; break
+            except Exception as exc:
+                proof["decision"] = "rejected:download"; matches.append(proof); errors.append(f"{video['url']}: {str(exc)[-200:]}")
+        if not accepted:
+            log(dossier, STAGE, "INTENDED_NOT_DONE", f"Harvest B-roll clip for {story['story_id']}",
+                "; ".join(errors) or "no strict candidate", "Phase 2 uses IMAGE_PAN / DATA_CARD beats")
     bucket["_seconds"] += time.monotonic() - started
+    return matches
 
 
 # ---------- main ----------
@@ -485,12 +573,16 @@ def run(dossier, hours, max_clips):
             buckets[key]["stories"].remove(story)
             stale.append({"headline": story["headline"], "url": story["url"], "article_published_npt": story["_stale"]})
             continue
+        story["news_value"] = news_value(story, *key, schema["national_markers"], now)
         harvest_pdfs(dossier, story)   # sequential: documents/manifest.json is written by source_harvester without the manifest lock
 
     dateafter = (cutoff.astimezone(timezone.utc) - timedelta(days=1)).strftime("%Y%m%d")  # yt-dlp upload_date is a UTC day; RSS already enforced the exact window
     targets = [b for b in buckets.values() if b["stories"]][:max_clips]
+    common, subs_cache = common_tokens(i["title"] for i in items), {}
     with ThreadPoolExecutor(4) as pool:
-        list(pool.map(lambda b: harvest_clip(dossier, b, pools[(b["segment"], b["scope"])], dateafter), targets))
+        clip_matches = [m for rows in pool.map(lambda b: harvest_clip(dossier, b, pools[(b["segment"], b["scope"])], dateafter, common, subs_cache), targets)
+                        for m in rows]
+    sh.atomic_json(dossier / "facts/clip_matches.json", clip_matches)
 
     rows = []
     for bucket in buckets.values():
@@ -519,7 +611,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("dossier_dir", type=Path)
     parser.add_argument("--hours", type=float, default=24)
-    parser.add_argument("--max-clips", type=int, default=8, help="B-roll clips to download (one per bucket); 0 disables")
+    parser.add_argument("--max-clips", type=int, default=12, help="B-roll clips to download (strictly matched per story); 0 disables")
     args = parser.parse_args()
     dossier = args.dossier_dir.resolve()
     try:

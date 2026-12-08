@@ -85,17 +85,39 @@ def voice_deps():
     sh(sys.executable, "-c", "from parler_tts import ParlerTTSForConditionalGeneration; print('parler_tts import OK')")
 
 
+def voice_qc_deps():
+    """Optional GPU ASR dependency; leave the ordinary Kaggle voice path untouched."""
+    sh(sys.executable, "-m", "pip", "install", "-q", "faster-whisper")
+    sh(sys.executable, "-c", "from faster_whisper import WhisperModel; print('faster_whisper import OK')")
+
+
 def voice(dossier):
     env = {**os.environ, "NEWS_TTS_MODEL": voice_model()}
     n = gpus()
+    qc = env.get("NEWS_VOICE_QC") == "1"
+    if qc and not n:
+        raise SystemExit("NEWS_VOICE_QC=1 requires a Kaggle GPU")
     script = JOB / "repo/news_24h/scripts/voice_open.py"
     if n <= 1:
         sh(sys.executable, script, dossier, env=env)
         return
-    procs = [subprocess.Popen([sys.executable, str(script), str(dossier), "--shard", f"{i}/{n}", "--device", "cuda"],
+    production = dossier / "production"
+    procs = [subprocess.Popen([sys.executable, str(script), str(dossier), "--shard", f"{i}/{n}", "--device", "cuda",
+                              *(["--qc-output", str(production / f"voice_qc_{i}.json")] if qc else [])],
                               env={**env, "CUDA_VISIBLE_DEVICES": str(i)}) for i in range(n)]
     if any(p.wait() for p in procs):
         raise SystemExit("voice shard failed")
+    if qc:
+        rows = []
+        for i in range(n):
+            part = production / f"voice_qc_{i}.json"
+            rows.extend(json.loads(part.read_text(encoding="utf-8"))["beats"])
+            part.unlink()
+        sentences = [s for row in rows for s in row["sentences"]]
+        passed = not sentences or sum(s["cer"] > 0.35 for s in sentences) / len(sentences) <= 0.05
+        (production / "voice_qc.json").write_text(json.dumps({"beats": rows, "passed": passed}, ensure_ascii=False, indent=1), encoding="utf-8")
+        if not passed:
+            raise SystemExit("voice QC failed: more than 5% of sentences have CER above 0.35")
 
 
 def render(dossier):
@@ -110,6 +132,9 @@ def main():
     dossier = unpack()
     steps_file = JOB / "steps.txt"                    # kaggle_job.py push --steps voice,render reuses an already written script
     steps = steps_file.read_text().split() if steps_file.is_file() else sys.argv[1:] or ["write", "voice", "render"]
+    if "qc" in steps:                                  # kaggle_job.py push --steps voice,qc,render: ASR-check the narration
+        steps = [step for step in steps if step != "qc"]
+        os.environ["NEWS_VOICE_QC"] = "1"
     print("steps:", steps, flush=True)
     if "voice" in steps and (model := voice_model()).startswith("ai4bharat/"):   # fail in seconds, not after the hour-long write
         from huggingface_hub import HfApi
@@ -122,6 +147,8 @@ def main():
         print("HF access OK:", model, flush=True)
     if "voice" in steps:
         voice_deps()                                  # also before the write: a broken install must not cost the GPU hour
+        if os.environ.get("NEWS_VOICE_QC") == "1":
+            voice_qc_deps()
     try:
         for step in steps:
             {"write": write, "voice": voice, "render": render}[step](dossier)
@@ -134,7 +161,7 @@ def collect(dossier):
     OUT.mkdir(exist_ok=True)
     production = dossier / "production"
     for path in [*production.glob("khullamunch_daily_*.mp4"), production / "storyboard.json", production / "narration_script_ne.txt",
-                 production / "desk_gaps.txt", dossier / "DAILY_BRIEF_NE.md"]:
+                 production / "desk_gaps.txt", production / "voice_qc.json", dossier / "DAILY_BRIEF_NE.md"]:
         if path.is_file():
             shutil.copy2(path, OUT / path.name)
     if (production / "audio").is_dir():                # narration + sentence timings: a local re-render needs no GPU

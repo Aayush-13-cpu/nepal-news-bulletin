@@ -26,6 +26,8 @@ SENTENCE_PAUSE, CLAUSE_PAUSE = 0.32, 0.14
 WORDS_PER_SEC = 2.3
 ATTEMPTS = 3
 BATCH = 6
+HERE = Path(__file__).resolve().parent.parent
+LEXICON = json.loads((HERE / "sources/lexicon_ne.json").read_text(encoding="utf-8"))
 
 
 # Nepali 0-99 are irregular words, so a table; TTS reads raw numerals (२०८३, ८.७, ५%) unreliably, the words it reads as spoken Nepali.
@@ -39,6 +41,20 @@ assert len(UNITS) == 100
 SCALES = ((10 ** 11, "खर्ब"), (10 ** 9, "अर्ब"), (10 ** 7, "करोड"), (10 ** 5, "लाख"), (1000, "हजार"), (100, "सय"))
 ASCII_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 NUMBER = re.compile(r"[0-9०-९]+(?:,[0-9०-९]+)*(?:\.[0-9०-९]+)?")
+
+
+LETTER = r"[\w\u0900-\u097f]"   # \w misses Devanagari vowel signs, so a match could start inside a word (शुरु. -> रु.)
+
+
+def say_text(text):
+    """Spoken form of written shorthand, for the TTS only (captions keep the written text); whole words only."""
+    text = re.sub(r"\$\s*([0-9०-९][0-9०-९,.]*)", r"\1 डलर", text)                      # $5 -> 5 डलर; say_numbers then reads the number
+    text = re.sub(r"(?<=[0-9०-९])\s*[/–-]\s*(?=[0-9०-९])", " ", text)                    # २०८१/८२, ४–२: anchors read both numbers
+    text = re.sub(rf"(?<={LETTER})/(?={LETTER})", " प्रति ", text)                           # किमी/घण्टा -> किमी प्रति घण्टा
+    for written, spoken in LEXICON.items():
+        after = "[A-Za-z0-9]" if written.isascii() else LETTER      # NEPSEमा -> नेप्सेमा: a Nepali suffix may follow a Latin acronym
+        text = re.sub(rf"(?<!{LETTER}){re.escape(written)}(?!{after})", spoken, text)
+    return re.sub(r"[ \t]+", " ", text).strip()
 
 
 def nepali_number(n):
@@ -126,22 +142,66 @@ class Voice:
         return [a[: int(lengths[i])] if lengths is not None else a for i, a in enumerate(audios)]
 
 
-def synth_beat(voice, text):
-    """-> (audio, [[start, end] seconds per sentence]); the renderer cuts pictures on those sentence times."""
-    pieces = chunks(say_numbers(text))   # same । ? ! sentence breaks as the caption text, so the renderer's cuts still line up
-    results = [None] * len(pieces)
-    todo = list(range(len(pieces)))
+def character_error_rate(expected, actual):
+    """Character error rate, kept dependency-free for the Kaggle round-trip check."""
+    expected, actual = " ".join(expected.split()), " ".join(actual.split())
+    if not expected:
+        return 0.0 if not actual else 1.0
+    row = list(range(len(actual) + 1))
+    for i, left in enumerate(expected, 1):
+        next_row = [i]
+        for j, right in enumerate(actual, 1):
+            next_row.append(min(next_row[-1] + 1, row[j] + 1, row[j - 1] + (left != right)))
+        row = next_row
+    return row[-1] / len(expected)
+
+
+def _generate(voice, pieces, indexes, seed):
+    """Generate selected chunks, retrying only for the existing duration plausibility guard."""
+    results = {}
+    todo = list(indexes)
     for attempt in range(ATTEMPTS):
         if not todo:
             break
         for start in range(0, len(todo), BATCH):
             idx = todo[start:start + BATCH]
-            for i, audio in zip(idx, voice.speak([pieces[i][0] for i in idx], seed=1000 + attempt * 97 + start)):
+            for i, audio in zip(idx, voice.speak([pieces[i][0] for i in idx], seed=seed + attempt * 97 + start)):
                 audio = trim(audio, voice.sr)
                 if plausible(audio, voice.sr, pieces[i][0]) or attempt == ATTEMPTS - 1:
                     results[i] = audio
-        todo = [i for i in todo if results[i] is None]
+        todo = [i for i in todo if i not in results]
+    return results
+
+
+def synth_beat(voice, text, transcriber=None, return_qc=False):
+    """-> (audio, [[start, end] seconds per sentence]); the renderer cuts pictures on those sentence times."""
+    pieces = chunks(say_numbers(say_text(text)))   # same । ? ! sentence breaks as captions, so renderer cuts still line up
+    results = _generate(voice, pieces, range(len(pieces)), 1000)
+    results = [results[i] for i in range(len(pieces))]
     silence = lambda s: np.zeros(int(s * voice.sr), dtype=np.float32)
+    qc = []
+    if transcriber:
+        groups, group = [], []
+        for i, (_, pause) in enumerate(pieces):
+            group.append(i)
+            if pause == SENTENCE_PAUSE:
+                groups.append(group)
+                group = []
+        for sentence, indexes in enumerate(groups):
+            expected = " ".join(pieces[i][0] for i in indexes)
+            attempts = 0
+            audio = np.concatenate([np.concatenate([results[i], silence(pieces[i][1])]) for i in indexes])
+            heard = transcriber(audio, voice.sr)
+            cer = character_error_rate(expected, heard)
+            while cer > 0.25 and attempts < 2:
+                attempts += 1
+                regenerated = _generate(voice, pieces, indexes, 5000 + sentence * 101 + attempts * 997)
+                for i in indexes:
+                    results[i] = regenerated[i]
+                audio = np.concatenate([np.concatenate([results[i], silence(pieces[i][1])]) for i in indexes])
+                heard = transcriber(audio, voice.sr)
+                cer = character_error_rate(expected, heard)
+            qc.append({"sentence": sentence + 1, "cer": round(cer, 4), "attempts": attempts})
     joined = np.concatenate([np.concatenate([a, silence(p)]) for a, (_, p) in zip(results, pieces)])
     spans, t, first = [], 0.0, 0.0
     for a, (_, p) in zip(results, pieces):
@@ -151,7 +211,26 @@ def synth_beat(voice, text):
             first = t + p
         t += p
     peak = np.abs(joined).max() or 1.0
-    return (joined / peak * 0.89).astype(np.float32), spans    # -1 dBFS peak; loudness is normalised again at render
+    output = (joined / peak * 0.89).astype(np.float32), spans    # -1 dBFS peak; loudness is normalised again at render
+    return (*output, qc) if return_qc else output
+
+
+def faster_whisper_transcriber():
+    """Return the GPU-only Nepali large-v3 transcriber; imported only when NEWS_VOICE_QC=1."""
+    from faster_whisper import WhisperModel
+    model = WhisperModel("large-v3", device="cuda", compute_type="float16")
+    def transcribe(audio, sr):
+        if sr != 16000:
+            positions = np.linspace(0, len(audio) - 1, max(1, round(len(audio) * 16000 / sr)))
+            audio = np.interp(positions, np.arange(len(audio)), audio).astype(np.float32)
+        segments, _ = model.transcribe(audio, language="ne", beam_size=5)
+        return " ".join(segment.text.strip() for segment in segments)
+    return transcribe
+
+
+def qc_passes(rows):
+    sentences = [s for row in rows for s in row["sentences"]]
+    return not sentences or sum(s["cer"] > 0.35 for s in sentences) / len(sentences) <= 0.05
 
 
 def write_wav(path, audio, sr):
@@ -167,21 +246,33 @@ def main():
     parser.add_argument("dossier_dir", type=Path)
     parser.add_argument("--shard", default="0/1", help="i/N: this process voices beats i, i+N, ... (one per GPU)")
     parser.add_argument("--device", default=None)
+    parser.add_argument("--qc-output", type=Path)
     args = parser.parse_args()
     index, total = map(int, args.shard.split("/"))
     board = json.loads((args.dossier_dir / "production/storyboard.json").read_text(encoding="utf-8"))
     out = args.dossier_dir / "production/audio"
     out.mkdir(parents=True, exist_ok=True)
     import torch
-    voice = Voice(args.device or ("cuda" if torch.cuda.is_available() else "cpu"))
+    device = args.device or ("cuda" if torch.cuda.is_available() else "cpu")
+    if os.environ.get("NEWS_VOICE_QC") == "1" and not device.startswith("cuda"):
+        raise SystemExit("NEWS_VOICE_QC=1 requires a GPU")
+    transcriber = faster_whisper_transcriber() if os.environ.get("NEWS_VOICE_QC") == "1" else None
+    voice, qc_rows = Voice(device), []
     for beat in board[index::total]:
         path = out / f"{beat['beat_id']}.wav"
-        if path.is_file():
+        if path.is_file() and not transcriber:
             continue                                   # resumable: a retried kernel keeps finished beats
-        audio, spans = synth_beat(voice, beat["narration_text_ne"])
+        audio, spans, sentences = synth_beat(voice, beat["narration_text_ne"], transcriber, return_qc=True)
         path.with_suffix(".json").write_text(json.dumps(spans))   # before the wav: a wav on disk means the beat is done
         write_wav(path, audio, voice.sr)
+        if transcriber:
+            qc_rows.append({"beat_id": beat["beat_id"], "cer": round(max((s["cer"] for s in sentences), default=0), 4), "sentences": sentences})
         print(f"  {beat['beat_id']} {len(audio) / voice.sr:5.1f}s", flush=True)
+    if transcriber:
+        target = args.qc_output or out.parent / "voice_qc.json"
+        target.write_text(json.dumps({"beats": qc_rows, "passed": qc_passes(qc_rows)}, ensure_ascii=False, indent=1), encoding="utf-8")
+        if total == 1 and not qc_passes(qc_rows):
+            raise SystemExit("voice QC failed: more than 5% of sentences have CER above 0.35")
     return 0
 
 
