@@ -231,9 +231,13 @@ def clip(dossier, job):
         video = Path(tmp) / "clip.mp4"
         if run.returncode or not video.is_file():
             raise ValueError(f"yt-dlp failed: {(run.stderr.strip() or run.stdout.strip())[-500:]}")
-        probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)], capture_output=True, text=True)
+        probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type", "-of", "json", str(video)],
+                               capture_output=True, text=True)
+        info = json.loads(probe.stdout or "{}")
+        if not any(s.get("codec_type") == "video" for s in info.get("streams", [])):   # yt-dlp's format fallback can land on audio only
+            raise ValueError("yt-dlp returned audio only (no video stream)")
         subs = sorted(Path(tmp).glob("clip.*.vtt")) + sorted(Path(tmp).glob("clip.*.srt"))
-        duration = round(float(probe.stdout.strip() or 0), 3)
+        duration = round(float(info.get("format", {}).get("duration") or 0), 3)
         with MANIFEST_LOCK:
             row = store(dossier, "clips", "clips", "clip", video, ".mp4", {
                 "source_url": job.url, "start": job.start, "end": job.end, "start_s": start, "end_s": end,
