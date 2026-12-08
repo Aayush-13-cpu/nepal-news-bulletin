@@ -269,6 +269,16 @@ def primary(members):
     return min(members, key=lambda i: (i["kind"] == "google_news", i["tier"], -i["published"].timestamp()))
 
 
+def news_value(story, segment, scope, markers, now):
+    """Running-order score: coverage and official sources (velocity), Nepal relevance, freshness; foreign sport and
+    single-source wire copy rank lower. The desk leads with the highest score whatever its segment."""
+    text = f"{story['headline']} {story.get('summary', '')} {story.get('text_excerpt', '')}".lower()
+    nepal = 2 if scope == "national" else 1 if any(m in text for m in markers) else 0
+    age_h = (now - datetime.fromisoformat(story["published_npt"])).total_seconds() / 3600
+    return (story["velocity_score"] + nepal + (age_h < 6) - story["single_source_tier3"]
+            - 2 * (segment == "sports" and scope == "international"))
+
+
 def velocity(members):
     outlets = {m["outlet"].strip().lower() for m in members}
     return len(outlets) + 3 * any(m["tier"] == 1 for m in members) + any(m["tier"] == 2 for m in members), sorted({m["outlet"] for m in members})
@@ -563,6 +573,7 @@ def run(dossier, hours, max_clips):
             buckets[key]["stories"].remove(story)
             stale.append({"headline": story["headline"], "url": story["url"], "article_published_npt": story["_stale"]})
             continue
+        story["news_value"] = news_value(story, *key, schema["national_markers"], now)
         harvest_pdfs(dossier, story)   # sequential: documents/manifest.json is written by source_harvester without the manifest lock
 
     dateafter = (cutoff.astimezone(timezone.utc) - timedelta(days=1)).strftime("%Y%m%d")  # yt-dlp upload_date is a UTC day; RSS already enforced the exact window

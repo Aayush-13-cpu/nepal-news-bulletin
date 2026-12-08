@@ -284,5 +284,51 @@ class ClipMatching(unittest.TestCase):
             self.assertFalse(clip.called)
             self.assertEqual(rows[0]["decision"], "rejected:transcript")
 
+class Programme(unittest.TestCase):
+    """The professional running order (verify_dossier.programme_checks) and the news_value score behind the lead."""
+    OPEN = "नमस्कार, खुल्ला मञ्चमा स्वागत छ, आज मंसिर २३ गते। एक। दुई। तीन। चार।"
+
+    def board(self):
+        beat = lambda i, sid, **kw: {"beat_id": f"BEAT_{i:02d}", "segment": "political", "scope": "national", "story_id": sid,
+                                     "narration_text_ne": "समाचार।", "estimated_duration_sec": 60, "visual_type": "DATA_CARD",
+                                     "lower_third_title_ne": f"शीर्षक {sid}", **kw}
+        return [beat(1, None, segment="open", scope=None, visual_type="SEGMENT_BUMPER", narration_text_ne=self.OPEN),
+                beat(2, "a", role="lead", value_kind="why"), beat(3, "a", role="lead"),
+                *[beat(4 + k, f"s{k}", value_kind="context") for k in range(6)],
+                beat(10, None, segment="close", scope=None, role="recap", visual_type="SEGMENT_BUMPER"),
+                beat(11, None, segment="close", scope=None, visual_type="SEGMENT_BUMPER",
+                     narration_text_ne="धन्यवाद। यो बुलेटिनमा कृत्रिम बौद्धिकता (एआई) आवाज प्रयोग गरिएको छ।")]
+
+    def test_good_programme_passes(self):
+        stories = {"a": {"news_value": 9, "segment": "political", "scope": "national"}, **{f"s{k}": {"news_value": 3} for k in range(6)}}
+        self.assertEqual(v.programme_checks(self.board(), stories), [])
+
+    def test_each_rule_fails_on_its_own(self):
+        cases = {
+            "lead story a has news_value": lambda b, st: st["s0"].update(news_value=20),
+            "4 headline": lambda b, st: b[0].update(narration_text_ne="नमस्कार। एक।"),
+            "recap": lambda b, st: b[-2].pop("role"),
+            "AI-voice disclosure": lambda b, st: b[-1].update(narration_text_ne="धन्यवाद।"),
+            "value_kind line": lambda b, st: [x.pop("value_kind", None) for x in b[3:6]],
+            "international stories": lambda b, st: [x.update(scope="international") for x in b[3:9]],
+            "estimated length": lambda b, st: [x.update(estimated_duration_sec=200) for x in b[1:9]],
+            "use DATA_CARD": lambda b, st: b[3].update(narration_text_ne="दुर्घटनामा तीन जना घाइते भए।", visual_type="IMAGE_PAN"),
+        }
+        for message, breaks in cases.items():
+            board, stories = self.board(), {"a": {"news_value": 9}, **{f"s{k}": {"news_value": 3} for k in range(6)}}
+            breaks(board, stories)
+            errors = v.programme_checks(board, stories)
+            self.assertTrue(any(message in e for e in errors), (message, errors))
+
+    def test_news_value_puts_home_news_above_foreign_sport(self):
+        from datetime import datetime
+        now = datetime.fromisoformat("2026-12-01T12:00:00+05:45")
+        story = {"headline": "x", "velocity_score": 3, "single_source_tier3": False, "published_npt": "2026-12-01T10:00:00+05:45"}
+        home = n.news_value(story, "political", "national", ["नेपाल"], now)
+        foreign_sport = n.news_value(story, "sports", "international", ["नेपाल"], now)
+        nepal_angle = n.news_value({**story, "headline": "नेपाल टोली"}, "sports", "international", ["नेपाल"], now)
+        self.assertEqual((home, foreign_sport, nepal_angle), (6, 2, 3))
+
+
 if __name__ == "__main__":
     unittest.main()
