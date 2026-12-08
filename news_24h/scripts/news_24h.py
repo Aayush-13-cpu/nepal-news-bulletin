@@ -145,9 +145,10 @@ def classify(item, rules):
     text = f"{item['title']} {item['summary']}".lower()
     segment = item["segment_hint"]
     if segment == "auto":
-        scores = [(hits(text, *rules["segments"][name]), -i, name) for i, name in enumerate(rules["order"])]
+        # a tie goes to sports: bank/brand names are often sponsors in sports titles ("Zenith Bank schools football")
+        scores = [(hits(text, *rules["segments"][name]), name == "sports", -i, name) for i, name in enumerate(rules["order"])]
         best = max(scores)
-        segment = best[2] if best[0] > 0 else None
+        segment = best[3] if best[0] > 0 else None
     scope = item["scope_hint"]
     if scope == "auto":
         if any(m in text for m in rules["national"]):
@@ -156,6 +157,8 @@ def classify(item, rules):
             scope = "international"
         else:
             scope = "national" if item["lang"] == "ne" else "international"
+    elif scope == "national" and item.get("kind") == "google_news" and item["lang"] == "en" and not any(m in text for m in rules["national"]):
+        scope = "international"   # a "Nepal" query also returns foreign items (pib.gov.in, BJP livestreams) that never name Nepal
     return (segment, scope) if segment else (None, None)
 
 
@@ -276,7 +279,9 @@ def news_value(story, segment, scope, markers, now):
     nepal = 2 if scope == "national" else 1 if any(m in text for m in markers) else 0
     age_h = (now - datetime.fromisoformat(story["published_npt"])).total_seconds() / 3600
     return (story["velocity_score"] + nepal + (age_h < 6) - story["single_source_tier3"]
-            - 2 * (segment == "sports" and scope == "international"))
+            - 2 * (segment == "sports" and scope == "international")
+            - 2 * (not story.get("text_file"))                        # headline only: the desk cannot write it truthfully
+            - 2 * story["headline"].rstrip().endswith("?"))           # question headlines are mostly teasers, not news
 
 
 def velocity(members):

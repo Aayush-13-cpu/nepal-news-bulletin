@@ -1,0 +1,17 @@
+name: tests
+on:
+  push:
+  pull_request:
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+      # only what the tests import; the scraping/browser stack in requirements.txt is not needed offline
+      - run: pip install feedparser==6.0.14 trafilatura==2.4.0 RapidFuzz==3.14.6 numpy==2.5.5 pillow==13.0.0 nepali-datetime==1.0.8.5
+      - run: python -m unittest discover -s tests
+      - run: python -m unittest discover -s news_24h/tests

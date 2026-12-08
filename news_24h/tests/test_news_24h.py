@@ -323,11 +323,24 @@ class Programme(unittest.TestCase):
     def test_news_value_puts_home_news_above_foreign_sport(self):
         from datetime import datetime
         now = datetime.fromisoformat("2026-12-01T12:00:00+05:45")
-        story = {"headline": "x", "velocity_score": 3, "single_source_tier3": False, "published_npt": "2026-12-01T10:00:00+05:45"}
+        story = {"headline": "x", "velocity_score": 3, "single_source_tier3": False, "published_npt": "2026-12-01T10:00:00+05:45",
+                 "text_file": "facts/articles/x.txt"}
         home = n.news_value(story, "political", "national", ["नेपाल"], now)
         foreign_sport = n.news_value(story, "sports", "international", ["नेपाल"], now)
         nepal_angle = n.news_value({**story, "headline": "नेपाल टोली"}, "sports", "international", ["नेपाल"], now)
         self.assertEqual((home, foreign_sport, nepal_angle), (6, 2, 3))
+        thin = n.news_value({**story, "text_file": None}, "political", "national", ["नेपाल"], now)
+        teaser = n.news_value({**story, "headline": "Can they do it again?"}, "political", "national", ["नेपाल"], now)
+        self.assertEqual((thin, teaser), (4, 4))   # headline-only and question headlines rank below a written story
+
+    def test_classifier_backlog_cases(self):
+        rules = n.compile_schema(json.loads(n.SCHEMA_PATH.read_text(encoding="utf-8")))
+        item = lambda title, **kw: {"title": title, "summary": "", "segment_hint": "auto", "scope_hint": "auto", "lang": "en", "kind": "rss", **kw}
+        self.assertEqual(n.classify(item("Zenith Bank schools football cup final"), rules)[0], "sports")
+        pib = item("Cabinet approves new railway projects, says PIB minister", scope_hint="national", kind="google_news", segment_hint="political")
+        self.assertEqual(n.classify(pib, rules), ("political", "international"))
+        kp = item("Nepal cabinet approves new railway projects", scope_hint="national", kind="google_news", segment_hint="political")
+        self.assertEqual(n.classify(kp, rules), ("political", "national"))
 
 
 if __name__ == "__main__":

@@ -6,7 +6,7 @@
   "stop_after_no_gain": 3
  },
  "baseline_commit": "76e46e9",
- "last_accepted_commit": null,
+ "last_accepted_commit": "60c4d16",
  "current_iteration": 6,
  "baseline_metrics": {
   "tests": {
@@ -163,46 +163,78 @@
    "review": "lead review found 4 defects (/ and – inside fiscal years and scores, word-boundary for Devanagari matras, acronym+suffix, QC flag unreachable on Kaggle); fixed by lead",
    "cross_review": "PENDING (agy)",
    "decision": "merged into improve/iter-01-not-news (not main)"
+  },
+  {
+   "id": "iter-09",
+   "commit": "9e7c23c",
+   "goal": "Phases 2-3: running order by news_value, 4-headline open, focus story, value_kind lines, caps, recap, no victim pictures, gates",
+   "implementer": "claude (codex/agy out of quota)",
+   "evidence": "desk rehearsal + real v2 run 2026-12-08: 16 stories, 33 beats, 12.7 min, PASS",
+   "cross_review": "PENDING (agy Pro on owner's other device)",
+   "decision": "merged to main 60c4d16 (owner request)"
+  },
+  {
+   "id": "iter-10",
+   "commit": "9dddc89",
+   "goal": "Phase 5: upcoming-story ticker, media credits, AI-voice tag, recap over pictures",
+   "evidence": "6-beat render of 12-07: frames checked, -14.5 LUFS",
+   "cross_review": "PENDING",
+   "decision": "merged to main 60c4d16"
+  },
+  {
+   "id": "iter-11",
+   "commit": "0831bac",
+   "goal": "Phase 6: YouTube package (title, chapters, sources, thumbnail, REVIEW.md) as a pipeline stage",
+   "evidence": "chapters match the 12-07 render timing; thumbnail checked",
+   "cross_review": "PENDING",
+   "decision": "merged to main 60c4d16"
+  },
+  {
+   "id": "iter-12",
+   "goal": "Backlog: classifier (sports tie-break, foreign Google News items out of national), headline-only/question stories rank lower, CI, requirements.txt, open-desk fallback when the Claude desk fails",
+   "evidence": "42+11 tests (also in a clean venv with only the CI deps); fallback dry run: desk_open plan 40 stories, Kaggle job defaults to write,voice,render",
+   "cross_review": "PENDING",
+   "decision": "committed to main (owner request 2026-12-09)"
   }
  ],
  "backlog": [
   {
-   "id": "P1-foreign-gov-in-national",
-   "evidence": "4 desk write-offs: pib.gov.in / BJP livestream Google News items routed to political/national (daily-2026-12-05, 06)",
-   "note": "classifier/feed scope; needs feed-query inspection"
-  },
-  {
-   "id": "P1-bank-keyword-misroute",
-   "evidence": "Nigerian schools football 'Zenith Bank' item routed to financial/national (daily-2026-12-05)"
-  },
-  {
-   "id": "P1-headline-only-stories",
-   "evidence": "13/40 stories feed_summary only on 2026-12-07; ShareSansar ticker headlines (daily-2026-12-03) unwritable",
-   "note": "rank stories with readable text above headline-only ones, or fetch the Google News target"
-  },
-  {
-   "id": "P2-no-ci",
-   "evidence": "no .github/workflows; unit tests run only by hand"
-  },
-  {
-   "id": "P2-question-clickbait",
-   "evidence": "Motley Fool 'Can they do it again?' item (daily-2026-12-07)"
-  },
-  {
    "id": "P2-tts-pronunciation-eval",
-   "evidence": "no ASR available to measure Nepali pronunciation; install faster-whisper to score WER on voiced beats"
+   "status": "built, opt-in",
+   "note": "ASR QC exists (kaggle_job push --steps voice,qc,render); enable by default after one Kaggle test run"
+  },
+  {
+   "id": "P2-markets-card",
+   "note": "NEPSE / NRB forex / gold figures need new official-page sources via fetch_engine; feeds the ticker too"
+  },
+  {
+   "id": "P2-shorts",
+   "note": "3 vertical 45-60 s Shorts per day re-cut from the top stories' beats"
+  },
+  {
+   "id": "P3-cold-open",
+   "note": "8-12 s lead-story hook before the logo sting; renderer open-beat change"
+  },
+  {
+   "id": "P3-clip-coverage",
+   "note": "0 clips on 2026-12-08-v2: no top-story article embeds, all outlet feeds clip_ok=false until the owner confirms permissions"
+  },
+  {
+   "id": "P3-desk-17-vs-16",
+   "note": "rehearsal desk exceeded the 16-story cap once; production desk runs the verifier and must trim"
   }
  ],
  "team": {
   "lead": "claude",
   "codex": "unavailable until 2026-12-12 11:14 (usage limit)",
-  "agy": "full permissions inside improvement/tools/agy_jail.sh only (owner approval 2026-12-08); needs one-time login"
+  "agy": "quota exhausted on this machine until ~2026-12-15; owner continues with agy Pro on another device"
  },
- "next_phases": [
-  "phase2 running order",
-  "phase3 original value",
-  "phase5 graphics+ticker",
-  "phase6 youtube package",
-  "phase7 verifier gates"
+ "next_phases": [],
+ "resolved_backlog": [
+  "P1-foreign-gov-in-national",
+  "P1-bank-keyword-misroute",
+  "P1-headline-only-stories",
+  "P2-question-clickbait",
+  "P2-no-ci"
  ]
 }

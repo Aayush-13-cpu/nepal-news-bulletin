@@ -31,12 +31,19 @@ CURRENT_STAGE=asset_verify   # fail before spending agent time on a broken harve
 python3 "$PROJECT_DIR/scripts/verify_dossier.py" --mode daily_assets "$DOSSIER_DIR"
 
 CURRENT_STAGE=news_desk
-(cd "$ROOT_DIR" && claude -p "Dossier: dossiers/daily-$DATE. Write DAILY_BRIEF_NE.md, production/narration_script_ne.txt and production/storyboard.json from facts/breaking_24h_segmented.json, then run the daily verifier until it passes." \
-  --agent news-desk --permission-mode acceptEdits \
-  --allowedTools "Read,Write,Edit,Glob,Grep,Bash(python3 ../scripts/verify_dossier.py:*),Bash(python3 ../scripts/audit_logger.py:*)")
-
-CURRENT_STAGE=verifier
-python3 "$PROJECT_DIR/scripts/verify_dossier.py" --mode daily_news "$DOSSIER_DIR"
+DESK=claude
+if ! (cd "$ROOT_DIR" && claude -p "Dossier: dossiers/daily-$DATE. Write DAILY_BRIEF_NE.md, production/narration_script_ne.txt and production/storyboard.json from facts/breaking_24h_segmented.json, then run the daily verifier until it passes." \
+        --agent news-desk --permission-mode acceptEdits \
+        --allowedTools "Read,Write,Edit,Glob,Grep,Bash(python3 ../scripts/verify_dossier.py:*),Bash(python3 ../scripts/audit_logger.py:*)") \
+   || ! python3 "$PROJECT_DIR/scripts/verify_dossier.py" --mode daily_news "$DOSSIER_DIR"; then
+  # the Claude desk failed (usage limit, 2026-12-08) or left a failing script: the open-model desk writes it on Kaggle instead
+  python3 "$PROJECT_DIR/scripts/audit_logger.py" log "$DOSSIER_DIR" --stage news_desk --type WARNING --intended "Write the bulletin with the Claude news desk" \
+    --actual "Claude desk failed or its script failed verification; see $LOG_FILE" --fix "Fell back to desk_open.py (Gemma on Kaggle); rerun the Claude desk if its limit has reset"
+  rm -f "$DOSSIER_DIR/production/storyboard.json" "$DOSSIER_DIR/production/narration_script_ne.txt" "$DOSSIER_DIR/DAILY_BRIEF_NE.md"
+  CURRENT_STAGE=desk_open
+  "$PROJECT_DIR/.venv/bin/python" "$ROOT_DIR/scripts/desk_open.py" plan "$DOSSIER_DIR"   # Kaggle then runs write,voice,render
+  DESK=open
+fi
 
 CURRENT_STAGE=commit
 git -C "$PROJECT_DIR" add -- "news_24h/dossiers/daily-$DATE"
@@ -46,6 +53,10 @@ CURRENT_STAGE=render   # Kaggle GPU: Parler-TTS voice + 1080p render; pull waits
 "$PROJECT_DIR/.venv/bin/python" "$ROOT_DIR/scripts/kaggle_job.py" push "$DOSSIER_DIR"
 "$PROJECT_DIR/.venv/bin/python" "$ROOT_DIR/scripts/kaggle_job.py" pull "$DOSSIER_DIR"
 ls "$DOSSIER_DIR"/production/khullamunch_daily_*.mp4   # fails the stage if the kernel finished without a video
+if [[ $DESK == open ]]; then
+  CURRENT_STAGE=verifier   # the open desk's script came back from Kaggle with the video
+  python3 "$PROJECT_DIR/scripts/verify_dossier.py" --mode daily_news "$DOSSIER_DIR"
+fi
 
 CURRENT_STAGE=package   # title, description with chapters and sources, thumbnail, REVIEW.md; upload stays manual
 "$PROJECT_DIR/.venv/bin/python" "$ROOT_DIR/scripts/package_youtube.py" "$DOSSIER_DIR"

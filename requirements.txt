@@ -1,0 +1,17 @@
+# Project venv: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# System tools also needed: ffmpeg, poppler-utils (pdftotext), tesseract-ocr (+ Nepali data), fonts-noto (Devanagari);
+# browsers for the JS/stealth fetch tiers: .venv/bin/crawl4ai-setup and .venv/bin/scrapling install.
+# Pinned to the versions the daily pipeline ran on (2026-12-08).
+feedparser==6.0.14
+trafilatura==2.4.0
+RapidFuzz==3.14.6
+newspaper4k==0.9.6.1
+numpy==2.5.5
+pillow==13.0.0
+nepali-datetime==1.0.8.5
+pymupdf==2.2
+yt-dlp==2026.11.23
+scrapling==0.5.2
+Crawl4AI==0.9.6
+kaggle==2.2.5
+huggingface_hub==2.5.0
