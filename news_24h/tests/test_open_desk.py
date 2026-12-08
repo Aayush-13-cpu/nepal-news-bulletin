@@ -196,6 +196,17 @@ class Render(unittest.TestCase):
         self.assertEqual(plans[3]["start"], sum(p["frames"] for p in plans[:3]) / r.FPS)
 
 
+class Package(unittest.TestCase):
+    def test_chapters_follow_youtube_rules(self):
+        import package_youtube as y
+        b = lambda seg, sid=None, kind="IMAGE_PAN", **kw: {"segment": seg, "story_id": sid, "visual_type": kind, "lower_third_title_ne": f"T{sid}", **kw}
+        board = [b("open", kind="SEGMENT_BUMPER"), b("political", "a", role="lead"), b("political", "a"), b("political", "b"),
+                 b("sports", "c"), b("close", kind="SEGMENT_BUMPER", role="recap"), b("close", kind="SEGMENT_BUMPER")]
+        marks = y.chapters(board, [0, 40, 70, 100, 104, 150, 190], {})
+        self.assertEqual(marks, [(0.0, "मुख्य समाचार"), (40, "Ta"), (104, "Tc"), (150, "समाचार सारांश")])   # b lasted 4 s: merged into Ta
+        self.assertEqual([y.stamp(t) for t, _ in marks], ["0:00", "0:40", "1:44", "2:30"])
+        self.assertEqual(y.stamp(3725), "1:02:05")
+
 class KaggleStage(unittest.TestCase):
     def test_storyboard_only_dossier_stages_voice_and_render(self):
         import tarfile
