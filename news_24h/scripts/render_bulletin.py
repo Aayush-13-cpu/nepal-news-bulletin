@@ -10,7 +10,7 @@ Picture: every beat is cut on its sentences: the open shows each headline's own 
 each sentence in as it is spoken, a story running over several beats keeps one continuous camera move. Lower thirds
 slide in, a ticker scrolls, and a blue/yellow brand wipe (with a whoosh) covers every change of story.
 Sound: one programme-long narration track (EQ, gentle compression) over a synthesized news bed that ducks under the
-voice, with stings on the open, segment bumpers and close; -16 LUFS. Segments are encoded silent and the single audio
+voice, with stings on the open, segment bumpers and close; -14 LUFS with a true peak no higher than -1 dBTP. Segments are encoded silent and the single audio
 track is laid on at the end, so picture and voice stay frame-exact over the whole bulletin.
 Writes production/khullamunch_daily_<date>.mp4; raw assets are only read. Requires ffmpeg, numpy and Pillow (with raqm).
 """
@@ -31,6 +31,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H, FPS, SR = 1920, 1080, 25, 48000
+TARGET_LUFS, TRUE_PEAK_DBTP = -14, -1
 SUPER = 2                            # camera moves are cropped at 2x and scaled down: half-pixel steps, no stutter
 WIPE_IN, WIPE_OUT, XFADE = 0.45, 0.35, 0.4
 FONT_DIRS = [Path(p) for p in os.environ.get("NEWS_FONT_DIR", "").split(":") if p] + \
@@ -734,7 +735,7 @@ def render(dossier):
         mix = ("[1:a]highpass=f=75,afftdn=nr=6:nf=-42,equalizer=f=220:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1:g=2.5,"
                "acompressor=threshold=-20dB:ratio=3:attack=6:release=120:makeup=2,asplit=2[vo][sc];"
                "[2:a][sc]sidechaincompress=threshold=0.02:ratio=7:attack=20:release=450[duck];"
-               "[vo][duck]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[a]")
+               f"[vo][duck]amix=inputs=2:normalize=0,loudnorm=I={TARGET_LUFS}:TP={TRUE_PEAK_DBTP}:LRA=11,aresample=48000[a]")
         run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(work / "voice.wav"), "-i", str(work / "mfx.wav"),
              "-filter_complex", mix, "-map", "0:v", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "copy",
              "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-movflags", "+faststart", str(out)])
