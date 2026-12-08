@@ -21,6 +21,22 @@ AUDIO_CUES = ("intro_sting", "segment_sting", "bed_neutral", "bed_urgent", "bed_
 BEAT_KEYS = ("beat_id", "segment", "scope", "narration_text_ne", "estimated_duration_sec", "visual_type", "asset_ref",
              "lower_third_title_ne", "lower_third_source_ne", "audio_cue")
 def devanagari(value): return isinstance(value, str) and re.search(r"[ऀ-ॿ]", value) is not None
+REPEAT_OVERLAP, REPEAT_MIN_WORDS = 0.6, 15   # 2026-12-01..07 bulletins: different stories reached 0.60 only on 1-sentence boilerplate beats
+# and 0.52 on templated earnings stories (Veeva / PagerDuty); shortcut: word overlap misses a retold story in other words, add entity/number matching if one slips through
+def repeated_stories(board):
+    """The same story told twice in one bulletin: two non-adjacent story beats (a story's own beats sit next to each other)
+    that reuse a lower-third title or share at least REPEAT_OVERLAP of their Devanagari content words."""
+    beats = [(i, b) for i, b in enumerate(board) if isinstance(b, dict) and b.get("segment") not in ("open", "close")
+             and b.get("visual_type") != "SEGMENT_BUMPER" and isinstance(b.get("narration_text_ne"), str)]
+    words = {i: {w for w in re.findall(r"[ऀ-ॿ]+", b["narration_text_ne"]) if len(w) > 3} for i, b in beats}
+    found = []
+    for n, (i, a) in enumerate(beats):
+        for j, b in beats[n + 1:]:
+            if j - i == 1: continue
+            overlap = len(words[i] & words[j]) / max(1, len(words[i] | words[j]))
+            if a.get("lower_third_title_ne") == b.get("lower_third_title_ne") or (min(len(words[i]), len(words[j])) >= REPEAT_MIN_WORDS and overlap >= REPEAT_OVERLAP):
+                found.append(f"repeated story in one bulletin: {a.get('beat_id')} and {b.get('beat_id')} ({a.get('lower_third_title_ne')!r} / {b.get('lower_third_title_ne')!r}, {overlap:.0%} shared words); tell it once")
+    return found
 def verify_daily(root, full):
     """Daily news dossier: asset hashes always; with full=True also the Phase 2 storyboard contract and narration script."""
     errors, ids = [], {}
@@ -67,6 +83,7 @@ def verify_daily(root, full):
                 if VISUALS[visual]: errors.append(f"{label} {visual} needs an asset_ref")
             elif ids.get(ref) is None: errors.append(f"{label} asset_ref {ref!r} not found in any manifest")
             elif VISUALS[visual] and ids[ref] != VISUALS[visual]: errors.append(f"{label} {visual} must reference a {VISUALS[visual]}_id, got {ref}")
+        if isinstance(board, list): errors += repeated_stories(board)
         try:
             script = (root / "production/narration_script_ne.txt").read_text(encoding="utf-8")
         except OSError as exc:

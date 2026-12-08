@@ -197,6 +197,16 @@ class VerifyDaily(unittest.TestCase):
         self.assertEqual(self.check(narration="[BEAT_01]\nhello\n[BEAT_02]\nhttps://x.test\n")[0], 1)
         self.assertEqual(self.check(narration="[BEAT_01]\nनमस्कार\n")[0], 1)
 
+    def test_repeated_story_in_one_bulletin(self):
+        story = "काठमाडौँमा आज बिहान भएको भीषण सडक दुर्घटनामा बागमती प्रदेशका तीनजना यात्रुको मृत्यु भएको प्रहरीले जनाएको छ। दुर्घटनापछि राजमार्ग केही घण्टा अवरुद्ध भयो र स्थानीय प्रशासनले घाइतेहरूलाई अस्पताल पठाएको जनाएको छ।"
+        other = "नेपाल राष्ट्र बैंकले मौद्रिक नीतिको अर्धवार्षिक समीक्षा सार्वजनिक गर्दै ब्याजदर करिडोर यथावत राखेको छ। बैंकले मुद्रास्फीति लक्ष्यभित्र रहेको र विदेशी विनिमय सञ्चिति बढेको उल्लेख गरेको छ।"
+        beat = lambda i, title, text: {"beat_id": f"BEAT_{i:02d}", "segment": "political", "visual_type": "DATA_CARD", "lower_third_title_ne": title, "narration_text_ne": text}
+        same_story_twice = [beat(1, "दुर्घटना", story), beat(2, "दुर्घटना", story), beat(3, "मौद्रिक नीति", other), beat(4, "सडक दुर्घटना", story)]
+        self.assertEqual(len(v.repeated_stories(same_story_twice)), 2)   # BEAT_04 retells BEAT_01 and BEAT_02; the adjacent pair 01/02 is one story
+        reused_title = [beat(1, "दुर्घटना", story), beat(2, "मौद्रिक नीति", other), beat(3, "दुर्घटना", other)]
+        self.assertEqual(len(v.repeated_stories(reused_title)), 1)
+        self.assertEqual(v.repeated_stories(same_story_twice[:3]), [])
+
     def test_tampered_hash(self):
         with tempfile.TemporaryDirectory() as tmp, redirect_stdout(StringIO()):
             self.make(Path(tmp))
