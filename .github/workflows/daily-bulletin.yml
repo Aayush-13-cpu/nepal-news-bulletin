@@ -1,0 +1,146 @@
+name: daily-bulletin
+# The whole daily bulletin on GitHub runners (no Kaggle, no laptop): scrape + news desk -> voice (8 parallel CPU shards)
+# -> 1080p render -> YouTube package -> a public release carrying the MP4. Upload to YouTube stays manual.
+on:
+  schedule:
+    - cron: "15 15 * * *"   # 21:00 NPT; the dossier is named for the next morning, MP4 ready well before 05:00
+  workflow_dispatch:
+    inputs:
+      open_desk:
+        description: "Skip the Claude desk and write with the open model (tests the fallback)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: daily-bulletin
+  cancel-in-progress: false
+
+jobs:
+  desk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    outputs:
+      date: ${{ steps.date.outputs.date }}
+      sha: ${{ steps.run.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: date
+        run: echo "date=$(TZ=Asia/Kathmandu date -d '+8 hours' +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: System tools
+        run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg poppler-utils tesseract-ocr tesseract-ocr-nep fonts-noto-core
+      - name: Python env and browsers
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install -q -r requirements.txt
+          .venv/bin/pip install -q llama-cpp-python --only-binary=:all: --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu \
+            || .venv/bin/pip install -q llama-cpp-python
+          .venv/bin/crawl4ai-setup || echo "::warning::crawl4ai browser setup failed (JS tier unavailable)"
+          .venv/bin/scrapling install || echo "::warning::scrapling browser setup failed (stealth tier unavailable)"
+          echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+      - name: Claude Code (news desk)
+        run: npm install -g @anthropic-ai/claude-code
+      - name: Disk for the open-desk model (13.6 GB)
+        run: sudo mkdir -p /mnt/hf && sudo chown "$USER" /mnt/hf
+      - id: run
+        name: Scrape, desk, verify, push dossier
+        env:
+          RENDER: github
+          DATE: ${{ steps.date.outputs.date }}
+          FORCE_OPEN_DESK: ${{ inputs.open_desk && '1' || '' }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_HOME: /mnt/hf
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          news_24h/run_daily_news.sh
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: desk-logs
+          path: |
+            logs/
+            news_24h/dossiers/daily-${{ steps.date.outputs.date }}/facts/error_and_gap_log.md
+
+  voice:
+    needs: desk
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: true
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      D: news_24h/dossiers/daily-${{ needs.desk.outputs.date }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.desk.outputs.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Indic Parler-TTS (CPU)
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile numpy
+          pip install -q -U "protobuf>=5.26"   # parler's audiotools pins protobuf<3.20; transformers needs >=5.26
+      - name: Voice beats ${{ matrix.shard }}, ${{ matrix.shard }}+8, ...
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python news_24h/scripts/voice_open.py "$D" --shard ${{ matrix.shard }}/8 --device cpu
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio-${{ matrix.shard }}
+          path: ${{ env.D }}/production/audio/
+          if-no-files-found: ignore   # a shard can have no beats on a short day
+
+  render:
+    needs: [desk, voice]
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      DATE: ${{ needs.desk.outputs.date }}
+      D: news_24h/dossiers/daily-${{ needs.desk.outputs.date }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg fonts-noto-core
+      - run: pip install -q numpy==2.5.5 pillow==13.0.0 nepali-datetime==1.0.8.5
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: audio-*
+          merge-multiple: true
+          path: ${{ env.D }}/production/audio
+      - name: Verify, render, package
+        run: |
+          python scripts/verify_dossier.py --mode daily_news "$D"
+          python news_24h/scripts/render_bulletin.py "$D"
+          python news_24h/scripts/package_youtube.py "$D"
+      - name: Commit the YouTube package
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$D"
+          git commit -q -m "YouTube package $DATE" -- "$D" || true
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+      - name: Release the MP4
+        run: |
+          P="$D/production"
+          TAG="bulletin-$DATE"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$P"/khullamunch_daily_*.mp4 "$P/thumbnail.png" --clobber
+          else
+            gh release create "$TAG" "$P"/khullamunch_daily_*.mp4 "$P/thumbnail.png" \
+              --title "$(cat "$P/youtube_title.txt")" --notes-file "$P/youtube_description.md"
+          fi

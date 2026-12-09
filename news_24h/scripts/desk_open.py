@@ -9,6 +9,7 @@ desk_open.py write <dossier> --model M.gguf   GPU. An open LLM (llama.cpp) write
 """
 import argparse
 import json
+import os
 import re
 import sys
 from datetime import datetime
@@ -329,7 +330,7 @@ def write(dossier, model_path, limit=None):
     from llama_cpp import Llama
     plan_data = json.loads((dossier / "production/plan.json").read_text(encoding="utf-8"))
     schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
-    llm = Llama(model_path=str(model_path), n_gpu_layers=-1, n_ctx=8192, flash_attn=True, verbose=False)
+    llm = Llama(model_path=str(model_path), n_gpu_layers=-1, n_ctx=8192, flash_attn=True, n_threads=os.cpu_count(), verbose=False)   # CPU runners: all cores, not half
     written, gaps = {}, []
     for i, task in enumerate(plan_data["tasks"][:limit], 1):
         started = datetime.now()
