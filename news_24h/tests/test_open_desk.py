@@ -1,6 +1,7 @@
 import json
 import sys
 import unittest
+import numpy as np
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
@@ -105,6 +106,14 @@ class Voice(unittest.TestCase):
         self.assertEqual(parts[0], ("पहिलो वाक्य हो।", v.SENTENCE_PAUSE))
         self.assertTrue(all(len(p.split()) <= v.MAX_WORDS for p, _ in parts))
         self.assertEqual(parts[-1][1], v.SENTENCE_PAUSE)
+
+    def test_level_evens_loudness_and_fades_edges(self):
+        import voice_open as v
+        sr = 1000
+        quiet, loud = (np.sin(np.linspace(0, 60, sr)) * a for a in (0.05, 0.6))
+        a, b = v.level(quiet.astype(np.float32), sr), v.level(loud.astype(np.float32), sr)
+        self.assertAlmostEqual(float(np.sqrt(np.mean(a[50:-50] ** 2))), float(np.sqrt(np.mean(b[50:-50] ** 2))), places=3)
+        self.assertEqual((a[0], a[-1]), (0.0, 0.0))
 
     def test_numbers_are_spoken_as_nepali_words(self):
         import voice_open as v

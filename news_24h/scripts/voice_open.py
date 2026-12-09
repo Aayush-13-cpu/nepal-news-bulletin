@@ -19,9 +19,11 @@ from pathlib import Path
 import numpy as np
 
 MODEL = os.environ.get("NEWS_TTS_MODEL", "ai4bharat/indic-parler-tts")   # a local mirror path on Kaggle (no HF token needed)
-VOICE = ("Amrita speaks in a clear, confident and professional news-anchor voice at a moderate pace, with a neutral tone "
-         "and precise pronunciation. The recording is of very high quality, close-up, with no background noise.")
-MAX_WORDS = 22                  # longer chunks make Parler rush or loop
+# "neutral tone" read flat and monotone (2026-12-09); expressive + natural intonation keeps the anchor fluent
+VOICE = ("Amrita speaks fluently and expressively like a television news anchor, at a moderate, steady pace with natural "
+         "intonation and precise pronunciation. The recording is very clear and close-up, with no background noise.")
+MAX_WORDS = 30                  # whole sentences flow better; past ~30 Parler rushes or loops (plausible() retries those)
+TARGET_RMS, EDGE_FADE = 0.08, 0.012   # every chunk at one speaking level, 12 ms fades: no volume jumps or clicks at joins
 SENTENCE_PAUSE, CLAUSE_PAUSE = 0.32, 0.14
 WORDS_PER_SEC = 2.3
 ATTEMPTS = 3
@@ -110,6 +112,21 @@ def trim(audio, sr, threshold=0.012, pad=0.04):
     return audio[max(0, loud[0] - p): loud[-1] + p]
 
 
+def level(audio, sr):
+    """One speaking level for every chunk (Parler's loudness drifts between generations) and soft edges for clean joins."""
+    if not len(audio):
+        return audio
+    voiced = audio[np.abs(audio) > 0.1 * np.abs(audio).max()]
+    rms = float(np.sqrt(np.mean(voiced ** 2))) if len(voiced) else 0.0
+    out = audio * (TARGET_RMS / rms) if rms > 1e-6 else audio.copy()
+    n = min(int(EDGE_FADE * sr), len(out) // 2)
+    if n:
+        ramp = np.linspace(0, 1, n, dtype=np.float32)
+        out[:n] *= ramp
+        out[-n:] *= ramp[::-1]
+    return out.astype(np.float32)
+
+
 def plausible(audio, sr, text):
     """Reject rambling (way too long) or truncated (way too short) generations."""
     seconds, expected = len(audio) / sr, max(0.8, len(text.split()) / WORDS_PER_SEC)
@@ -177,7 +194,7 @@ def synth_beat(voice, text, transcriber=None, return_qc=False):
     """-> (audio, [[start, end] seconds per sentence]); the renderer cuts pictures on those sentence times."""
     pieces = chunks(say_numbers(say_text(text)))   # same । ? ! sentence breaks as captions, so renderer cuts still line up
     results = _generate(voice, pieces, range(len(pieces)), 1000)
-    results = [results[i] for i in range(len(pieces))]
+    results = [level(results[i], voice.sr) for i in range(len(pieces))]
     silence = lambda s: np.zeros(int(s * voice.sr), dtype=np.float32)
     qc = []
     if transcriber:

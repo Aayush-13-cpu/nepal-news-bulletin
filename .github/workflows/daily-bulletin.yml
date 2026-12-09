@@ -14,6 +14,10 @@ on:
         description: "Voice and render an already pushed dossier (YYYY-MM-DD) without scraping again"
         required: false
         default: ""
+      release_tag:
+        description: "Release under this tag instead of bulletin-DATE (e.g. to keep an earlier version)"
+        required: false
+        default: ""
       audio_run:
         description: "With date: reuse the voice audio of this earlier run id and only render"
         required: false
@@ -129,6 +133,7 @@ jobs:
       DATE: ${{ needs.desk.outputs.date }}
       D: news_24h/dossiers/daily-${{ needs.desk.outputs.date }}
       GH_TOKEN: ${{ github.token }}
+      RELEASE_TAG: ${{ inputs.release_tag }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -164,7 +169,7 @@ jobs:
       - name: Release the MP4
         run: |
           P="$D/production"
-          TAG="bulletin-$DATE"
+          TAG="${RELEASE_TAG:-bulletin-$DATE}"
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" "$P"/khullamunch_daily_*.mp4 "$P/thumbnail.png" --clobber
           else
