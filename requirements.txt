@@ -11,7 +11,7 @@ pillow==13.0.0
 nepali-datetime==1.0.8.5
 pymupdf==2.2
 yt-dlp==2026.11.23
-scrapling==0.5.2
+scrapling[fetchers]==0.5.2   # [fetchers]: curl_cffi + browsers for fetch tiers 1/3; bare scrapling disables them
 Crawl4AI==0.9.6
 kaggle==2.2.5
 huggingface_hub==2.5.0

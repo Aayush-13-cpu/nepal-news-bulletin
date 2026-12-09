@@ -10,6 +10,10 @@ on:
         description: "Skip the Claude desk and write with the open model (tests the fallback)"
         type: boolean
         default: false
+      date:
+        description: "Voice and render an already pushed dossier (YYYY-MM-DD) without scraping again"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -22,17 +26,22 @@ jobs:
     timeout-minutes: 340
     outputs:
       date: ${{ steps.date.outputs.date }}
-      sha: ${{ steps.run.outputs.sha }}
+      sha: ${{ steps.sha.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
       - id: date
-        run: echo "date=$(TZ=Asia/Kathmandu date -d '+8 hours' +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-python@v5
+        env:
+          GIVEN: ${{ inputs.date }}
+        run: echo "date=${GIVEN:-$(TZ=Asia/Kathmandu date -d '+8 hours' +%Y-%m-%d)}" >> "$GITHUB_OUTPUT"
+      - if: inputs.date == ''
+        uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: System tools
+      - if: inputs.date == ''
+        name: System tools
         run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg poppler-utils tesseract-ocr tesseract-ocr-nep fonts-noto-core
-      - name: Python env and browsers
+      - if: inputs.date == ''
+        name: Python env and browsers
         run: |
           python -m venv .venv
           .venv/bin/pip install -q -r requirements.txt
@@ -41,11 +50,14 @@ jobs:
           .venv/bin/crawl4ai-setup || echo "::warning::crawl4ai browser setup failed (JS tier unavailable)"
           .venv/bin/scrapling install || echo "::warning::scrapling browser setup failed (stealth tier unavailable)"
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
-      - name: Claude Code (news desk)
+      - if: inputs.date == ''
+        name: Claude Code (news desk)
         run: npm install -g @anthropic-ai/claude-code
-      - name: Disk for the open-desk model (13.6 GB)
+      - if: inputs.date == ''
+        name: Disk for the open-desk model (13.6 GB)
         run: sudo mkdir -p /mnt/hf && sudo chown "$USER" /mnt/hf
       - id: run
+        if: inputs.date == ''
         name: Scrape, desk, verify, push dossier
         env:
           RENDER: github
@@ -58,7 +70,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           news_24h/run_daily_news.sh
-          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - id: sha
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"   # the dossier commit the voice shards check out
       - if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -86,7 +99,8 @@ jobs:
           python-version: "3.12"
       - name: Indic Parler-TTS (CPU)
         run: |
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          # torch + torchaudio together from the CPU index: a PyPI torchaudio is the CUDA build (libcudart.so.13, run 48241619253)
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q git+https://github.com/huggingface/parler-tts.git soundfile numpy
           pip install -q -U "protobuf>=5.26"   # parler's audiotools pins protobuf<3.20; transformers needs >=5.26
       - name: Voice beats ${{ matrix.shard }}, ${{ matrix.shard }}+8, ...
