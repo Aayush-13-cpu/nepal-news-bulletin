@@ -1,0 +1,1724 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-09T11:57:50.730419+05:45",
+  "window": {
+    "hours": 24.0,
+    "start_npt": "2026-12-08T11:57:50.730419+05:45",
+    "end_npt": "2026-12-09T11:57:50.730419+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 43,
+    "ok": 41,
+    "dead": [
+      {
+        "id": "nrb_notices",
+        "error": "FetchError: all fetch tiers failed: tier1: RemoteDisconnected: Remote end closed connection without response"
+      },
+      {
+        "id": "yt_yoho",
+        "error": "FetchError: all fetch tiers failed: tier1: blocked (HTTP 503); tier2: FetchError: crawl4ai: Blocked by anti-bot protection: HTTP 503 with HTML content (1632 bytes); tier3: engine not installed (run with .venv/bin/python)"
+      }
+    ],
+    "entries": 1355,
+    "undated_dropped": 0,
+    "outside_window_dropped": 459,
+    "in_window": 896,
+    "unclassified_dropped": 185,
+    "not_news_dropped": 0,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "repeats_dropped": [
+    {
+      "headline": "Nepal-India joint military exercise concludes",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Nepal-India joint military exercise Surya Kiran concludes"
+    },
+    {
+      "headline": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks"
+    },
+    {
+      "headline": "Stocks rise along with tech shares; US dollar up before Fed decision",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Stocks bounce as tech selloff eases ahead of key central bank decisions"
+    },
+    {
+      "headline": "Oil prices rise as Middle East supply concerns offset demand fears",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Oil prices rise as Hormuz shipping risk outweighs surplus concern"
+    },
+    {
+      "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Ethiopian athlete Frehiwot Gesese found killed at home"
+    },
+    {
+      "headline": "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026"
+    },
+    {
+      "headline": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers"
+    },
+    {
+      "headline": "Football's hidden climate costs - could clubs go out of business?",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Football's hidden climate costs - could clubs go out of business?"
+    },
+    {
+      "headline": "Australia's civil war rumbles on - could they really get booed?",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Australia's civil war rumbles on - could they really get booed?"
+    },
+    {
+      "headline": "'He changed everything' - the man who had Juve adopt Notts' black & white",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "'He changed everything' - the man who had Juve adopt Notts' black & white"
+    },
+    {
+      "headline": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress"
+    },
+    {
+      "headline": "We earn $290,000 - how our seesaw marriage has helped our careers",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "We earn $290,000 - how our seesaw marriage has helped our careers"
+    },
+    {
+      "headline": "A New Chapter in India's Nuclear Journey",
+      "covered_in": "daily-2026-12-06",
+      "covered_as": "A New Chapter in India's Nuclear Journey"
+    },
+    {
+      "headline": "Microsoft president urges mandatory safety testing for advanced AI",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Microsoft president urges mandatory safety testing for advanced AI"
+    },
+    {
+      "headline": "HDFC Bank Limited (HDB) Stock Price, News, Quote & History",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "HDFC Bank Limited (HDB) stock price, news, quote and history"
+    },
+    {
+      "headline": "President Paudel issues five different ordinances",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "President Paudel issues five ordinances"
+    },
+    {
+      "headline": "Airline profits set for extended slide on record jet fuel costs, IATA says",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Airline profits set for extended slide on record jet fuel costs, IATA says"
+    },
+    {
+      "headline": "India to release bulk whisky held in trade tariff row",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "India to release bulk whisky held in trade tariff row"
+    },
+    {
+      "headline": "Russia's seaborne oil exports set to rise as drone attacks curb refining",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Russia's seaborne oil exports set to rise as drone attacks curb refining"
+    },
+    {
+      "headline": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+      "covered_in": "daily-2026-12-08",
+      "covered_as": "New York Times sues Musk’s SpaceXSI for copyright infringement over AI training"
+    },
+    {
+      "headline": "US in talks with Glencore, First Quantum to build copper smelter, FT reports",
+      "covered_in": "daily-2026-12-08",
+      "covered_as": "U.S. in talks with Glencore, First Quantum on Alabama copper smelter- FT"
+    },
+    {
+      "headline": "Japan targets 20 GW of new AI data centre capacity by 2035 under growth plan",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Japan targets 20 GW of new AI data centre capacity by 2035 under growth plan"
+    },
+    {
+      "headline": "Sandpapergate may never be resolved - Cummins",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Sandpapergate may never be resolved - Cummins"
+    },
+    {
+      "headline": "एकवर्षे बालिकाको डीएनए 'म्याच' भएपछि शव बुझेर दोस्रो पटक सद्‍गत",
+      "covered_in": "daily-2026-12-08",
+      "covered_as": "एकवर्षे बालिकाको डीएनए 'म्याच' भएपछि शव बुझेर दोस्रो पटक सद्‍गत"
+    },
+    {
+      "headline": "Rooney's brand could 'skyrocket' after I'm a Celebrity",
+      "covered_in": "daily-2026-12-08",
+      "covered_as": "I'm a Celebrity winner Rooney's brand could 'skyrocket'"
+    },
+    {
+      "headline": "ICICI Bank Limited (IBN) stock price, news, quote and history",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "HDFC Bank Limited (HDB) stock price, news, quote and history"
+    }
+  ],
+  "stale_dropped": [],
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "Prime Minister Shah inaugurates Nepal Infrastructure Summit",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/09/578549/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:30:16+05:45",
+          "latest_update_npt": "2026-12-09T11:47:24+05:45",
+          "velocity_score": 4,
+          "outlet_count": 4,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Ratopati",
+            "The Rising Nepal",
+            "myRepublica"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "KATHMANDU: Prime Minister (PM) Balendra Shah today inaugurated the Nepal Infrastructure Summit 2026 at a special ceremony in Kathmandu by watering a sapling. The two-day summit has been jointly organised by the Ministry of Infrastructure Development, the Confederation of Nepalese Industries and the Federation of Contractors’ Associations of Nepal. The Investment Board Nepal, Federation of […]",
+          "related": [
+            {
+              "title": "Prime Minister Balen Shah Addresses Nepal Infrastructure Summit 2026",
+              "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPT2RkdFVsOTNLOFE2eTA1aWh2WGpyOWpQWmpQMFRJVGU4MVRCeFc4MUlla0JDWVNlME84Zk9FUm5yT2hqd2hBVW9jeVM3X2JnMFBCWTRMd0tyaUFHbUI3d24zZ25scmhvLUctdWp1OUYybXFsSlBtbE5Vd0FJLW9yOFhkVUhrS2JaTWFBa2N6UDFaSW52ZGZBZVNrUDRxb25DUGZ6MjViTmp3aDRmVTlHMmhpV0xFYnhDVWhkQzJWVTVQVHFkYjloMnlrc1BqVGpTaGZHSmNVYUY4b0FfdnUycjVRdGpPQ3lXc2I1Q3ZlREw0RWVvYWxuZy1TNUIwdw?oc=5",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-09T11:47:24+05:45"
+            },
+            {
+              "title": "Prime Minister Shah inaugurates Nepal Infrastructure Summit",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Da0p0VWtORDdsOFZES0NOdGo4M09FOFBLTldKVkdrN05JUVFGVW5ab04wTklHMGdwbzE2M0FvUEpicGM4aHRkZmN4QXRJTEhP?oc=5",
+              "outlet": "The Rising Nepal",
+              "tier": 3,
+              "published_npt": "2026-12-09T11:23:43+05:45"
+            },
+            {
+              "title": "Prime Minister Shah inaugurates Nepal Infrastructure Summit",
+              "url": "https://risingnepaldaily.com/news/89556",
+              "outlet": "The Rising Nepal",
+              "tier": 3,
+              "published_npt": "2026-12-09T11:19:21+05:45"
+            },
+            {
+              "title": "PM Shah inaugurates Nepal Infrastructure Summit 2026",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdTZYVGVhQnRWZWlDQnBYYzRZRWJUUmVJcXZDMnZxODdLQzk1ZjY2YUR3X210b3UtYkhlR1F6ZFdfUjRyYXNIMU5oTGtOazZNaFpudm9CVEctQmhMWnJLd0I5UHVjT2k4cVZEU3o5VVJEczNyRllpcEpBR0NQQlg4NUZIczJ6bzVwTUFJYVBvYXJJZVQ3ckRHQlV2THdlaE5nTnM2QzBVOHJKWTA?oc=5",
+              "outlet": "myRepublica",
+              "tier": 3,
+              "published_npt": "2026-12-09T11:14:40+05:45"
+            },
+            {
+              "title": "Nepal Infrastructure Summit 2026 Begins in Kathmandu, PM Balen Shah Inaugurates",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMlNDMGpyenhUbmVyeS1uTXlsZWxPZTBydDIxOTBacHR4VE9Wcm5DYVVLWTZYVk0xcUNoRUY1NnJ0QjN6YXJ1U2RXVEY2SDdOQUhualFxNTROM2RnTDNqZGMyblJLZTd2dGNHYmc2Nk1ERDFaajcwU21CWFo5NVZTVTdFZFdMN3JENXFWWW9YSGNMMEdtdXhVVXhQSHpvNUd2YllSYy1OT0tBUVZWeFQxSUVrV1dnT2x4alY3cWFxR0tTUQ?oc=5",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-09T06:42:01+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 3874,
+          "text_excerpt": "KATHMANDU: Prime Minister (PM) Balendra Shah today inaugurated the Nepal Infrastructure Summit 2026 at a special ceremony in Kathmandu by watering a sapling.\nThe two-day summit has been jointly organised by the Ministry of Infrastructure Development, the Confederation of Nepalese Industries and the Federation of Contractors’ Associations of Nepal.\nThe Investment Board Nepal, Federation of Nepalese Chambers of Commerce and Industry, Nepal Chamber of Commerce and Nepali Youth Entrepreneurs’ Forum are the co-organisers of the event.\nIndia’s Minister for Road Transport and Highways, Nitin Gadkari, is scheduled to address the summit as the keynote speaker.\nThe Nepal Infrastructure Summit 2026, aimed at attracting domestic and foreign investment in infrastructure development, begins in Kathmandu today and will continue through Thursday, December 10.\nThe two-day summit will provide a platform for the government to brief potential investors on legal, policy and institutional reforms introduced to create a more favourable investment climate in Nepal. It will also showcase investment-ready infrastructure projects, with preparations underway to sign investment agreements for selected projects.\nOrganised by the Confederation of Nepalese Industries (CNI) since 2014, this year’s summit is being jointly organised by the Government of Nepal, the Ministry of Infrastructure Development, CNI and the Federation of Contractors’ Associations of Nepal. The Investment Board Nepal, the Federation of ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-3db08c5cf11bf6282837dc79581e39248996f33aa07c6d663266b67b9347e7ca"
+          ],
+          "news_value": 7,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "🔴Simulia Hooch tragedy: Rahul Gandhi slams Odisha govt over accountability, demands judicial probe",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY1p0ejlZWW9NQl9jSVR1cnlPdVkzYzIzNC1CUGdSRUZLbDQ0Nnl4ZnZKMkN0X2w2NzB0S0tLandzM1pFeGpZTlctZmtXWElvOUJ5bmpIbTJhSGlSNUlwOHY3aGZUaUxyeDd4ZGhDS2NJTUpNQ2tHbXZPc1Z6MWoxMUpTQlBMbnpYQ3RQYnhUNVk4Qkc4Q0I3ZWJuVGRNYWo1Z2o0eDduaVhjNlF3R0pHV19PaVdfa2ZETXZYbHd4aFY1X2NFeVgyOTFGekwxUFQtdTVkcjh5THZDOHF5ckNJ0gHfAUFVX3lxTFBjWnR6OVlZb01CX2NJVHVyeU91WTNjMjM0LUJQZ1JFRktsNDQ2eXhmdkoyQ3RfbDY3MHRLS0tqd3MzWkV4allOVy1ma1dYSW85QnluakhtMmFIaVI1SXA4djdoZlRpTHJ4N3hkaENLY0lNSk1Da0dtdk9zVnoxajExSlNCUExuelhDdFBieFQ1WThCRzhDQjdlYm5UZE1hajVnajR4N25pWGM2UXdHSkdXX09pV19rZkRNdlhsd3hoVjVfY0V5WDI5MUZ6TDFQVC11NWRyOHlMdkM4cXlyQ0k?oc=5",
+          "outlet": "Kanak News Odisha",
+          "tier": 3,
+          "published_npt": "2026-12-08T19:26:00+05:45",
+          "latest_update_npt": "2026-12-08T19:26:00+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "Kanak News Odisha",
+            "Ommcom News",
+            "Pragativadi"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "🔴Simulia Hooch tragedy: Rahul Gandhi slams Odisha govt over accountability, demands judicial probe Kanak News Odisha",
+          "related": [
+            {
+              "title": "Rahul Gandhi Slams Odisha Govt Over Baleshwar Hooch Tragedy, Demands Ministerial Accountability",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaHVxOW5RM1hOYmlUaE8xSVNMc3VTYWxQT3Z1bHphM3RJeGQ1Z280amMtNTBvR0ktMWFiZml1bTlXZ0gzN05BRWVYM2IxQlAtX1Q0czFjbmhNQ0dmdFd0aVktMVBxQTdJdUVRM3dnWVE1STBpd0tZMFdxU0pBcEphWGtvX09PQVVGeFBWZFdfeUF1Q0hxV2QtWEZQakpucncxTDZiZWVjRmZodDF2V2ptU1JzWE1FQmR0bEJJ?oc=5",
+              "outlet": "Pragativadi",
+              "tier": 3,
+              "published_npt": "2026-12-08T15:23:57+05:45"
+            },
+            {
+              "title": "37 Deaths, Zero Accountability: Rahul Gandhi Slams Odisha Govt Over Baleshwar Hooch Tragedy",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOEsyNEJHcld6T3pHTzg5czNsOWJsZ0VIUGpJdFRUOGhaV2EzLTFRNkloeHJUSEo5b3JkMC1iclhUclhzVi1IQUM0cHZyZl9zMHozYlo0Q1J3UVlHNHZ1ZE5NVzJaUnhtZlZuVDRQTWlUcFJLbUU0dGdua3ZPX0dibG1uQzcyTm5IYmtRN2tKTWFTa2hzcktZeFdiQTFWZ2lpMURxV0FHSE1uNFJPR2YyTkJud2lXQW9WczFHZGxKSUI1WDA?oc=5",
+              "outlet": "Ommcom News",
+              "tier": 3,
+              "published_npt": "2026-12-08T12:08:50+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "🔴Simulia Hooch tragedy: Rahul Gandhi slams Odisha govt over accountability, demands judicial probe Kanak News Odisha",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "सामाजिक सुरक्षा कोषले हाउजिङ र भेञ्चर क्यापिटलमा लगानी गर्ने पाउने",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/610564/social-security-fund-to-be-allowed-to-invest-in-housing-and-venture-capital",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:30:59+05:45",
+          "latest_update_npt": "2026-12-09T11:30:59+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौँ । सरकारले ल्यायो योगदानमा आधारित सामाजिक सुरक्षा पहिलो संशोधन अध्यादेश, २०८३ जारी गरेको छ । राष्ट्रपति रामचन्द्र पौडेलले मंगलबार नेपालको संविधानको धारा ११४ को उपधारा (१) बमोजिम मन्त्रिपरिषद्को सिफारिसमा योगदानमा आधारित सामाजिक सुरक्षा पहिलो",
+          "related": [
+            {
+              "title": "सामाजिक सुरक्षा कोषले अब ‘हाउजिङ’ र भेञ्चर क्यापिटलमा लगानी गर्ने",
+              "url": "https://www.onlinekhabar.com/2026/12/2073425/social-security-fund-to-invest-in-housing-and-venture-capital",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-09T10:43:32+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-3.txt",
+          "text_chars": 3833,
+          "text_excerpt": "सामाजिक सुरक्षा कोषले हाउजिङ र भेञ्चर क्यापिटलमा लगानी गर्ने पाउने\nसारांश\n- सरकारले योगदानमा आधारित सामाजिक सुरक्षा पहिलो संशोधन अध्यादेश, २०८३ जारी गरेको छ जसले सामाजिक सुरक्षा कोषलाई हाउजिङ र भेञ्चर क्यापिटलजस्ता वैकल्पिक लगानीका क्षेत्रमा प्रवेश गर्न दिनेछ।\n- यो अध्यादेशले कोषको लगानी दायरा विस्तार गरेको छ, जसले गर्दा कोषले आवासीय प्रयोजनका लागि जग्गा विकास, भवन निर्माण, प्राइभेट इक्विटी, भेञ्चर क्यापिटल र 'ख' वर्गका विकास बैंकमा लगानी गर्न सक्नेछ।\n- यसका साथै, अध्यादेशले श्रमिकको अग्रिम योगदान, योगदानयोग्य आयको स्पष्ट व्यवस्था, सूचीकृत नभएका श्रमिकको सुविधा रोजगारदाताबाट भराउने व्यवस्था र न्यून आय भएका श्रमिकलाई प्रोत्साहन गर्ने जस्ता श्रमिक-मैत्री सुधारहरू पनि समावेश गरेको छ।\nकाठमाडौँ । सरकारले योगदानमा आधारित सामाजिक सुरक्षा पहिलो संशोधन अध्यादेश, २०८३ जारी गरेको छ । राष्ट्रपति रामचन्द्र पौडेलले मंगलबार नेपालको संविधानको धारा ११४ को उपधारा (१) बमोजिम मन्त्रिपरिषद्को सिफारिसमा योगदानमा आधारित सामाजिक सुरक्षा पहिलो संशोधन अध्यादेश, २०८३ जारी गरेका हुन् ।\nउक्त अध्यादेशमा सामाजिक सुरक्षा कोष अब हाउजिङ र भेञ्चर क्यापिटलजस्ता वैकल्पिक लगानीका क्षेत्रमा प्रवेश गर्न पाउने व्यवस्था गरेको छ । योगदानकर्ताबाट सङ्कलित अर्बौँ रुपैयाँ परिचालन गर्न सरकारले कोषको लगानी क्षेत्र फराकिलो बनाउने गरी अध्यादेश ल्याएको छ ।\nअध्यादेशले मूल ऐनको दफा ३२ संशोधन गर्दै कोषको लगानी दायरालाई उल्लेखनीय रूपमा विस्तार गरेको छ। नयाँ व्यवस्थाअनुसार कोषले अब देहायका क्षेत्रमा लगानी गर्न पाउने व्यवस्था गरेको छ ।\nयोगदानकर्ता वा अन्य व्यक्तिका लागि आवासीय प्रयोजनका निम्ति जग्गा विकास तथा भवन निर्माण गरी बहालमा ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-54d791db65900920d4ff55305c8d9ccb2b640779fc5516179eaf173b9aac49d6"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "कांग्रेस देउवा समूहको महाधिवेशनमा उम्मेदवारी दर्ता सुरु",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2073404/candidate-registration-begins-for-congress-deuba-factions-general-convention",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:16:55+05:45",
+          "latest_update_npt": "2026-12-09T11:16:55+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "२३ मंसिर, काठमाडौं । नेपाली कांग्रेसको १५औँ महाधिवेशनअन्तर्गत देउवा समूहबाट उम्मेदवारी दिने नेताहरूका लागि मनोनयन दर्ता प्रक्रिया सुरु भएको छ । पार्टीको नेतृत्व तथा विभिन्न पदाधिकारी र केन्द्रीय सदस्य पदका लागि प्रतिस्पर्धा गर्ने आकांक्षीहरूले उम्मेदवारी दर्ता गराउन थालेका छन् । महाधिवेशनलाई लक्षित गर्दै देउवा समूहले आफ्नो प्यानललाई व्यवस्थित बनाउने र विभिन्न पदमा उम्मेदवार टुंग्याउने तयारी […]",
+          "related": [
+            {
+              "title": "कांग्रेस देउवा समूहकाे १५औँ महाधिवेशन : उम्मेदवारी दर्ता सुरु",
+              "url": "https://www.ratopati.com/story/610554/candidacy-registration-begins-for-the-15th-general-convention-of-the-nepali-congress-deuba-faction",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-09T11:11:26+05:45"
+            },
+            {
+              "title": "कांग्रेस देउवा समूहको महाधिवेशनमा आज उम्मेदवारी दर्ताको प्रक्रिया",
+              "url": "https://www.onlinekhabar.com/2026/12/2073297/candidate-registration-process-for-the-congress-deuba-factions-general-convention-today",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-09T06:48:15+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-4.txt",
+          "text_chars": 1805,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- नेपाली कांग्रेसको १५औँ महाधिवेशनअन्तर्गत देउवा समूहबाट उम्मेदवारी दिने नेताहरूको मनोनयन दर्ता प्रक्रिया काठमाडौंमा सुरु भएको छ।\n- पार्टी नेतृत्व, पदाधिकारी र केन्द्रीय सदस्य पदका आकांक्षीहरूले उम्मेदवारी दर्ता गराइरहेका छन् र समूहले प्यानल टुंग्याउने तयारी गरेको छ।\n- निर्वाचन समितिका अनुसार आज दिउँसो १२:३० बजे पहिलो नामावली, १:३५ बजे दोस्रो नामावली र ४ बजे अन्तिम नामावली प्रकाशन हुनेछ।\n२३ मंसिर, काठमाडौं । नेपाली कांग्रेसको १५औँ महाधिवेशनअन्तर्गत देउवा समूहबाट उम्मेदवारी दिने नेताहरूका लागि मनोनयन दर्ता प्रक्रिया सुरु भएको छ । पार्टीको नेतृत्व तथा विभिन्न पदाधिकारी र केन्द्रीय सदस्य पदका लागि प्रतिस्पर्धा गर्ने आकांक्षीहरूले उम्मेदवारी दर्ता गराउन थालेका छन् ।\nमहाधिवेशनलाई लक्षित गर्दै देउवा समूहले आफ्नो प्यानललाई व्यवस्थित बनाउने र विभिन्न पदमा उम्मेदवार टुंग्याउने तयारी गरेको छ । समूहभित्र पदाधिकारी तथा केन्द्रीय सदस्य पदका आकांक्षीहरूबीच सहमति जुटाउने प्रयाससँगै मनोनयन दर्ता प्रक्रिया अघि बढाइएको हो ।\nमनोनयन दर्ता सुरु भएसँगै महाधिवेशनको चुनावी माहोल थप तातेको छ । उम्मेदवारहरू आफ्ना समर्थक तथा महाधिवेशन प्रतिनिधिसँगको भेटघाटलाई तीव्र बनाउँदै मत माग्न सक्रिय भएका छन् ।\nविभिन्न पदमा उम्मेदवारी दिने नेताहरूले आफ्नो राजनीतिक अनुभव, पार्टीमा गरेको योगदान र आगामी कार्ययोजनालाई चुनावी आधार बनाइरहेका छन् ।\nपूर्वनिर्धारित तालिका अनुसार आज दिउँसो १२:३० बजे उम्मेदवारको पहिलो नामावली प्रकाशन हुनेछ । पहिलो नामावलीमाथि दिउँसो १ बजेसम्म दाबी विरोध गर्न सकिनेछ भने १:३० बजेसम्म दाबी विरोधमाथि जाँचबुझ गरिनेछ ।\nदिउँसो १:३५ बजे उम्मेदवा",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-399f3db1b0f1037d854ade20972804642569423099a001c5723b760ea2a6b1fa"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "Opposition parties to meet President Paudel today",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/opposition-parties-to-meet-president.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-09T10:39:23+05:45",
+          "latest_update_npt": "2026-12-09T10:39:23+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 9 Leaders of the opposition parties are meeting President Ramchandra Paudel. The meeting with the president is scheduled for after 11 am. Before meeting the president, the opposition leaders went to Singha Durbar to see Speaker Dolprasad Aryal. Leaders of the Nepali Congress, CPN-UML, Nepali Communist Party and Rastriya Prajatantra Party (RPP) will […] The post Opposition parties to meet President Paudel today appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Opposition parties to meet President today",
+              "url": "https://english.khabarhub.com/2026/09/578547/",
+              "outlet": "Khabarhub English",
+              "tier": 3,
+              "published_npt": "2026-12-09T10:31:08+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-5.txt",
+          "text_chars": 710,
+          "text_excerpt": "Kathmandu, December 9\nLeaders of the opposition parties are meeting President Ramchandra Paudel.\nThe meeting with the president is scheduled for after 11 am.\nBefore meeting the president, the opposition leaders went to Singha Durbar to see Speaker Dolprasad Aryal.\nLeaders of the Nepali Congress, CPN-UML, Nepali Communist Party and Rastriya Prajatantra Party (RPP) will meet the Speaker first. They will then head to Sheetal Niwas to meet the president.\nThe opposition parties held a meeting on Monday. They decided to urge the Speaker to take the initiative to summon a parliament session.\nThe opposition parties are preparing to move toward a special session if a parliament session is summoned immediately.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-7a93406c7ef4b9c3097e514196a857f8fb63c8b64b0b180e815579293112493e"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "देउवा कांग्रेसको १५औं महाधिवेशनः बुधबार बिहान ८ बजेदेखि विद्युतीय मेसिनबाट मतदान breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n463tkhobk25",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-08T20:34:28+05:45"
+        },
+        {
+          "text": "‘दशैंपछि सरकार ढाल्छु’ भन्ने ओली कोशीमा आफ्नै सरकार ढाल्दै breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45yuca5p225",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-08T19:41:12+05:45"
+        },
+        {
+          "text": "रविको ताकेतापछि राष्ट्रपतिले जारी गरे ५ अध्यादेश breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45uvgl6rs25",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-08T18:30:15+05:45"
+        },
+        {
+          "text": "देउवा कांग्रेस सभापतिमा शशांक निर्विरोध breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45slguep225",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-08T17:48:52+05:45"
+        },
+        {
+          "text": "रास्वपा सभापति र मन्त्रीहरूले राष्ट्रपतिलाई भनेः ‘एकपछि अर्को अध्यादेश ल्याउने हाम्रो रहर होइन, बाध्यता हो’ breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45kshb4i225",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-08T15:29:38+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-09T10:25:46+05:45",
+          "latest_update_npt": "2026-12-09T10:25:46+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field Reuters",
+          "related": [
+            {
+              "title": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSXljMnBVUjNUOHd2UlhvQjlfNU1McXFTc24yaE1uTUo0NXA1aGJVd1lZSUNCLVZfS1g0b3ZKWTY5OHUzOGowX3RqT1l5MWQ4RnlOMU9wLW43UnFRV2tXV1VjNEc4MmZKN1lIcDhsMzV2VzM0elRkbmxjTFhPcTZ5QWdWM0l5XzZLWDNXY05SY3M3NTlKSTNaT2RfRWZiRk94RDVuYUhZb3VBNEU0ZDI1NUZNQ3FkRUJOVVFERVh3?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-08T20:21:50+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-09T00:43:15+05:45",
+          "latest_update_npt": "2026-12-09T00:43:15+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "related": [
+            {
+              "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+              "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-09T00:43:15+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-2.txt",
+          "text_chars": 5167,
+          "text_excerpt": "- Published\nNvidia computer chips were illegally sent to China by an executive working on behalf of the Singaporean firm Megaspeed, according to a new legal filing.\nThe US Department of Justice on Tuesday said a tech executive from China worked to get computer servers containing some of Nvidia's chips into the country in violation of US export restrictions.\nMegaspeed is the firm at the heart of the ongoing scandal surrounding Nvidia's chief executive, Jensen Huang, who had an affair with a Megaspeed executive suspected of being a Chinese intelligence asset.\nAn Nvidia spokesperson said: \"We are cooperating with the US government and law enforcement to aid its work on this matter.\"\nIn an indictment made public on Tuesday, attorneys representing the US said a Chinese national, Shuwei \"Sam\" Shao, worked alongside two other men to successfully divert Nvidia chips into China.\nWhile Shao was running his own electronics company, he also worked on behalf of Megaspeed to divert \"massive quantities\" of US technology involving the development of artificial intelligence (AI) to China.\nShao's company, referred to as \"Electronic company-1\" is affiliated with the Chinese military, US attorneys said. It makes \"components used in Chinese radar and missile systems\" alongside its contracted work for Megaspeed.\nThe US technology diverted to China through Shao and Megaspeed included the computer chips manufactured by Nvidia that are broadly required for any company doing AI-related work because of",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2c812122244dd3deed79b4a835b3edcdd6ff71f08cb6b7f2932ed471d0d86ad6"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "World on borrowed time with AI safety, Microsoft warns",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-08T23:32:05+05:45",
+          "latest_update_npt": "2026-12-08T23:32:05+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+          "related": [
+            {
+              "title": "World on borrowed time with AI safety, Microsoft warns",
+              "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-08T23:32:05+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-3.txt",
+          "text_chars": 3492,
+          "text_excerpt": "- Published\nMicrosoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply as soon as 2027.\nThis year has seen concerns about AI rapidly escalate, with fears it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself.\nThe leading AI firms have indicated they favour tighter regulation but US President Donald Trump has dismissed the idea.\n\"I think if we stay on our current course, if we continue to do too little, then we're increasingly living on some borrowed time,\" Microsoft President Brad Smith told BBC News.\n\"When we talk to people who work in the labs, they worry that what they're creating for 2027 is even more powerful than what they created for 2026 and it will be even more difficult to control,\" he told BBC Radio 4's World at One.\n\"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?\"\nOther examples of harms AI could enable, Smith said, were \"the widescale theft of people's money\" from a small bank with poor cyber-security or a city losing connection to the electricity grid.\n\"There are lots of things that can go wrong,\" he said.\nMicrosoft has invested heavily in AI, with its Copilot tool widely used by businesses, including the BBC, but the company still receives ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e99e2929dc206f27019533aa6527ca61965f05f269b2293c6a0f3b327c73a23e"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "Messi says he must take future 'year by year' as he seeks to rediscover joy",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPalhQZlg3cm50UWl1UXlSakRCRkE0TGRlbGVhaGZ5Nmt0VVBrWjhOZWlDMW5aLUxORmM3dWxNQzl5Tkx4MUZ2bk43MzM2Z0VWVGNTSmFPS0JEeFNYdHdsaERtWVRYbVRlUzFxR082MzZlSkJ1QjZaajJVMGNYZVdfWl9VUl9vcUt4Y0xZZFNKZVZEUVpONjBQWU11dXVCTEVsVmcyMjBJeU5QcGhGd2lJMURXWG83alRn?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-08T19:58:43+05:45",
+          "latest_update_npt": "2026-12-08T19:58:43+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Messi says he must take future 'year by year' as he seeks to rediscover joy Reuters",
+          "related": [
+            {
+              "title": "Messi says he must take future ‘year by year’ as he seeks to rediscover joy",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQzBxYUxua0VqUmplTHNhU3R6Wl9NbXJqS00tdkg5NU1oUkdfREFmZWhuclFGNVg2YnotVFdZbWxoN2NIS0NMc0JrZ3d3NTAyY0NpMmdlbXN2Slh4Y2ZSc0hvNzFLRE85dlE4czA3TS1QQ05QdEk3UGU5RXhxLTZpa2ZMcWJTQWRvYWNSQ3ZGUWJDOUxkVmpFN3RLUEdtOGpGRHI2cjB3THA2cFZOZGRuTktKUnMxTGM?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-08T12:31:41+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Messi says he must take future 'year by year' as he seeks to rediscover joy Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "Old workloads to be examined before contractors get new contracts",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/old-workloads-examined-contractors.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:52:51+05:45",
+          "latest_update_npt": "2026-12-09T11:52:51+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "The government has introduced strict legal provisions to stop construction contractors from taking on more contracts than they can handle and leaving development projects stalled for years. The Public Procurement Act has been amended so that a contractor’s real capacity will be assessed only on the ratio of the remaining work on its old contracts, […] The post Old workloads to be examined before contractors get new contracts appeared first on OnlineKhabar English News .",
+          "related": [],
+          "text_file": "facts/articles/pol-int-5.txt",
+          "text_chars": 2794,
+          "text_excerpt": "The government has introduced strict legal provisions to stop construction contractors from taking on more contracts than they can handle and leaving development projects stalled for years.\nThe Public Procurement Act has been amended so that a contractor’s real capacity will be assessed only on the ratio of the remaining work on its old contracts, whether held individually or through joint ventures (JVs), to its financial resources, manpower and equipment.\nBefore any construction contractor gets a new contract, the “remaining workload” and “remaining liabilities” of its earlier projects will now have to be assessed. On Tuesday, the government published in the Nepal Gazette the “Ordinance to Amend Some Nepal Acts Relating to Good Governance, Public Procurement and Investment for Investment Facilitation and Infrastructure Development, 2083”. The ordinance adds this provision to the Public Procurement Act, 2063.\nThe ordinance was promulgated by the President under Article 114(1) of the Constitution and came into effect immediately.\n“Real capacity” to be checked on five grounds\nThe amended law adds a new Sub-section (2C) to Section 10. It makes the “real capacity” of a bidder to complete the proposed work the main basis for determining its technical and financial capacity for construction contracts.\nUnder the new provision, bid evaluation must consider the remaining workload of other construction contracts the bidder is currently handling, based on their share of responsibility, ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8ce402c744c084cb1fece6b5c29d1a0d86760697b4f85bb48f30e55f606b9fc0"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "प्रधानमन्त्री शाहद्वारा नेपाल पूर्वाधार सम्मेलन २०२६ उद्घाटन",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/09/798615/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:48:06+05:45",
+          "latest_update_npt": "2026-12-09T11:48:06+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "News of Nepal",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौँ । प्रधानमन्त्री वालेन्द्र शाहले नेपाल पूर्वाधार सम्मेलन २०२६ को उद्घाटन गरेका छन् । राजधानीमा आयोजित विशेष समारोहमा बिरुवामा जल सेचन गर्दै प्रधानमन्त्री शाहले सम्मेलनको शुभारम्भ गरेका हुन् । पूर्वाधार विकास मन्त्रालय, नेपाल उद्योग परिसङ्घ र नेपाल निर्माण व्यवसायी महासङ्घको आयोजनामा सुरु भएको सम्मेलन शुक्रबारसम्म सञ्चालन हुनेछ । सम्मेलनमा भारतका सडक, यातायात तथा राजमार्गमन्त्री नितिन […]",
+          "related": [
+            {
+              "title": "पूर्वाधार सम्मेलन सुरु, प्रधानमन्त्री शाहबाट उद्घाटन",
+              "url": "https://khabarhub.com/2026/09/1056211/",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-09T11:33:40+05:45"
+            },
+            {
+              "title": "प्रधानमन्त्री शाहद्वारा पूर्वाधार सम्मेलन उद्घाटन",
+              "url": "https://www.ratopati.com/story/610557/prime-minister-shah-inaugurates-infrastructure-conference",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-09T11:18:35+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 695,
+          "text_excerpt": "काठमाडौँ ।\nप्रधानमन्त्री वालेन्द्र शाहले नेपाल पूर्वाधार सम्मेलन २०२६ को उद्घाटन गरेका छन् । राजधानीमा आयोजित विशेष समारोहमा बिरुवामा जल सेचन गर्दै प्रधानमन्त्री शाहले सम्मेलनको शुभारम्भ गरेका हुन् ।\nपूर्वाधार विकास मन्त्रालय, नेपाल उद्योग परिसङ्घ र नेपाल निर्माण व्यवसायी महासङ्घको आयोजनामा सुरु भएको सम्मेलन शुक्रबारसम्म सञ्चालन हुनेछ ।\nसम्मेलनमा भारतका सडक, यातायात तथा राजमार्गमन्त्री नितिन गडकरीले प्रमुख अतिथिका रूपमा सम्बोधन गरेका छन् । सम्मेलनमा विभिन्न ४७ वटा पूर्वाधार परियोजना प्रदर्शनी तथा प्रस्तुतिका लागि राखिएका छन् ।\nसम्मेलनको सहआयोजकमा लगानी बोर्डको कार्यालय, नेपाल उद्योग वाणिज्य महासङ्घ, नेपाल चेम्बर अफ कमर्स र नेपाली युवा व्यवसायी समुदाय रहेका छन् ।\nतपाईंको विचार लेख्नुहोस्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-eae59c05e18718585aba55b14ab3ee7f04404ca3ff80846d8f12fab8241bef58"
+          ],
+          "news_value": 6,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "पूर्वाधार निर्माण र आर्थिक विकासका लागि व्यापक सुधार गर्छौँ : प्रधानमन्त्री शाह",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/09/1056044/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:56:38+05:45",
+          "latest_update_npt": "2026-12-09T11:56:38+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौँ– प्रधानमन्त्री वालेन्द्र शाहले पूर्वाधार विकास र आर्थिक समृद्धिका लागि शासन व्यवस्था, कानुन तथा संस्थागत संरचनामा व्यापक सुधार गर्ने बताएका छन् । बुधबार आयोजित नेपाल पूर्वाधार सम्मेलनमा उनले नेपाललाई यस क्षेत्रकै सबैभन्दा लगानीमैत्री मुलुक बनाउने तथा स्वदेशी र विदेशी निजी लगानीको संरक्षण गर्दै आर्थिक विकासलाई गति दिने बताए । पूर्वाधार विकासको मुख्य उद्देश्य नागरिक र […]",
+          "related": [
+            {
+              "title": "पूर्वाधार निर्माण र आर्थिक विकासका लागि व्यापक सुधार गर्छौँ : प्रधानमन्त्री शाह",
+              "url": "https://www.ratopati.com/story/610575/we-will-make-extensive-reforms-for-infrastructure-construction-and-economic-development-prime-minister-shah",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-09T11:49:34+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 3950,
+          "text_excerpt": "काठमाडौँ– प्रधानमन्त्री वालेन्द्र शाहले पूर्वाधार विकास र आर्थिक समृद्धिका लागि शासन व्यवस्था, कानुन तथा संस्थागत संरचनामा व्यापक सुधार गर्ने बताएका छन् ।\nबुधबार आयोजित नेपाल पूर्वाधार सम्मेलनमा उनले नेपाललाई यस क्षेत्रकै सबैभन्दा लगानीमैत्री मुलुक बनाउने तथा स्वदेशी र विदेशी निजी लगानीको संरक्षण गर्दै आर्थिक विकासलाई गति दिने बताए ।\nपूर्वाधार विकासको मुख्य उद्देश्य नागरिक र बजारबीचको दूरी तथा लागत घटाउनु, प्रतिस्पर्धी र आर्थिक रूपमा सम्भाव्य पूर्वाधार निर्माण गर्नु तथा पुस्तौँसम्म टिक्ने सम्पत्ति सिर्जना गर्नु रहेको उनको भनाइ थियो।\nविकासका नाममा नेपालको ऐतिहासिक तथा सांस्कृतिक सम्पदालाई त्याग्नुपर्ने अवस्था नरहेको उल्लेख गर्दै उनले विगतमा गुमेको समयको क्षतिपूर्ति गर्न भविष्यलाई केन्द्रमा राखेर पूर्वाधार योजना बनाउनुपर्नेमा जोड दिए ।\nवर्तमान सरकारले प्राप्त गरेको ऐतिहासिक जनादेशले शासन प्रणाली, कानुन र संस्थाहरूमा व्यापक परिवर्तन गर्ने अवसर दिएको उल्लेख गर्दै प्रधानमन्त्री शाहले भ्रष्टाचार, बिचौलियापन, संरक्षणवाद र पहुँचका आधारमा लाभ लिने प्रवृत्तिको अन्त्य गरी सार्वजनिक इमानदारी र क्षमतामा आधारित नयाँ आर्थिक वातावरण निर्माण गरिने बताए ।\nउनले सरकारले यही साता संसद्का करिब ३१ वटा ऐन संशोधन गर्ने उद्देश्यसहितको एकीकृत विधेयक मन्त्रिपरिषद्बाट स्वीकृत गरेको जानकारी दिए । छोटो अवधिमै व्यापक कानुनी सुधार अघि बढाउने सरकारको प्रतिबद्धताको यो महत्त्वपूर्ण सङ्केत भएको उनको भनाइ थियो।\nउक्त विधेयकमा वातावरण तथा ऊर्जा, सार्वजनिक खरिद, जग्गाको हदबन्दी, वित्तीय संस्था तथा प्रत्यक्ष वैदेशिक लगानी (एफडिआई), श्रम तथा सामाजिक सुरक्षा र विकास आयोजना कार्यान्वयनलाई तीव्रता दिन आवश्यक नयाँ संस्थाग",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-573b7261779b30c38ca4d4d1c78606b82c83400a9bffbfdda914ba0023f4bb1c"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "Nepal can become a $100 billion economy by 2033 with reforms and investment, says CNI president",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/reforms-investment-cni-nepal-economy.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-09T10:54:56+05:45",
+          "latest_update_npt": "2026-12-09T10:54:56+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 9 Nepal can grow into a $100 billion economy by 2033 if it undertakes appropriate policy reforms, attracts sufficient investment and increases productivity, Confederation of Nepalese Industries (CNI) President Birendra Raj Pandey has said. Speaking at the opening ceremony of the Nepal Infrastructure Summit 2026, Pandey said Nepal’s economy, currently estimated at around […] The post Nepal can become a $100 billion economy by 2033 with reforms and investment, says CNI president appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Nepal can become a $100 billion economy by 2033 with reforms and investment, says CNI president",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sQ0dmUW9NTzZlaU1hUVBTb2lzSElyMzNDS0lDemVhYmNhM0NuN0ZVak1RMnpUbUxIZlVrTHpXVERycl9uT3BTeEpIb2VpR0UwVFUyRXZMMEFJRFpUdUFROWFSSWUzWEZObWRYN214VTU3T01sWURrTDFxZWRyMnM?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-09T10:54:56+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 5731,
+          "text_excerpt": "Kathmandu, December 9\nNepal can grow into a $100 billion economy by 2033 if it undertakes appropriate policy reforms, attracts sufficient investment and increases productivity, Confederation of Nepalese Industries (CNI) President Birendra Raj Pandey has said.\nSpeaking at the opening ceremony of the Nepal Infrastructure Summit 2026, Pandey said Nepal’s economy, currently estimated at around $44 billion, would need to grow at an annual rate of 6 per cent or higher, up from the current rate of around 4 per cent, to reach the $100 billion target.\nHe said the CNI, in collaboration with the Office of the Investment Board Nepal, had conducted a detailed study and prepared an economic roadmap for achieving the target. The roadmap is scheduled to be unveiled by the prime minister during the summit.\nAccording to Pandey, Nepal has the potential to become a $100 billion economy, but realising that potential will require investment in infrastructure, policy reforms and effective implementation.\nRecalling the first Nepal Infrastructure Summit, held in 2014, Pandey said India’s Union Minister for Road Transport and Highways, Nitin Gadkari, had attended as a special guest. He said Gadkari’s message at the time—that a country must envision its own future and take the initiative to realise it—remained relevant today.\nPandey said Nepal’s progress in the energy sector demonstrated the country’s potential. In 2014, Nepal was using only a small portion of its hydropower potential, while industries",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-1f6518e380567b79d4a28050d5c6b3cebb5d68196e95ce54a9d94a737bdbe776"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "Nepal Infrastructure Summit to Showcase 47 Projects for Investment",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTnNjVWNEclNIenJyaWVoOHE1THVVajd1R2FPWE5tTnhNWVkyc1R2Z2JDZ29QcXFpOWNXMVREM2wyLXhNS3U1RDk3bWczeENDMndNTTZLZjhxeFU3NzJMQVpHYUtyYU9FOWloQThHakNOUnh1V01NeXMyWkQzNXpPVndNNmxMTms2clhlYUtwX25USlB3UjdjTzNZdUdiYXlxVVUxUGx2UG9JX3dRaTNfNnZET3NVS0pPbXhLLUlQcHVyb0dEV1Rj?oc=5",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-09T09:16:25+05:45",
+          "latest_update_npt": "2026-12-09T09:16:25+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Ratopati",
+            "myRepublica"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Nepal Infrastructure Summit to Showcase 47 Projects for Investment Ratopati",
+          "related": [
+            {
+              "title": "Nepal to showcase 45 investment-ready projects worth $25 billion at infrastructure summit",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVjlJYldzYzdiZURqazk2dHZSckJfbTBzTDRfVVRBRXBNTXRUYnJUdHZOT1JIdlVRRm5JOFBheVAxM21fdXZONUpkRVR0MENfRjNwTlREQ2lieGl6UVdpZ3ltMEVycDN1MGdEWWNFdzRRVEJhNlpHM1NYYmdmUlVRR1FVREdGQTJvOFJWUWd0bXRuaXprNkJHM3RBNjJxSzhadF9KemcwUk1iVWJQYlA3bWVCSWJHcDZ2MHpYS2xfeFJvRHh3ejRndmR3?oc=5",
+              "outlet": "myRepublica",
+              "tier": 3,
+              "published_npt": "2026-12-09T06:34:40+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nepal Infrastructure Summit to Showcase 47 Projects for Investment Ratopati",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "International Anti-Corruption Day being observed today",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/09/578527/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-09T07:28:47+05:45",
+          "latest_update_npt": "2026-12-09T09:06:27+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Nepalnews.com"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "KATHMANDU: International Anti-Corruption Day is being observed across the world with various awareness programmes highlighting the need to prevent and combat corruption. The United Nations has emphasised the importance of national and international cooperation in tackling corruption, warning that it facilitates organised crime and undermines good governance, economic development and the rule of law. The […]",
+          "related": [
+            {
+              "title": "International Anti-Corruption Day being observed today",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdHpUZHhVZElCUmxlRkpOQkJmd3R6OEFWZ1ZkOG5YX1B0ZHpqRlFvZHBJeGFPLWo3RUZzQ0o3RjQzaHFSU1Y2dG9xS0s2eHdQM0FCcHN5eGJiTGdiX2hzbndCUHZ6RDB1WGFJRW8tZWV2NGJBVGFqc0t5ZHhLSHhXZlA0VE84YnZlWGxtOUJ0aGI3eEd5VFYzYnFB?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-09T09:06:27+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-5.txt",
+          "text_chars": 1849,
+          "text_excerpt": "KATHMANDU: International Anti-Corruption Day is being observed across the world with various awareness programmes highlighting the need to prevent and combat corruption.\nThe United Nations has emphasised the importance of national and international cooperation in tackling corruption, warning that it facilitates organised crime and undermines good governance, economic development and the rule of law.\nThe United Nations General Assembly adopted the United Nations Convention against Corruption on October 31, 2003, and designated December 9 as International Anti-Corruption Day. The day aims to raise awareness about the causes and consequences of corruption and highlight the role of the convention in preventing and combating the problem. The convention entered into force in December 2005 and has been ratified by 193 countries.\nThe 2026–2027 campaign for International Anti-Corruption Day focuses on the theme ‘Exposing the link between corruption and crime’. According to the UN, corrupt financial systems and money-laundering networks enable criminals to conceal, launder and reinvest proceeds from illegal activities, allowing criminal groups to profit while evading legal consequences.\nThe campaign calls on governments and partner organisations to identify links between corruption and related crimes and trace illicit financial transactions. It also highlights the need to strengthen financial transparency and accountability, enhance international cooperation and improve governments’ ca",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-3e901721a67c4172df3ecf1f5e6ab7490fd70d5dcd462f86b898e3dcb6375fcd"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "वन पैदावार उद्योग व्यवसायी महासंघको अधिवेशन तथा साधारण सभा सम्पन्न breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45pdmqk4c25",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-08T16:50:49+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-09T10:21:02+05:45",
+          "latest_update_npt": "2026-12-09T10:21:02+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Oil prices inch up amid shipping risks, even as US crude stocks rise Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Oil prices inch up amid shipping risks, even as US crude stocks rise Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "Hydropower plant dispute halts bridge building",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89553",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-09T10:07:06+05:45",
+          "latest_update_npt": "2026-12-09T10:07:06+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "By Sher Bahadur Sarki,Bajura, Dec. 9: The construction of a motorable bridge over the Karnali River at Wai-Bandhu in Swa...",
+          "related": [],
+          "text_file": "facts/articles/eco-int-2.txt",
+          "text_chars": 4964,
+          "text_excerpt": "By Sher Bahadur Sarki,Bajura, Dec. 9: The construction of a motorable bridge over the Karnali River at Wai-Bandhu in Swamikartik Khapar Rural Municipality of Bajura district has been halted following a dispute over the proposed 1,902 MW Mugu Karnali Reservoir-based Hydropower Project.\nThe project, which has identified Pilichaur in neighbouring Jagannath Rural Municipality as its main base, has objected to the bridge construction, claiming that the proposed bridge could damage its dam.\nThe suspension of construction has disappointed local residents, who have long been waiting for a permanent bridge over the Karnali River. They said crossing the river has remained a major challenge for generations and that a bridge is more urgently needed than electricity.\nSwamikartik Khapar Rural Municipality lies on the left bank of the Karnali River, while Jagannath Rural Municipality is situated on the right bank. All settlements in Jagannath are connected to rural roads as well as the Karnali Corridor.\nHowever, Swamikartik Khapar remains disconnected from major road networks, including the Sanphe-Martadi, Martadi-Kolti and Karnali Corridor roads. In the absence of a permanent bridge over the river, the rural municipality has remained cut off from direct access to the highway network for years.\nAs a result, residents have continued to face transportation difficulties across the Karnali River for generations. They said that despite repeated promises, neither a bridge has been built nor have ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-25a7aca688ac48a30ac148c88596fc50af5cceef27ce3e8895153f5bb8402277"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-09T09:58:54+05:45",
+          "latest_update_npt": "2026-12-09T09:58:54+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "India allows refiners to use Chinese ships for Gulf oil, gas imports Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "India allows refiners to use Chinese ships for Gulf oil, gas imports Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-4",
+          "rank": 4,
+          "headline": "NATO's Rutte retains 'every trust' in Trump after troop threat over US budget",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3VsNF9qSDlITzF1VWwyOXJTdVJXbU93cHR4QWJxU2lGYlNDWW9neldqWU9Zb0ZUVXhxWEp3aDJsaTdfS3RPWlhkcjVGNm9tT21UYTBCVWlUZ2Z3UU1waDY1bzFCaUQxbTlmUFY3SVlKNzdDWkk4WHg2TGx1Zl90MjA4ZUhXSk5FQzdCODVmV2RWQUpBS251anBTUUV3M0V0X1FlWHR4QjFyMFh6MUN1S3BOM2xjTVpkaUloVUo2ZjlFTUJqUlNTYlJnZm5sT2FKZ3c?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-09T01:18:43+05:45",
+          "latest_update_npt": "2026-12-09T01:18:43+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "NATO's Rutte retains 'every trust' in Trump after troop threat over US budget Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "NATO's Rutte retains 'every trust' in Trump after troop threat over US budget Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-5",
+          "rank": 5,
+          "headline": "Australia's Canva unveils 'anti-slop' AI model, eyes return to growth and IPO",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQjc5QjNzX1Z0cDNmREtPa3FNQU1KaF9RSVhqSzAxQURUUUFVc19YSHhIc2Z3RHVvY05BRWVrVFpXZ2I0SkZUSFV0TkRKRXAzMFBXN0VONGI0azZLd05MM3JmWmt3akJfOXFEcHc5MENWTHVJaTN2MTBXWkY1YnV2ZU5qRlM0TlNvVFNoYWNsN1pvYXNOV2pYTEwzXzQxSUltVmlsUXZYb2VLdXdYRm9LYnZXTEJwUHNadzRZ?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-08T23:47:54+05:45",
+          "latest_update_npt": "2026-12-08T23:47:54+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Australia's Canva unveils 'anti-slop' AI model, eyes return to growth and IPO Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Australia's Canva unveils 'anti-slop' AI model, eyes return to growth and IPO Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -2,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "Gold price rises by Rs 700 per tola, silver falls",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/gold-price-rises-by-rs-700.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-09T10:55:09+05:45",
+          "latest_update_npt": "2026-12-09T11:12:13+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Onlinekhabar English",
+            "ShareSansar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 9 The price of gold rose on Wednesday, while silver fell. According to the Federation of Nepal Gold and Silver Dealers’ Association, gold went up by Rs 700 per tola. Gold, which traded at Rs 254,600 per tola the previous day, is now priced at Rs 255,300. The metal reached its all-time high […] The post Gold price rises by Rs 700 per tola, silver falls appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Gold Price Rises by Rs. 700 in Tola; Silver Down by 10",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUhyRTNMMWd0MEdMbWZ4c1NPeWhha2s1TllCTnV2WWY2YWNvWm01SDUyVml5a0pIOVp5SHdQZ3pfMWJEdDZuVlRNcFRBUmY1QkZvbElSU3UwZ0FVdE1IeEVyVWdCV2RBU05VYXdyWG56N2JBLUlSQ2tsU21ad1hvckkxT2wzeEtRNnJiSjAxUnFwX0pNYmtIanVXMl9wQTZkcmpiRQ?oc=5",
+              "outlet": "ShareSansar",
+              "tier": 3,
+              "published_npt": "2026-12-09T11:12:13+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-nat-1.txt",
+          "text_chars": 447,
+          "text_excerpt": "Kathmandu, December 9\nThe price of gold rose on Wednesday, while silver fell. According to the Federation of Nepal Gold and Silver Dealers’ Association, gold went up by Rs 700 per tola.\nGold, which traded at Rs 254,600 per tola the previous day, is now priced at Rs 255,300. The metal reached its all-time high of Rs 339,300 per tola on Magh 15 last year.\nSilver fell by Rs 10 per tola today. It dropped to Rs 3,325 from Rs 3,335 the previous day.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f10ff02f9d3bc78827a15db153d89bc4cc947f698babf8dd19f6aab006ce7d0c"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "नबिल सेक्युरिङ हेल्थ एन्ड एम्पावरमेन्ट परियोजना शुभारम्भ, ३५२ विद्यालयका १ लाख ७० हजार किशोरी लाभान्वित",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/09/1056213/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:43:22+05:45",
+          "latest_update_npt": "2026-12-09T11:43:22+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौँ– नबिल बैंक लिमिटेडको नबिल सेक्युरिङ हेल्थ एन्ड एम्पावरमेन्ट परियोजनामार्फत सातै प्रदेशका ३५२ सरकारी तथा सामुदायिक विद्यालयमा अध्ययनरत करिब एक लाख ७० हजार किशोरी लाभान्वित भएका छन् । हरेक वर्ष डिसेम्बर ८ मा मनाइने अन्तर्राष्ट्रिय मर्यादित महिनावारी दिवसका अवसरमा बैंकले यस परियोजनाको मंगलबार औपचारिक शुभारम्भ गरेको हो । किशोरीहरूको महिनावारी स्वास्थ्य, मर्यादा र समान शैक्षिक अवसर सुनिश्चित […]",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-2.txt",
+          "text_chars": 3496,
+          "text_excerpt": "काठमाडौँ– नबिल बैंक लिमिटेडको नबिल सेक्युरिङ हेल्थ एन्ड एम्पावरमेन्ट परियोजनामार्फत सातै प्रदेशका ३५२ सरकारी तथा सामुदायिक विद्यालयमा अध्ययनरत करिब एक लाख ७० हजार किशोरी लाभान्वित भएका छन् ।\nहरेक वर्ष डिसेम्बर ८ मा मनाइने अन्तर्राष्ट्रिय मर्यादित महिनावारी दिवसका अवसरमा बैंकले यस परियोजनाको मंगलबार औपचारिक शुभारम्भ गरेको हो ।\nकिशोरीहरूको महिनावारी स्वास्थ्य, मर्यादा र समान शैक्षिक अवसर सुनिश्चित गर्ने उद्देश्यले सञ्चालन गरिएको यस परियोजना विशेषगरी आर्थिक रूपमा विपन्न, अति विपन्न तथा सीमान्तकृत समुदायका किशोरीहरूको स्वास्थ्य र शैक्षिक अवसर प्रवर्द्धनमा केन्द्रित रहेको बैंकले जनाएको छ ।\nबैंकले संस्थागत सामाजिक उत्तरदायित्वअन्तर्गत सञ्चालन गरेको यस परियोजनाले विद्यालयमा अध्ययनरत किशोरीहरूले महिनावारीका क्रममा सामना गर्नुपर्ने चुनौतीलाई सम्बोधन गर्ने लक्ष्य राखेको छ ।\nविद्यालयमै स्यानिटरी प्याडको सहज पहुँच सुनिश्चित गर्दै महिनावारीका कारण शिक्षा, आत्मविश्वास तथा विद्यालयका अन्य गतिविधिमा सहभागिता जनाउन अवरोध नआओस् भन्ने उद्देश्यले सुरक्षित, समावेशी तथा किशोरीमैत्री शैक्षिक वातावरण निर्माण गर्नु परियोजनाको मुख्य लक्ष्य हो ।\nमहिनावारी स्वच्छताका लागि आवश्यक सामग्रीमा पहुँच किशोरीहरूको स्वास्थ्य, मर्यादा र शैक्षिक निरन्तरतासँग प्रत्यक्ष जोडिएको विषय हो। यसलाई ध्यानमा राख्दै यस परियोजनामार्फत विद्यालय समयमा आवश्यक परेको अवस्थामा किशोरीहरूले सहज, सुरक्षित र गोप्य रूपमा स्यानिटरी प्याड प्राप्त गर्न सक्ने व्यवस्था गरिएको बैंकले जनाएको छ।\nविद्यालय परिसरमै स्यानिटरी प्याड उपलब्ध हुँदा किशोरीहरूको असहजता र संकोच कम हुनुका साथै उनीहरूलाई पठनपाठन तथा अतिरिक्त क्रियाकलापमा आत्मविश्वासका साथ स",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f396ab72a1422ff8459a00a01bdbf216371de623474b8c76eab65097d9865ce1"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "राष्ट्र बैंकद्वारा ४० अर्बको ऋणपत्र जारी, माग्यो बैंक तथा वित्तीय संस्थासँग प्रस्ताव",
+          "lang": "ne",
+          "url": "https://bizmandu.com/content/20261209113022.html",
+          "outlet": "Bizmandu",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:30:22+05:45",
+          "latest_update_npt": "2026-12-09T11:30:22+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Bizmandu"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौं । नेपाल राष्ट्र बैंकले शुक्रबार पुनः ४० अर्बको ऋणपत्र निष्कासन गरेको छ। राष्ट्र बैंकले ‘नेपाल राष्ट्र बैंक ऋणपत्र २०८४ ड’ ऋणपत्र निष्कासन गर्न लागेको हो। सोमबार राष्ट्र बैंकले मंगलबार १ वर्ष अवधिको ३० अर्ब, मंसिर २१ गते ३० अर्ब र १८ गते शुक्रबार पनि ३० अर्बको ऋणपत्र निष्कासन गरेको थियो। ऋणपत्रका लागि बैंक तथा […] The post राष्ट्र बैंकद्वारा ४० अर्बको ऋणपत्र जारी, माग्यो बैंक तथा वित्तीय संस्थासँग प्रस्ताव appeared first on BIZMANDU .",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-3.txt",
+          "text_chars": 515,
+          "text_excerpt": "काठमाडौं । नेपाल राष्ट्र बैंकले शुक्रबार पुनः ४० अर्बको ऋणपत्र निष्कासन गरेको छ। राष्ट्र बैंकले ‘नेपाल राष्ट्र बैंक ऋणपत्र २०८४ ड’ ऋणपत्र निष्कासन गर्न लागेको हो।\nसोमबार राष्ट्र बैंकले मंगलबार १ वर्ष अवधिको ३० अर्ब, मंसिर २१ गते ३० अर्ब र १८ गते शुक्रबार पनि ३० अर्बको ऋणपत्र निष्कासन गरेको थियो।\nऋणपत्रका लागि बैंक तथा वित्तीय संस्थाहरूले मंगलबार २ बजेभित्र बोलकबोल मार्फत आवेदन दिन सक्ने छन्। ऋणपत्रमा न्यूनतम १० करोड र बढीमा १० करोड रुपैयाँले भाग गर्दा निःशेष भाग जाने गरी कुल आह्वान रकमसम्म बोलकबोल गर्न सकिनेछ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2ce1c01481efe0a4edb8d3ede0e08b66c3d7e72afb3a6dd5b4e5a521eaaac78a"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "Australian Shares End Flat; Commonwealth Bank of Australia Appoints Group CFO",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQmdNM0JRV1BzSnVQSFFEVFp6V3VKdldOZVBYQ2JQaEVSeFI5OFdvaXNFYWxaUjQxY2RHSU1uUWtuR0FXcTYzWDY2anhSaktNaVY4cnVLNHNnUDNKcFFweVJ0R1JILXhBb2hkbVNseGJsQllTYXQ0V0ZUdXNEQXBKcmxQTjYzejVPdDc2LWRKU2JPZw?oc=5",
+          "outlet": "Yahoo Finance Australia",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:20:00+05:45",
+          "latest_update_npt": "2026-12-09T11:20:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Yahoo Finance Australia"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Australian Shares End Flat; Commonwealth Bank of Australia Appoints Group CFO Yahoo Finance Australia",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Australian Shares End Flat; Commonwealth Bank of Australia Appoints Group CFO Yahoo Finance Australia",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "Bank of Maharashtra Shares Hit 52-Week High After FD Rate Hike",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUU5MWpZRDZPNk04MjJ2T0tmSWZfYW1XamhnQlVHYXUtQndwOVhodGgxeUNQOWhRNVZVRmFxYjFYTExEZXRTSzRRWHBvbVhtZVBSdXN6TVYwQUZjWXpRYWhwUm1uVFJNQW5GcGd0YUw3ZmdGMTBzT2NFenhOMFZ5eGxnYmpRUVdTLW83QU5WSTVnT083VW80?oc=5",
+          "outlet": "Equitypandit",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:15:56+05:45",
+          "latest_update_npt": "2026-12-09T11:15:56+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Equitypandit"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Bank of Maharashtra Shares Hit 52-Week High After FD Rate Hike Equitypandit",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Bank of Maharashtra Shares Hit 52-Week High After FD Rate Hike Equitypandit",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/instant-view-tesla-spacex-end-merger-talks-5070793",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:39:18+05:45",
+          "latest_update_npt": "2026-12-09T11:39:18+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-08T18:04:28+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:21:15+05:45",
+          "latest_update_npt": "2026-12-09T11:21:15+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-09T09:18:13+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "Olam Group sells Arise P&L stake for up to $185 mln",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/olam-group-sells-arise-pl-stake-for-up-to-185-mln-93CH-5075416",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:31:04+05:45",
+          "latest_update_npt": "2026-12-09T11:31:04+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-4",
+          "rank": 4,
+          "headline": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.56%",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-056-5075403",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:15:05+05:45",
+          "latest_update_npt": "2026-12-09T11:15:05+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "Why is F&F Holdings stock surging today?",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-ff-holdings-stock-surging-today-93CH-5075391",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-09T10:59:48+05:45",
+          "latest_update_npt": "2026-12-09T10:59:48+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "Nepal to face India in FIBA Women’s Asia Cup SABA Qualifiers final",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/nepal-to-face-india-saba-final.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:13:29+05:45",
+          "latest_update_npt": "2026-12-09T11:13:29+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 9 Nepal will play India today for the title at the FIBA Women’s Asia Cup 2027 Division II SABA Qualifiers, being held in India. The match will begin at 5:45 pm Nepal time at the Jawaharlal Nehru Indoor Court in Chennai. India and Nepal finished in the top two of the four-nation tournament […] The post Nepal to face India in FIBA Women’s Asia Cup SABA Qualifiers final appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Nepal to face India in FIBA Women’s Asia Cup SABA Qualifiers final",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91bWRtYTNVNGNBUnZRcXhSX2FnSEJQbktNM2dWUmNSbkw0Y002S0k4Z2h5YkpxOFo0V1pDdjM0bm5vYVduZFVHUHBHRVZvbHEzYk9ibG96Wm9QNVBXTl9xUlRSeXRaMjBGYl9vbWJiSjZWY2JSWlBJ?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-09T11:13:29+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-1.txt",
+          "text_chars": 927,
+          "text_excerpt": "Kathmandu, December 9\nNepal will play India today for the title at the FIBA Women’s Asia Cup 2027 Division II SABA Qualifiers, being held in India.\nThe match will begin at 5:45 pm Nepal time at the Jawaharlal Nehru Indoor Court in Chennai.\nIndia and Nepal finished in the top two of the four-nation tournament to reach the final. India topped the table unbeaten after winning all three of its matches, while Nepal finished second.\nNepal secured its place in the final with a thrilling overtime win over Sri Lanka in the last league match. With two wins and one defeat, Nepal finished second.\nNepal lost its opening match to hosts India but beat the Maldives in the second. In the crucial game against Sri Lanka, the score was tied at 59-59 at the end of regulation time. Nepal then won in overtime, outscoring Sri Lanka 7-2.\nSri Lanka won one match and lost two. The Maldives lost all three matches and finished with no points.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-4a00ab6f493e0e888d7c89f5193515e867dca83da55b5a539826aa3da14d20e1"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "Jahanian Cricket Stadium | Sports Facilities Crisis | Ground Neglect",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOamdiSEpUWk9XUlBaeDB4ZkV3SnN6MkFnYWExcDVQQUQtbUYzejBXMFR0Mk1SWFVITGxlTU1LNVdSWGVWNlVZMld0WlF3NVZ4YlQ5YkNWT0phTXh2a3BHT1R5WjVnTUt2NHFIbEtwNlA2RmFUN1Uyd1Z4UWd3clRUOXFzRVVoUml1NFowbjZ0S2x1eFh4dDZIMnRxT08tWmpIZ0VtQXFWcDV5azZ3M1hMbA?oc=5",
+          "outlet": "Aaj English TV",
+          "tier": 3,
+          "published_npt": "2026-12-08T13:12:07+05:45",
+          "latest_update_npt": "2026-12-08T13:12:07+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Aaj English TV",
+            "Aaj TV"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Jahanian Cricket Stadium | Sports Facilities Crisis | Ground Neglect Aaj English TV",
+          "related": [
+            {
+              "title": "Jahanian Cricket Stadium | Sports Facilities Crisis | Ground Neglect - Aaj News",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5Z2JDWFFKYTdWS2NncVY1Mk5XUzRmLXZ5cWtCY2x0VXc2Yk1yZU9IcmJZV0Q2OUlfdHE5T204Mm5xXy1CelBCOFF4VkPSAUxBVV95cUxQOWdiQ1hRSmE3VktjZ3FWNTJOV1M0Zi12eXFrQmNsdFV3NmJNcmVPSHJiWVdENjlJX3RxOU9tODJucV8tQnpQQjhReFZD?oc=5",
+              "outlet": "Aaj TV",
+              "tier": 3,
+              "published_npt": "2026-12-08T13:07:06+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Jahanian Cricket Stadium | Sports Facilities Crisis | Ground Neglect Aaj English TV",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "काठमाडौंमा खुल्यो एसिक्सको नेपालको पहिलो एक्सक्लुसिभ स्टोर",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/09/798598/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-09T11:15:26+05:45",
+          "latest_update_npt": "2026-12-09T11:15:26+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "News of Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौं । अन्तर्राष्ट्रिय खेलकुद ब्रान्ड एसिक्स (ASICS) ले काठमाडौंको दरबारमार्गस्थित शेर्पा मलमा नेपालको पहिलो एक्सक्लुसिभ स्टोर सञ्चालनमा ल्याएको छ। ROOTS Group को साझेदारीमा खुलेको उक्त स्टोरको उद्घाटनसँगै नेपाली उपभोक्ताले अन्तर्राष्ट्रिय स्तरका खेलकुद तथा रनिङ सुज र अन्य स्पोर्ट्सवेयर सहजै प्राप्त गर्न सक्ने भएका छन्। सन् १९४९ मा जापानको कोबेमा स्थापना भएको एसिक्स रनिङ सुज, खेलकुद […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-3.txt",
+          "text_chars": 1116,
+          "text_excerpt": "काठमाडौं ।\nअन्तर्राष्ट्रिय खेलकुद ब्रान्ड एसिक्स (ASICS) ले काठमाडौंको दरबारमार्गस्थित शेर्पा मलमा नेपालको पहिलो एक्सक्लुसिभ स्टोर सञ्चालनमा ल्याएको छ।\nROOTS Group को साझेदारीमा खुलेको उक्त स्टोरको उद्घाटनसँगै नेपाली उपभोक्ताले अन्तर्राष्ट्रिय स्तरका खेलकुद तथा रनिङ सुज र अन्य स्पोर्ट्सवेयर सहजै प्राप्त गर्न सक्ने भएका छन्।\nसन् १९४९ मा जापानको कोबेमा स्थापना भएको एसिक्स रनिङ सुज, खेलकुद विज्ञान, नवीनता र उच्च कार्यक्षमताका लागि विश्वभर परिचित ब्रान्ड हो। कम्पनीले ‘A Sound Mind in a Sound Body’ अर्थात् स्वस्थ शरीरमा स्वस्थ मस्तिष्क भन्ने दर्शनलाई आत्मसात् गर्दै आएको छ।\nउद्घाटन समारोहमा ROOTS Group का अध्यक्ष सञ्जिब तुलाधरले एसिक्सलाई नेपाल भित्र्याउन पाउँदा खुसी व्यक्त गर्दै नेपाली खेलाडी, धावक तथा फिटनेसप्रेमीलाई विश्वस्तरीय खेलकुद सामग्री र अनुभव उपलब्ध गराउने प्रतिबद्धता जनाए।\nउनले नेपालमा खेलकुद, फिटनेस र स्वस्थ जीवनशैलीको प्रवर्द्धनमा यस साझेदारीले योगदान पुर्‍याउने विश्वास व्यक्त गरे।\nनेपालको खुद्रा व्यापार तथा अन्तर्राष्ट्रिय ब्रान्ड वितरण क्षेत्रमा सक्रिय ROOTS Group ले एसिक्ससँगको सहकार्यलाई नेपाली बजारमा खेलकुद संस्कृतिको विकासका लागि महत्वपूर्ण कदमका रूपमा लिएको छ।\nतपाईंको विचार लेख्नुहोस्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-9227d2eadf73cf35c149069fe9fe7d77b5dffcae5763dd8de69c5334bc83410c"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "Record investment in Nepali football: Extreme becomes NFL title sponsor for Rs 960.5 million",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVExZZGlmVXhWSlZHMlFYdEFlUTBFelVrMWxVZFdlNFNTd1VaX3g4LXJKNmx6aU5zTk93eGxOWC1VWXBPSHZxZnRUWUVITkxYbzJJcG1id1dxb0dGSnlrWmh6UVZydWNnbks4eUpyWXNaM2IzdXZ4OU5hUWpYNG5tRWx6S3pwNmNNTndrekowNDRXN2tXQ0RxTmZCMWVhMmNmYW9ORVNmQ3hhYmVEREVFZkJzTnhVdEt5VTlBcDRFUjRTRExXR25RMkhn?oc=5",
+          "outlet": "myRepublica",
+          "tier": 3,
+          "published_npt": "2026-12-09T10:58:15+05:45",
+          "latest_update_npt": "2026-12-09T10:58:15+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "myRepublica"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Record investment in Nepali football: Extreme becomes NFL title sponsor for Rs 960.5 million myRepublica",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Record investment in Nepali football: Extreme becomes NFL title sponsor for Rs 960.5 million myRepublica",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "भोटेकोशी-त्रिशूली बाढीमा दर्जनौँ खेलाडी र खेलकुदका पूर्वाधार पनि बगे",
+          "lang": "ne",
+          "url": "https://www.bbc.com/nepali/articles/cmvg21r6k975o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Nepali",
+          "tier": 3,
+          "published_npt": "2026-12-09T10:54:33+05:45",
+          "latest_update_npt": "2026-12-09T10:54:33+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "BBC Nepali"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "रसुवाको स्याफ्रुबेँसीदेखि नुवाकोटको बेलकोट, केउरिनीसम्मका खेलाडीहरू अहिले खेलकुदका गतिविधिमा सहभागी हुनबाट वञ्चित भएका छन्।",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-5.txt",
+          "text_chars": 4826,
+          "text_excerpt": "भोटेकोशी-त्रिशूली बाढीमा दर्जनौँ खेलाडी र खेलकुदका पूर्वाधार पनि बगे\n  - Author, निरञ्जन राजवंशी\n  - Role, काठमाण्डू\n- Published\n- पढ्ने समय: ४ मिनेट\nजुडो खेलाडी तथा प्रशिक्षक सञ्जित डङ्गोल नेपाल प्रहरीको स्थायी जागिर छाडेर नुवाकोटस्थित आफ्नै गाउँ बेत्रावती फर्केका थिए। उनी आफ्नो एकमात्र उद्देश्य आफ्नै गाउँमा बसेर जुडो खेलाडी उत्पादन गर्नु रहेको बताउने गर्थे।\nएक वर्षअगाडि मात्र जापानको एउटा कम्पनीले बेत्रावती बजारमा जुडोको कभर्ड हल निर्माण गरिदिएको थियो। त्यहाँ ७० जनाभन्दा बढी सक्रिय खेलाडीहरू प्रशिक्षणरत थिए।\nतर भदौ १० को बाढीले सबै सपना केही मिनेटमै बगाइदियो। भोटेकोशी- त्रिशूली बाढीको चपेटामा परी बेत्रावतीको जुडोको कभर्ड हल र खेलाडीहरूलाई बगायो। तीमध्ये १२ जनाको शव भेटियो भने अझै थुप्रै खेलाडी बेपत्ता छन्।\nउक्त बाढीका कारण रसुवा, नुवाकोट, धादिङमा विभिन्न विधाका खेलाडीहरू परे भने खेलकुदका पूर्वाधारहरूमा पनि गहिरो क्षति पुगेको छ।\nउक्त विपत्तिमा जोगिएका खेलाडीहरूको स्थिति पनि नाजुक अवस्थामा छ। बाढी गएको तीन महिना बितिसक्दा पनि न त तिनीहरूले पुन: खेल्ने ठाउँ पाएका छन् न त खेल्ने वातावरण नै छ।\nकति खेलाडी प्रभावित भए?\nरसुवाको स्याफ्रुबेँसीदेखि नुवाकोटको बेलकोट, केउरिनीसम्मका खेलाडीहरू अहिले खेल्नबाट वञ्चित भएको देखिन्छ।\nतेक्वान्दोतर्फ सक्रिय रहेका झन्डै १,१५० खेलाडीमध्ये ६७ जना बेपत्ता भएका छन् भने १५ जनाको शवको पहिचान भइसकेको अधिकारीहरूले बताएका छन्। उनीहरूका अनुसार जुडोका १२ जनाको मृत्यु भएको छ भने ६० जनाभन्दा बढी हराइरहेका छन्।\nअन्य खेलका खेलाडीहरू पनि बाढीले प्रभावित भएका छन्। कसैले घर परिवार त कतिले रोजगारी गुमाएका छन्। पीडित खेलाडीहरूमा करातेका ११०, भलिबलका ४४, फुटबलका २२२,",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e6f635215f2482a93f69eed3a1917ec115010298910a082d44a2acb39a64a0dc"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-09T05:52:34+05:45",
+          "latest_update_npt": "2026-12-09T05:52:34+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+          "related": [
+            {
+              "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-09T05:52:34+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 4566,
+          "text_excerpt": "- Published\nManchester City's disappointing Champions League defeat at Barcelona highlighted how they have fallen behind Europe's elite - a gap that could yet continue to widen depending on the outcome of their financial breaches appeal.\nCity's defence off the pitch has been staunch throughout - they completely deny any financial wrongdoing. But on the field, the barriers were breached once again in a 2-1 defeat by in-form Barcelona.\nThe losses have piled up for Enzo Maresca's side this season and although City were competitive against the La Liga leaders – and came close to a second equaliser in injury time – this was another bruising defeat. The result leaves them outside the automatic top-eight qualification places in Europe's elite club competition.\nWith two games remaining, at home to Sporting and away to Lens, City must collect six points to have any chance of avoiding an extra two games in the play-off round to reach the last-16 stage.\nMaresca said: \"We need to win both games to be in the top eight. Yes, I am confident. It has been very close and we are going to be there.\"\nAll the talk before this mouthwatering contest was around the Premier League's publication of a mammoth 958-page document which outlined the reasons in detail why City were found guilty of all but one of the 115 charges they faced.\nThe City hierarchy - including chairman Khaldoon Al-Mubarak and chief executive Ferran Soriano - face seeing their reputations being ruined, but the pair showcased their d",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-cf9a8dc349bab2f2bebd125e773db7aaacc6f6e7aa7fbd99e2d36a8eff753697"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "No protests, but no win - Man Utd continue with baby steps",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-09T05:36:39+05:45",
+          "latest_update_npt": "2026-12-09T05:36:39+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+          "related": [
+            {
+              "title": "No protests, but no win - Man Utd continue with baby steps",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-09T05:36:39+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 5417,
+          "text_excerpt": "- Published\nIn the world of 2026-27 Manchester United, it has been a decent few days in terms of results.\nAn initially thrilling performance against Coventry that turned into a priceless win, followed by an entertaining 1-1 draw in the Champions League with RB Leipzig that nudges them a little closer to qualification for the next phase.\nThey will probably need to beat either Bayern Munich at Old Trafford in January or win at Villarreal in their last game to be certain, so United are still vulnerable.\nFollowing the team's coach being barricaded in by protesting fans at the club's training ground on Saturday, players were told to make their own way to Old Trafford four hours before kick-off so they could eat their pre-match meal and prepare properly.\nIn that context, a point is probably an acceptable outcome.\n\"We need to adapt to the circumstances, and we were advised by our security people to arrive here four hours before, so we avoided having some problems,\" said head coach Mauricio Pochettino.\n\"Of course, it's not the best condition, but it's similar to Carrington. In football, it is always about adapting and we keep positive.\n\"I don't know [if the supporters will keep doing protests]. We are always going to be in contact with our security guys and they are going to advise us what we need to do in every single circumstance and every single game.\"\nThe Retro Reds 1878 group, who organised Saturday's protest that ended up delaying the kick-off against Coventry by 95 minutes, sa",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-57924c511005a71ebab848828faebf17590a78a85d9647d2ef3e9a435b47c03c"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-09T02:51:21+05:45",
+          "latest_update_npt": "2026-12-09T02:51:21+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
+          "related": [
+            {
+              "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-09T02:51:21+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 2459,
+          "text_excerpt": "- Published\nTottenham full-back Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing AC Milan's Alphadjo Cisse look set to fail, while Enzo Maresca's contract does not contain any clauses about potential Man City sanctions.\nManchester United are among the teams interested in Tottenham's Destiny Udogie, 24, with AC Milan and Juventus also keen on the Italy left-back. (Teamtalk), external\nManchester City boss Enzo Maresca is not believed to have any exit or get-out clauses in his contract related to any potential sanctions which may be imposed on the club. (Telegraph - subscription required), external\nBrighton are doomed to fail in their attempt to sign Italy forward Alphadjo Cisse with AC Milan unwilling to sell the 20-year-old. (Gazzetta dello Sport - in Italian), external\nNottingham Forest, Everton and a number of clubs in Italy are keen on Fluminense's Brazilian defensive midfielder Matheus Martinelli, 25. (4-4-2.ch - in German), external\nJuventus do not have an option to buy Germany striker Nick Woltemade from Newcastle but the 24-year-old is keen to remain in Turin and the Italian club are keen to keep him. (Tuttosport - in Italian), external\nWest Ham are likely to be priced out of a move to sign Blackburn and Iceland striker Andri Gudjohnsen, 24, in January. (Football Insider), external\nChelsea are considering the best steps to take in January to protect Argentine winger Alejandro Garnacho's value given the 22-year-old's lack of game time while on loan at As",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d59d1233aaae0a7e440ff5ae29957a794d88df64b89ce1898d584421e0d9d28a"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "Carse in contention for Test return in South Africa",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-09T02:08:12+05:45",
+          "latest_update_npt": "2026-12-09T02:08:12+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Cricket"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "England fast bowler Brydon Carse is in contention for a recall to the Test squad for the series against South Africa, says head coach Stephen Fleming.",
+          "related": [
+            {
+              "title": "Carse in contention for Test return in South Africa",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Cricket",
+              "tier": 3,
+              "published_npt": "2026-12-09T02:08:12+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 2845,
+          "text_excerpt": "- Published\nEngland fast bowler Brydon Carse is in contention for a recall to the Test squad for the series against South Africa, says head coach Stephen Fleming.\nCarse, 31, was arrested and subsequently de-arrested outside a Derby nightclub in August and has not featured in a senior England squad since.\nDerbyshire Police ended its investigation into an alleged assault, but South Africa-born Carse is still awaiting the outcome of a charge brought against him by the Cricket Regulator.\nThe Durham seamer, who made his England Test debut against Pakistan in October 2024, played county cricket during the English summer and has remained available for international selection.\nEngland have previously explained his absence as being due to a need for Carse to spend time away from the international arena.\nCarse is in South Africa with England Lions and could be drafted into the senior squad following the injury-enforced withdrawal of fellow seamer Josh Tongue.\n\"He [Carse] has done a lot of work that was asked of him,\" Fleming said.\n\"We've reintroduced him to the Lions and the reports have been very positive.\n\"He is one of the players that we are looking at to maybe get the promotion into the top side. I don't see a problem with that at this stage.\"\nHenry Crocombe, Matthew Fisher, Matthew Potts and Olly Stone are also with the Lions and vying with Carse for a call-up to the senior side.\nThe Lions play South Africa A in a four-day match in Pretoria this week and Fleming will run the rule ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-3e2e6f4eb0c3bfbbc36b9584014f933b45142872f4665ebb0b36dfb1bca81ed9"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "Keane in talks over New York City FC head coach job",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-09T00:23:32+05:45",
+          "latest_update_npt": "2026-12-09T00:23:32+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+          "related": [
+            {
+              "title": "Keane in talks over New York City FC head coach job",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-09T00:23:32+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 819,
+          "text_excerpt": "- Published\nRobbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.\nThe former Tottenham and Liverpool striker left his role as manager of Hungarian side Ferencvaros in May and has been approached about the job at the American club.\nNew York City - who are a sister club to Manchester City - sacked their previous manager Pascal Jansen last month.\nKeane has already won two league titles during his managerial career, one with Israeli side Maccabi Tel Aviv and the other with Ferencvaros.\nThe 46-year-old is best known for his illustrious Premier League playing career during which he scored more than 200 goals.\nThe former Republic of Ireland international also played for Leeds, Wolves and Coventry in England, with stints at Inter Milan, Celtic and LA Galaxy.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-a0b96f16b13b967c749fbe2a77784faf73b308c1c34dfddb0dcaa51fa056adb5"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China
+https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss
+
+- Published
+Nvidia computer chips were illegally sent to China by an executive working on behalf of the Singaporean firm Megaspeed, according to a new legal filing.
+The US Department of Justice on Tuesday said a tech executive from China worked to get computer servers containing some of Nvidia's chips into the country in violation of US export restrictions.
+Megaspeed is the firm at the heart of the ongoing scandal surrounding Nvidia's chief executive, Jensen Huang, who had an affair with a Megaspeed executive suspected of being a Chinese intelligence asset.
+An Nvidia spokesperson said: "We are cooperating with the US government and law enforcement to aid its work on this matter."
+In an indictment made public on Tuesday, attorneys representing the US said a Chinese national, Shuwei "Sam" Shao, worked alongside two other men to successfully divert Nvidia chips into China.
+While Shao was running his own electronics company, he also worked on behalf of Megaspeed to divert "massive quantities" of US technology involving the development of artificial intelligence (AI) to China.
+Shao's company, referred to as "Electronic company-1" is affiliated with the Chinese military, US attorneys said. It makes "components used in Chinese radar and missile systems" alongside its contracted work for Megaspeed.
+The US technology diverted to China through Shao and Megaspeed included the computer chips manufactured by Nvidia that are broadly required for any company doing AI-related work because of their ability to process huge amounts of data.
+The two men who Shao worked with, Yih-Shyan "Wally" Liaw and Ruei-Tsang "Steven" Chang, worked for an American company building computer servers, the US attorneys said.
+The attorneys did not name the company, only referring to it as "the US Manufacturer".
+However, earlier this year Super Micro Computer Inc. said Liaw was a co-founder of the company, and had been working as a top business development executive while serving on its board of directors. The company also said that Chang was a sales manager based in Taiwan.
+Liaw, is a US citizen and is currently awaiting trial on the government's charges. Meanwhile, Shao and Chang "remain fugitives", US attorneys said.
+'We know our customers'
+Megaspeed became an Nvidia customer in 2023 and ended up purchasing billions of dollars worth of Nvidia chips, according to Huang's recent Congressional testimony.
+Huang said last week he did not believe Megaspeed had ever diverted Nvidia chips to entities in China.
+"We know our customers, and we don't sell to customers who divert, or would divert," he said.
+Also in the hearing, Huang so frequently claimed a lack of knowledge around his business and his extramarital affairs that a lawmaker at one point asked him: "Do you have a memory disorder?"
+US attorneys have now made clear they disagree with Huang's assessment of Megaspeed.
+They referred to Megaspeed as a company "that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled SI technology to China".
+Agencies within the US government have been directed by President Donald Trump to replace all references to AI with "SI," meaning "super intelligence," his preferred name for the technology.
+The attorneys also noted in the indictment that Megaspeed maintained "customers in China" and actively worked to get them US technology, such as Nvidia's chips.
+Shao was a primary part of the work on behalf of Megaspeed to get Nvidia chips into China, helping the company finance its purchase of servers and then coordinating their shipment into China, according to the indictment.
+He first met with Liaw and Chang in 2025 at Supermicro's California headquarters.
+The men frequently exchanged text messages about how Megaspeed could and eventually did procure 1,000 or more computer servers that it was unable to purchase directly.
+"Thank you so much for bringing big business!," Liaw texted Shao in April of 2025.
+Other texts from Liaw to Shao included his request to send "a picture of the beautiful boss!"
+The indictment did not include the photo that was shared, but Liaw's subsequent reply was: "WOW ... This is the home of the beautiful Megaspeed boss?" Shao responded: "Mm-hmm."
+The indictment did not explicitly state the men were referring to Alice Huang, who was for a time the top executive of Megaspeed.
+Part of the scheme to get Megaspeed Nvidia chips involved the use of "dummy" servers that could pass inspections by representatives of "US Manufacturer", or Supermicro, which had been told the purchased servers were to be used in the US.
+"In fact the actual servers had already been unlawfully shipped to China," the US attorneys said.
+At the time, Supermicro had refused to sell directly to Megaspeed due to compliance issues.
+By this year, the value of the servers containing Nvidia chips that were diverted to China totalled more than $2.5bn, according to US attorneys.
+Liaw admitted in private messages that Megaspeed was the "downstream buyer" of transactions taking place through Shao.
+The men are being charged with conspiracy to smuggle goods from the US and conspiracy to defraud the US.

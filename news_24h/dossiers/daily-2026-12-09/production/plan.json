@@ -1,0 +1,1623 @@
+{
+ "generated_at_npt": "2026-12-09T11:57:50.730419+05:45",
+ "broadcast_date": "2026-12-09",
+ "window": {
+  "hours": 24.0,
+  "start_npt": "2026-12-08T11:57:50.730419+05:45",
+  "end_npt": "2026-12-09T11:57:50.730419+05:45",
+  "timezone": "Asia/Kathmandu (UTC+05:45)"
+ },
+ "beats": [
+  {
+   "segment": "open",
+   "scope": null,
+   "visual_type": "SEGMENT_BUMPER",
+   "asset_ref": null,
+   "audio_cue": "intro_sting",
+   "part": "intro",
+   "beat_id": "BEAT_01"
+  },
+  {
+   "segment": "political",
+   "scope": null,
+   "visual_type": "SEGMENT_BUMPER",
+   "asset_ref": null,
+   "audio_cue": "segment_sting",
+   "part": "bumper",
+   "beat_id": "BEAT_02"
+  },
+  {
+   "segment": "political",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-3db08c5cf11bf6282837dc79581e39248996f33aa07c6d663266b67b9347e7ca",
+   "audio_cue": "bed_urgent",
+   "part": "story1",
+   "story_id": "pol-nat-1",
+   "lead": "",
+   "beat_id": "BEAT_03"
+  },
+  {
+   "segment": "political",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-3db08c5cf11bf6282837dc79581e39248996f33aa07c6d663266b67b9347e7ca",
+   "audio_cue": "bed_urgent",
+   "part": "story2",
+   "story_id": "pol-nat-1",
+   "beat_id": "BEAT_04"
+  },
+  {
+   "segment": "political",
+   "scope": "national",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_urgent",
+   "part": "story1",
+   "story_id": "pol-nat-2",
+   "lead": "",
+   "beat_id": "BEAT_05"
+  },
+  {
+   "segment": "political",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-54d791db65900920d4ff55305c8d9ccb2b640779fc5516179eaf173b9aac49d6",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "pol-nat-3",
+   "lead": "",
+   "beat_id": "BEAT_06"
+  },
+  {
+   "segment": "political",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-54d791db65900920d4ff55305c8d9ccb2b640779fc5516179eaf173b9aac49d6",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "pol-nat-3",
+   "beat_id": "BEAT_07"
+  },
+  {
+   "segment": "political",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-399f3db1b0f1037d854ade20972804642569423099a001c5723b760ea2a6b1fa",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "pol-nat-4",
+   "lead": "",
+   "beat_id": "BEAT_08"
+  },
+  {
+   "segment": "political",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-399f3db1b0f1037d854ade20972804642569423099a001c5723b760ea2a6b1fa",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "pol-nat-4",
+   "beat_id": "BEAT_09"
+  },
+  {
+   "segment": "political",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-7a93406c7ef4b9c3097e514196a857f8fb63c8b64b0b180e815579293112493e",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "pol-nat-5",
+   "lead": "",
+   "beat_id": "BEAT_10"
+  },
+  {
+   "segment": "political",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-7a93406c7ef4b9c3097e514196a857f8fb63c8b64b0b180e815579293112493e",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "pol-nat-5",
+   "beat_id": "BEAT_11"
+  },
+  {
+   "segment": "political",
+   "scope": "international",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "pol-int-1",
+   "lead": "अब अन्तर्राष्ट्रिय खबर।",
+   "beat_id": "BEAT_12"
+  },
+  {
+   "segment": "political",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-2c812122244dd3deed79b4a835b3edcdd6ff71f08cb6b7f2932ed471d0d86ad6",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "pol-int-2",
+   "lead": "",
+   "beat_id": "BEAT_13"
+  },
+  {
+   "segment": "political",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-2c812122244dd3deed79b4a835b3edcdd6ff71f08cb6b7f2932ed471d0d86ad6",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "pol-int-2",
+   "beat_id": "BEAT_14"
+  },
+  {
+   "segment": "political",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-e99e2929dc206f27019533aa6527ca61965f05f269b2293c6a0f3b327c73a23e",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "pol-int-3",
+   "lead": "",
+   "beat_id": "BEAT_15"
+  },
+  {
+   "segment": "political",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-e99e2929dc206f27019533aa6527ca61965f05f269b2293c6a0f3b327c73a23e",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "pol-int-3",
+   "beat_id": "BEAT_16"
+  },
+  {
+   "segment": "political",
+   "scope": "international",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "pol-int-4",
+   "lead": "",
+   "beat_id": "BEAT_17"
+  },
+  {
+   "segment": "political",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-8ce402c744c084cb1fece6b5c29d1a0d86760697b4f85bb48f30e55f606b9fc0",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "pol-int-5",
+   "lead": "",
+   "beat_id": "BEAT_18"
+  },
+  {
+   "segment": "political",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-8ce402c744c084cb1fece6b5c29d1a0d86760697b4f85bb48f30e55f606b9fc0",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "pol-int-5",
+   "beat_id": "BEAT_19"
+  },
+  {
+   "segment": "economical",
+   "scope": null,
+   "visual_type": "SEGMENT_BUMPER",
+   "asset_ref": null,
+   "audio_cue": "segment_sting",
+   "part": "bumper",
+   "beat_id": "BEAT_20"
+  },
+  {
+   "segment": "economical",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-eae59c05e18718585aba55b14ab3ee7f04404ca3ff80846d8f12fab8241bef58",
+   "audio_cue": "bed_urgent",
+   "part": "story1",
+   "story_id": "eco-nat-1",
+   "lead": "",
+   "beat_id": "BEAT_21"
+  },
+  {
+   "segment": "economical",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-eae59c05e18718585aba55b14ab3ee7f04404ca3ff80846d8f12fab8241bef58",
+   "audio_cue": "bed_urgent",
+   "part": "story2",
+   "story_id": "eco-nat-1",
+   "beat_id": "BEAT_22"
+  },
+  {
+   "segment": "economical",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-573b7261779b30c38ca4d4d1c78606b82c83400a9bffbfdda914ba0023f4bb1c",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "eco-nat-2",
+   "lead": "",
+   "beat_id": "BEAT_23"
+  },
+  {
+   "segment": "economical",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-573b7261779b30c38ca4d4d1c78606b82c83400a9bffbfdda914ba0023f4bb1c",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "eco-nat-2",
+   "beat_id": "BEAT_24"
+  },
+  {
+   "segment": "economical",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-1f6518e380567b79d4a28050d5c6b3cebb5d68196e95ce54a9d94a737bdbe776",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "eco-nat-3",
+   "lead": "",
+   "beat_id": "BEAT_25"
+  },
+  {
+   "segment": "economical",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-1f6518e380567b79d4a28050d5c6b3cebb5d68196e95ce54a9d94a737bdbe776",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "eco-nat-3",
+   "beat_id": "BEAT_26"
+  },
+  {
+   "segment": "economical",
+   "scope": "national",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "eco-nat-4",
+   "lead": "",
+   "beat_id": "BEAT_27"
+  },
+  {
+   "segment": "economical",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-3e901721a67c4172df3ecf1f5e6ab7490fd70d5dcd462f86b898e3dcb6375fcd",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "eco-nat-5",
+   "lead": "",
+   "beat_id": "BEAT_28"
+  },
+  {
+   "segment": "economical",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-3e901721a67c4172df3ecf1f5e6ab7490fd70d5dcd462f86b898e3dcb6375fcd",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "eco-nat-5",
+   "beat_id": "BEAT_29"
+  },
+  {
+   "segment": "economical",
+   "scope": "international",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "eco-int-1",
+   "lead": "अब अन्तर्राष्ट्रिय खबर।",
+   "beat_id": "BEAT_30"
+  },
+  {
+   "segment": "economical",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-25a7aca688ac48a30ac148c88596fc50af5cceef27ce3e8895153f5bb8402277",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "eco-int-2",
+   "lead": "",
+   "beat_id": "BEAT_31"
+  },
+  {
+   "segment": "economical",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-25a7aca688ac48a30ac148c88596fc50af5cceef27ce3e8895153f5bb8402277",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "eco-int-2",
+   "beat_id": "BEAT_32"
+  },
+  {
+   "segment": "economical",
+   "scope": "international",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "eco-int-3",
+   "lead": "",
+   "beat_id": "BEAT_33"
+  },
+  {
+   "segment": "economical",
+   "scope": "international",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "eco-int-4",
+   "lead": "",
+   "beat_id": "BEAT_34"
+  },
+  {
+   "segment": "economical",
+   "scope": "international",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "eco-int-5",
+   "lead": "",
+   "beat_id": "BEAT_35"
+  },
+  {
+   "segment": "financial",
+   "scope": null,
+   "visual_type": "SEGMENT_BUMPER",
+   "asset_ref": null,
+   "audio_cue": "segment_sting",
+   "part": "bumper",
+   "beat_id": "BEAT_36"
+  },
+  {
+   "segment": "financial",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-f10ff02f9d3bc78827a15db153d89bc4cc947f698babf8dd19f6aab006ce7d0c",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "fin-nat-1",
+   "lead": "",
+   "beat_id": "BEAT_37"
+  },
+  {
+   "segment": "financial",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-f10ff02f9d3bc78827a15db153d89bc4cc947f698babf8dd19f6aab006ce7d0c",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "fin-nat-1",
+   "beat_id": "BEAT_38"
+  },
+  {
+   "segment": "financial",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-f396ab72a1422ff8459a00a01bdbf216371de623474b8c76eab65097d9865ce1",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "fin-nat-2",
+   "lead": "",
+   "beat_id": "BEAT_39"
+  },
+  {
+   "segment": "financial",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-f396ab72a1422ff8459a00a01bdbf216371de623474b8c76eab65097d9865ce1",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "fin-nat-2",
+   "beat_id": "BEAT_40"
+  },
+  {
+   "segment": "financial",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-2ce1c01481efe0a4edb8d3ede0e08b66c3d7e72afb3a6dd5b4e5a521eaaac78a",
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "fin-nat-3",
+   "lead": "",
+   "beat_id": "BEAT_41"
+  },
+  {
+   "segment": "financial",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-2ce1c01481efe0a4edb8d3ede0e08b66c3d7e72afb3a6dd5b4e5a521eaaac78a",
+   "audio_cue": "bed_neutral",
+   "part": "story2",
+   "story_id": "fin-nat-3",
+   "beat_id": "BEAT_42"
+  },
+  {
+   "segment": "financial",
+   "scope": "national",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "fin-nat-4",
+   "lead": "",
+   "beat_id": "BEAT_43"
+  },
+  {
+   "segment": "financial",
+   "scope": "national",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "fin-nat-5",
+   "lead": "",
+   "beat_id": "BEAT_44"
+  },
+  {
+   "segment": "financial",
+   "scope": "international",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "fin-int-1",
+   "lead": "अब अन्तर्राष्ट्रिय खबर।",
+   "beat_id": "BEAT_45"
+  },
+  {
+   "segment": "financial",
+   "scope": "international",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "fin-int-2",
+   "lead": "",
+   "beat_id": "BEAT_46"
+  },
+  {
+   "segment": "financial",
+   "scope": "international",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "fin-int-3",
+   "lead": "",
+   "beat_id": "BEAT_47"
+  },
+  {
+   "segment": "financial",
+   "scope": "international",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "fin-int-4",
+   "lead": "",
+   "beat_id": "BEAT_48"
+  },
+  {
+   "segment": "financial",
+   "scope": "international",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_neutral",
+   "part": "story1",
+   "story_id": "fin-int-5",
+   "lead": "",
+   "beat_id": "BEAT_49"
+  },
+  {
+   "segment": "sports",
+   "scope": null,
+   "visual_type": "SEGMENT_BUMPER",
+   "asset_ref": null,
+   "audio_cue": "segment_sting",
+   "part": "bumper",
+   "beat_id": "BEAT_50"
+  },
+  {
+   "segment": "sports",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-4a00ab6f493e0e888d7c89f5193515e867dca83da55b5a539826aa3da14d20e1",
+   "audio_cue": "bed_sports",
+   "part": "story1",
+   "story_id": "spo-nat-1",
+   "lead": "",
+   "beat_id": "BEAT_51"
+  },
+  {
+   "segment": "sports",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-4a00ab6f493e0e888d7c89f5193515e867dca83da55b5a539826aa3da14d20e1",
+   "audio_cue": "bed_sports",
+   "part": "story2",
+   "story_id": "spo-nat-1",
+   "beat_id": "BEAT_52"
+  },
+  {
+   "segment": "sports",
+   "scope": "national",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_sports",
+   "part": "story1",
+   "story_id": "spo-nat-2",
+   "lead": "",
+   "beat_id": "BEAT_53"
+  },
+  {
+   "segment": "sports",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-9227d2eadf73cf35c149069fe9fe7d77b5dffcae5763dd8de69c5334bc83410c",
+   "audio_cue": "bed_sports",
+   "part": "story1",
+   "story_id": "spo-nat-3",
+   "lead": "",
+   "beat_id": "BEAT_54"
+  },
+  {
+   "segment": "sports",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-9227d2eadf73cf35c149069fe9fe7d77b5dffcae5763dd8de69c5334bc83410c",
+   "audio_cue": "bed_sports",
+   "part": "story2",
+   "story_id": "spo-nat-3",
+   "beat_id": "BEAT_55"
+  },
+  {
+   "segment": "sports",
+   "scope": "national",
+   "visual_type": "DATA_CARD",
+   "asset_ref": null,
+   "audio_cue": "bed_sports",
+   "part": "story1",
+   "story_id": "spo-nat-4",
+   "lead": "",
+   "beat_id": "BEAT_56"
+  },
+  {
+   "segment": "sports",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-e6f635215f2482a93f69eed3a1917ec115010298910a082d44a2acb39a64a0dc",
+   "audio_cue": "bed_sports",
+   "part": "story1",
+   "story_id": "spo-nat-5",
+   "lead": "",
+   "beat_id": "BEAT_57"
+  },
+  {
+   "segment": "sports",
+   "scope": "national",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-e6f635215f2482a93f69eed3a1917ec115010298910a082d44a2acb39a64a0dc",
+   "audio_cue": "bed_sports",
+   "part": "story2",
+   "story_id": "spo-nat-5",
+   "beat_id": "BEAT_58"
+  },
+  {
+   "segment": "sports",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-cf9a8dc349bab2f2bebd125e773db7aaacc6f6e7aa7fbd99e2d36a8eff753697",
+   "audio_cue": "bed_sports",
+   "part": "story1",
+   "story_id": "spo-int-1",
+   "lead": "अब अन्तर्राष्ट्रिय खबर।",
+   "beat_id": "BEAT_59"
+  },
+  {
+   "segment": "sports",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-cf9a8dc349bab2f2bebd125e773db7aaacc6f6e7aa7fbd99e2d36a8eff753697",
+   "audio_cue": "bed_sports",
+   "part": "story2",
+   "story_id": "spo-int-1",
+   "beat_id": "BEAT_60"
+  },
+  {
+   "segment": "sports",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-57924c511005a71ebab848828faebf17590a78a85d9647d2ef3e9a435b47c03c",
+   "audio_cue": "bed_sports",
+   "part": "story1",
+   "story_id": "spo-int-2",
+   "lead": "",
+   "beat_id": "BEAT_61"
+  },
+  {
+   "segment": "sports",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-57924c511005a71ebab848828faebf17590a78a85d9647d2ef3e9a435b47c03c",
+   "audio_cue": "bed_sports",
+   "part": "story2",
+   "story_id": "spo-int-2",
+   "beat_id": "BEAT_62"
+  },
+  {
+   "segment": "sports",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-d59d1233aaae0a7e440ff5ae29957a794d88df64b89ce1898d584421e0d9d28a",
+   "audio_cue": "bed_sports",
+   "part": "story1",
+   "story_id": "spo-int-3",
+   "lead": "",
+   "beat_id": "BEAT_63"
+  },
+  {
+   "segment": "sports",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-d59d1233aaae0a7e440ff5ae29957a794d88df64b89ce1898d584421e0d9d28a",
+   "audio_cue": "bed_sports",
+   "part": "story2",
+   "story_id": "spo-int-3",
+   "beat_id": "BEAT_64"
+  },
+  {
+   "segment": "sports",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-3e2e6f4eb0c3bfbbc36b9584014f933b45142872f4665ebb0b36dfb1bca81ed9",
+   "audio_cue": "bed_sports",
+   "part": "story1",
+   "story_id": "spo-int-4",
+   "lead": "",
+   "beat_id": "BEAT_65"
+  },
+  {
+   "segment": "sports",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-3e2e6f4eb0c3bfbbc36b9584014f933b45142872f4665ebb0b36dfb1bca81ed9",
+   "audio_cue": "bed_sports",
+   "part": "story2",
+   "story_id": "spo-int-4",
+   "beat_id": "BEAT_66"
+  },
+  {
+   "segment": "sports",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-a0b96f16b13b967c749fbe2a77784faf73b308c1c34dfddb0dcaa51fa056adb5",
+   "audio_cue": "bed_sports",
+   "part": "story1",
+   "story_id": "spo-int-5",
+   "lead": "",
+   "beat_id": "BEAT_67"
+  },
+  {
+   "segment": "sports",
+   "scope": "international",
+   "visual_type": "IMAGE_PAN",
+   "asset_ref": "img-a0b96f16b13b967c749fbe2a77784faf73b308c1c34dfddb0dcaa51fa056adb5",
+   "audio_cue": "bed_sports",
+   "part": "story2",
+   "story_id": "spo-int-5",
+   "beat_id": "BEAT_68"
+  },
+  {
+   "segment": "close",
+   "scope": null,
+   "visual_type": "SEGMENT_BUMPER",
+   "asset_ref": null,
+   "audio_cue": "outro_sting",
+   "part": "outro",
+   "beat_id": "BEAT_69"
+  }
+ ],
+ "tasks": [
+  {
+   "story_id": "pol-nat-1",
+   "segment": "political",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Prime Minister Shah inaugurates Nepal Infrastructure Summit",
+   "outlets": [
+    "Khabarhub English",
+    "Ratopati",
+    "The Rising Nepal",
+    "myRepublica"
+   ],
+   "published_npt": "2026-12-09T11:30:16+05:45",
+   "url": "https://english.khabarhub.com/2026/09/578549/",
+   "official": false,
+   "single_source": false,
+   "velocity": 4,
+   "related": [
+    "Prime Minister Balen Shah Addresses Nepal Infrastructure Summit 2026",
+    "Prime Minister Shah inaugurates Nepal Infrastructure Summit",
+    "Prime Minister Shah inaugurates Nepal Infrastructure Summit",
+    "PM Shah inaugurates Nepal Infrastructure Summit 2026",
+    "Nepal Infrastructure Summit 2026 Begins in Kathmandu, PM Balen Shah Inaugurates"
+   ],
+   "words_per_beat": 40,
+   "source": "KATHMANDU: Prime Minister (PM) Balendra Shah today inaugurated the Nepal Infrastructure Summit 2026 at a special ceremony in Kathmandu by watering a sapling. The two-day summit has been jointly organised by the Ministry of Infrastructure Development, the Confederation of Nepalese Industries and the Federation of Contractors’ Associations of Nepal. The Investment Board Nepal, Federation of Nepalese Chambers of Commerce and Industry, Nepal Chamber of Commerce and Nepali Youth Entrepreneurs’ Forum are the co-organisers of the event. India’s Minister for Road Transport and Highways, Nitin Gadkari, is scheduled to address the summit as the keynote speaker. The Nepal Infrastructure Summit 2026, aimed at attracting domestic and foreign investment in infrastructure development, begins in Kathmandu today and will continue through Thursday, December 10. The two-day summit will provide a platform for the government to brief potential investors on legal, policy and institutional reforms introduced to create a more favourable investment climate in Nepal. It will also showcase investment-ready infrastructure projects, with preparations underway to sign investment agreements for selected projects. Organised by the Confederation of Nepalese Industries (CNI) since 2014, this year’s summit is being jointly organised by the Government of Nepal, the Ministry of Infrastructure Development, CNI and the Federation of Contractors’ Associations of Nepal. The Investment Board Nepal, the Federation of Nepalese Chambers of Commerce and Industry, the Nepal Chamber of Commerce and the Youth Community for Nepalese Contractors are co-organising the event. Held under the theme ‘Building for a Resilient Future’, the summit will focus on the role of strong, sustainable and climate-resilient infrastructure in promoting Nepal’s economic growth and prosperity. The government has been undertaking legal and policy reforms to encourage investment in infrastructure and other productive sectors. In this context, the summit will feature presentations and discussions on three major areas: legal reforms through 69 bills and the modernisation of the legal framework for investment and development; the National Infrastructure Blueprint, covering the current situation, proposed plans and a 10-year vision; and the establishment of an effective mechanism to address existing and emerging challenges faced by investors. Around three dozen infrastructure projects identified as investment-ready will be showcased during the summit. So far, 23 projects have been shortlisted, with preparations underway to identify additional projects before the event. Discussions with potential domestic investors are already underway. The organisers are also working to attract domestic and international investors and facilitate investment agreements for promising projects. The summit will bring together domestic and international investors, experts and government representatives for discussions across 12 thematic areas, including infrastructure, energy, urban development and regional transportation. Representatives from relevant ministries and government agencies will present details of legal and policy reforms in their respective sectors, along with investment opportunities and projects ready for implementation. The discussions are expected to help build a common understanding between the government and the private sector on infrastructure development priorities, investment opportunities and implementation challenges. Prime Minister Balendra Shah is scheduled to inaugurate the summit, which will be chaired by Minister for Infrastructure Development Sunil Lamsal. The event is expected to provide a platform for advancing policy and legal reforms, facilitating infrastructure project implementation and strengthening cooperation between the government and the private sector. Comment",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-2",
+   "segment": "political",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "🔴Simulia Hooch tragedy: Rahul Gandhi slams Odisha govt over accountability, demands judicial probe",
+   "outlets": [
+    "Kanak News Odisha",
+    "Ommcom News",
+    "Pragativadi"
+   ],
+   "published_npt": "2026-12-08T19:26:00+05:45",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY1p0ejlZWW9NQl9jSVR1cnlPdVkzYzIzNC1CUGdSRUZLbDQ0Nnl4ZnZKMkN0X2w2NzB0S0tLandzM1pFeGpZTlctZmtXWElvOUJ5bmpIbTJhSGlSNUlwOHY3aGZUaUxyeDd4ZGhDS2NJTUpNQ2tHbXZPc1Z6MWoxMUpTQlBMbnpYQ3RQYnhUNVk4Qkc4Q0I3ZWJuVGRNYWo1Z2o0eDduaVhjNlF3R0pHV19PaVdfa2ZETXZYbHd4aFY1X2NFeVgyOTFGekwxUFQtdTVkcjh5THZDOHF5ckNJ0gHfAUFVX3lxTFBjWnR6OVlZb01CX2NJVHVyeU91WTNjMjM0LUJQZ1JFRktsNDQ2eXhmdkoyQ3RfbDY3MHRLS0tqd3MzWkV4allOVy1ma1dYSW85QnluakhtMmFIaVI1SXA4djdoZlRpTHJ4N3hkaENLY0lNSk1Da0dtdk9zVnoxajExSlNCUExuelhDdFBieFQ1WThCRzhDQjdlYm5UZE1hajVnajR4N25pWGM2UXdHSkdXX09pV19rZkRNdlhsd3hoVjVfY0V5WDI5MUZ6TDFQVC11NWRyOHlMdkM4cXlyQ0k?oc=5",
+   "official": false,
+   "single_source": false,
+   "velocity": 3,
+   "related": [
+    "Rahul Gandhi Slams Odisha Govt Over Baleshwar Hooch Tragedy, Demands Ministerial Accountability",
+    "37 Deaths, Zero Accountability: Rahul Gandhi Slams Odisha Govt Over Baleshwar Hooch Tragedy"
+   ],
+   "words_per_beat": 16,
+   "source": "🔴Simulia Hooch tragedy: Rahul Gandhi slams Odisha govt over accountability, demands judicial probe Kanak News Odisha",
+   "single_beat": true
+  },
+  {
+   "story_id": "pol-nat-3",
+   "segment": "political",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "सामाजिक सुरक्षा कोषले हाउजिङ र भेञ्चर क्यापिटलमा लगानी गर्ने पाउने",
+   "outlets": [
+    "Onlinekhabar",
+    "Ratopati"
+   ],
+   "published_npt": "2026-12-09T11:30:59+05:45",
+   "url": "https://www.ratopati.com/story/610564/social-security-fund-to-be-allowed-to-invest-in-housing-and-venture-capital",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "सामाजिक सुरक्षा कोषले अब ‘हाउजिङ’ र भेञ्चर क्यापिटलमा लगानी गर्ने"
+   ],
+   "words_per_beat": 40,
+   "source": "सामाजिक सुरक्षा कोषले हाउजिङ र भेञ्चर क्यापिटलमा लगानी गर्ने पाउने सारांश - सरकारले योगदानमा आधारित सामाजिक सुरक्षा पहिलो संशोधन अध्यादेश, २०८३ जारी गरेको छ जसले सामाजिक सुरक्षा कोषलाई हाउजिङ र भेञ्चर क्यापिटलजस्ता वैकल्पिक लगानीका क्षेत्रमा प्रवेश गर्न दिनेछ। - यो अध्यादेशले कोषको लगानी दायरा विस्तार गरेको छ, जसले गर्दा कोषले आवासीय प्रयोजनका लागि जग्गा विकास, भवन निर्माण, प्राइभेट इक्विटी, भेञ्चर क्यापिटल र 'ख' वर्गका विकास बैंकमा लगानी गर्न सक्नेछ। - यसका साथै, अध्यादेशले श्रमिकको अग्रिम योगदान, योगदानयोग्य आयको स्पष्ट व्यवस्था, सूचीकृत नभएका श्रमिकको सुविधा रोजगारदाताबाट भराउने व्यवस्था र न्यून आय भएका श्रमिकलाई प्रोत्साहन गर्ने जस्ता श्रमिक-मैत्री सुधारहरू पनि समावेश गरेको छ। काठमाडौँ । सरकारले योगदानमा आधारित सामाजिक सुरक्षा पहिलो संशोधन अध्यादेश, २०८३ जारी गरेको छ । राष्ट्रपति रामचन्द्र पौडेलले मंगलबार नेपालको संविधानको धारा ११४ को उपधारा (१) बमोजिम मन्त्रिपरिषद्को सिफारिसमा योगदानमा आधारित सामाजिक सुरक्षा पहिलो संशोधन अध्यादेश, २०८३ जारी गरेका हुन् । उक्त अध्यादेशमा सामाजिक सुरक्षा कोष अब हाउजिङ र भेञ्चर क्यापिटलजस्ता वैकल्पिक लगानीका क्षेत्रमा प्रवेश गर्न पाउने व्यवस्था गरेको छ । योगदानकर्ताबाट सङ्कलित अर्बौँ रुपैयाँ परिचालन गर्न सरकारले कोषको लगानी क्षेत्र फराकिलो बनाउने गरी अध्यादेश ल्याएको छ । अध्यादेशले मूल ऐनको दफा ३२ संशोधन गर्दै कोषको लगानी दायरालाई उल्लेखनीय रूपमा विस्तार गरेको छ। नयाँ व्यवस्थाअनुसार कोषले अब देहायका क्षेत्रमा लगानी गर्न पाउने व्यवस्था गरेको छ । योगदानकर्ता वा अन्य व्यक्तिका लागि आवासीय प्रयोजनका निम्ति जग्गा विकास तथा भवन निर्माण गरी बहालमा लगाउन वा बिक्री गर्न सक्नेछ । प्राइभेट इक्विटी, भेञ्चर क्यापिटलजस्ता वैकल्पिक लगानीका उपकरण एकाइहरूमा कोषले लगानी गर्न पाउनेछ । इजाजतप्राप्त ‘क’ वर्गका बैंक वा वित्तीय संस्थामा मात्र रकम राख्ने व्यवस्था रहेकोमा अब ‘ख’ वर्गका विकास बैंक तथा वित्तीय संस्थामा पनि पैसा राख्न बाटो खुलेको छ । धितो लिई न्यूनतम ब्याजदर सुनिश्चित हुने गरी पोर्टफोलियो व्यवस्थापनमा लगानी गर्न र योगदानकर्ताको अनुरोधमा तोकिएको भन्दा बढी योगदान रकमलाई पोर्टफोलियो व्यवस्थापन हुने गरी लगानी गर्न सकिनेछ । कम्पनी वा सङ्गठित संस्थाले जारी गरेको कुल डिबेञ्चरमा कोषले लगानी गर्न पाउने अधिकतम सीमा १० प्रतिशतबाट बढाएर २० प्रतिशत पुर्‍याइएको छ । लगानी व्यवस्थापनका लागि एकल स्वामित्वमा वा ५० प्रतिशतभन्दा बढी लगानी रहने गरी कम्पनी स्थापना गर्न वा नेपाल सरकारको ५० प्रतिशतभन्दा बढी स्वामित्व भएको संस्थाको सहलगानीमा कम्पनी खोल्न सीमा नलाग्ने व्यवस्था गरिएको छ । श्रमिक र योगदानकर्ताका पक्षमा अन्य प्रमुख व्यवस्था अध्यादेशले लगानी विस्तारसँगै श्रमिकको आबद्धता, सुरक्षा र सुविधाका लागि समेत महत्वपूर्ण सुधारहरू गरेको छ । जसमा नियुक्त भएकै दिनबाट सूचीकरण र अग्रिम योगदानः सूचीकृत रोजगारदाताले श्रमिक नियुक्त गरेको वा रोजगार सम्बन्ध कायम भएकै दिनबाटै सामाजिक सुरक्षा योजनामा सूचीकृत गराई सामाजिक सुरक्षा नम्बर लिई सोही दिनमै कोषमा अग्रिम योगदान रकम जम्मा गर्न सक्नेछन् । योगदानकर्ताको योगदानयोग्य आय निर्धारण गर्दा पारिश्रमिकको कम्तीमा ६० प्रतिशतभन्दा कम नहुने गरी हुन आउने रकमलाई योगदानयोग्य आय मान्नुपर्ने स्पष्ट व्यवस्था गरिएको छ । सूचीकृत नभएका श्रमिकको सुविधा रोजगारदाताबाटै भराइनेः कोषमा सूचीकरण नभएको वा योगदान नगरेको अवधिमा कुनै श्रमिक बिरामी भएमा, दुर्घटनामा परेमा, मृत्यु भएमा वा सुविधा नपाउने अवस्था सिर्जना भएमा ऐनबमोजिमको सुविधा सम्बन्धित रोजगारदाताबाट भराउने गरी कोषले आदेश दिनुपर्ने व्यवस्था थपिएको छ । श्रमिक आपूर्तिकर्ताबाट आपूर्ति भएका श्रमिकको योगदान रकम नियमित जम्मा भए/नभएको मुख्य रोजगारदाताले कोषबाट जानकारी लिन सक्नेछन् । नियमित दाखिला नभएको पाइएमा कारबाहीका लागि सम्बन्धित निकायमा लेखी पठाइनेछ । रोजगारदातालाई दर्ता वा नियमन गर्ने निकाय वा प्रचलित कानूनबमोजिम सुविधा सिफारिस गर्ने निकायले कोषको अनलाइन प्रणालीबाट रोजगारदाता र श्रमिक सूचीकृत भए/नभएको जाँच गर्न सक्ने र सूचीकृत नभएको पाइएमा सूचीकृत गराउन लगाउने व्यवस्था थपिएको छ। न्यून आय भएका अनौपचारिक क्षेत्रका श्रमिक, स्वरोजगार व्यक्ति, महिला उद्यमी, कृषक तथा अन्य लक्षित समूहलाई योजनामा सहभागी हुन प्रोत्साहन गर्न सरकारले स्वीकृत बजेटको अधीनमा रही योगदानमा सहवित्तीय सहयोग उपलब्ध गराउन सक्नेछ ।",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-4",
+   "segment": "political",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "कांग्रेस देउवा समूहको महाधिवेशनमा उम्मेदवारी दर्ता सुरु",
+   "outlets": [
+    "Onlinekhabar",
+    "Ratopati"
+   ],
+   "published_npt": "2026-12-09T11:16:55+05:45",
+   "url": "https://www.onlinekhabar.com/2026/12/2073404/candidate-registration-begins-for-congress-deuba-factions-general-convention",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "कांग्रेस देउवा समूहकाे १५औँ महाधिवेशन : उम्मेदवारी दर्ता सुरु",
+    "कांग्रेस देउवा समूहको महाधिवेशनमा आज उम्मेदवारी दर्ताको प्रक्रिया"
+   ],
+   "words_per_beat": 40,
+   "source": "News Summary Generated by OK AI. Editorially reviewed. - नेपाली कांग्रेसको १५औँ महाधिवेशनअन्तर्गत देउवा समूहबाट उम्मेदवारी दिने नेताहरूको मनोनयन दर्ता प्रक्रिया काठमाडौंमा सुरु भएको छ। - पार्टी नेतृत्व, पदाधिकारी र केन्द्रीय सदस्य पदका आकांक्षीहरूले उम्मेदवारी दर्ता गराइरहेका छन् र समूहले प्यानल टुंग्याउने तयारी गरेको छ। - निर्वाचन समितिका अनुसार आज दिउँसो १२:३० बजे पहिलो नामावली, १:३५ बजे दोस्रो नामावली र ४ बजे अन्तिम नामावली प्रकाशन हुनेछ। २३ मंसिर, काठमाडौं । नेपाली कांग्रेसको १५औँ महाधिवेशनअन्तर्गत देउवा समूहबाट उम्मेदवारी दिने नेताहरूका लागि मनोनयन दर्ता प्रक्रिया सुरु भएको छ । पार्टीको नेतृत्व तथा विभिन्न पदाधिकारी र केन्द्रीय सदस्य पदका लागि प्रतिस्पर्धा गर्ने आकांक्षीहरूले उम्मेदवारी दर्ता गराउन थालेका छन् । महाधिवेशनलाई लक्षित गर्दै देउवा समूहले आफ्नो प्यानललाई व्यवस्थित बनाउने र विभिन्न पदमा उम्मेदवार टुंग्याउने तयारी गरेको छ । समूहभित्र पदाधिकारी तथा केन्द्रीय सदस्य पदका आकांक्षीहरूबीच सहमति जुटाउने प्रयाससँगै मनोनयन दर्ता प्रक्रिया अघि बढाइएको हो । मनोनयन दर्ता सुरु भएसँगै महाधिवेशनको चुनावी माहोल थप तातेको छ । उम्मेदवारहरू आफ्ना समर्थक तथा महाधिवेशन प्रतिनिधिसँगको भेटघाटलाई तीव्र बनाउँदै मत माग्न सक्रिय भएका छन् । विभिन्न पदमा उम्मेदवारी दिने नेताहरूले आफ्नो राजनीतिक अनुभव, पार्टीमा गरेको योगदान र आगामी कार्ययोजनालाई चुनावी आधार बनाइरहेका छन् । पूर्वनिर्धारित तालिका अनुसार आज दिउँसो १२:३० बजे उम्मेदवारको पहिलो नामावली प्रकाशन हुनेछ । पहिलो नामावलीमाथि दिउँसो १ बजेसम्म दाबी विरोध गर्न सकिनेछ भने १:३० बजेसम्म दाबी विरोधमाथि जाँचबुझ गरिनेछ । दिउँसो १:३५ बजे उम्मेदवारको दोस्रो नामावली प्रकाशन गर्ने निर्वाचन समितिको कार्यतालिकामा उल्लेख छ । उम्मेदवारले नाम फिर्ता लिन वा सच्याउन दिउँसो ३ बजेसम्म निवेदन दिन सक्नेछन् । त्यसपछि दिउँसो ४ बजे उम्मेदवारको अन्तिम नामावली प्रकाशन गरिनेछ । निर्वाचन समितिले मतदानलगायतका बाँकी कार्यक्रम पछि प्रकाशन गरिने जनाएको छ । प्रतिक्रिया 4",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-5",
+   "segment": "political",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Opposition parties to meet President Paudel today",
+   "outlets": [
+    "Khabarhub English",
+    "Onlinekhabar English"
+   ],
+   "published_npt": "2026-12-09T10:39:23+05:45",
+   "url": "https://english.onlinekhabar.com/opposition-parties-to-meet-president.html",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Opposition parties to meet President today"
+   ],
+   "words_per_beat": 40,
+   "source": "Kathmandu, December 9 Leaders of the opposition parties are meeting President Ramchandra Paudel. The meeting with the president is scheduled for after 11 am. Before meeting the president, the opposition leaders went to Singha Durbar to see Speaker Dolprasad Aryal. Leaders of the Nepali Congress, CPN-UML, Nepali Communist Party and Rastriya Prajatantra Party (RPP) will meet the Speaker first. They will then head to Sheetal Niwas to meet the president. The opposition parties held a meeting on Monday. They decided to urge the Speaker to take the initiative to summon a parliament session. The opposition parties are preparing to move toward a special session if a parliament session is summoned immediately.",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-int-1",
+   "segment": "political",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
+   "outlets": [
+    "Reuters",
+    "The Kathmandu Post"
+   ],
+   "published_npt": "2026-12-09T10:25:46+05:45",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field"
+   ],
+   "words_per_beat": 15,
+   "source": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field Reuters",
+   "single_beat": true
+  },
+  {
+   "story_id": "pol-int-2",
+   "segment": "political",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "outlets": [
+    "BBC Business",
+    "BBC News World"
+   ],
+   "published_npt": "2026-12-09T00:43:15+05:45",
+   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China"
+   ],
+   "words_per_beat": 40,
+   "source": "- Published Nvidia computer chips were illegally sent to China by an executive working on behalf of the Singaporean firm Megaspeed, according to a new legal filing. The US Department of Justice on Tuesday said a tech executive from China worked to get computer servers containing some of Nvidia's chips into the country in violation of US export restrictions. Megaspeed is the firm at the heart of the ongoing scandal surrounding Nvidia's chief executive, Jensen Huang, who had an affair with a Megaspeed executive suspected of being a Chinese intelligence asset. An Nvidia spokesperson said: \"We are cooperating with the US government and law enforcement to aid its work on this matter.\" In an indictment made public on Tuesday, attorneys representing the US said a Chinese national, Shuwei \"Sam\" Shao, worked alongside two other men to successfully divert Nvidia chips into China. While Shao was running his own electronics company, he also worked on behalf of Megaspeed to divert \"massive quantities\" of US technology involving the development of artificial intelligence (AI) to China. Shao's company, referred to as \"Electronic company-1\" is affiliated with the Chinese military, US attorneys said. It makes \"components used in Chinese radar and missile systems\" alongside its contracted work for Megaspeed. The US technology diverted to China through Shao and Megaspeed included the computer chips manufactured by Nvidia that are broadly required for any company doing AI-related work because of their ability to process huge amounts of data. The two men who Shao worked with, Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang, worked for an American company building computer servers, the US attorneys said. The attorneys did not name the company, only referring to it as \"the US Manufacturer\". However, earlier this year Super Micro Computer Inc. said Liaw was a co-founder of the company, and had been working as a top business development executive while serving on its board of directors. The company also said that Chang was a sales manager based in Taiwan. Liaw, is a US citizen and is currently awaiting trial on the government's charges. Meanwhile, Shao and Chang \"remain fugitives\", US attorneys said. 'We know our customers' Megaspeed became an Nvidia customer in 2023 and ended up purchasing billions of dollars worth of Nvidia chips, according to Huang's recent Congressional testimony. Huang said last week he did not believe Megaspeed had ever diverted Nvidia chips to entities in China. \"We know our customers, and we don't sell to customers who divert, or would divert,\" he said. Also in the hearing, Huang so frequently claimed a lack of knowledge around his business and his extramarital affairs that a lawmaker at one point asked him: \"Do you have a memory disorder?\" US attorneys have now made clear they disagree with Huang's assessment of Megaspeed. They referred to Megaspeed as a company \"that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled SI technology to China\". Agencies within the US government have been directed by President Donald Trump to replace all references to AI with \"SI,\" meaning \"super intelligence,\" his preferred name for the technology. The attorneys also noted in the indictment that Megaspeed maintained \"customers in China\" and actively worked to get them US technology, such as Nvidia's chips. Shao was a primary part of the work on behalf of Megaspeed to get Nvidia chips into China, helping the company finance its purchase of servers and then coordinating their shipment into China, according to the indictment. He first met with Liaw and Chang in 2025 at Supermicro's California headquarters. The men frequently exchanged text messages about how Megaspeed could and eventually did procure 1,000 or more computer servers that it was unable to purchase directly. \"Thank you so much for bringing big business!,\" Liaw texted Shao in April of 2025. Other texts from Liaw to Shao included his request to send \"a picture of the beautiful boss!\" The indictment did not include the photo that was shared, but Liaw's subsequent reply was: \"WOW ... This is the home of the beautiful Megaspeed boss?\" Shao responded: \"Mm-hmm.\" The indictment did not explicitly state the men were referring to Alice Huang, who was for a time the top executive of Megaspeed. Part of the scheme to get Megaspeed Nvidia chips involved the use of \"dummy\" servers that could pass inspections by representativ",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-int-3",
+   "segment": "political",
+   "scope": "international",
+   "lang": "en",
+   "headline": "World on borrowed time with AI safety, Microsoft warns",
+   "outlets": [
+    "BBC Business",
+    "BBC News World"
+   ],
+   "published_npt": "2026-12-08T23:32:05+05:45",
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "World on borrowed time with AI safety, Microsoft warns"
+   ],
+   "words_per_beat": 40,
+   "source": "- Published Microsoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply as soon as 2027. This year has seen concerns about AI rapidly escalate, with fears it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself. The leading AI firms have indicated they favour tighter regulation but US President Donald Trump has dismissed the idea. \"I think if we stay on our current course, if we continue to do too little, then we're increasingly living on some borrowed time,\" Microsoft President Brad Smith told BBC News. \"When we talk to people who work in the labs, they worry that what they're creating for 2027 is even more powerful than what they created for 2026 and it will be even more difficult to control,\" he told BBC Radio 4's World at One. \"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?\" Other examples of harms AI could enable, Smith said, were \"the widescale theft of people's money\" from a small bank with poor cyber-security or a city losing connection to the electricity grid. \"There are lots of things that can go wrong,\" he said. Microsoft has invested heavily in AI, with its Copilot tool widely used by businesses, including the BBC, but the company still receives considerable revenues from its traditional software services and applications. Its spending has not matched the likes of Anthropic – the developer of Claude – or ChatGPT-maker OpenAI, whose entire business models depend on AI. Smith said it was the next stage of development from the most advanced AI labs that he was most concerned about, in particular, what's known as recursive self-improvement, where AI effectively develops itself. Smith said governments needed to carry out what he called \"real evaluation\" of the most advanced AI models. He also called for more controls, including for operators of large data centres so people could be more confident about what their enormous computing power was being used for. Smith also indicated there might be a case for taking some work off the AI companies, citing the historical example of how nuclear technology was developed by government agencies first before being commercialised. \"AI is the opposite,\" he said. \"We have not yet identified certain areas and [said]: 'look, we may need to leave these most dangerous steps into the government space and then only allow commercialisation when we know they're safe.'\" There have been numerous attempts in recent years to galvanise international support for meaningful international regulation of AI. The most recent of these came earlier this month when the King gathered AI leaders at Buckingham Palace and they agreed a set of principles for the safe development of the technology. Prime Minister Andy Burnham has also stated he wants to use the UK's presidency of the G20 in 2027 to make a fresh push for new rules. However, all such attempts are hampered by the fact that the world's two AI superpowers, the US and China, have distanced themselves from meaningful regulation – with Trump citing competition with China as the reason not to engage with the process. \"We're leading China on AI... and, frankly, I want to keep it that way because whoever wins AI, wins,\" he said in September.",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-int-4",
+   "segment": "political",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Messi says he must take future 'year by year' as he seeks to rediscover joy",
+   "outlets": [
+    "Reuters",
+    "The Kathmandu Post"
+   ],
+   "published_npt": "2026-12-08T19:58:43+05:45",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPalhQZlg3cm50UWl1UXlSakRCRkE0TGRlbGVhaGZ5Nmt0VVBrWjhOZWlDMW5aLUxORmM3dWxNQzl5Tkx4MUZ2bk43MzM2Z0VWVGNTSmFPS0JEeFNYdHdsaERtWVRYbVRlUzFxR082MzZlSkJ1QjZaajJVMGNYZVdfWl9VUl9vcUt4Y0xZZFNKZVZEUVpONjBQWU11dXVCTEVsVmcyMjBJeU5QcGhGd2lJMURXWG83alRn?oc=5",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Messi says he must take future ‘year by year’ as he seeks to rediscover joy"
+   ],
+   "words_per_beat": 16,
+   "source": "Messi says he must take future 'year by year' as he seeks to rediscover joy Reuters",
+   "single_beat": true
+  },
+  {
+   "story_id": "pol-int-5",
+   "segment": "political",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Old workloads to be examined before contractors get new contracts",
+   "outlets": [
+    "Onlinekhabar English"
+   ],
+   "published_npt": "2026-12-09T11:52:51+05:45",
+   "url": "https://english.onlinekhabar.com/old-workloads-examined-contractors.html",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 40,
+   "source": "The government has introduced strict legal provisions to stop construction contractors from taking on more contracts than they can handle and leaving development projects stalled for years. The Public Procurement Act has been amended so that a contractor’s real capacity will be assessed only on the ratio of the remaining work on its old contracts, whether held individually or through joint ventures (JVs), to its financial resources, manpower and equipment. Before any construction contractor gets a new contract, the “remaining workload” and “remaining liabilities” of its earlier projects will now have to be assessed. On Tuesday, the government published in the Nepal Gazette the “Ordinance to Amend Some Nepal Acts Relating to Good Governance, Public Procurement and Investment for Investment Facilitation and Infrastructure Development, 2083”. The ordinance adds this provision to the Public Procurement Act, 2063. The ordinance was promulgated by the President under Article 114(1) of the Constitution and came into effect immediately. “Real capacity” to be checked on five grounds The amended law adds a new Sub-section (2C) to Section 10. It makes the “real capacity” of a bidder to complete the proposed work the main basis for determining its technical and financial capacity for construction contracts. Under the new provision, bid evaluation must consider the remaining workload of other construction contracts the bidder is currently handling, based on their share of responsibility, as well as the financial resources available to them. The availability of key technical manpower and construction equipment needed for the project will be assessed, along with the bidder’s real capacity to complete the proposed work. The liabilities of JVs will also be counted. In the past, big contractors would form JVs with other companies and secure dozens of contracts without doing the work. Now, the law requires that the “remaining liabilities” arising from all contracts a bidder is carrying out, either individually or as a JV member, be counted in proportion to its share of responsibility. The ordinance also replaces the phrase “large and complex as determined by the Public Procurement Monitoring Office” in Section 10(2B) and Section 12(1) with “large or complex as prescribed”. In addition, it amends Clause (Dha-1) of Section 13(2) to require bidders to furnish a performance security equal to 5 percent of the amount they quote. Citing investment facilitation and infrastructure development, the government has used the ordinance to amend four laws at once. Besides the Public Procurement Act, these are the Administrative Procedure (Regulation) Act, 2013, the Public-Private Partnership and Investment Act, 2075, and the Good Governance (Management and Operation) Act, 2064.",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-1",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "प्रधानमन्त्री शाहद्वारा नेपाल पूर्वाधार सम्मेलन २०२६ उद्घाटन",
+   "outlets": [
+    "Khabarhub",
+    "News of Nepal",
+    "Ratopati"
+   ],
+   "published_npt": "2026-12-09T11:48:06+05:45",
+   "url": "https://newsofnepal.com/2026/12/09/798615/",
+   "official": false,
+   "single_source": false,
+   "velocity": 3,
+   "related": [
+    "पूर्वाधार सम्मेलन सुरु, प्रधानमन्त्री शाहबाट उद्घाटन",
+    "प्रधानमन्त्री शाहद्वारा पूर्वाधार सम्मेलन उद्घाटन"
+   ],
+   "words_per_beat": 40,
+   "source": "काठमाडौँ । प्रधानमन्त्री वालेन्द्र शाहले नेपाल पूर्वाधार सम्मेलन २०२६ को उद्घाटन गरेका छन् । राजधानीमा आयोजित विशेष समारोहमा बिरुवामा जल सेचन गर्दै प्रधानमन्त्री शाहले सम्मेलनको शुभारम्भ गरेका हुन् । पूर्वाधार विकास मन्त्रालय, नेपाल उद्योग परिसङ्घ र नेपाल निर्माण व्यवसायी महासङ्घको आयोजनामा सुरु भएको सम्मेलन शुक्रबारसम्म सञ्चालन हुनेछ । सम्मेलनमा भारतका सडक, यातायात तथा राजमार्गमन्त्री नितिन गडकरीले प्रमुख अतिथिका रूपमा सम्बोधन गरेका छन् । सम्मेलनमा विभिन्न ४७ वटा पूर्वाधार परियोजना प्रदर्शनी तथा प्रस्तुतिका लागि राखिएका छन् । सम्मेलनको सहआयोजकमा लगानी बोर्डको कार्यालय, नेपाल उद्योग वाणिज्य महासङ्घ, नेपाल चेम्बर अफ कमर्स र नेपाली युवा व्यवसायी समुदाय रहेका छन् । तपाईंको विचार लेख्नुहोस्",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-2",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "पूर्वाधार निर्माण र आर्थिक विकासका लागि व्यापक सुधार गर्छौँ : प्रधानमन्त्री शाह",
+   "outlets": [
+    "Khabarhub",
+    "Ratopati"
+   ],
+   "published_npt": "2026-12-09T11:56:38+05:45",
+   "url": "https://khabarhub.com/2026/09/1056044/",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "पूर्वाधार निर्माण र आर्थिक विकासका लागि व्यापक सुधार गर्छौँ : प्रधानमन्त्री शाह"
+   ],
+   "words_per_beat": 40,
+   "source": "काठमाडौँ– प्रधानमन्त्री वालेन्द्र शाहले पूर्वाधार विकास र आर्थिक समृद्धिका लागि शासन व्यवस्था, कानुन तथा संस्थागत संरचनामा व्यापक सुधार गर्ने बताएका छन् । बुधबार आयोजित नेपाल पूर्वाधार सम्मेलनमा उनले नेपाललाई यस क्षेत्रकै सबैभन्दा लगानीमैत्री मुलुक बनाउने तथा स्वदेशी र विदेशी निजी लगानीको संरक्षण गर्दै आर्थिक विकासलाई गति दिने बताए । पूर्वाधार विकासको मुख्य उद्देश्य नागरिक र बजारबीचको दूरी तथा लागत घटाउनु, प्रतिस्पर्धी र आर्थिक रूपमा सम्भाव्य पूर्वाधार निर्माण गर्नु तथा पुस्तौँसम्म टिक्ने सम्पत्ति सिर्जना गर्नु रहेको उनको भनाइ थियो। विकासका नाममा नेपालको ऐतिहासिक तथा सांस्कृतिक सम्पदालाई त्याग्नुपर्ने अवस्था नरहेको उल्लेख गर्दै उनले विगतमा गुमेको समयको क्षतिपूर्ति गर्न भविष्यलाई केन्द्रमा राखेर पूर्वाधार योजना बनाउनुपर्नेमा जोड दिए । वर्तमान सरकारले प्राप्त गरेको ऐतिहासिक जनादेशले शासन प्रणाली, कानुन र संस्थाहरूमा व्यापक परिवर्तन गर्ने अवसर दिएको उल्लेख गर्दै प्रधानमन्त्री शाहले भ्रष्टाचार, बिचौलियापन, संरक्षणवाद र पहुँचका आधारमा लाभ लिने प्रवृत्तिको अन्त्य गरी सार्वजनिक इमानदारी र क्षमतामा आधारित नयाँ आर्थिक वातावरण निर्माण गरिने बताए । उनले सरकारले यही साता संसद्का करिब ३१ वटा ऐन संशोधन गर्ने उद्देश्यसहितको एकीकृत विधेयक मन्त्रिपरिषद्बाट स्वीकृत गरेको जानकारी दिए । छोटो अवधिमै व्यापक कानुनी सुधार अघि बढाउने सरकारको प्रतिबद्धताको यो महत्त्वपूर्ण सङ्केत भएको उनको भनाइ थियो। उक्त विधेयकमा वातावरण तथा ऊर्जा, सार्वजनिक खरिद, जग्गाको हदबन्दी, वित्तीय संस्था तथा प्रत्यक्ष वैदेशिक लगानी (एफडिआई), श्रम तथा सामाजिक सुरक्षा र विकास आयोजना कार्यान्वयनलाई तीव्रता दिन आवश्यक नयाँ संस्थागत व्यवस्थासम्बन्धी विषय समेटिएको उनले जानकारी दिए । सरकारले विकासका लागि योगदान गर्न सक्ने महत्त्वपूर्ण पक्ष सुनिश्चितता सिर्जना गर्नु रहेको उल्लेख गर्दै उनले किसानले सिँचाइ गर्नुपर्ने समयमा पानी, उद्योगीले आवश्यक समयमा विद्युत् र व्यवसायीले आफ्ना वस्तु समयमै बजार पुर्‍याउन सक्ने अवस्था सुनिश्चित गरिने बताए। लगानीकर्ताले सम्झौताअनुसार प्रतिफल र कानुनी संरक्षण पाउने वातावरण पनि निर्माण गरिने उनको भनाइ थियो। “गुणस्तरीय पूर्वाधारले भौतिक सुनिश्चितता सिर्जना गर्छ भने सुशासनले संस्थागत प्रत्याभूति दिन्छ”, उनले भने, “सरकार यसप्रति पूर्ण प्रतिबद्ध छ।” विकास पूर्वाधारलाई आर्थिक रूपमा लाभदायक बनाउनुका साथै विपद् प्रतिरोधीसमेत बनाउनुपर्नेमा प्रधानमन्त्री शाहले जोड दिए । गत सेप्टेम्बरमा संयुक्त राष्ट्रसङ्घमा सम्बोधन गर्दा आफूले विपद् र प्राकृतिक प्रकोपले केही मिनेटमै वर्षौँको विकास उपलब्धि नष्ट गर्न सक्ने विषय उठाएको स्मरण गर्दै उनले प्रत्येक विपद्पछि उही पूर्वाधार पुनर्निर्माण गरिरहने अवस्था मुलुकले धान्न नसक्ने बताए । ‘हामीले प्रत्येक विपद्पछि उही पूर्वाधार पुनर्निर्माण गर्न लगानी गरिरहन सक्दैनौँ। त्यसैले विकास आर्थिक रूपमा उपयोगी हुनुका साथै विपद् प्रतिरोधी पनि हुनुपर्छ’, उनले भने । प्रधानमन्त्री शाहले नेपाललाई दक्षिण एसियाकै सबैभन्दा व्यवसायमैत्री सरकार भएको मुलुक बनाउने प्रतिबद्धता व्यक्त गर्दै लगानीका लागि ढोका खोल्ने मात्र नभई निजी लगानीको सम्मान, संरक्षण र सुरक्षा पनि गरिने बताए । सरकारले वित्तीय तथा प्रशासनिक अवरोध क्रमशः न्यूनीकरण गर्ने उल्लेख गर्दै उनले समावेशी लोकतान्त्रिक व्यवस्थाभित्र निजी क्षेत्रको प्रभावकारी भूमिका, आवश्यक सार्वजनिक लगानी र सार्वजनिक–निजी साझेदारीमार्फत विकासलाई अघि बढाइने बताए । उनले स्वदेशी तथा विदेशी लगानीकर्ता र विश्वभर रहेका नेपाली समुदायलाई नेपालमा लगानी गर्न आह्वान गर्दै पुँजीसँगै प्रविधि, सीप र बजार सञ्जालसमेत भित्र्याउन आग्रह गरे । विगतमा राजनीतिक अस्थिरताका कारण लगानीकर्ताले समस्या भोग्नुपरेको स्वीकार गर्दै प्रधानमन्त्री शाहले आगामी दिनमा राजनीतिक स्थिरता र नीतिगत पूर्वानुमानयोग्यता कायम रहने विश्वास व्यक्त गरे । ‘अघिल्लो पुस्ताका लगानीकर्ताहरू राजनीतिक अस्थिरताबाट आजित भएका थिए। तर, आगामी दिनमा नेपालको राजनीति स्थिरता र पूर्वानुमानयोग्यतातर्फ अघि बढेको छ’, उनले भने । प्रधानमन्त्री शाहले पूर्वाधार विकासका लागि सुधारको नयाँ चरण सुरु गर्न सहयोग गर्ने भौतिक पूर्वाधार मन्त्रालय, मन्त्रिपरिषद्का सदस्यहरू, नेपाल उद्योग परिसङ्घ (सिएनआई), निजी क्षेत्रका साझेदार तथा विकास साझेदार संस्थाहरूलाई धन्यवाद दिए । सम्मेलनमा सहभागी स्वदेशी तथा विदेशी लगानीकर्ता र विज्ञहरूबाट प्राप्त सुझावले नेपालको पूर्वाधार तथा आर्थिक विकासको दिशालाई अझ स्पष्ट पार्ने विश्वास उनले व्यक्त गरे । रासस प्रतिक्रिया",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-3",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Nepal can become a $100 billion economy by 2033 with reforms and investment, says CNI president",
+   "outlets": [
+    "OnlineKhabar English News",
+    "Onlinekhabar English"
+   ],
+   "published_npt": "2026-12-09T10:54:56+05:45",
+   "url": "https://english.onlinekhabar.com/reforms-investment-cni-nepal-economy.html",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Nepal can become a $100 billion economy by 2033 with reforms and investment, says CNI president"
+   ],
+   "words_per_beat": 40,
+   "source": "Kathmandu, December 9 Nepal can grow into a $100 billion economy by 2033 if it undertakes appropriate policy reforms, attracts sufficient investment and increases productivity, Confederation of Nepalese Industries (CNI) President Birendra Raj Pandey has said. Speaking at the opening ceremony of the Nepal Infrastructure Summit 2026, Pandey said Nepal’s economy, currently estimated at around $44 billion, would need to grow at an annual rate of 6 per cent or higher, up from the current rate of around 4 per cent, to reach the $100 billion target. He said the CNI, in collaboration with the Office of the Investment Board Nepal, had conducted a detailed study and prepared an economic roadmap for achieving the target. The roadmap is scheduled to be unveiled by the prime minister during the summit. According to Pandey, Nepal has the potential to become a $100 billion economy, but realising that potential will require investment in infrastructure, policy reforms and effective implementation. Recalling the first Nepal Infrastructure Summit, held in 2014, Pandey said India’s Union Minister for Road Transport and Highways, Nitin Gadkari, had attended as a special guest. He said Gadkari’s message at the time—that a country must envision its own future and take the initiative to realise it—remained relevant today. Pandey said Nepal’s progress in the energy sector demonstrated the country’s potential. In 2014, Nepal was using only a small portion of its hydropower potential, while industries largely depended on diesel. The country has since emerged as a producer and exporter of electricity, he said. Policy stability and legal reforms key to attracting investment Pandey said policy stability, a sound legal framework and the capacity to implement decisions were essential to attracting investment. Many of Nepal’s laws are outdated, while others contradict one another. Complex administrative procedures have also discouraged investment, he said. He noted that the government had accelerated the process of amending nearly five dozen laws in consultation with the private sector. “In the past, we used to visit ministries with problems. Now, we sit at the same table to find solutions,” he said. “We collected the problems faced by industrialists and businesspeople and provided suggestions, clause by clause. The government listened, held discussions and moved forward with many of them.” Pandey thanked the government for prioritising issues that the private sector had been raising at infrastructure summits for the past 12 years, including the need for a project bank, greater investment in infrastructure and legal reforms. He stressed that cooperation between the government and the private sector should continue beyond the summit and produce tangible results. Around 45 projects showcase investment potential of up to $20 billion Pandey said around 45 projects from the energy, road, tunnel, airport, industrial park, information technology and tourism sectors were being presented to investors at the summit. The projects have an estimated investment potential of $18 billion to $20 billion, he said. He said the objective was not simply to seek investment, but also to identify suitable financing models for each project, understand investors’ actual interests and connect the government’s legal and policy reforms with investors’ practical expectations. Some memorandums of understanding and letters of intent related to investment in projects are also expected to be signed during the summit, he added. Pandey said Nepal had considerable potential in hydropower, tourism, agriculture, industry and information technology, and reaffirmed the private sector’s commitment to welcoming domestic and foreign investment and expanding partnerships. Rasuwa disaster highlights infrastructure risks Pandey said floods and landslides in Rasuwa this year had once again exposed the vulnerabilities of Nepal’s infrastructure and the serious economic consequences such disasters could cause. He stressed that roads, bridges, energy projects and urban infrastructure must be built with climate change and natural disaster risks in mind. Referring to this year’s summit theme, “Building Infrastructure for a Resilient Future”, Pandey said the quality and sustainability of infrastructure should receive as much attention as the scale of investment. “Resilient infrastructure is not just about safety. It is also connected to returns on investment and the long-term benefits of projects,” he ",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-4",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Nepal Infrastructure Summit to Showcase 47 Projects for Investment",
+   "outlets": [
+    "Ratopati",
+    "myRepublica"
+   ],
+   "published_npt": "2026-12-09T09:16:25+05:45",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTnNjVWNEclNIenJyaWVoOHE1THVVajd1R2FPWE5tTnhNWVkyc1R2Z2JDZ29QcXFpOWNXMVREM2wyLXhNS3U1RDk3bWczeENDMndNTTZLZjhxeFU3NzJMQVpHYUtyYU9FOWloQThHakNOUnh1V01NeXMyWkQzNXpPVndNNmxMTms2clhlYUtwX25USlB3UjdjTzNZdUdiYXlxVVUxUGx2UG9JX3dRaTNfNnZET3NVS0pPbXhLLUlQcHVyb0dEV1Rj?oc=5",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Nepal to showcase 45 investment-ready projects worth $25 billion at infrastructure summit"
+   ],
+   "words_per_beat": 15,
+   "source": "Nepal Infrastructure Summit to Showcase 47 Projects for Investment Ratopati",
+   "single_beat": true
+  },
+  {
+   "story_id": "eco-nat-5",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "en",
+   "headline": "International Anti-Corruption Day being observed today",
+   "outlets": [
+    "Khabarhub English",
+    "Nepalnews.com"
+   ],
+   "published_npt": "2026-12-09T07:28:47+05:45",
+   "url": "https://english.khabarhub.com/2026/09/578527/",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "International Anti-Corruption Day being observed today"
+   ],
+   "words_per_beat": 40,
+   "source": "KATHMANDU: International Anti-Corruption Day is being observed across the world with various awareness programmes highlighting the need to prevent and combat corruption. The United Nations has emphasised the importance of national and international cooperation in tackling corruption, warning that it facilitates organised crime and undermines good governance, economic development and the rule of law. The United Nations General Assembly adopted the United Nations Convention against Corruption on October 31, 2003, and designated December 9 as International Anti-Corruption Day. The day aims to raise awareness about the causes and consequences of corruption and highlight the role of the convention in preventing and combating the problem. The convention entered into force in December 2005 and has been ratified by 193 countries. The 2026–2027 campaign for International Anti-Corruption Day focuses on the theme ‘Exposing the link between corruption and crime’. According to the UN, corrupt financial systems and money-laundering networks enable criminals to conceal, launder and reinvest proceeds from illegal activities, allowing criminal groups to profit while evading legal consequences. The campaign calls on governments and partner organisations to identify links between corruption and related crimes and trace illicit financial transactions. It also highlights the need to strengthen financial transparency and accountability, enhance international cooperation and improve governments’ capacity to detect and prevent illicit financial flows. The United Nations has warned that corruption weakens democratic institutions, obstructs economic development and undermines political stability. It also damages public institutions and citizens’ trust by distorting electoral processes, weakening the rule of law and encouraging bribery. Comment",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-int-1",
+   "segment": "economical",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
+   "outlets": [
+    "Reuters"
+   ],
+   "published_npt": "2026-12-09T10:21:02+05:45",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 15,
+   "source": "Oil prices inch up amid shipping risks, even as US crude stocks rise Reuters",
+   "single_beat": true
+  },
+  {
+   "story_id": "eco-int-2",
+   "segment": "economical",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Hydropower plant dispute halts bridge building",
+   "outlets": [
+    "The Rising Nepal"
+   ],
+   "published_npt": "2026-12-09T10:07:06+05:45",
+   "url": "https://risingnepaldaily.com/news/89553",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 40,
+   "source": "By Sher Bahadur Sarki,Bajura, Dec. 9: The construction of a motorable bridge over the Karnali River at Wai-Bandhu in Swamikartik Khapar Rural Municipality of Bajura district has been halted following a dispute over the proposed 1,902 MW Mugu Karnali Reservoir-based Hydropower Project. The project, which has identified Pilichaur in neighbouring Jagannath Rural Municipality as its main base, has objected to the bridge construction, claiming that the proposed bridge could damage its dam. The suspension of construction has disappointed local residents, who have long been waiting for a permanent bridge over the Karnali River. They said crossing the river has remained a major challenge for generations and that a bridge is more urgently needed than electricity. Swamikartik Khapar Rural Municipality lies on the left bank of the Karnali River, while Jagannath Rural Municipality is situated on the right bank. All settlements in Jagannath are connected to rural roads as well as the Karnali Corridor. However, Swamikartik Khapar remains disconnected from major road networks, including the Sanphe-Martadi, Martadi-Kolti and Karnali Corridor roads. In the absence of a permanent bridge over the river, the rural municipality has remained cut off from direct access to the highway network for years. As a result, residents have continued to face transportation difficulties across the Karnali River for generations. They said that despite repeated promises, neither a bridge has been built nor have their problems been resolved. The lack of a bridge has also made it difficult for farmers to transport locally produced fruits, vegetables and other agricultural products to markets. Swamikartik Khapar is one of the major apple-producing rural municipalities in the district. Farmers produce apples worth more than Rs. 20-30 million annually. However, without a bridge over the Karnali River, they are unable to take their produce to the market on time. Local residents also complain that political parties have repeatedly promised to build a permanent bridge over the Karnali River during election campaigns to win voters' support. However, they say, the issue is forgotten once the elections are over. While other parts of the district have gradually gained access to road networks through the Sanphe-Martadi, Martadi-Kolti and Karnali Corridor roads, Swamikartik Khapar, across the Karnali River, has remained disconnected from the highway network for generations. During the rainy season, residents are forced to rely on horses and mules to transport daily essentials. \"We live near the Kalikot border. In the absence of a bridge over the Karnali River, just as our forefathers depended on porters, horses and mules to transport daily necessities, we are still forced to do the same,\" said Panu Karki, a resident of Swamikartik Khapar Rural Municipality-1. He said that although rural roads had recently been extended to settlements, vehicles could operate on them during winter with the help of a ferry. However, vehicles stop operating during the monsoon, making it extremely difficult for residents to transport locally produced vegetables and fruits to markets, Karki said. According to the rural municipality, roads have been extended to all settlements, and a ferry service is operated across the Karnali River during the winter. With the help of the ferry, vehicles can reach all five wards during the dry season. However, the ferry cannot operate during the monsoon because of the high water level in the Karnali River. As a result, vehicles operating in the area have to stop at Pilichaur. The rural municipality does not have sufficient funds to construct a bridge over the river. The lack of financial resources has made bridge construction difficult, leaving residents struggling to transport essential goods during the rainy season. According to the rural municipality, Swamikartik Khapar was formed by merging the former VDCs of Jukot, Wai-Bandhu and Sappata. The five wards of the rural municipality had a total population of 12,576 in 2,362 households, according to the 2021 national census. Meanwhile, Rabi Shah, information officer at the Bridge Division Office in Mahendranagar, said a contract worth Rs. 125.82 million had been signed with Mahadev Khimti Anjana JV of Dhangadhi on March 25, 2021, for the construction of a bridge over the Karnali River at Wai-Bandhu. \"The contractor had started preparing to begin construction. However, the work was halted after concerns eme",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-int-3",
+   "segment": "economical",
+   "scope": "international",
+   "lang": "en",
+   "headline": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+   "outlets": [
+    "Reuters"
+   ],
+   "published_npt": "2026-12-09T09:58:54+05:45",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 15,
+   "source": "India allows refiners to use Chinese ships for Gulf oil, gas imports Reuters",
+   "single_beat": true
+  },
+  {
+   "story_id": "eco-int-4",
+   "segment": "economical",
+   "scope": "international",
+   "lang": "en",
+   "headline": "NATO's Rutte retains 'every trust' in Trump after troop threat over US budget",
+   "outlets": [
+    "Reuters"
+   ],
+   "published_npt": "2026-12-09T01:18:43+05:45",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3VsNF9qSDlITzF1VWwyOXJTdVJXbU93cHR4QWJxU2lGYlNDWW9neldqWU9Zb0ZUVXhxWEp3aDJsaTdfS3RPWlhkcjVGNm9tT21UYTBCVWlUZ2Z3UU1waDY1bzFCaUQxbTlmUFY3SVlKNzdDWkk4WHg2TGx1Zl90MjA4ZUhXSk5FQzdCODVmV2RWQUpBS251anBTUUV3M0V0X1FlWHR4QjFyMFh6MUN1S3BOM2xjTVpkaUloVUo2ZjlFTUJqUlNTYlJnZm5sT2FKZ3c?oc=5",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 15,
+   "source": "NATO's Rutte retains 'every trust' in Trump after troop threat over US budget Reuters",
+   "single_beat": true
+  },
+  {
+   "story_id": "eco-int-5",
+   "segment": "economical",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Australia's Canva unveils 'anti-slop' AI model, eyes return to growth and IPO",
+   "outlets": [
+    "Reuters"
+   ],
+   "published_npt": "2026-12-08T23:47:54+05:45",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQjc5QjNzX1Z0cDNmREtPa3FNQU1KaF9RSVhqSzAxQURUUUFVc19YSHhIc2Z3RHVvY05BRWVrVFpXZ2I0SkZUSFV0TkRKRXAzMFBXN0VONGI0azZLd05MM3JmWmt3akJfOXFEcHc5MENWTHVJaTN2MTBXWkY1YnV2ZU5qRlM0TlNvVFNoYWNsN1pvYXNOV2pYTEwzXzQxSUltVmlsUXZYb2VLdXdYRm9LYnZXTEJwUHNadzRZ?oc=5",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 15,
+   "source": "Australia's Canva unveils 'anti-slop' AI model, eyes return to growth and IPO Reuters",
+   "single_beat": true
+  },
+  {
+   "story_id": "fin-nat-1",
+   "segment": "financial",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Gold price rises by Rs 700 per tola, silver falls",
+   "outlets": [
+    "Onlinekhabar English",
+    "ShareSansar"
+   ],
+   "published_npt": "2026-12-09T10:55:09+05:45",
+   "url": "https://english.onlinekhabar.com/gold-price-rises-by-rs-700.html",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Gold Price Rises by Rs. 700 in Tola; Silver Down by 10"
+   ],
+   "words_per_beat": 40,
+   "source": "Kathmandu, December 9 The price of gold rose on Wednesday, while silver fell. According to the Federation of Nepal Gold and Silver Dealers’ Association, gold went up by Rs 700 per tola. Gold, which traded at Rs 254,600 per tola the previous day, is now priced at Rs 255,300. The metal reached its all-time high of Rs 339,300 per tola on Magh 15 last year. Silver fell by Rs 10 per tola today. It dropped to Rs 3,325 from Rs 3,335 the previous day.",
+   "single_beat": false
+  },
+  {
+   "story_id": "fin-nat-2",
+   "segment": "financial",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "नबिल सेक्युरिङ हेल्थ एन्ड एम्पावरमेन्ट परियोजना शुभारम्भ, ३५२ विद्यालयका १ लाख ७० हजार किशोरी लाभान्वित",
+   "outlets": [
+    "Khabarhub"
+   ],
+   "published_npt": "2026-12-09T11:43:22+05:45",
+   "url": "https://khabarhub.com/2026/09/1056213/",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 40,
+   "source": "काठमाडौँ– नबिल बैंक लिमिटेडको नबिल सेक्युरिङ हेल्थ एन्ड एम्पावरमेन्ट परियोजनामार्फत सातै प्रदेशका ३५२ सरकारी तथा सामुदायिक विद्यालयमा अध्ययनरत करिब एक लाख ७० हजार किशोरी लाभान्वित भएका छन् । हरेक वर्ष डिसेम्बर ८ मा मनाइने अन्तर्राष्ट्रिय मर्यादित महिनावारी दिवसका अवसरमा बैंकले यस परियोजनाको मंगलबार औपचारिक शुभारम्भ गरेको हो । किशोरीहरूको महिनावारी स्वास्थ्य, मर्यादा र समान शैक्षिक अवसर सुनिश्चित गर्ने उद्देश्यले सञ्चालन गरिएको यस परियोजना विशेषगरी आर्थिक रूपमा विपन्न, अति विपन्न तथा सीमान्तकृत समुदायका किशोरीहरूको स्वास्थ्य र शैक्षिक अवसर प्रवर्द्धनमा केन्द्रित रहेको बैंकले जनाएको छ । बैंकले संस्थागत सामाजिक उत्तरदायित्वअन्तर्गत सञ्चालन गरेको यस परियोजनाले विद्यालयमा अध्ययनरत किशोरीहरूले महिनावारीका क्रममा सामना गर्नुपर्ने चुनौतीलाई सम्बोधन गर्ने लक्ष्य राखेको छ । विद्यालयमै स्यानिटरी प्याडको सहज पहुँच सुनिश्चित गर्दै महिनावारीका कारण शिक्षा, आत्मविश्वास तथा विद्यालयका अन्य गतिविधिमा सहभागिता जनाउन अवरोध नआओस् भन्ने उद्देश्यले सुरक्षित, समावेशी तथा किशोरीमैत्री शैक्षिक वातावरण निर्माण गर्नु परियोजनाको मुख्य लक्ष्य हो । महिनावारी स्वच्छताका लागि आवश्यक सामग्रीमा पहुँच किशोरीहरूको स्वास्थ्य, मर्यादा र शैक्षिक निरन्तरतासँग प्रत्यक्ष जोडिएको विषय हो। यसलाई ध्यानमा राख्दै यस परियोजनामार्फत विद्यालय समयमा आवश्यक परेको अवस्थामा किशोरीहरूले सहज, सुरक्षित र गोप्य रूपमा स्यानिटरी प्याड प्राप्त गर्न सक्ने व्यवस्था गरिएको बैंकले जनाएको छ। विद्यालय परिसरमै स्यानिटरी प्याड उपलब्ध हुँदा किशोरीहरूको असहजता र संकोच कम हुनुका साथै उनीहरूलाई पठनपाठन तथा अतिरिक्त क्रियाकलापमा आत्मविश्वासका साथ सहभागी हुन सहयोग पुग्ने बैंकले अपेक्षा गरेको छ। परियोजना दुई चरणमा कार्यान्वयन गरिएको हो। पहिलो चरणअन्तर्गत आर्थिक वर्ष २०८१/८२ मा बैंकले देशका सातै प्रदेशका १०४ सरकारी तथा सामुदायिक विद्यालयमा स्यानिटरी प्याड भेन्डिङ मेसिन स्थापना गरेको थियो। यसबाट करिब ५० हजार किशोरी लाभान्वित भएका थि ए। पहिलो चरणको उपलब्धिपछि बैंकले आर्थिक वर्ष २०८२/८३ मा परियोजनाको दायरा थप विस्तार गरेको थियो । दोस्रो चरणमा थप २४८ विद्यालयमा स्यानिटरी प्याड भेन्डिङ मेसिन स्थापना गरिएको थियो, जसबाट करिब एक लाख २० हजार थप किशोरी लाभान्वित भएका छन्। दुई चरणको कार्यान्वयनपछि यो परियोजना हालसम्म देशभरका ३५२ सरकारी तथा सामुदायिक विद्यालयमा पुगेको छ। यसबाट करिब एक लाख ७० हजार किशोरीले महिनावारी स्वच्छतासम्बन्धी सामग्रीमा सहज पहुँच प्राप्त गरेका छन्। नबिल बैंकका प्रमुख कार्यकारी अधिकृत मनोजकुमार ज्ञवालीले महिनावारीजस्तो प्राकृतिक प्रक्रियाका कारण कुनै पनि किशोरीले आफ्नो शिक्षा, आत्मविश्वास र मर्यादामा सम्झौता गर्नुपर्ने अवस्था आउन नहुने बताए । ‘यस परियोजनाले महिनावारी स्वच्छतामा पहुँच स्वास्थ्यको विषय मात्र नभई मर्यादा, समानता र शैक्षिक अवसरसँग समेत जोडिएको विषय हो भन्ने हाम्रो विश्वासलाई प्रतिबिम्बित गर्दछ। किशोरीहरूलाई आवश्यक परेको समयमा स्यानिटरी सामग्री उपलब्ध गराएर हामी उनीहरूले आत्मविश्वासका साथ सिक्न, सहभागिता जनाउन र आफ्नो क्षमता विकास गर्न सक्ने वातावरण निर्माणमा योगदान पुर्‍याइरहेका छौँ,’ उनले भने । उनले दैनिक जीवनका साना तर महत्त्वपूर्ण चुनौतीलाई सम्बोधन गर्दा नै अर्थपूर्ण सामाजिक परिवर्तन सम्भव हुने बताए । ‘महिनावारी कुनै पनि किशोरीको शिक्षा, स्वास्थ्य, आत्मविश्वास वा भविष्यका आकाङ्क्षामा बाधक बन्नु हुँदैन। यस परियोजनामार्फत हामी महिनावारी स्वास्थ्यमा मात्र नभई हजारौँ किशोरीहरूको मर्यादा, आत्मविश्वास र सम्भावनामा समेत लगानी गरिरहेका छौँ,’ उनले भने । बैंकका अनुसार स्यानिटरी प्याडमा सहज पहुँच सुनिश्चित गर्नुका साथै परियोजनाले महिनावारीसम्बन्धी सचेतना अभिवृद्धि, सामाजिक लाञ्छना न्यूनीकरण तथा मर्यादित र समावेशी वातावरण निर्माणमा समेत जोड दिएको छ । यसले महिनावारी स्वास्थ्यलाई किशोरीहरूको शारीरिक तथा मनोसामाजिक स्वास्थ्य, शैक्षिक निरन्तरता र सशक्तीकरणको अभिन्न पक्षका रूपमा लिएको छ । प्रतिक्रिया",
+   "single_beat": false
+  },
+  {
+   "story_id": "fin-nat-3",
+   "segment": "financial",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "राष्ट्र बैंकद्वारा ४० अर्बको ऋणपत्र जारी, माग्यो बैंक तथा वित्तीय संस्थासँग प्रस्ताव",
+   "outlets": [
+    "Bizmandu"
+   ],
+   "published_npt": "2026-12-09T11:30:22+05:45",
+   "url": "https://bizmandu.com/content/20261209113022.html",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 40,
+   "source": "काठमाडौं । नेपाल राष्ट्र बैंकले शुक्रबार पुनः ४० अर्बको ऋणपत्र निष्कासन गरेको छ। राष्ट्र बैंकले ‘नेपाल राष्ट्र बैंक ऋणपत्र २०८४ ड’ ऋणपत्र निष्कासन गर्न लागेको हो। सोमबार राष्ट्र बैंकले मंगलबार १ वर्ष अवधिको ३० अर्ब, मंसिर २१ गते ३० अर्ब र १८ गते शुक्रबार पनि ३० अर्बको ऋणपत्र निष्कासन गरेको थियो। ऋणपत्रका लागि बैंक तथा वित्तीय संस्थाहरूले मंगलबार २ बजेभित्र बोलकबोल मार्फत आवेदन दिन सक्ने छन्। ऋणपत्रमा न्यूनतम १० करोड र बढीमा १० करोड रुपैयाँले भाग गर्दा निःशेष भाग जाने गरी कुल आह्वान रकमसम्म बोलकबोल गर्न सकिनेछ।",
+   "single_beat": false
+  },
+  {
+   "story_id": "fin-nat-4",
+   "segment": "financial",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "Australian Shares End Flat; Commonwealth Bank of Australia Appoints Group CFO",
+   "outlets": [
+    "Yahoo Finance Australia"
+   ],
+   "published_npt": "2026-12-09T11:20:00+05:45",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQmdNM0JRV1BzSnVQSFFEVFp6V3VKdldOZVBYQ2JQaEVSeFI5OFdvaXNFYWxaUjQxY2RHSU1uUWtuR0FXcTYzWDY2anhSaktNaVY4cnVLNHNnUDNKcFFweVJ0R1JILXhBb2hkbVNseGJsQllTYXQ0V0ZUdXNEQXBKcmxQTjYzejVPdDc2LWRKU2JPZw?oc=5",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 15,
+   "source": "Australian Shares End Flat; Commonwealth Bank of Australia Appoints Group CFO Yahoo Finance Australia",
+   "single_beat": true
+  },
+  {
+   "story_id": "fin-nat-5",
+   "segment": "financial",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "Bank of Maharashtra Shares Hit 52-Week High After FD Rate Hike",
+   "outlets": [
+    "Equitypandit"
+   ],
+   "published_npt": "2026-12-09T11:15:56+05:45",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUU5MWpZRDZPNk04MjJ2T0tmSWZfYW1XamhnQlVHYXUtQndwOVhodGgxeUNQOWhRNVZVRmFxYjFYTExEZXRTSzRRWHBvbVhtZVBSdXN6TVYwQUZjWXpRYWhwUm1uVFJNQW5GcGd0YUw3ZmdGMTBzT2NFenhOMFZ5eGxnYmpRUVdTLW83QU5WSTVnT083VW80?oc=5",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 15,
+   "source": "Bank of Maharashtra Shares Hit 52-Week High After FD Rate Hike Equitypandit",
+   "single_beat": true
+  },
+  {
+   "story_id": "fin-int-1",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented",
+   "outlets": [
+    "Investing.com stock market news",
+    "Reuters"
+   ],
+   "published_npt": "2026-12-09T11:39:18+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/instant-view-tesla-spacex-end-merger-talks-5070793",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Tesla, SpaceX slam brakes on merger talks; Elon Musk's AI plans dented"
+   ],
+   "words_per_beat": 15,
+   "source": "Tesla, SpaceX slam brakes on merger talks; Elon Musk’s AI plans dented",
+   "single_beat": true
+  },
+  {
+   "story_id": "fin-int-2",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+   "outlets": [
+    "Investing.com stock market news",
+    "Reuters"
+   ],
+   "published_npt": "2026-12-09T11:21:15+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China"
+   ],
+   "words_per_beat": 15,
+   "source": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+   "single_beat": true
+  },
+  {
+   "story_id": "fin-int-3",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Olam Group sells Arise P&L stake for up to $185 mln",
+   "outlets": [
+    "Investing.com stock market news"
+   ],
+   "published_npt": "2026-12-09T11:31:04+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/olam-group-sells-arise-pl-stake-for-up-to-185-mln-93CH-5075416",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 15,
+   "source": "Olam Group sells Arise P&L stake for up to $185 mln",
+   "single_beat": true
+  },
+  {
+   "story_id": "fin-int-4",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.56%",
+   "outlets": [
+    "Investing.com stock market news"
+   ],
+   "published_npt": "2026-12-09T11:15:05+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-056-5075403",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 15,
+   "source": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.56%",
+   "single_beat": true
+  },
+  {
+   "story_id": "fin-int-5",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Why is F&F Holdings stock surging today?",
+   "outlets": [
+    "Investing.com stock market news"
+   ],
+   "published_npt": "2026-12-09T10:59:48+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-ff-holdings-stock-surging-today-93CH-5075391",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 15,
+   "source": "Why is F&F Holdings stock surging today?",
+   "single_beat": true
+  },
+  {
+   "story_id": "spo-nat-1",
+   "segment": "sports",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Nepal to face India in FIBA Women’s Asia Cup SABA Qualifiers final",
+   "outlets": [
+    "OnlineKhabar English News",
+    "Onlinekhabar English"
+   ],
+   "published_npt": "2026-12-09T11:13:29+05:45",
+   "url": "https://english.onlinekhabar.com/nepal-to-face-india-saba-final.html",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Nepal to face India in FIBA Women’s Asia Cup SABA Qualifiers final"
+   ],
+   "words_per_beat": 40,
+   "source": "Kathmandu, December 9 Nepal will play India today for the title at the FIBA Women’s Asia Cup 2027 Division II SABA Qualifiers, being held in India. The match will begin at 5:45 pm Nepal time at the Jawaharlal Nehru Indoor Court in Chennai. India and Nepal finished in the top two of the four-nation tournament to reach the final. India topped the table unbeaten after winning all three of its matches, while Nepal finished second. Nepal secured its place in the final with a thrilling overtime win over Sri Lanka in the last league match. With two wins and one defeat, Nepal finished second. Nepal lost its opening match to hosts India but beat the Maldives in the second. In the crucial game against Sri Lanka, the score was tied at 59-59 at the end of regulation time. Nepal then won in overtime, outscoring Sri Lanka 7-2. Sri Lanka won one match and lost two. The Maldives lost all three matches and finished with no points.",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-nat-2",
+   "segment": "sports",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "Jahanian Cricket Stadium | Sports Facilities Crisis | Ground Neglect",
+   "outlets": [
+    "Aaj English TV",
+    "Aaj TV"
+   ],
+   "published_npt": "2026-12-08T13:12:07+05:45",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOamdiSEpUWk9XUlBaeDB4ZkV3SnN6MkFnYWExcDVQQUQtbUYzejBXMFR0Mk1SWFVITGxlTU1LNVdSWGVWNlVZMld0WlF3NVZ4YlQ5YkNWT0phTXh2a3BHT1R5WjVnTUt2NHFIbEtwNlA2RmFUN1Uyd1Z4UWd3clRUOXFzRVVoUml1NFowbjZ0S2x1eFh4dDZIMnRxT08tWmpIZ0VtQXFWcDV5azZ3M1hMbA?oc=5",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Jahanian Cricket Stadium | Sports Facilities Crisis | Ground Neglect - Aaj News"
+   ],
+   "words_per_beat": 15,
+   "source": "Jahanian Cricket Stadium | Sports Facilities Crisis | Ground Neglect Aaj English TV",
+   "single_beat": true
+  },
+  {
+   "story_id": "spo-nat-3",
+   "segment": "sports",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "काठमाडौंमा खुल्यो एसिक्सको नेपालको पहिलो एक्सक्लुसिभ स्टोर",
+   "outlets": [
+    "News of Nepal"
+   ],
+   "published_npt": "2026-12-09T11:15:26+05:45",
+   "url": "https://newsofnepal.com/2026/12/09/798598/",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 40,
+   "source": "काठमाडौं । अन्तर्राष्ट्रिय खेलकुद ब्रान्ड एसिक्स (ASICS) ले काठमाडौंको दरबारमार्गस्थित शेर्पा मलमा नेपालको पहिलो एक्सक्लुसिभ स्टोर सञ्चालनमा ल्याएको छ। ROOTS Group को साझेदारीमा खुलेको उक्त स्टोरको उद्घाटनसँगै नेपाली उपभोक्ताले अन्तर्राष्ट्रिय स्तरका खेलकुद तथा रनिङ सुज र अन्य स्पोर्ट्सवेयर सहजै प्राप्त गर्न सक्ने भएका छन्। सन् १९४९ मा जापानको कोबेमा स्थापना भएको एसिक्स रनिङ सुज, खेलकुद विज्ञान, नवीनता र उच्च कार्यक्षमताका लागि विश्वभर परिचित ब्रान्ड हो। कम्पनीले ‘A Sound Mind in a Sound Body’ अर्थात् स्वस्थ शरीरमा स्वस्थ मस्तिष्क भन्ने दर्शनलाई आत्मसात् गर्दै आएको छ। उद्घाटन समारोहमा ROOTS Group का अध्यक्ष सञ्जिब तुलाधरले एसिक्सलाई नेपाल भित्र्याउन पाउँदा खुसी व्यक्त गर्दै नेपाली खेलाडी, धावक तथा फिटनेसप्रेमीलाई विश्वस्तरीय खेलकुद सामग्री र अनुभव उपलब्ध गराउने प्रतिबद्धता जनाए। उनले नेपालमा खेलकुद, फिटनेस र स्वस्थ जीवनशैलीको प्रवर्द्धनमा यस साझेदारीले योगदान पुर्‍याउने विश्वास व्यक्त गरे। नेपालको खुद्रा व्यापार तथा अन्तर्राष्ट्रिय ब्रान्ड वितरण क्षेत्रमा सक्रिय ROOTS Group ले एसिक्ससँगको सहकार्यलाई नेपाली बजारमा खेलकुद संस्कृतिको विकासका लागि महत्वपूर्ण कदमका रूपमा लिएको छ। तपाईंको विचार लेख्नुहोस्",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-nat-4",
+   "segment": "sports",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Record investment in Nepali football: Extreme becomes NFL title sponsor for Rs 960.5 million",
+   "outlets": [
+    "myRepublica"
+   ],
+   "published_npt": "2026-12-09T10:58:15+05:45",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVExZZGlmVXhWSlZHMlFYdEFlUTBFelVrMWxVZFdlNFNTd1VaX3g4LXJKNmx6aU5zTk93eGxOWC1VWXBPSHZxZnRUWUVITkxYbzJJcG1id1dxb0dGSnlrWmh6UVZydWNnbks4eUpyWXNaM2IzdXZ4OU5hUWpYNG5tRWx6S3pwNmNNTndrekowNDRXN2tXQ0RxTmZCMWVhMmNmYW9ORVNmQ3hhYmVEREVFZkJzTnhVdEt5VTlBcDRFUjRTRExXR25RMkhn?oc=5",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 15,
+   "source": "Record investment in Nepali football: Extreme becomes NFL title sponsor for Rs 960.5 million myRepublica",
+   "single_beat": true
+  },
+  {
+   "story_id": "spo-nat-5",
+   "segment": "sports",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "भोटेकोशी-त्रिशूली बाढीमा दर्जनौँ खेलाडी र खेलकुदका पूर्वाधार पनि बगे",
+   "outlets": [
+    "BBC Nepali"
+   ],
+   "published_npt": "2026-12-09T10:54:33+05:45",
+   "url": "https://www.bbc.com/nepali/articles/cmvg21r6k975o?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "related": [],
+   "words_per_beat": 40,
+   "source": "भोटेकोशी-त्रिशूली बाढीमा दर्जनौँ खेलाडी र खेलकुदका पूर्वाधार पनि बगे - Author, निरञ्जन राजवंशी - Role, काठमाण्डू - Published - पढ्ने समय: ४ मिनेट जुडो खेलाडी तथा प्रशिक्षक सञ्जित डङ्गोल नेपाल प्रहरीको स्थायी जागिर छाडेर नुवाकोटस्थित आफ्नै गाउँ बेत्रावती फर्केका थिए। उनी आफ्नो एकमात्र उद्देश्य आफ्नै गाउँमा बसेर जुडो खेलाडी उत्पादन गर्नु रहेको बताउने गर्थे। एक वर्षअगाडि मात्र जापानको एउटा कम्पनीले बेत्रावती बजारमा जुडोको कभर्ड हल निर्माण गरिदिएको थियो। त्यहाँ ७० जनाभन्दा बढी सक्रिय खेलाडीहरू प्रशिक्षणरत थिए। तर भदौ १० को बाढीले सबै सपना केही मिनेटमै बगाइदियो। भोटेकोशी- त्रिशूली बाढीको चपेटामा परी बेत्रावतीको जुडोको कभर्ड हल र खेलाडीहरूलाई बगायो। तीमध्ये १२ जनाको शव भेटियो भने अझै थुप्रै खेलाडी बेपत्ता छन्। उक्त बाढीका कारण रसुवा, नुवाकोट, धादिङमा विभिन्न विधाका खेलाडीहरू परे भने खेलकुदका पूर्वाधारहरूमा पनि गहिरो क्षति पुगेको छ। उक्त विपत्तिमा जोगिएका खेलाडीहरूको स्थिति पनि नाजुक अवस्थामा छ। बाढी गएको तीन महिना बितिसक्दा पनि न त तिनीहरूले पुन: खेल्ने ठाउँ पाएका छन् न त खेल्ने वातावरण नै छ। कति खेलाडी प्रभावित भए? रसुवाको स्याफ्रुबेँसीदेखि नुवाकोटको बेलकोट, केउरिनीसम्मका खेलाडीहरू अहिले खेल्नबाट वञ्चित भएको देखिन्छ। तेक्वान्दोतर्फ सक्रिय रहेका झन्डै १,१५० खेलाडीमध्ये ६७ जना बेपत्ता भएका छन् भने १५ जनाको शवको पहिचान भइसकेको अधिकारीहरूले बताएका छन्। उनीहरूका अनुसार जुडोका १२ जनाको मृत्यु भएको छ भने ६० जनाभन्दा बढी हराइरहेका छन्। अन्य खेलका खेलाडीहरू पनि बाढीले प्रभावित भएका छन्। कसैले घर परिवार त कतिले रोजगारी गुमाएका छन्। पीडित खेलाडीहरूमा करातेका ११०, भलिबलका ४४, फुटबलका २२२, क्रिकेटका १२५, एथ्लेटिक्सका १६३, टेबलटेनिसका १७, ब्याड्मिन्टनका ६४ र उशुका २३ जना रहेको नुवाकोट जिल्ला खेलकुद विकास समितिले जनाएको छ। 'वर्ल्ड जुडो डे'का बेला मृतक १२ जना खेलाडीहरूको नुवाकोट बट्टारस्थित कभर्ड हलमा श्रद्धाञ्जलि कार्यक्रमको आयोजना गरिएको थियो। खेलकुदका पूर्वाधारमा कस्तो क्षति? नुवाकोट बेत्रावतीको जुडो कभर्ड हलसहित ब्याड्मिन्टनको पनि कभर्ड हल बगाएको छ। माघे सङ्क्रान्तिका दिन हुने 'गोरुजुधाइ'का लागि बनाइएको प्यारापिट र मैदान पनि नष्ट भएको छ। त्रिशूली बजारस्थित त्रिभुवन-त्रिशूली माध्यमिक विद्यालयमा रहेको फुटबल मैदान र भलिबल कोर्ट बगेका छन्। उक्त फुटबल मैदान बागमती प्रदेशको बहुवर्षीय योजनामा परेको थियो। रातमाटेमा रहेको फुटबल मैदान पनि बगाएको छ। त्यहाँ बागमती प्रदेशको लगानीमा ५० लाख रुपैयाँ खर्च गरेर तारबारसहित प्यारापिट निर्माण गरिएको थियो। प्रदेश खेलकुद विकास परिषद्, बागमती प्रदेशका सदस्यसचिव दीपक लामा भन्छन्, \"त्यहाँ कराते हल बनाउन पनि बजेट विनियोजन भएको थियो। त्यो पनि बगायो।\" यस्तै सिमचौरको कराते हल पनि बाढीले प्रभावित हुन पुगेको छ। खेलकुदका गतिविधि गर्न कस्तो प्रयास? बाढी गएको तीन महिना बितिसक्दा पनि पीडित खेलाडीहरूको लागि खेल्ने वातावरण बनाउन फर्काउन खासै पहल नभएको खेलाडीहरू बताउँछन्। ब्याड्मिन्टनमा नुवाकोटका चर्चित खेलाडी रहेका विवेक जोशीले गत नवौँ राष्ट्रिय खेलकुद प्रतियोगिता खेलेका थिए। तर यसपालि कर्णालीमा भएको १०औँ संस्करणमा उनी छनोट प्रतियोगितामा सहभागी नै भएनन्। \"घर बगाएको छ। खेल्ने ठाउँ पनि छैन र मन पनि लागेको छैन। त्यसैले यो वर्ष छनोटमै भाग लिन सकिनँ,\" उनले भने। कतिपयले बाढीले प्रभावित खेलाडीहरू तीन महिना बितिसक्दा पनि चुपचाप बस्नुपर्दा उनीहरूको मनोबल घट्ने मात्र नभई दुर्व्यसनजस्ता नराम्रो बाटोमा फस्न सक्ने चिन्ता व्यक्त गरिरहेका छन्। नुवाकोट जिल्ला खेलकुद विकास समितिका अध्यक्ष विजय गुरुङ खेलाडीहरूलाई खेल्ने वातावरण निर्माण गर्न पहल भइरहेको बताउँछन्। जिल्ला खेलकुलद विकास समितिले खेलाडीहरूको र खेलकुदका पूर्वाधारको अवस्थाको विषयमा प्रदेश खेलकुद विकास परिषद्समक्ष प्रतिवेदन पेस गरिसकेको छ। अध्यक्ष गुरुङ भन्छन् , \"विभिन्न संस्थाबाट प्राप्त ट्र्याकसूट हामीले बाँडेका छौँ। त्यस्तै खेलाडीहरूलाई व्यस्त राख्न प्रशिक्षकहरू र खेल सामग्री उपलब्ध गराइदिनुका लागि प्रदेश खेलकुद विकास परिषद्लाई भनेका छौँ।\" कतिपयले भने स्वतन्त्र रूपमा खेलाडीहरूको मनोबल उठाउन काम गरिरहेको देखिन्छ। नुवाकोटका तेक्वान्दो प्रशिक्षक हरिहर पाण्डेले पीडित खेलाडीहरूलाई कम्तीमा मनोबल उकास्न ट्र्याकसूट र पोसाक वितरणको पहल भइरहेको बताए। \" अमेरिका रहेका तेक्वान्दोका पदकधारी किशोर श्रेष्ठ र सविता राजभण्डारी, यूनिभर्सल यूनाइटेड नेप्लिज तेक्वान्दो महासङ्घका अध्यक्ष लव गोर्खालीलगायतले सहयोग पठाएका छन्। हामी सबै पीडितलाई पुग्ने गरी सामग्री वितरण गर्दै छौँ,\" उनले भने। बागमती प्रदेश खेलकुद विकास परिषद्का सदस्यसचिव दीपक लामाले पीडित खेलका खेलाडीहरूलाई प्रोत्साहित गर्न विभिन्न योजना अगाडि ल्याउन लागेको बताए। उनले भने, \" हामीले किशोरी खेलाडीहरूका लागि आत्मरक्षा प्रशिक्षण दिँदै छौँ। त्यस्तै विभिन्न स्कूल कलेजमा खेलाडीलाई छात्रवृत्ति दिने काम अन्तिम चरणमा पुगेको छ। छिट्टै नै स्कूल कलेजसँग सहमति पत्रमा हस्ताक्षर हुने छ।\" खेलाडीहरूलाई खेलमार्फत् नै मनोबल बढाउनुपर्ने काम भइसकेको अवस्था देखिँदैन। बगाएको पूर्वाधार निर्माणको लागि पनि सरकारकै पहल जरुरी देखिएको छ। तर यसका लागि लामो समय लाग्न सक",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-int-1",
+   "segment": "sports",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+   "outlets": [
+    "BBC Sport",
+    "BBC Sport Football"
+   ],
+   "published_npt": "2026-12-09T05:52:34+05:45",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Loss to Barca shows how Man City have fallen behind - and they could fall further"
+   ],
+   "words_per_beat": 40,
+   "source": "- Published Manchester City's disappointing Champions League defeat at Barcelona highlighted how they have fallen behind Europe's elite - a gap that could yet continue to widen depending on the outcome of their financial breaches appeal. City's defence off the pitch has been staunch throughout - they completely deny any financial wrongdoing. But on the field, the barriers were breached once again in a 2-1 defeat by in-form Barcelona. The losses have piled up for Enzo Maresca's side this season and although City were competitive against the La Liga leaders – and came close to a second equaliser in injury time – this was another bruising defeat. The result leaves them outside the automatic top-eight qualification places in Europe's elite club competition. With two games remaining, at home to Sporting and away to Lens, City must collect six points to have any chance of avoiding an extra two games in the play-off round to reach the last-16 stage. Maresca said: \"We need to win both games to be in the top eight. Yes, I am confident. It has been very close and we are going to be there.\" All the talk before this mouthwatering contest was around the Premier League's publication of a mammoth 958-page document which outlined the reasons in detail why City were found guilty of all but one of the 115 charges they faced. The City hierarchy - including chairman Khaldoon Al-Mubarak and chief executive Ferran Soriano - face seeing their reputations being ruined, but the pair showcased their defiance by appearing at Camp Nou on Tuesday evening. City's miserable run against Barca goes on This night against one of the giants of European football could be one of the last the club sees at this stage for a while as they await the outcome of their appeal. City have lifted the trophy more recently than Barca, when Rodri scored the winner against Inter Milan in 2023, but they are now lagging behind their opponents on the continent. Tuesday's defeat means that since the start of the 2024-25 season, City have lost seven of their 12 away games in the competition - only Belgian side Club Brugge have lost more (8). City's miserable run against Barca also continued; they have now losing six of their seven Champions League fixtures. Hansi Flicks's men are holders of the La Liga title and are running with their crown again, eight points clear at the top of the table. They have also only lost one game apiece both domestically and in Europe this season. City, meanwhile, have been in patchy form recently and won only two of their past 11 games in all competitions. However, Maresca hit back by pointing to the start they made at the beginning of his tenure. \"We won the first eight games in a row,\" said the Italian. \"It is football. It is a matter of balance. \"We are four points off the top in the Premier League, competing in the group [stage] of the Champions League and happy with the process we are in.\" Raphinha winner 'too much punishment' Football is all about moments - Barca took theirs and City did not, which ultimately proved fatal. City had eight shots, half the amount that Barca managed, but lacked the clinical edge in front of goal. Enzo Fernandez hit the post in the first half and Abdukodir Khusanov did the same in injury time when the visitors were pushing to claim a point. Barca had gone ahead through Fermin Lopez's header after being given a helping hand by Gianluigi Donnarumma flapping at a cross, but Erling Haaland equalised in the second half. The joy of the travelling City supporters high up inside the stadium was short-lived though, as Raphinha snuck in behind the defence to convert the winning goal with 12 minutes remaining. \"I think personally it is too much punishment for the effort made,\" lamented a downcast Maresca. \"You don't see many teams in this stadium create six clear chances - Enzo [hit the] post, [Rayan] Cherki, Nico [O'Reilly], Jeremy [Doku] shot. \"Unfortunately, we didn't score, again thinking that it is a team that they score so many goals, I don't think we conceded a lot considering we were away. \"Unfortunately, we didn't win but we can be happy with the performance, but not with the result for sure.\" Maresca and Fernandez come up against familiar faces on Saturday when their former club Chelsea visit Etihad Stadium. The Argentina international said: \"We go home feeling angry. After the goal, we created a lot of chances, so pretty annoyed. \"I am looking forward to seeing my former team-mates at Chelsea [at the weekend]. ",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-int-2",
+   "segment": "sports",
+   "scope": "international",
+   "lang": "en",
+   "headline": "No protests, but no win - Man Utd continue with baby steps",
+   "outlets": [
+    "BBC Sport",
+    "BBC Sport Football"
+   ],
+   "published_npt": "2026-12-09T05:36:39+05:45",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "No protests, but no win - Man Utd continue with baby steps"
+   ],
+   "words_per_beat": 40,
+   "source": "- Published In the world of 2026-27 Manchester United, it has been a decent few days in terms of results. An initially thrilling performance against Coventry that turned into a priceless win, followed by an entertaining 1-1 draw in the Champions League with RB Leipzig that nudges them a little closer to qualification for the next phase. They will probably need to beat either Bayern Munich at Old Trafford in January or win at Villarreal in their last game to be certain, so United are still vulnerable. Following the team's coach being barricaded in by protesting fans at the club's training ground on Saturday, players were told to make their own way to Old Trafford four hours before kick-off so they could eat their pre-match meal and prepare properly. In that context, a point is probably an acceptable outcome. \"We need to adapt to the circumstances, and we were advised by our security people to arrive here four hours before, so we avoided having some problems,\" said head coach Mauricio Pochettino. \"Of course, it's not the best condition, but it's similar to Carrington. In football, it is always about adapting and we keep positive. \"I don't know [if the supporters will keep doing protests]. We are always going to be in contact with our security guys and they are going to advise us what we need to do in every single circumstance and every single game.\" The Retro Reds 1878 group, who organised Saturday's protest that ended up delaying the kick-off against Coventry by 95 minutes, said earlier in the day that they had nothing planned for Tuesday evening. A local school had even announced it was closing for the day as teachers were concerned about the potential for a repeat. Clearly, the club could not take the group at their word, so Pochettino and his players had to cope with disruption to their pre-match routine for the second game running. In that sense, Pochettino might be relieved his side's next two games are in London, both in the Premier League at Crystal Palace on 13 December and leaders Arsenal seven games later. Their next game at Old Trafford is against Nottingham Forest on 27 December. 'We were all fighting together' While Ayden Heaven should have won the game in injury time when he met Harry Maguire's curling cross but sent it wide of the post, the underlying statistics around the game were not in United's favour. RB Leipzig had more shots (28), more shots on target (7), more touches in their opponents' box (46 to 18), more corners and a higher xG (expected goals). The excellent pair Antonio Nusa and Brajan Gruda both thundered efforts against the bar before the break and the visitors were worthy of their equaliser. Yet Ridle Baku's 63rd-minute effort, which means United have still only kept one clean sheet in 21 games, was another of those preventable ones. The Germany international was allowed to run unchecked towards the byeline, then drilled a low shot through the legs of Senne Lammens. If there was a positive from that, it was United's defence standing firm and not conceding again, which they have done so often this season. \"It's disappointing because we didn't win, but with all the circumstances, we need to be happy,\" said Pochettino. \"We were all fighting together. We create chances, we concede chances. We were suffering in some moments and in the last 15 minutes of the game, we were in control and had a few chances to score and we didn't. \"It's a big credit to the players that started, the players that came from the bench, and some situations like Harry Maguire, who wasn't 100%, but in a moment to help, he was there.\" There was also a huge plus in the performance of Mason Mount. Not only did the England man score an excellent first-half goal, his first in the Champions League since April 2022, but he was effective in defence as well. \"Coaches love that kind of player,\" said Pochettino. \"He is so versatile. He can play from the side and other positions. He is a great professional as well. I am so pleased with him.\" Can Man Utd buy well in January? Pochettino revealed before the game he had finally had a chance to speak with legendary United boss Sir Alex Ferguson. What the Scot makes of United's present state is not known, although it is not difficult to hazard a guess given the success he was used to at Old Trafford. Evidently, they discussed January transfer plans because Pochettino revealed to TNT Sports that Ferguson told him he only bought four players in the winter window. That was not quite correc",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-int-3",
+   "segment": "sports",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+   "outlets": [
+    "BBC Sport",
+    "BBC Sport Football"
+   ],
+   "published_npt": "2026-12-09T02:51:21+05:45",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Man Utd keen on Spurs' Udogie - Wednesday's gossip"
+   ],
+   "words_per_beat": 40,
+   "source": "- Published Tottenham full-back Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing AC Milan's Alphadjo Cisse look set to fail, while Enzo Maresca's contract does not contain any clauses about potential Man City sanctions. Manchester United are among the teams interested in Tottenham's Destiny Udogie, 24, with AC Milan and Juventus also keen on the Italy left-back. (Teamtalk), external Manchester City boss Enzo Maresca is not believed to have any exit or get-out clauses in his contract related to any potential sanctions which may be imposed on the club. (Telegraph - subscription required), external Brighton are doomed to fail in their attempt to sign Italy forward Alphadjo Cisse with AC Milan unwilling to sell the 20-year-old. (Gazzetta dello Sport - in Italian), external Nottingham Forest, Everton and a number of clubs in Italy are keen on Fluminense's Brazilian defensive midfielder Matheus Martinelli, 25. (4-4-2.ch - in German), external Juventus do not have an option to buy Germany striker Nick Woltemade from Newcastle but the 24-year-old is keen to remain in Turin and the Italian club are keen to keep him. (Tuttosport - in Italian), external West Ham are likely to be priced out of a move to sign Blackburn and Iceland striker Andri Gudjohnsen, 24, in January. (Football Insider), external Chelsea are considering the best steps to take in January to protect Argentine winger Alejandro Garnacho's value given the 22-year-old's lack of game time while on loan at Aston Villa. (Telegraph - subscription required), external Belgium midfielder Kevin de Bruyne, 35, still wants to leave Napoli in the January transfer window. (Sky Sports Italia - in Italian), external Arsenal, Leeds and Everton are monitoring two Brazilians who are playing for Shakhtar Donetsk - winger Alisson Santana, 21, and 22-year-old midfielder Marlon Gomes. (Give Me Sport), external Middlesbrough's England Under-21 striker Will Lankshear, 21, is not interested in a return to Tottenham in January despite Spurs' interest in the Championship's top scorer. (Football Insider), external Bournemouth are tracking Torino defender Pietro Comuzzo, 21, though the Italian is also attracting interest from Southampton. (Tuttosport - in Italian), external Former Chelsea sporting director Laurence Stewart has emerged as a contender to replace Jason Wilcox at Manchester United, but has also been linked with a role at Al-Ahli in Saudi Arabia. (Mail), external",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-int-4",
+   "segment": "sports",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Carse in contention for Test return in South Africa",
+   "outlets": [
+    "BBC Sport",
+    "BBC Sport Cricket"
+   ],
+   "published_npt": "2026-12-09T02:08:12+05:45",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Carse in contention for Test return in South Africa"
+   ],
+   "words_per_beat": 40,
+   "source": "- Published England fast bowler Brydon Carse is in contention for a recall to the Test squad for the series against South Africa, says head coach Stephen Fleming. Carse, 31, was arrested and subsequently de-arrested outside a Derby nightclub in August and has not featured in a senior England squad since. Derbyshire Police ended its investigation into an alleged assault, but South Africa-born Carse is still awaiting the outcome of a charge brought against him by the Cricket Regulator. The Durham seamer, who made his England Test debut against Pakistan in October 2024, played county cricket during the English summer and has remained available for international selection. England have previously explained his absence as being due to a need for Carse to spend time away from the international arena. Carse is in South Africa with England Lions and could be drafted into the senior squad following the injury-enforced withdrawal of fellow seamer Josh Tongue. \"He [Carse] has done a lot of work that was asked of him,\" Fleming said. \"We've reintroduced him to the Lions and the reports have been very positive. \"He is one of the players that we are looking at to maybe get the promotion into the top side. I don't see a problem with that at this stage.\" Henry Crocombe, Matthew Fisher, Matthew Potts and Olly Stone are also with the Lions and vying with Carse for a call-up to the senior side. The Lions play South Africa A in a four-day match in Pretoria this week and Fleming will run the rule over the quintet in what will effectively be a bowl-off for one, or possibly two, squad places. \"We have our favourites there, we know what we're looking for,\" said the New Zealander. \"It's exciting we can get them playing and get them going against each other, and then it's up to us to make the right call.\" Fleming, who succeeded Brendon McCullum as England's Test coach in the summer, will begin his tenure with a three-day warm-up fixture in Durban on Wednesday. The match against a Cricket South Africa Invitational XI will not have first-class status, which will enable England to use all 14 of their squad. The first Test in the three-match series against the Proteas starts on 17 December in Johannesburg, with Fleming wary of the role spin could play at the Wanderers. Somerset's Jack Leach, who has not played international cricket for more than two years, has been added to the Lions squad as cover for fellow left-arm spinner Liam Patterson-White. \"When we looked at the squads and with the Lions, we weren't adequately covered and that's why Jack's come into the Lions,\" Fleming added. \"[If] something happens to Liam, then we've got cover over here. \"Liam's still the guy that we've picked to do the job. It's making sure we've every base covered. We're getting a feeling that they might use spin a bit more than what's expected.\"",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-int-5",
+   "segment": "sports",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Keane in talks over New York City FC head coach job",
+   "outlets": [
+    "BBC Sport",
+    "BBC Sport Football"
+   ],
+   "published_npt": "2026-12-09T00:23:32+05:45",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "related": [
+    "Keane in talks over New York City FC head coach job"
+   ],
+   "words_per_beat": 40,
+   "source": "- Published Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position. The former Tottenham and Liverpool striker left his role as manager of Hungarian side Ferencvaros in May and has been approached about the job at the American club. New York City - who are a sister club to Manchester City - sacked their previous manager Pascal Jansen last month. Keane has already won two league titles during his managerial career, one with Israeli side Maccabi Tel Aviv and the other with Ferencvaros. The 46-year-old is best known for his illustrious Premier League playing career during which he scored more than 200 goals. The former Republic of Ireland international also played for Leeds, Wolves and Coventry in England, with stints at Inter Milan, Celtic and LA Galaxy.",
+   "single_beat": false
+  }
+ ],
+ "social": {
+  "political/national": [
+   {
+    "text": "देउवा कांग्रेसको १५औं महाधिवेशनः बुधबार बिहान ८ बजेदेखि विद्युतीय मेसिनबाट मतदान breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n463tkhobk25",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-08T20:34:28+05:45"
+   },
+   {
+    "text": "‘दशैंपछि सरकार ढाल्छु’ भन्ने ओली कोशीमा आफ्नै सरकार ढाल्दै breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45yuca5p225",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-08T19:41:12+05:45"
+   },
+   {
+    "text": "रविको ताकेतापछि राष्ट्रपतिले जारी गरे ५ अध्यादेश breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45uvgl6rs25",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-08T18:30:15+05:45"
+   },
+   {
+    "text": "देउवा कांग्रेस सभापतिमा शशांक निर्विरोध breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45slguep225",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-08T17:48:52+05:45"
+   },
+   {
+    "text": "रास्वपा सभापति र मन्त्रीहरूले राष्ट्रपतिलाई भनेः ‘एकपछि अर्को अध्यादेश ल्याउने हाम्रो रहर होइन, बाध्यता हो’ breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45kshb4i225",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-08T15:29:38+05:45"
+   }
+  ],
+  "economical/national": [
+   {
+    "text": "वन पैदावार उद्योग व्यवसायी महासंघको अधिवेशन तथा साधारण सभा सम्पन्न breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n45pdmqk4c25",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-08T16:50:49+05:45"
+   }
+  ]
+ }
+}

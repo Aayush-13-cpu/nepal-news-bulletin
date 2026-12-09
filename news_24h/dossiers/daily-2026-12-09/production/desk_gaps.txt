@@ -1,0 +1,7 @@
+pol-int-1: dropped ()
+eco-nat-4: dropped ()
+eco-int-5: dropped ()
+fin-nat-4: dropped (headline_ne is longer than 55 characters)
+fin-int-1: dropped ()
+spo-nat-2: dropped ()
+spo-int-1: dropped (beat2 must be Nepali in Devanagari only (no Latin letters or URLs); FATAL: beat2 must be Nepali in Devanagari only (no Latin letters or URLs))
