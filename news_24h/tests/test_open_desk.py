@@ -90,6 +90,13 @@ class Guards(unittest.TestCase):
         self.assertIn("२०८३ मंसिर १५", board[0]["narration_text_ne"])
         self.assertNotRegex("".join(b["narration_text_ne"] for b in board), r"[0-9]")   # spoken digits are Devanagari
 
+    def test_photos_capped_second_beats_first(self):
+        row = lambda v, s: {"visual_type": v, "asset_ref": "img-x" if v == "IMAGE_PAN" else None, "estimated_duration_sec": s}
+        board = [row("SEGMENT_BUMPER", 10), row("IMAGE_PAN", 20), row("IMAGE_PAN", 20), row("IMAGE_PAN", 20), row("IMAGE_PAN", 20)]
+        d.cap_photos(board, ["intro", "story1", "story2", "story1", "story2"])
+        self.assertEqual([r["visual_type"] for r in board], ["SEGMENT_BUMPER", "IMAGE_PAN", "DATA_CARD", "IMAGE_PAN", "DATA_CARD"])   # 40 of 90 s: under 45%, the first beats keep theirs
+        self.assertIsNone(board[2]["asset_ref"])
+
 
 class Voice(unittest.TestCase):
     def test_chunks_split_sentences_and_long_clauses(self):

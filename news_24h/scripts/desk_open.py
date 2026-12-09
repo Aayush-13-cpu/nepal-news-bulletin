@@ -23,6 +23,7 @@ BEAT_WORDS = (40, 95)          # per story beat, scaled by how many stories the 
 SOURCE_CHARS = 4500            # article text handed to the writer
 THIN_WORDS = 60                # below this the source is a headline/summary only: one short beat, no padding
 WORDS_PER_SEC = 1.6            # measured: 2,392 words voiced in 1,492 s (daily-2026-12-07); 2.2 under-estimated by 37%
+PHOTO_SHARE = 0.45             # outlet photos + footage, share of airtime; verify_dossier fails above 0.50
 DEVANAGARI_DIGITS = str.maketrans("0123456789", "०१२३४५६७८९")
 ASCII_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 SINGLE_SOURCE_LEAD = "प्रारम्भिक समाचार अनुसार,"
@@ -281,7 +282,7 @@ def compose(plan_data, written, schema):
     top = sorted((t for t in plan_data["tasks"] if t["story_id"] in written), key=lambda t: -t["velocity"])[:3]
     intro = (f"नमस्कार, {CHANNEL_NE} मा तपाईंलाई स्वागत छ। आज वि.सं. {bs_date(plan_data.get('broadcast_date', plan_data['generated_at_npt']))}। "
              "आजका मुख्य समाचार: " + " ".join(written[t["story_id"]]["headline_ne"].rstrip("।") + "।" for t in top))
-    board = []
+    board, parts = [], []
     for b in plan_data["beats"]:
         sid = b.get("story_id")
         if sid and sid not in written:
@@ -301,9 +302,23 @@ def compose(plan_data, written, schema):
         board.append({"segment": b["segment"], "scope": b["scope"], "story_id": sid, "narration_text_ne": text,
                       "estimated_duration_sec": words_sec(text), "visual_type": b["visual_type"], "asset_ref": b["asset_ref"],
                       "lower_third_title_ne": spoken(title)[:60], "lower_third_source_ne": spoken(source), "audio_cue": b["audio_cue"]})
+        parts.append(b["part"])
+    cap_photos(board, parts)
     for n, row in enumerate(board, 1):
         board[n - 1] = {"beat_id": f"BEAT_{n:02d}", **row}
     return board
+
+
+def cap_photos(board, parts):
+    """Outlet pictures under PHOTO_SHARE of the airtime: second beats give theirs up first, later stories before the lead."""
+    total = sum(r["estimated_duration_sec"] for r in board)
+    shown = lambda: sum(r["estimated_duration_sec"] for r in board if r["visual_type"] in ("BROLL_CLIP", "IMAGE_PAN"))
+    for part in ("story2", "story1"):
+        for row, p in reversed(list(zip(board, parts))):
+            if shown() <= PHOTO_SHARE * total:
+                return
+            if p == part and row["visual_type"] == "IMAGE_PAN":
+                row["visual_type"], row["asset_ref"] = "DATA_CARD", None
 
 
 def brief_md(plan_data, written, schema):
