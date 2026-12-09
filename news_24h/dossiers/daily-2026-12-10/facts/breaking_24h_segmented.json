@@ -1,0 +1,1685 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-09T22:19:28.610775+05:45",
+  "window": {
+    "hours": 24.0,
+    "start_npt": "2026-12-08T22:19:28.610775+05:45",
+    "end_npt": "2026-12-09T22:19:28.610775+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 43,
+    "ok": 43,
+    "dead": [],
+    "entries": 1377,
+    "undated_dropped": 0,
+    "outside_window_dropped": 486,
+    "in_window": 891,
+    "unclassified_dropped": 164,
+    "not_news_dropped": 1,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "repeats_dropped": [
+    {
+      "headline": "Prime Minister Shah inaugurates Nepal Infrastructure Summit",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Prime Minister Shah inaugurates Nepal Infrastructure Summit"
+    },
+    {
+      "headline": "President Paudel issues two more ordinances",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "President Paudel issues five ordinances"
+    },
+    {
+      "headline": "Shraddha Shrestha assumes office as CEO of Nepal Tourism Board",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Shradha Shrestha appointed CEO of Nepal Tourism Board"
+    },
+    {
+      "headline": "Who am I? Plus today's other quizzes",
+      "covered_in": "daily-2026-12-08",
+      "covered_as": "Who am I? Plus today's other quizzes"
+    },
+    {
+      "headline": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Loss to Barca shows how Man City have fallen behind - and they could fall further"
+    },
+    {
+      "headline": "No protests, but no win - Man Utd take precautions after fan unrest",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "No protests, but no win - Man Utd continue with baby steps"
+    },
+    {
+      "headline": "Stocks rise along with tech shares; US dollar up before Fed decision",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Stocks bounce as tech selloff eases ahead of key central bank decisions"
+    },
+    {
+      "headline": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Man Utd keen on Spurs' Udogie - Wednesday's gossip"
+    },
+    {
+      "headline": "Oil prices rise as Middle East supply concerns offset demand fears",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Oil prices rise as Hormuz shipping risk outweighs surplus concern"
+    },
+    {
+      "headline": "Carse in contention for Test return in South Africa",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Carse in contention for Test return in South Africa"
+    },
+    {
+      "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China"
+    },
+    {
+      "headline": "World on borrowed time with AI safety, Microsoft warns",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "World on borrowed time with AI safety, Microsoft warns"
+    },
+    {
+      "headline": "Oil little changed as US stock builds offset Hormuz shipping risks",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Oil prices inch up amid shipping risks, even as US crude stocks rise"
+    },
+    {
+      "headline": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China"
+    },
+    {
+      "headline": "‘पूर्वाधार निर्माण र आर्थिक विकासका लागि व्यापक सुधार गर्छौँ’ -प्रधानमन्त्री",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "पूर्वाधार निर्माण र आर्थिक विकासका लागि व्यापक सुधार गर्छौँ : प्रधानमन्त्री शाह"
+    },
+    {
+      "headline": "Australian Shares End Flat; Commonwealth Bank of Australia Appoints Group CFO",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Australian Shares End Flat; Commonwealth Bank of Australia Appoints Group CFO"
+    },
+    {
+      "headline": "Bank of Maharashtra Shares Hit 52-Week High After FD Rate Hike",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Bank of Maharashtra Shares Hit 52-Week High After FD Rate Hike"
+    },
+    {
+      "headline": "Nepal to face India in FIBA Women’s Asia Cup SABA Qualifiers final",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Nepal to face India in FIBA Women’s Asia Cup SABA Qualifiers final"
+    },
+    {
+      "headline": "Gold Price Rises by Rs. 700 in Tola; Silver Down by 10",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Gold price rises by Rs 700 per tola, silver falls"
+    },
+    {
+      "headline": "Record investment in Nepali football: Extreme becomes NFL title sponsor for Rs 960.5 million",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Record investment in Nepali football: Extreme becomes NFL title sponsor for Rs 960.5 million"
+    },
+    {
+      "headline": "Nepal can become a $100 billion economy by 2033 with reforms and investment, says CNI president",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Nepal can become a $100 billion economy by 2033 with reforms and investment, says CNI president"
+    },
+    {
+      "headline": "भोटेकोशी-त्रिशूली बाढीमा दर्जनौँ खेलाडी र खेलकुदका पूर्वाधार पनि बगे",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "भोटेकोशी-त्रिशूली बाढीमा दर्जनौँ खेलाडी र खेलकुदका पूर्वाधार पनि बगे"
+    },
+    {
+      "headline": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field"
+    },
+    {
+      "headline": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "India allows refiners to use Chinese ships for Gulf oil, gas imports"
+    },
+    {
+      "headline": "मङ्सिर २३ गते रु.४० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "मङ्सिर २२ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।"
+    },
+    {
+      "headline": "Nepal-India joint military exercise concludes",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Nepal-India joint military exercise Surya Kiran concludes"
+    },
+    {
+      "headline": "Microsoft president urges mandatory safety testing for advanced AI",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Microsoft president urges mandatory safety testing for advanced AI"
+    },
+    {
+      "headline": "NATO's Rutte retains 'every trust' in Trump after troop threat over US budget",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "NATO's Rutte retains 'every trust' in Trump after troop threat over US budget"
+    },
+    {
+      "headline": "Australia's Canva unveils 'anti-slop' AI model, eyes return to growth and IPO",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Australia's Canva unveils 'anti-slop' AI model, eyes return to growth and IPO"
+    },
+    {
+      "headline": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "Ethiopian athlete Frehiwot Gesese found killed at home"
+    }
+  ],
+  "stale_dropped": [
+    {
+      "headline": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "article_published_npt": "2026-10-28T23:49:55.768000+05:45"
+    },
+    {
+      "headline": "US SEC proposes changes to broker-dealer rules for crypto assets",
+      "url": "https://www.investing.com/news/stock-market-news/us-sec-proposes-changes-to-brokerdealer-rules-for-crypto-assets-5074233",
+      "article_published_npt": "2026-12-08T21:47:59+05:45"
+    }
+  ],
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "दोलखाको शैलुङमा माटोको ढिस्कोले पुरिँदा दुई जनाको मृत्यु",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/610727/two-people-die-after-being-buried-under-a-mudslide-in-shailung-dolakha",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:57:53+05:45",
+          "latest_update_npt": "2026-12-09T21:57:53+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "दोलखा। शैलुङ गाउँपालिका–३ बाघखोरमा माटोको ढिस्कोले पुरिएर दुई जनाको मृत्यु भएको छ। शैलुङ–३ का भक्तबहादुर श्रेष्ठको घरनजिक ग्याबिन जालीमा ढुङ्गा भर्ने क्रममा खसेको माटोको ढिस्कोले पुरिँदा दुई मजदुरको ज्यान गएको जिल्ला प्रहरी कार्यालय का प्रहरी निरीक्षक",
+          "related": [
+            {
+              "title": "दोलखाको शैलुङमा माटाको ढिस्कोले पुरेर २ कामदारको मृत्यु",
+              "url": "https://www.onlinekhabar.com/2026/12/2073826/2-workers-die-on-the-spot-after-being-buried-by-a-landslide-in-shailung-dolakha",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-09T17:17:15+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 961,
+          "text_excerpt": "दोलखाको शैलुङमा माटोको ढिस्कोले पुरिँदा दुई जनाको मृत्यु\nदोलखा। शैलुङ गाउँपालिका–३ बाघखोरमा माटोको ढिस्कोले पुरिएर दुई जनाको मृत्यु भएको छ।\nशैलुङ–३ का भक्तबहादुर श्रेष्ठको घरनजिक ग्याबिन जालीमा ढुङ्गा भर्ने क्रममा खसेको माटोको ढिस्कोले पुरिँदा दुई मजदुरको ज्यान गएको जिल्ला प्रहरी कार्यालय का प्रहरी निरीक्षक सन्तोष खड्काले जानकारी दिए। उनका अनुसार मृत्यु हुनेमा शैलुङ–३ बाघखोर निवासी ५० वर्षीय कृष्ण खड्का र सोही स्थानका अन्दाजी ४२ वर्षीय फुर्ते श्रेष्ठ रहेका छन्।\nप्रहरी निरीक्षक खड्काका अनुसार आज दिउँसोको समयमा उक्त घटना भएको थियो। घटनाको जानकारी प्राप्त भएलगत्तै इलाका प्रहरी कार्यालय मागापौवाबाट प्रहरी नायब निरीक्षकको कमाण्डमा चार जनाको टोली घटनास्थलमा खटिएको थियो। प्रहरी तथा स्थानीयको सहयोगमा माटो पन्छाई पुरिएका दुवै जनालाई उद्धार गरेर उपचारका लागि शैलुङ अस्पताल पठाइएकोमा चिकित्सकले मृत घोषणा गरेका थिए।\nघटनाको थप अनुसन्धानका लागि दिउँसो प्रहरी निरीक्षकको नेतृत्वमा प्राविधिक टोलीसहितको प्रहरी टोली घटनास्थलमा खटिएको र थप अनुसन्धान भइरहेको जनाइएको छ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-4ae42dc6e1dbdd008421e732beb86e251ee681d30057708995e84951247394ef"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "जेनजी आन्दोलनबारे छानबिनको प्रमाणित प्रति पेस गर्न मानवअधिकार आयोगलाई सर्वोच्चको आदेश",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/09/798758/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:13:57+05:45",
+          "latest_update_npt": "2026-12-09T21:13:57+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "News of Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौँ। सर्वोच्च अदालतले ‘जेनजी आन्दोलन’ का क्रममा भदौ २३ र २४ गते भएका घटनाबारे राष्ट्रिय मानवअधिकार आयोगले तयार पारेको छानबिन प्रतिवेदनको प्रमाणित प्रति पेस गर्न आदेश दिएको छ। न्यायाधीशद्वय हरिप्रसाद फुयाल र महेश शर्माको संयुक्त इजलासले अधिवक्ता डा. प्रेमराज सिलवालले दायर गरेको रिटमाथि सुनुवाइ गर्दै आयोगसँग उक्त प्रतिवेदन झिकाउने आदेश दिएको हो। प्रतिवेदन पेस भएपछि […]",
+          "related": [
+            {
+              "title": "‘जेनजी आन्दोलन’ छानबिन प्रतिवेदन पेस गर्न मानवअधिकार आयोगलाई सर्वोच्चको आदेश",
+              "url": "https://khabarhub.com/2026/09/1056497/",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-09T19:27:59+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-2.txt",
+          "text_chars": 1320,
+          "text_excerpt": "काठमाडौँ।\nसर्वोच्च अदालतले ‘जेनजी आन्दोलन’ का क्रममा भदौ २३ र २४ गते भएका घटनाबारे राष्ट्रिय मानवअधिकार आयोगले तयार पारेको छानबिन प्रतिवेदनको प्रमाणित प्रति पेस गर्न आदेश दिएको छ।\nन्यायाधीशद्वय हरिप्रसाद फुयाल र महेश शर्माको संयुक्त इजलासले अधिवक्ता डा. प्रेमराज सिलवालले दायर गरेको रिटमाथि सुनुवाइ गर्दै आयोगसँग उक्त प्रतिवेदन झिकाउने आदेश दिएको हो। प्रतिवेदन पेस भएपछि रिटमाथि थप सुनुवाइ अघि बढ्नेछ।\nआन्दोलनका क्रममा भएका गम्भीर मानवअधिकार हनन, आगजनी, लुटपाट, हिंसा र तोडफोडका घटनाबारे छानबिन गरी आयोगले तयार पारेको प्रतिवेदन कार्यान्वयनका लागि २०८३ जेठ १३ गते सरकारलाई बुझाएको थियो। उक्त प्रतिवेदन तत्काल कार्यान्वयन गरी दोषीलाई कानुनी कारबाही गर्न माग गर्दै अधिवक्ता सिलवालले रिट दायर गरेका थिए।\nयसअघि सर्वोच्चका तत्कालीन रजिस्ट्रार मानबहादुर कार्कीले उक्त रिट दरपिठ गरेका थिए। दरपिठविरुद्ध परेको निवेदनमा गत असार १८ गते न्यायाधीश नित्यानन्द पाण्डेको एकल इजलासले दरपिठ आदेश बदर गरेपछि रिट दर्ता भएको थियो। प्रारम्भिक सुनुवाइका क्रममा अदालतले सरकार र आयोगसँग लिखित जवाफसमेत माग गरिसकेको छ।\nरिटमा आपराधिक कार्यमा संलग्नलाई संविधान र प्रचलित कानुनबमोजिम कारबाही गर्नुपर्ने माग गरिएको छ। कानुनअनुसार तीन महिनाभित्र कारबाही हुनुपर्नेमा आठ महिना बित्दा पनि सरकार मौन रहेको भन्दै रिटमा प्रश्न उठाइएको छ।\nनिवेदक डा. सिलवालका अनुसार सर्वोच्चले उक्त रिटमा आगामी पुस ८ गतेका लागि साधारण तारिख तोकेको छ।\nतपाईंको विचार लेख्नुहोस्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-7ff86ae3b40ea73fe6eac816762650b670a1aa1812e9e5827f65ef41bc01fc04"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "National Policy for Heritage Public-Private Partnerships",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDlxTUpuaktvMnBabE1ZcHZzTWpLR0VTTTFjamVnR1lZNl9nS3RMZWRPM0hCdVB2ZGFkY21MQTk3SzE4S1o2cGVVSVhWanltZkJpdzdkZFlHOVBnamhHVERqeGRQQXVROFh4MDhDR3BDSS1leUZnVk4wbUhpWGNFWk02dkt5dXc?oc=5",
+          "outlet": "pib.gov.in",
+          "tier": 3,
+          "published_npt": "2026-12-09T19:35:00+05:45",
+          "latest_update_npt": "2026-12-09T19:35:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "PM India",
+            "pib.gov.in"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "National Policy for Heritage Public-Private Partnerships pib.gov.in",
+          "related": [
+            {
+              "title": "Cabinet approves National Policy for Heritage Public-Private Partnerships to transform India’s heritage landscape",
+              "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPR1czdWVLbXRhbFZROEI0Tmg0RVZtNXNoaUpPcHFmenE2Tmg0c2tIUV9Ob0RQTG5QbDhDU3N3b3FUZDBzRnJJNUt2UHN1Z0F1VVA3XzhyeU5zQ2ljamEya3NUamxsa0gxWVBwLVlLUFh4aG1UaGhEYU93TUlmTlctUVhrMzV4VWdMa2lmQnNnbTROX0RucG9xaEFITnRrZXN0clJzOGVhdHJTRHlxVzhOLUwwWXhRemhlT1VYeko5RmVvaFdRNm54bDZrV05yNVhQc3RaUDVMMUhscXFWOGI4Z25UZEgzLW1vaUFLeXVDQ2pQRzBDUzEzZVhvNXpsWWlPTnc?oc=5",
+              "outlet": "PM India",
+              "tier": 3,
+              "published_npt": "2026-12-09T17:03:59+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "National Policy for Heritage Public-Private Partnerships pib.gov.in",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "Govt committed to curbing corruption: OPMCM",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/09/578643/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-09T18:00:49+05:45",
+          "latest_update_npt": "2026-12-09T18:59:54+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Nepalnews.com"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "KATHMANDU: The government has reiterated its commitment to introducing policy, legal and institutional reforms to curb corruption. The Office of the Prime Minister and Council of Ministers (OPMCM) stated this on the occasion of the 23rd International Anti-Corruption Day on Wednesday. The day is observed worldwide on December 9 every year with various awareness-raising programmes […]",
+          "related": [
+            {
+              "title": "Govt committed to curbing corruption: OPMCM",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNckJqUWxDeWoxSGNiTXVod3VDa0thbnBCQlBmZVZjQ0JiQ2xmTGdwTWxJQWZOQndTazFyZnhrNGVud2dNN0dMc2pFTkYtVFpPYmxXZl9Kc1YwR00xcWdnM3Nnd3dXZ3VsX3Nsd2E5NFR6YnVDamRXRHE2NHpIMkVET3E2ZG1vcVFYQUE?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-09T18:59:54+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-4.txt",
+          "text_chars": 4353,
+          "text_excerpt": "KATHMANDU: The government has reiterated its commitment to introducing policy, legal and institutional reforms to curb corruption. The Office of the Prime Minister and Council of Ministers (OPMCM) stated this on the occasion of the 23rd International Anti-Corruption Day on Wednesday.\nThe day is observed worldwide on December 9 every year with various awareness-raising programmes at the call of the United Nations.\nThe United Nations General Assembly adopted the UN Convention against Corruption on October 31, 2003, and declared December 9 as International Anti-Corruption Day. The convention came into force in December 2005.\nIn a statement, the OPMCM said, “The government, which has adopted a zero-tolerance policy towards corruption, has advanced various reforms by prioritising good governance, transparency and accountability.”\nThe government’s 100-point agenda for governance reform, introduced immediately after its formation, has prioritised corruption control and the promotion of good governance.\nThe government has already approved the National Integrity Policy, 2083, and the Second National Strategic Plan against Corruption (Fiscal Year 2082/83–2087/88).\nThe Commission for the Investigation of Abuse of Authority (CIAA) Regulations, 2059, has been amended, while preparations are underway to amend the Prevention of Corruption Act, 2059, and the CIAA Act, 2048.\nThe government is also preparing legal provisions to control policy-level corruption and protect officials acting in go",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "Nepal, Japan discuss cooperation to improve public education",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/nepal-japan-discuss-cooperation-to-improve-public-education.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-09T17:29:00+05:45",
+          "latest_update_npt": "2026-12-09T17:29:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 9 Minister for Education and Sports Sasmit Pokharel has identified several areas in which Nepal could collaborate with the Japanese government to improve the country’s public education system. During a courtesy meeting with Japanese Ambassador to Nepal Maeda Toru at the Ministry of Education and Sports in Singha Durbar on Wednesday, Minister Pokharel […] The post Nepal, Japan discuss cooperation to improve public education appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Nepal, Japan discuss cooperation to improve public education",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONEZ2Qm1TdjR2VXFxZlctRGVvVFNDM3RLc1JsQUNEVC1rZVl0dlFLSUZTS3FqdFJqTGJZWkNZNmF5NUt2ZjNRMUdLTGZUWWRtN2tlU284bDBQai1UbmxYdExlWGJvaEFTeU1za2U3cjNzTlFvOElfeUJXZXJXRDgxb1JJMnpDZDZzMHNJTXlnb211YW5IcGU1bElRTTdjUQ?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-09T17:29:00+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-5.txt",
+          "text_chars": 1769,
+          "text_excerpt": "Kathmandu, December 9\nMinister for Education and Sports Sasmit Pokharel has identified several areas in which Nepal could collaborate with the Japanese government to improve the country’s public education system.\nDuring a courtesy meeting with Japanese Ambassador to Nepal Maeda Toru at the Ministry of Education and Sports in Singha Durbar on Wednesday, Minister Pokharel proposed cooperation in safe school infrastructure, digital and smart learning, teachers’ professional development, and school health and nutrition.\nThe meeting also discussed ways to further strengthen the longstanding friendly relations, shared interests and multifaceted cooperation between Nepal and Japan.\nOn the occasion, Minister Pokharel said that improving public education was a government priority. He noted that acknowledging the existing challenges in the education sector was the first step towards bringing about change. He said the ministry was fully committed to addressing these challenges.\nInforming the ambassador that the assessment of school infrastructure was underway, Pokharel said Japan’s experience and support would be valuable in making schools safer, more technology-friendly and better equipped to deliver quality education. He stressed that although it takes time for investments in education to produce results, the process of reform must begin immediately.\nDuring the meeting, Ambassador Toru expressed the Japanese government’s commitment to continuing its support for Nepal’s efforts to impr",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c81ac21d6d4f62d370499c3155164907a82b64965af35d06bb59c2bf1237e8e5"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "युरोप पुगेर रोए जेलेन्स्कीः ट्रम्प प्रशासन युक्रेनले युद्ध जितोस् भन्ने चाहँदैन breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4amcyp62k24",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-09T20:34:46+05:45"
+        },
+        {
+          "text": "राष्ट्रपतिले जारी गरे थप २ अध्यादेश breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4a742kces27",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-09T16:38:14+05:45"
+        },
+        {
+          "text": "देउवा कांग्रेसको महाधिवेशनः महिला उपसभापतिमा आरजुको दाबी breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4a5n62flk27",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-09T16:12:01+05:45"
+        },
+        {
+          "text": "देउवा कांग्रेसको महाधिवेशनः उपसभापतिमा ११ र महामन्त्रीमा १२ जनाको उम्मेद्वारी breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4a4u27xgc27",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-09T15:57:58+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-09T19:59:29+05:45",
+          "latest_update_npt": "2026-12-09T19:59:29+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+          "related": [
+            {
+              "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+              "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-09T19:59:29+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-1.txt",
+          "text_chars": 3720,
+          "text_excerpt": "- Published\nMore than 110 flights were cancelled in Japan after computer glitches with airline boarding and baggage systems caused disruption at dozens of airports.\nFive airlines were hit, including the country's two biggest, Japan Airlines and All Nippon Airways (ANA), which say the glitches have now been resolved – although passengers have been warned delays and cancellations may go on for days.\nSpanish IT firm Amadeus, whose system outage led to the disruption, said it was not due to a cyber incident or security breach.\nMore than 50 airports and some 14,000 travellers across Japan were affected, according to Japan Airlines – including Haneda Airport in Tokyo, the country's busiest flight hub.\nThere were huge queues of stranded passengers in departure halls as the year-end holiday season begins.\nAt Haneda, one of the country's main international gateways, travellers spoke about worries over missing work or having to find accommodation. Many were trying to get refunds or flight changes.\nOther parts of the airport, which handled more than 91 million passengers in 2025, were eerily quiet because so many flights had been cancelled.\nOne American traveller Carol Acosta was on her way to visit her son in southern Japan for Christmas but found herself scrambling to figure out her connecting flight at Haneda.\n\"So I've stood in this line and then I stood in the special help line then got back in this line. And then someone said try and find your own ticket with another airline, so it",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-a2bfd8df7f117bef7c81a932f47b3ec9cedc286090f7c051e5f00094dbd73d5f"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-09T19:26:24+05:45",
+          "latest_update_npt": "2026-12-09T19:26:24+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
+          "related": [
+            {
+              "title": "Rare twin tropical cyclones in the Indian Ocean",
+              "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-09T19:26:24+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-2.txt",
+          "text_chars": 712,
+          "text_excerpt": "Rare twin tropical cyclones in the Indian Ocean\nRare twin storms have formed in the Indian Ocean.\nIt is unusual to see two large tropical cyclones circulating so close to one another.\nHowever, it is possible because the storms are on opposite sides of the equator with their winds circulating in different directions.\nBertrand is the stronger of the two storms, and will stay over the open waters of the Indian Ocean as it moves south-westwards.\nKaani is forecast to track across the southern Maldives on Friday. Such storms are unusual in the Maldives and with wind gusts of up to 80mph and a storm surge of 3-4.5m (11-15ft) it is likely to bring destruction and life-threatening flooding to some of the atolls.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c295499fb10734a6d6f64b04858e77f031c178f201f5c8efa6b5e72a29093f09"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-09T18:53:04+05:45",
+          "latest_update_npt": "2026-12-09T18:53:04+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+          "related": [
+            {
+              "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+              "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-09T18:53:04+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-3.txt",
+          "text_chars": 4344,
+          "text_excerpt": "- Published\nArtificial intelligence (AI) giant Anthropic has announced safety measures to try to stop its Claude models from being used to find ways to break into crucial digital security systems.\nAnthropic and rival OpenAI have both recently warned that AI could be used to target newly discovered vulnerabilities across the internet and called for urgent action.\nSam McCandlish, Anthropic's chief architect, said that AI's capabilities in maths and cryptography were \"improving rapidly\" and its safeguards \"need to keep pace\".\nCryptography uses complex maths to protect data from unauthorised access, including information stored or transmitted by banking apps and online databases.\nMcCandlish said: \"Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders.\"\nHis comments came after Microsoft president Brad Smith told the BBC that the world is on \"borrowed time\" as he called for global action to address AI's risks.\nWriting on social media platform X, McCandlish said Anthropic had expanded its cyber-security safeguards for AI models Claude Fable 5.2, Claude Opus 5.5, and Claude Mythos 5.2 and has also updated the firm's usage policy.\nHe added: \"We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on.\"\nIan Murray, the minister for digital government and data, welcomed Anthropic's announcement and said he would \"encourage all AI companies to do t",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-5d092483b827d86ab386292ba71b8bdce5512cf7e0f91f80d896f0a696dccdd3"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "Remembering Cheran, poet of Tamil Eelam’s lost revolution",
+          "lang": "en",
+          "url": "https://www.himalmag.com/cheran-obituary-eelam-tamil-poetry-sri-lanka/",
+          "outlet": "Himal Southasian",
+          "tier": 2,
+          "published_npt": "2026-12-09T18:27:58+05:45",
+          "latest_update_npt": "2026-12-09T18:27:58+05:45",
+          "velocity_score": 2,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Himal Southasian"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The Sri Lankan Tamil poet’s life and work reflected the political aspirations, literary ferment and eventual disillusionments of a generation of Eelam Tamils, reckoning with war, exile and defeat",
+          "related": [],
+          "text_file": "facts/articles/pol-int-4.txt",
+          "text_chars": 1620,
+          "text_excerpt": "THE FIRST CONTEMPORARY Tamil poem from Sri Lanka that captivated me was Cheran Rudramurthy’s ‘My Land’, from his first collection, The Second Sunrise. Written between 1978 and 1982, the book captures the intense atmosphere of Eelam – the island’s Tamil-dominated North and East – in the years immediately preceding the civil war, marked by state-sponsored campaigns to disenfranchise Sri Lanka’s Tamil minority and the rise of Tamil insurgent movements for an independent nation. The poem is an encomium to the poet’s native landscape and the ancestors that arrived there some 2000 years ago.\nOn first reading I was most taken with its closing lines:\nI stand\non a hundred thousand shoulders\nand proclaim this is my land\nand past seven seas’ expanse\nand the waves that stand upon it\nthe wind carries my word\nand resounds\nMy land\nMy land.\nRereading it now, I am more struck by the opening – “sirakuvalai virintha kadal paravai/ mele moochcheriyum kaatru” – which seems straightforward but resists translation.\nThe English version by Lakshmi Holmström and Sascha Ebeling renders it “Nets spread like wings over the wide sea/ Above the fierce breath of wind”. In Tamil, the line has no similes or comparatives. The first word is a dialect term, sirakuvalai. At first glance, it appears to be a compound of siragu, for wings, and valai, for net. In Kilinochi and Jaffna, neighbouring districts in Sri Lanka’s North, the word refers to a kind of net used for deep-sea fishing, as opposed to the kind used f",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-599fa9db0b55bf214d2558638037c718e57f306bef7dd8eb89706e9da6d10a74"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "TikTok first company to be fined under Australia's social media ban",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-09T16:46:36+05:45",
+          "latest_update_npt": "2026-12-09T16:46:36+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+          "related": [
+            {
+              "title": "TikTok first company to be fined under Australia's social media ban",
+              "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-09T16:46:36+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-5.txt",
+          "text_chars": 3308,
+          "text_excerpt": "- Published\nTikTok has become the first company to be fined for alleged offences linked to Australia's social media ban for under-16s.\nThe country's online safety watchdog, eSafety, accused TikTok of failing to hand over documents which were demanded as part of an investigation into whether the company was doing enough to keep children off its platform.\nThe Chinese-owned firm was issued a fine of A$364,000 (£184,122; $239,814), which Prime Minister Anthony Albanese said was the first time a new Australian law has been used to hold a tech giant to account for \"failing to act\".\nA TikTok spokesperson told the BBC the company takes its \"obligations under the law extremely seriously\".\n\"[We] continue to work with eSafety to satisfy its requirements for document production,\" the spokesperson added.\nAlbanese warned that if TikTok failed to co-operate in the future, the fine \"won't be the last\".\nThe size of the fine is tiny compared to the billions of dollars that Bytedance, Tiktok's parent company, makes each year.\nHowever, it is significant because it is the first fine of its kind and it suggests Australia's internet regulator is willing to take action.\nCommunications Minister Anika Wells described the move as a \"shot across the bow to big tech\", adding: \"Refusing to hand over documents is not an option.\"\nNews of the fine comes on the eve of the first anniversary of the legislation coming into effect.\nThe law spans 10 platforms in total, including Instagram, Facebook and Snapchat, b",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6f714605b135aae4f09528e768374c5a72b9ad0f4d5174217efc8b928c2ae674"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "Nitin Gadkari meets Nepal PM Balendra Shah in Kathmandu, discusses infrastructure cooperation",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZDBYaEJMTkVRRXBwc0NjcVNfSTJtWGk0QkdVTE1PdDRlMndoUE5RMDdfUEVraEdpb3lrZl9Td1h4MVpsV1VOTEFsVWVYV1A3VnRKU3k3ZldQTG1oNnRWVVUza2oyZHpDaUVDVzZlWmpnOEM1NVlqQjFkb3laUkwwR2R2V3hpOGdTbGU0Mjh3OTEwTVhULU9xZXlIcGRYTWt4c1JvS1RubzNUMnp2U0thZ1U4dUlHSm15T3ZBNHZZel94WFgwYUZFTUdpTzdSSFFQeHdBVkZHYTFPQkRrNU9RbHpiSdIB6AFBVV95cUxPZ3JnWmx6Y09wUEZNX1hJQ0JGSlRqam9aSEEzdW90WXBIQUQ2S05VWUNQdGhiMHhFTjlENkhHdjQxaXBodTNtU0JwTmI5dU4xV29GbnFMZDdMRVRLejRjSW9vdU1FbWlaT0ZyQlMyTl9ZOXNRVVBWcWplTVBvVzhhX255SjRSRzdrSWU3UWo2bkhZbGh3MDAzaVNSdkI5TWkxS1VISEdyUjZwRHYyY21tcDBqbU91QkZZNmpNcUtRUktaZkg1U2RvejZ5WlhqNERqdWgtQU03WmdNazZHQU1DZW1RYks0YUU4?oc=5",
+          "outlet": "Moneycontrol.com",
+          "tier": 3,
+          "published_npt": "2026-12-09T15:22:42+05:45",
+          "latest_update_npt": "2026-12-09T15:22:42+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "ET Government",
+            "Moneycontrol.com",
+            "Rediff MoneyWiz"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Nitin Gadkari meets Nepal PM Balendra Shah in Kathmandu, discusses infrastructure cooperation Moneycontrol.com",
+          "related": [
+            {
+              "title": "Nepal PM Balendra Shah meets Nitin Gadkari in Kathmandu",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQktsNUd0WWFwTGlLeHBMbl9zbVZMSXlEaWg1YmdNbV9iMkFYU3dHMkZaNUdqREhoemNpN3pXdzdybUNTd2RXc1d4blBCNnRlaHRuVUNySUpxaWhVUnZKbnRsLTVQSmxxUVUwdDluanlETTdwVFVWR09YTjBycjNxUHRJU0pSSFBNTGZlSjBDRFRORDkyNzYtQmlvRFU5WFRtYUlkUGhKcXdrRzI2azJ6emQwcUVTMlJTNTB5clRJMEZadWI1Z1FoM1dsN0xLQdIBzgFBVV95cUxOQktsNUd0WWFwTGlLeHBMbl9zbVZMSXlEaWg1YmdNbV9iMkFYU3dHMkZaNUdqREhoemNpN3pXdzdybUNTd2RXc1d4blBCNnRlaHRuVUNySUpxaWhVUnZKbnRsLTVQSmxxUVUwdDluanlETTdwVFVWR09YTjBycjNxUHRJU0pSSFBNTGZlSjBDRFRORDkyNzYtQmlvRFU5WFRtYUlkUGhKcXdrRzI2azJ6emQwcUVTMlJTNTB5clRJMEZadWI1Z1FoM1dsN0xLQQ?oc=5",
+              "outlet": "ET Government",
+              "tier": 3,
+              "published_npt": "2026-12-09T15:15:18+05:45"
+            },
+            {
+              "title": "Nitin Gadkari Meets Nepal PM Balendra Shah in Kathmandu",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFpOS1Q4S3R2SzNhVkpUSjNUVzZ2MmJ0b1YtRW12Y2phMFRDaDVVM0hPZmJDM1RwUFhnSmh4c0RXYy1zZ1ptbENPRXotWDlGVTUySElXR0YwNzh5QU5wa3BxRGhjSEdJcWRSbGFoMTl0bzF0bHFtX3dDTmJ5dVJMV19oeWxkYVJUNzhackF4QXdkeE1SVlZXOFBiNFVhSXQ0cGlNQkpIRzNodExHandWcNIBsAFBVV95cUxOdFpOS1Q4S3R2SzNhVkpUSjNUVzZ2MmJ0b1YtRW12Y2phMFRDaDVVM0hPZmJDM1RwUFhnSmh4c0RXYy1zZ1ptbENPRXotWDlGVTUySElXR0YwNzh5QU5wa3BxRGhjSEdJcWRSbGFoMTl0bzF0bHFtX3dDTmJ5dVJMV19oeWxkYVJUNzhackF4QXdkeE1SVlZXOFBiNFVhSXQ0cGlNQkpIRzNodExHandWcA?oc=5",
+              "outlet": "Rediff MoneyWiz",
+              "tier": 3,
+              "published_npt": "2026-12-09T15:01:30+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nitin Gadkari meets Nepal PM Balendra Shah in Kathmandu, discusses infrastructure cooperation Moneycontrol.com",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "गौतमबुद्ध अन्तर्राष्ट्रिय क्रिकेट रङ्गशाला सञ्चालन गर्न थप ८९ करोड आवश्यक",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/610714/additional-rs-890-million-required-to-operate-gautam-buddha-international-cricket-stadium",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:11:48+05:45",
+          "latest_update_npt": "2026-12-09T21:11:48+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "चितवन । गौतमबुद्ध अन्तर्राष्ट्रिय क्रिकेट रङ्गशाला निर्माण गरिरहेको भरतपुर महानगरपालिकाले रङ्गशालालाई दिवा तथा रात्रिकालीन सञ्चालन गर्न थप रु ८८ करोड ९९ लाख बजेट माग गरेको छ । पूर्वाधारमन्त्री सुनिल लम्सालले स्थलगत निरीक्षण गरी रङ्गशाला सञ्चालनका",
+          "related": [
+            {
+              "title": "गौतमबुद्ध अन्तरराष्ट्रिय क्रिकेट रङ्गशाला सञ्चालन गर्न थप ८९ करोड आवश्यक",
+              "url": "https://khabarhub.com/2026/09/1056508/",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-09T21:06:18+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 3687,
+          "text_excerpt": "गौतमबुद्ध अन्तर्राष्ट्रिय क्रिकेट रङ्गशाला सञ्चालन गर्न थप ८९ करोड आवश्यक\nचितवन । गौतमबुद्ध अन्तर्राष्ट्रिय क्रिकेट रङ्गशाला निर्माण गरिरहेको भरतपुर महानगरपालिकाले रङ्गशालालाई दिवा तथा रात्रिकालीन सञ्चालन गर्न थप रु ८८ करोड ९९ लाख बजेट माग गरेको छ । पूर्वाधारमन्त्री सुनिल लम्सालले स्थलगत निरीक्षण गरी रङ्गशाला सञ्चालनका लागि आवश्यक वजेट माग गर्न निर्देशन दिए लगत्तै भरतपुर महानगरपालिकाले अनुमानित लागत स्टमेट गरी पठाएको हो ।\nभरतपुर महानगरपालिकाका प्रमुख प्रशासकीय अधिकृत वीरेन्द्रदेव भारतीका अनुसार सघन सहरी तथा भवन निर्माण आयोजना भरतपुरलाई अनुमानित लागत स्टमेट पठाइएको हो । जसमा फ्लडलाइट जडानका लागि रु ६० करोड, दर्शक सिट १५ हजारका लागि रु १४ करोड, दुई वटा टावर फर्निसिङ्गका लागि रु चार करोड ३९ लाख, खुल्ला स्टिल रिइन्फोर्समेन्ट ढाक्न कङ्क्रिट गर्ने कार्यका लागि रु एक करोड ६ लाख माग गरिएको छ । यस्तै स्थल व्यवस्थापनका लागि रु ५ करोड, कम्पाउण्ड वालका लागि रु चार करोड गरी रु ८८ करोड ९९ लाख माग गरिएको हो।\nप्रारम्भिक अनुमानका आधारमा सो रकम माग गरिएको र विस्तृत परियोजना प्रतिवेदन तयार गरी बास्तविक लागत अनुमान यकीन गर्नुपर्ने भारतीले जानकारी दिनुभयो । रङ्गशालाको काम अहिले ६९ प्रतिशत सम्पन्न भएको छ ।\nमहानगरपालिका र बागमती प्रदेश सरकारले रङ्गशाला निर्माणका काम गरिरहेका छन्। यस वोलपत्रमा छुटेका कामहरुका लागि महानगरपालिकाले वजेट माग गरेको हो । मन्त्री लम्सालले यथासक्य छिटो अनुमानित लागत स्टमेट पठाउन निर्देशन दिएपछि महानगरपालिकाले सघन सहरी तथा भवन निर्माण आयोजनालाई स्टमेट पठाएको हो।\nआयोजनाका इन्जिनियर अर्जुन पौडेलले कार्यालय प्रमुख आएपछि महानगरबाट प्राप्त लगत स्टमेट विभागमा पठाइने बताए। यस रङ्गश",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-08fc6e20040391665f0668b3d34bdf8c2634c07a800b788a99df22254a1dbe7a"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "Energy Minister Shrestha meets UAE counterpart in Abu Dhabi",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/09/578636/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-09T16:54:20+05:45",
+          "latest_update_npt": "2026-12-09T17:31:40+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Nepalnews.com"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "KATHMANDU: Minister for Energy, Water Resources and Irrigation Biraj Bhakta Shrestha, who is currently in the United Arab Emirates (UAE) to attend the UN Water Conference, met his UAE counterpart, Suhail Mohamed Al Mazrouei, in Abu Dhabi. According to the Minister’s Secretariat, the meeting focused on energy diversification, renewable energy and investment opportunities in Nepal’s […]",
+          "related": [
+            {
+              "title": "Energy Minister Shrestha meets his UAE counterpart in Abu Dhabi",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVGdYdlpySnJsUG9KZkZCNWNWNjE5RFVQbTF1TjJob29UZ3hTc0EtaWI1N0laVzdTLTVEcF9BT2x2SGZQSW9adUxNdzZDSF85WkpUbXlCNl9vOVViOW5iYlVSdWxGTGE1NkFOUmdVUThFaFd0N0FiSVlLUUZxRHRtX2M0NlJNSlRuRWxWSzZlMEhEczBscHMxTmkyQXBnSDFVMGprU2ZQNWgtdw?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-09T17:31:40+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 929,
+          "text_excerpt": "KATHMANDU: Minister for Energy, Water Resources and Irrigation Biraj Bhakta Shrestha, who is currently in the United Arab Emirates (UAE) to attend the UN Water Conference, met his UAE counterpart, Suhail Mohamed Al Mazrouei, in Abu Dhabi.\nAccording to the Minister’s Secretariat, the meeting focused on energy diversification, renewable energy and investment opportunities in Nepal’s hydropower and solar energy sectors.\nHeld on the sidelines of the conference, the meeting also saw the two ministers exchange views on the UAE’s ‘Net Zero 2050’ initiative, its solar energy plans, and their respective experiences and plans for promoting renewable energy.\nDuring the meeting, the UAE side expressed interest in exploring investment opportunities in Nepal’s hydropower and solar energy sectors.\nThe two sides also agreed to continue dialogue and hold more comprehensive discussions on potential projects in the next phase.\nComment",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "सरकारी प्रतिबद्धता र निजी क्षेत्रको सक्रिय सहभागिताले पूर्वाधार सम्मेलनको पहिलो दिन उत्साहजनक",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/09/1056515/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-09T22:06:16+05:45",
+          "latest_update_npt": "2026-12-09T22:06:16+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडाैं – सरकारको उच्चस्तरीय प्रतिबद्धता, लगानीमैत्री कानुनी तथा नीतिगत सुधारको घोषणा र स्वदेशी तथा विदेशी लगानीकर्ताको उत्साहजनक सहभागिताले नेपाल पूर्वाधार लगानी सम्मेलन–२०२६ को पहिलो दिन उत्साहजनक बनेको छ । पूर्वाधार विकासमा निजी क्षेत्रको पुँजी परिचालन, लगानीका कानुनी तथा संस्थागत अवरोध हटाउने सरकारी प्रतिबद्धता र ठूला आयोजनामा नयाँ वित्तीय मोडलको प्रस्तावले सम्मेलनको पहिलो दिन उपलब्धिमूलक बनेको […]",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-4.txt",
+          "text_chars": 8143,
+          "text_excerpt": "काठमाडाैं – सरकारको उच्चस्तरीय प्रतिबद्धता, लगानीमैत्री कानुनी तथा नीतिगत सुधारको घोषणा र स्वदेशी तथा विदेशी लगानीकर्ताको उत्साहजनक सहभागिताले नेपाल पूर्वाधार लगानी सम्मेलन–२०२६ को पहिलो दिन उत्साहजनक बनेको छ ।\nपूर्वाधार विकासमा निजी क्षेत्रको पुँजी परिचालन, लगानीका कानुनी तथा संस्थागत अवरोध हटाउने सरकारी प्रतिबद्धता र ठूला आयोजनामा नयाँ वित्तीय मोडलको प्रस्तावले सम्मेलनको पहिलो दिन उपलब्धिमूलक बनेको आयोजक तथा निजी क्षेत्रका प्रतिनिधिहरूले बताएका छन् ।\nसम्मेलनको उद्घाटन गर्दै प्रधानमन्त्री वालेन्द्र शाहले नेपाललाई दक्षिण एसियाकै सबैभन्दा व्यवसायमैत्री मुलुक बनाउने प्रतिबद्धता व्यक्त गरे । उनले नेपाललाई लगानीका लागि ढोका खुला भएको मुलुकका रूपमा मात्र नभई लगानीकर्ताले आफ्नो पुँजी, प्रविधि र व्यावसायिक क्षमता सुरक्षित रूपमा परिचालन गर्न सक्ने व्यवसायमैत्री गन्तव्यका रूपमा विकास गर्ने बताए ।\nप्रधानमन्त्री शाहले वित्तीय तथा प्रशासनिक अवरोध न्यूनीकरण, कानुनी संरक्षण, सार्वजनिक इमानदारी र क्षमतामा आधारित आर्थिक प्रणाली निर्माणलाई सरकारको प्राथमिकताका रूपमा प्रस्तुत गरे । “हामी केवल लगानीका लागि ढोका खोल्ने मात्र होइन, निजी लगानीको सम्मान र संरक्षण पनि गर्नेछौँ । नेपाललाई यस क्षेत्रकै सबैभन्दा व्यवसायमैत्री सरकार भएको मुलुक बनाउने हाम्रो लक्ष्य छ”, प्रधानमन्त्री शाहले भने ।\nप्रधानमन्त्रीको प्रतिबद्धताको अर्को महत्त्वपूर्ण पक्ष विगतको राजनीतिक अस्थिरताले लगानीकर्तामा पारेको नकारात्मक प्रभावलाई सम्बोधन गर्ने प्रयास रहेको सहभागीहरूले औंल्याएका छन् । विगतमा सरकार परिवर्तनसँगै नीति, प्राथमिकता र आयोजना कार्यान्वयनको गति प्रभावित हुने गरेको अनुभवलाई स्वीकार गर्दै प्रधानमन्त्रीले आगामी दिनम",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "शार्क ट्यांकबाट स्किनकेयर ब्रान्ड ‘इकोसोप्स नेपाल’ ले पायो डेढ करोड लगानी",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2073819/skincare-brand-ecosoaps-nepal-receives-rs-15-million-investment-from-shark-tank",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:45:56+05:45",
+          "latest_update_npt": "2026-12-09T21:45:56+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "शार्क हेमराज ढकालले ३५ प्रतिशत सेयरबापत १ करोड ५० लाख लगानी गर्ने प्रस्ताव गरे, जसमा संस्थापकद्वय वासु र सूचीले सहमति जनाए ।",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-5.txt",
+          "text_chars": 1785,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- ‘इकोसोप्स नेपाल’ले ‘शार्क ट्यांक नेपाल’ बाट १ करोड ५० लाख रुपैयाँ लगानी प्राप्त गरेको छ ।\n- संस्थापक वासु गुप्ता र सूची गुप्ताले १५ प्रतिशत सेयरबापत ६० लाख रुपैयाँ मागेका थिए ।\n- शार्क हेमराज ढकालले ३५ प्रतिशत सेयरबापत १ करोड ५० लाख रुपैयाँ लगानी गर्ने प्रस्ताव गरेपछि सहमति भयो ।\n२३ मंसिर, काठमाडौं । हिमाली तथा प्राकृतिक जडीबुटी प्रयोग गरी हस्त निर्मित साबुन र स्किनकेयर सामग्री उत्पादन गर्दै आएको नेपाली ब्रान्ड ‘इकोसोप्स नेपाल’ ले ‘शार्क ट्यांक नेपाल’ बाट १ करोड ५० लाख रुपैयाँ लगानी प्राप्त गरेको छ ।\nशोको दोस्रो सिजनमा संस्थापकद्वय वासु गुप्ता र सूची गुप्ताले शार्कहरूसामु आफ्नो व्यावसायिक अवधारणा प्रस्तुत गरेका थिए ।\nप्रस्तुतीकरण क्रममा उनीहरूले कम्पनीको कुल मूल्यांकन ४ करोड रुपैयाँ कायम गर्दै १५ प्रतिशत सेयर बापत ६० लाख रुपैयाँ लगानी प्रस्ताव राखेका थिए ।\nयुवा उद्यमीहरूको व्यावसायिक सोच, उत्पादन गुणस्तर र बजार सम्भावनाबाट प्रभावित हुँदै शार्क हेमराज ढकालले उनीहरूले मागेभन्दा साढे दुई गुणा बढी अर्थात् १ करोड ५० लाख रुपैयाँ लगानी गर्ने प्रस्ताव अघि सारे ।\nढकालले ३५ प्रतिशत सेयरबापत १ करोड ५० लाख रुपैयाँ लगानी गर्ने प्रस्ताव गरे, जसमा संस्थापकद्वय वासु र सूचीले सहमति जनाए । यो सम्झौतासँगै इकोसोप्स नेपालको कुल मूल्यांकन (भ्यालुएसन) ४ करोड २९ लाख रुपैयाँ कायम भएको छ ।\nसन् २०२० तिर ललितपुरबाट घरेलुस्तरमा साबुन बनाउने सानो प्रयासका रूपमा सुरु भएको यो व्यवसायलाई सन् २०२४ मा काठमाडौं कलेज अफ म्यानेजमेन्ट (केसीएम) का विद्यार्थी वासु र सहसंस्थापक सूचीले बृहत स्किनकेयर तथा बडी केयर ब्रान्डका रूपमा विस्तार गरेका हुन् ।\nकम्पनीले प्र",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-073dbb5a037461089b066f272d9b566ae9e69f3a50bffea2550f6ad8365934d6"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "६ खर्बका दुई जलविद्युत आयोजनामा चासो देखाउने भारतीय कम्पनीको आर्थिक कारोबार जम्मा २ लाख!",
+          "lang": "ne",
+          "url": "https://www.setopati.com/kinmel/medical/404425",
+          "outlet": "Setopati",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:58:00+05:45",
+          "latest_update_npt": "2026-12-09T21:58:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Setopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "यो कम्पनी केही वर्षअघि जन्मिएको 'स्टार्टअप' कम्पनी हो। यसको चुक्ता पुँजी करिब १७ लाख ७३ हजार रूपैयाँ छ।",
+          "related": [],
+          "text_file": "facts/articles/eco-int-1.txt",
+          "text_chars": 10461,
+          "text_excerpt": "काठमाडौंमा बुधबार सुरू छैटौं नेपाल पूर्वाधार सम्मेलनमा एउटा भारतीय कम्पनीले नेपालका दुई ठूला जलविद्युत आयोजनामा लगानी गर्न चासो देखाएको छ।\nयी दुई आयोजना हुन्– १,०६३ मेगावाटको माथिल्लो अरूण र १,२०० मेगावाटको बूढीगण्डकी।\nदुवै आयोजना निर्माण गर्न ६ खर्ब ८ अर्ब रूपैयाँ अर्थात् करिब ४ अर्ब १० करोड अमेरिकी डलर लाग्ने अनुमान छ।\nपूर्वाधार विकास मन्त्रालय स्रोतबाट सेतोपाटीलाई प्राप्त विवरण अनुसार यी दुई आयोजनामा लगानी गर्न चासो देखाउने कम्पनी हो– भारतको न्युरोन इनर्जी नेटवर्क प्रालि।\nमन्त्रालयबाट प्राप्त विवरणमा यो कम्पनीका संस्थापक तथा व्यवस्थापकीय साझेदार प्रदीप पनवारले दुवै आयोजनामा लगानी गर्न चासो देखाएको उल्लेख छ।\nयसअघि नेपाल उद्योग परिसंघ (सिएनआई) स्रोतले पनि पनवारले माथिल्लो अरूण र बूढीगण्डकी आयोजनाका सम्बन्धमा छलफल गर्न समय मागेको जानकारी दिएको थियो।\nस्वतन्त्र ऊर्जा उत्पादकहरूको संस्था नेपाल (इप्पान) का निवर्तमान अध्यक्ष तथा ऊर्जामन्त्री विराजभक्त श्रेष्ठका सल्लाहकार गणेश कार्कीले पनि न्युरोन इनर्जीसहित अरू केही कम्पनीले पनि यी दुई जलविद्युत आयोजनामा चासो देखाएको बताए।\nनेपालले वर्षौंदेखि वित्तीय स्रोत जुटाउन प्रयास गरिरहेका यी दुई आयोजनामा लगानी गर्न चासो देखाउने कम्पनीको आर्थिक तथा प्राविधिक हैसियत कति छ त? यसले यसअघि कस्ता आयोजना निर्माण गरेको छ? यससँग यति ठूलो पुँजी परिचालन गर्ने क्षमता छ?\nहामीले उक्त भारतीय कम्पनीको आर्थिक विवरण खोतल्दा एउटा अनौठो तथ्य भेट्यौं।\nयो कम्पनी केही वर्षअघि जन्मिएको 'स्टार्टअप' कम्पनी हो। यसको चुक्ता पुँजी करिब १७ लाख ७३ हजार रूपैयाँ छ।\nभारतमा यो कम्पनी 'Neoron Energy Network Private Limited' नाममा दर्ता छ। यसले 'NEOENRG' ब्रान्डबाट आफ्नो व्यावसा",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-ef8c205ad6adc0d2e4c4747c5d386c2a9a38595c38876a3bc8561ec8bed11e2b"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXVqZkRSb01WMUtfSDRlVHlpeHp2WkQybEtXSkZfTXJPRnZUdU13b1VlTGNUV0IxSDlDTVBqNVMteXVNYmRjVzZod0FlUUVMSzRLRU14TDJOWVVEY0pxdjQwOUNUN1FsQ2VpWHRzQWxXNUR0ekV5YjdvRHd1RmNQaUN3R2p4eXBwMzN1eTd0c1hjZmVJT2xrb2p0aFRuY215QjRqd09ZWlVacmUxV1l5ZkZfR1pYdHZrRk1CSmQ0cm5HOU51cDY5c05qVVdRbksz?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:08:55+05:45",
+          "latest_update_npt": "2026-12-09T21:08:55+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "The Proximity Trap: Why Familiarity Can Be Bad for Tourism",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGt3bkk4eTFSX1RsMzNnNE9nVENtUXE5aWxRT2FyZEV6ZHAwRXQ5SE1hMVQyZ1U3blZyWHAtclFYclNBZTBUU3h5TmJLRXNTX0gzZzZfRmdJMUZJekt3WlI3XzVBdUxwOEFmZnpBNG9udFhRUHlSUUZlS203QzFDcUd6ZEhMWXZuUVdoNGVfUmg?oc=5",
+          "outlet": "Skift",
+          "tier": 3,
+          "published_npt": "2026-12-09T20:15:00+05:45",
+          "latest_update_npt": "2026-12-09T20:15:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Skift"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "The Proximity Trap: Why Familiarity Can Be Bad for Tourism Skift",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The Proximity Trap: Why Familiarity Can Be Bad for Tourism Skift",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-4",
+          "rank": 4,
+          "headline": "Quality issues hurt US demand for Venezuelan oil amid competition, narrow margins",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFB2ZHlQSEtKQ1NKYXRZXzFWeVkwNmJQSWdHMW9wYzBPNnNMbWhTUEh3TzZQbkI3SlVmVXpkNWVXNlVaaG1nbkFOcE5tZ3lBekptUXVUWnY1NGtzeGlMODF6ekJsS2xBTzJxSVowSXVHYVZwZ0xwSGVjcEpKQkw2MTZIMDQ2Y2VtcWthR3lwaDgtTXdCTFUtNEg2TjR2Q2pqd0N3cUQ3RmFpam1GUGFhS3ZrNERtSm1sOE9MOTFpRm5ZTEQ2bzM0?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-09T17:00:44+05:45",
+          "latest_update_npt": "2026-12-09T17:00:44+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Quality issues hurt US demand for Venezuelan oil amid competition, narrow margins Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Quality issues hurt US demand for Venezuelan oil amid competition, narrow margins Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-5",
+          "rank": 5,
+          "headline": "New NTB CEO targets increase in daily tourist spending to $45–50",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUVBYRWE0OFgyV1ZDYlZWandhNWx5eWJhUGtrb0F2cGZ0RG56SUJ0VTNsemcxYVFiMlJlQXB6NkJaOHg5NnA0VGZXeGJrRlB5UzM4dUg2bEI5VEp0MVpyZGtDcFQ2bmlTcEFzNnFwbllibFhNUGtTTnMwYTF1OWVjdGR6NE9LbXNwM3BhbFZ5RHlmeHFVSDA2N1BGZGtoU1pPbEdHUHZ3RlF2T1FRclJ4Tg?oc=5",
+          "outlet": "The Tourism Times",
+          "tier": 3,
+          "published_npt": "2026-12-09T16:35:00+05:45",
+          "latest_update_npt": "2026-12-09T16:35:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "The Tourism Times"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "New NTB CEO targets increase in daily tourist spending to $45–50 The Tourism Times",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "New NTB CEO targets increase in daily tourist spending to $45–50 The Tourism Times",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/WORKS/NCB/03/083/84)",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-17/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25ac%25e0%25a5%258b%25e0%25a4%25b2%25e0%25a4%25aa%25e0%25a4%25a4%25e0%25a5%258d%25e0%25a4%25b0-%25e0%25a4%25b8%25e0%25a5%258d%25e0%25a4%25b5%25e0%25a5%2580%25e0%25a4%2595%25e0%25a5%2583%25e0%25a4%25a4-%25e0%25a4%25b9%25e0%25a5%2581%25e0%25a4%25a8%25e0%25a5%2587-%25e0%25a4%2586%25e0%25a4%25b6%25e0%25a4%25af-17",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-09T15:18:43+05:45",
+          "latest_update_npt": "2026-12-09T15:18:43+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/WORKS/NCB/03/083/84) appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/WORKS/NCB/03/083/84) appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 4,
+          "doc_ids": [
+            "doc-ce2955093abbe7de9001928546be0d0153374fae349e988982177e5b8ad93f11"
+          ]
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "BREAKING: Nigeria's Central Bank Governor emerges chair of global Islamic Finance Services Board",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbllsUDVzMjI1ckxiNEtzNFJrbzVPN1dFdEtKOG5XVFlWZmtwcERPLTlMb0NwbHJLcDc0SEc2WWMyOXZTNEtpT3lLZTFkZlVFOWVpOW80N2ZXNUUzUkh2NTBnb3k5ZmVuc1hZOGNEVmsycFQ2STdaOVB1NzlSWVg5cmxHWW1mdGdNUGd5ZjZZMHVwR0Y2aWRINUxNcUd6Zw?oc=5",
+          "outlet": "Head Topics",
+          "tier": 3,
+          "published_npt": "2026-12-09T19:53:00+05:45",
+          "latest_update_npt": "2026-12-09T19:53:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Head Topics",
+            "Premium Times Nigeria"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "BREAKING: Nigeria's Central Bank Governor emerges chair of global Islamic Finance Services Board Head Topics",
+          "related": [
+            {
+              "title": "BREAKING: Nigeria's Central Bank Governor emerges chair of global Islamic Finance Services Board",
+              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRTc0b1N1dldGdUR6RzIzZFdpRUwwVGZfUG9uZ3Zmb3pKMjMxdE9OaTM3LXdsNVdTd2kxTGY5S3c3VU9QczhVLUlfaWJiU3cyMm9USTQ2ZkZGTVBxMU9Ed0RYcmNPUTkyNjh4MUtNalN2dFBzc0JrZkVGcmJEbkV1YkNNamVRS004ZnhpNjFUMGNXTFJhUWM3TFhLM3kwNVlrbURBU0JrYmk0bldyWHZYcWg5Q2VHcXN0R0ZsSWtXVk9NM24tYkFfeVBVWS1qSy1qemtqbzlfOWdYaW5CNlhvZjhqQ0ZyVHRZSjc0bENDUy1WQQ?oc=5",
+              "outlet": "Premium Times Nigeria",
+              "tier": 3,
+              "published_npt": "2026-12-09T19:39:22+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "BREAKING: Nigeria's Central Bank Governor emerges chair of global Islamic Finance Services Board Head Topics",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "SCO bank talks conclude with 29-nation pledge",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMllxWXoxNW1vd25qc2VxVXFzMWJlUmNNX3dIdHg4VWtHYXBsNHYtaDBuSnI2WGJHS01OUTlNd29HeS1YbnIzeTZQWHJCWnQwVzBldHJaNHlFUTU2bVNQYlVaLV8tazZxQnd1SE0ydFltbjd4cWpUcFJ5UWRnR0NGcHpfZ1htVHNkYXfSAZIBQVVfeXFMTnh4dWJQWGhDOUdTRlNvaTFJWWJ6OHBBVlc4eGI4aHhIV09nWHRXTG03MVZJZkJxSEpPLThpVWtta0pHTGJ1ZUlycWRHWElXRmFFbDNvUGhXQ2JpT19QRndFSTYxLU5nbXVacUZydm9aOFg1UlU4aGk1VnNTdUlIbEVrWU9rMHNRNlI3TUtOZ3hvVXc?oc=5",
+          "outlet": "The Express Tribune",
+          "tier": 3,
+          "published_npt": "2026-12-09T04:29:57+05:45",
+          "latest_update_npt": "2026-12-09T04:29:57+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investify",
+            "The Express Tribune"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "SCO bank talks conclude with 29-nation pledge The Express Tribune",
+          "related": [
+            {
+              "title": "SCO bank talks conclude with 29-nation pledge",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVDB1SVd0SXozMGh1bEJnV0t0eGpVdDlSeV92WmVSdFMxMWNQcWctTDRyQ3d1eEZsXy1wU2h2QXpqTnl3MFp0bElrZzRtSktLMVRRanBzN0tWdzlJdHNhVTZQVkhXd09CQlV5RVVzZndINTNHaktQdThhSTR3dGlreGNrRW9kV2tSTVhZWDV2VHdBQQ?oc=5",
+              "outlet": "Investify",
+              "tier": 3,
+              "published_npt": "2026-12-09T02:40:27+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "SCO bank talks conclude with 29-nation pledge The Express Tribune",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "लगानीकर्तालाई मार्जिन लेन्डिङ उपयुक्त कि सेयर धितो कर्जा ?",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2072155/is-margin-lending-or-share-collateral-lending-more-suitable-for-investors",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:37:11+05:45",
+          "latest_update_npt": "2026-12-09T21:37:11+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "बैंकमा हुने तरलता तथा ब्याजदरका कारण समग्र पूँजी बजार नराम्ररी प्रभावित हुने गरेकाले त्यसलाई न्यूनीकरण गर्न पनि मार्जिन लेन्डिङको व्यवस्था गरिएको थियो ।",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-4.txt",
+          "text_chars": 5969,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- मंसिर १४ यता ६ कारोबार दिनमा दैनिक औसत साढे २३ करोड रुपैयाँको मार्जिन लेन्डिङमार्फत सेयर खरिद भएको छ ।\n- हाल २२ ब्रोकर कम्पनीले मार्जिन लेन्डिङ प्रवाह गरिरहेका छन् भने नेपाल राष्ट्र बैंकका अनुसार असोज मसान्तसम्म सेयर धितो कर्जा १ खर्ब ७१ अर्ब ३७ करोड रुपैयाँ पुगेको छ ।\n- विश्लेषकहरूले मार्जिन लेन्डिङ र बैंकको सेयर धितो कर्जा प्रकृति फरक भएकाले दुवैको कारोबार समान रूपमा बढ्न सक्ने बताएका छन् ।\n२३ मंसिर, काठमाडौं । मंसिर १४ गतेयताका ६ कारोबार दिनमा दैनिक औसत साढे २३ करोडको मार्जिन लेन्डिङमार्फत सेयर खरिद भएको छ ।\nमार्जिन लेन्डिङ प्रदान गर्ने ब्रोकर कम्पनीको संख्या बढ्दै गएको छ । मार्जिन लेन्डिङमार्फत सेयर खरिद मात्रै नभइ बिक्री पनि भइरहेको छ ।\nनेपाल स्टक एक्स्चेन्जका अनुसार हाल २२ ब्रोकर कम्पनीले मार्जिन लेन्डिङ प्रवाह गरिरहेका छन् । यसरी मार्जिन लेन्डिङमा जोडिने ब्रोकर कम्पनीको संख्या पनि बढ्दै गएको छ । मार्जिन लेन्डिङमा ब्रोकर कम्पनीको संख्या बढ्दै जाँदा रकमको आकार अझ बढ्न जानेछ ।\nएकातिर मार्जिन लेन्डिङबाट सेयर बजारमा पैसा गइरहेको भने अर्कोतिर बैंकबाट प्रवाह हुने सेयर धितो कर्जा पनि उच्च दरले बढेको छ । नेपाल राष्ट्र बैंकको तथ्यांकअनुसार असोज मसान्तसम्म सेयर धितो कर्जामा बैंक तथा वित्तीय संस्थाबाट १ खर्ब ७१ अर्ब ३७ करोड रुपैयाँ प्रवाह भएको छ ।\nतीन महिनाकै अवधिमा यस्तो कर्जा २.९ प्रतिशत बढेको छ । एक वर्षको अवधिमा सेयर धितो कर्जा १८.२२ प्रतिशत बढेको छ । जबकि समग्र कर्जा ८.३ प्रतिशत मात्रै बढेको हो ।\nमार्जिन लेन्डिङ सञ्चालनमा ल्याउनुको एउटा प्रमुख नीतिगत उद्देश्य सेयर बजारलाई बैंक तथा वित्तीय संस्थाबाट प्रवाह हुने सेयर धितो",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f8a10b6ade62f0583278ecde214e0e72b4863577842743a34ab4cf34786e7b13"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "काठमाडौंको सुन्धारामा युवतीको हत्या, युवक पक्राउ",
+          "lang": "ne",
+          "url": "https://www.setopati.com/social/404429",
+          "outlet": "Setopati",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:30:42+05:45",
+          "latest_update_npt": "2026-12-09T21:30:42+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Setopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-5.txt",
+          "text_chars": 777,
+          "text_excerpt": "काठमाडौंको सुन्धारास्थित एक होटलमा युवतीको हत्या भएको छ।\nबुधबार दिउँसो साढे ३ बजेतिर सुन्धाराको एक होटलको कोठाभित्र १९ वर्षीया युवतीको हत्या भएको जिल्ला प्रहरी परिसर काठमाडौंका एसएसपी दिलीप घिमिरेले जानकारी दिए।\nउनका अनुसार मृतक १९ वर्षीया आकृति शाह हुन्।\nयुवतीको घाँटी थिचेर हत्या भएको देखिएको एसएसपी घिमिरेले बताए।\n'साढे ३ बजेतिर खबर आएको थियो। अहिले हामी हेर्दैछौं,' उनले भने।\nहत्या आरोपमा प्रहरीले सुर्खेतको वीरेन्द्रनगरका २४ वर्षीय वीरेन्द्र बमलाई पक्राउ गरेको छ।\nउनी मंसिर २१ गते मात्रै जापानबाट काठमाडौं फर्किएका थिए।\nएसएसपी घिमिरेका अनुसार उनीहरूबीच प्रेम सम्बन्ध थियो। तर दुई जनाबीच उत्पन्न शंकाका कारण हत्या भएको प्रारम्भिक अनुसन्धानमा देखिएको छ।\nघटनास्थलमा प्रहरीको टोलीले मुचुल्काको काम गरिरहेको छ।\nशव पोस्टमर्टमका लागि महाराजगन्जस्थित टिचिङ अस्पताल लैजाने तयारी छ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-05c78956600fa2e990f474de72f8d518f4d63fd44be490a6d4bd232d9acf8aef"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "US House to consider bill with new China tech curbs amid Nvidia scandal",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:51:26+05:45",
+          "latest_update_npt": "2026-12-09T21:51:26+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "US House to consider bill with new China tech curbs amid Nvidia scandal",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-09T21:50:25+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 4770,
+          "text_excerpt": "By David Shepardson and Karen Freifeld\nWASHINGTON, Dec 9 (Reuters) - A senior House Republican released the text of a more than 4,000-page annual defense bill on Tuesday that would curb China’s access to American AI chips and strengthen a ban on Chinese vehicles in the US.\nThe bill, which the House could vote on as soon as this week, reflects mounting pressure on Washington to crack down on Chinese access to sensitive American technology. That pressure is fueled by a scandal engulfing Nvidia and Megaspeed, a Singaporean customer under investigation by US and Singaporean authorities for smuggling its chips to China.\nNvidia CEO Jensen Huang admitted to having an affair with Alice Huang, a former Megaspeed executive who some US authorities alleged has ties to Chinese intelligence, which Beijing denies. Reuters has not been able to reach her for comment. Megaspeed said on Wednesday it is undertaking an internal investigation and would fully cooperate with the US government.\nChina’s Foreign Ministry expressed opposition on Wednesday to the inclusion of \"negative China-related content\" in the defense bill, saying China would defend its national sovereignty, security and development interests.\n\"Politicizing, instrumentalizing, and weaponizing economic, trade, and technological issues — thereby disrupting and undermining normal scientific and technological exchange and cooperation — serves no party’s interests,\" Chinese Foreign Ministry spokesperson Mao Ning said at a daily press con",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-31ffa9696c6f947df6cf5323d2ad89015a2d29d20e245bbda62a62161500d70e"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "Boeing prepares to issue layoff notices amid 737 production problems",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/boeing-prepares-to-issue-layoff-notices-amid-737-production-problems-5075561",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:33:52+05:45",
+          "latest_update_npt": "2026-12-09T21:33:52+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "Boeing prepares to issue layoff notices amid 737 production problems",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-09T17:25:24+05:45"
+            },
+            {
+              "title": "Boeing prepares to issue layoff notices amid 737 production problems",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-09T17:25:24+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 4752,
+          "text_excerpt": "By Dan Catchpole\nSEATTLE, Dec 9 (Reuters) - Boeing plans to distribute layoff notices on Wednesday, a cost-cutting measure that analysts fear could undercut one of the airplane maker’s top goals: ramping up 737 jet production.\nBoeing needs to build more 737 MAX jets to sustain its recovery, but bottlenecks have largely held up wing production in Renton, Washington, and fuselage assembly in Wichita, Kansas. A plan to cut 5% of jobs in its commercial airplanes division, or about 2,500 jobs, through layoffs and attrition has sapped morale and raised analysts’ concerns.\n\"If there are problems with wings in Renton and fuselages coming out of Wichita, if that is where the problems are, which they appear to be, every management crisis meeting should be focused on fixing those problems. That’s the only thing that matters,\" said Rory Smith, an executive director and head of aerospace at Oxcap Analytics.\nSmith called the job and cost cuts \"a near-term financial decision\" when Boeing leadership was supposed to be focused on improving the quality and quantity of production.\nHe contrasted it with competitor Airbus telling investors it will accept thinner margins now to keep skilled staff needed for full-rate production.\nBoeing has declined to say publicly where cuts will fall and whether production jobs will be protected. The company told the engineers’ union that cuts could come at any commercial airplanes site, no voluntary layoffs or buyouts will be offered, and it did not rule out fur",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-745291ce8690fe6a01cefad997b206568c1e99b7a23b77916c78a7b451b79687"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "Anthropic bars Claude use for new methods to break encryption",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:45:28+05:45",
+          "latest_update_npt": "2026-12-09T21:45:28+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-5.txt",
+          "text_chars": 1523,
+          "text_excerpt": "Dec 8 (Reuters) - Anthropic said on Tuesday it is barring the use of its Claude AI models to develop new or improved methods for breaking widely used cryptography, and has expanded cyber safeguards to enforce the ban.\nThe move comes as AI models grow more capable at advanced mathematics, raising concern among security researchers that they could eventually help crack the encryption that protects banking, messaging and government communications.\nThe company said the changes address the accelerating mathematical capabilities of advanced models. The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and apply to all customers, including those in its Cyber Verification Program.\nReuters reported on Monday that the US National Security Agency was considering restrictions on AI-powered cryptography research and that Anthropic and OpenAI had already paused some related work at the agency’s request.\nShould you invest $2,000 in ANT right now?\nThat's one option. But ProPicks AI re-evaluates ANT alongside thousands of other companies every month, using 100+ financial metrics, and it may have found you a better stock. \nProPicks AI looks past headlines and Reddit to fundamentals, momentum and valuation. You get the rationale behind every pick, so you can check the logic before you act on it. Over three years, our strategies have returned 2.3X the S&P 500's returns. \nFind out whether ANT made this month's lists, and which stocks in the same space did. \nNow 55% off for our exte",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-ceb8e71ac00a96a70b26bf5e1c55b9f82bd504e939e3466c09fa9425bdd72d2f"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "१०औं राष्ट्रिय खेलकुद : स्क्वास महिला सिंगल्समा बागमतीलाई स्वर्ण पक्का",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2073998/%e0%a5%a7%e0%a5%a6%e0%a4%94%e0%a4%82-%e0%a4%b0%e0%a4%be%e0%a4%b7%e0%a5%8d%e0%a4%9f%e0%a5%8d%e0%a4%b0%e0%a4%bf%e0%a4%af-%e0%a4%96%e0%a5%87%e0%a4%b2%e0%a4%95%e0%a5%81%e0%a4%a6-%e0%a4%b8%e0%a5%8d",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:14:59+05:45",
+          "latest_update_npt": "2026-12-09T21:14:59+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "Onlinekhabar",
+            "Ratopati",
+            "Setopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "२३ मंसिर, सुर्खेत । १०औं राष्ट्रिय खेलकुदअन्तर्गत स्क्वासको महिला सिंगल्समा बागमती प्रदेशले स्वर्ण जित्ने पक्का भएको छ। बुधबार भएको सेमिफाइनलमा बागमतीका विपना भ्लोन र स्वस्थानी श्रेष्ठले जित निकाल्दै फाइनलमा स्थान बनाएपछि बागमतीको स्वर्ण निश्चित भएको हो। सुर्खेतको वीरेन्द्रनगरस्थित कर्णाली रंगशाला परिसरको कोर्टमा भएको सेमिफाइनलमा विपनाले कर्णालीकी रेनासा महर्जनलाई ११–६, ११–२ र ११–३ को सोझो सेटमा […]",
+          "related": [
+            {
+              "title": "स्क्वास : बागमतीलाई महिला सिंगल्समा स्वर्ण पक्का",
+              "url": "https://www.ratopati.com/story/610709/squash-bagmati-secures-gold-in-womens-singles",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-09T20:51:12+05:45"
+            },
+            {
+              "title": "दशौं राष्ट्रिय खेलकुद : स्क्वासमा बागमतीलाई महिला सिंगल्स स्वर्ण पक्का",
+              "url": "https://www.setopati.com/sports/NationalGames/404426",
+              "outlet": "Setopati",
+              "tier": 3,
+              "published_npt": "2026-12-09T20:14:00+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-1.txt",
+          "text_chars": 1339,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- १०औं राष्ट्रिय खेलकुदअन्तर्गत स्क्वासको महिला सिंगल्समा बागमती प्रदेशकी विपना भ्लोन र स्वस्थानी श्रेष्ठ फाइनलमा पुगेपछि बागमतीले स्वर्ण पक्का गर्‍यो।\n- विपनाले कर्णालीकी रेनासा महर्जनलाई सोझो सेटमा र स्वस्थानीले बागमतीकी अस्मिता नगरकोटीलाई हराउँदै फाइनल प्रवेश गरे।\n- पुरुष सिंगल्सको फाइनलमा अरहान्तकेशर सिम्ह र मधेसका दीपक थापा प्रतिस्पर्धा गर्नेछन्।\n२३ मंसिर, सुर्खेत । १०औं राष्ट्रिय खेलकुदअन्तर्गत स्क्वासको महिला सिंगल्समा बागमती प्रदेशले स्वर्ण जित्ने पक्का भएको छ। बुधबार भएको सेमिफाइनलमा बागमतीका विपना भ्लोन र स्वस्थानी श्रेष्ठले जित निकाल्दै फाइनलमा स्थान बनाएपछि बागमतीको स्वर्ण निश्चित भएको हो।\nसुर्खेतको वीरेन्द्रनगरस्थित कर्णाली रंगशाला परिसरको कोर्टमा भएको सेमिफाइनलमा विपनाले कर्णालीकी रेनासा महर्जनलाई ११–६, ११–२ र ११–३ को सोझो सेटमा हराइन्। त्यस्तै, स्वस्थानीले बागमतीकै अस्मिता नगरकोटीलाई ११–७, ११–४ र ११–४ ले पराजित गरिन्।\nपुरुष सिंगल्सको फाइनलमा अरहान्तकेशर सिम्ह र मधेसका दीपक थापाबीच प्रतिस्पर्धा हुनेछ। अरहान्तले कोशीका नइनबहादुर मगरलाई ११–५, ११–६ र ११–२ ले हराए। दीपकले बागमतीका पासाङ भ्लोनलाई ७–११, ११–५, ९–११, ११–९ र ११–५ को सेटमा पराजित गर्दै फाइनलमा स्थान बनाए।\nस्क्वासमा पुरुष र महिला सिंगल्स तथा पुरुष र महिला टिम गरी चार स्पर्धा समावेश छन्। पुरुष सिंगल्सको फाइनल बिहीबार हुनेछ भने बाँकी तीन स्पर्धाको फाइनल मंसिर २६ गते शनिबार खेलाइनेछ।\nप्रतिक्रिया 4",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d81dfcc9661242d0c028f9ab7d43d552c41584255ad789701ea1a9316a4fe2da"
+          ],
+          "news_value": 6,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "टेबल टेनिस : स्यान्टु र नवितालाई स्वर्ण",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/610723/table-tennis-santu-and-navita-win-gold",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:43:00+05:45",
+          "latest_update_npt": "2026-12-09T21:43:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "HamroKhelkud",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "सुर्खेत। दसौँ राष्ट्रिय खेलकुदअन्तर्गत टेबल टेनिसको मिक्स डबल्समा पुलिसका स्यान्टु श्रेष्ठ र नविता श्रेष्ठको जोडीले बुधबार स्वर्ण जितेका छन् । स्यान्टु र नविताको जोडीले फाइनलमा पुलिसका संयोग कपाली र दिया देउलाको जोडीलाई ११–४, १०–१२, ९–११, ११–९",
+          "related": [
+            {
+              "title": "टेबल टेनिसमा नविता र स्यान्टुको जोडीलाई स्वर्ण",
+              "url": "https://www.hamrokhelkud.com/detail/175719",
+              "outlet": "HamroKhelkud",
+              "tier": 3,
+              "published_npt": "2026-12-09T21:42:13+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-2.txt",
+          "text_chars": 890,
+          "text_excerpt": "टेबल टेनिस : स्यान्टु र नवितालाई स्वर्ण\nसारांश\n- नेपाल पुलिसका स्यान्टु श्रेष्ठ र नविता श्रेष्ठको जोडीले दसौँ राष्ट्रिय खेलकुदअन्तर्गत टेबल टेनिसको मिक्स डबल्समा स्वर्ण पदक जितेका छन् ।\n- फाइनलमा उनीहरूले पुलिसकै संयोग कपाली र दिया देउलाको जोडीलाई कडा प्रतिस्पर्धापछि पराजित गरेका हुन् ।\n- यससँगै पुलिसले ७ स्पर्धा समावेश प्रतियोगितामा आफ्नो तेस्रो स्वर्ण पदक हासिल गरेको छ ।\nसुर्खेत। दसौँ राष्ट्रिय खेलकुदअन्तर्गत टेबल टेनिसको मिक्स डबल्समा पुलिसका स्यान्टु श्रेष्ठ र नविता श्रेष्ठको जोडीले बुधबार स्वर्ण जितेका छन् ।\nस्यान्टु र नविताको जोडीले फाइनलमा पुलिसका संयोग कपाली र दिया देउलाको जोडीलाई ११–४, १०–१२, ९–११, ११–९ र ११–९ को सेटमा पराजित गरे ।\n७ स्पर्धा समावेश प्रतियोगितामा पुलिसको यो तेस्रो स्वर्ण हो। यसअघि पुलिसले पुरुष÷महिला टिम इभेन्टमा स्वर्ण जितेको थियो । ४ स्पर्धाको फाइनल हुन बाँकी छ । आर्मीका वियंका राई र रुविन महर्जन तथा आर्मीकै योङगी पौडेल र हिमाल विष्टको जोडी तेस्रो भए।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-1fc40cd9c4f21f0ca60893f63e7919f4b38a5b08ff328010ab472773555ba432"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "टी–२० क्रिकेट शृङ्खला : माल्दिभ्सविरुद्ध नेपाल ‘ए’ को जित, सन्ताेष यादवले लिए पाँच विकेट",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/610721/t20-cricket-series-nepal-a-wins-against-maldives-santosh-yadav-takes-five-wickets",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:36:34+05:45",
+          "latest_update_npt": "2026-12-09T21:36:34+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौँ। भुटानमा जारी गेलेफु पुरुष टी–२० अन्तर्राष्ट्रिय क्रिकेट शृङ्खलामा नेपाल ‘ए’ ले तेस्रो जित निकालेको छ । तेस्रो जित निकाल्ने क्रममा नेपाल ‘ए’ ले बुधबार माल्दिभ्सलाई १७० रनले हराएकाे हाे। नेपालले यसअघि पहिलो खेलमा भुटान र",
+          "related": [
+            {
+              "title": "टी–२० क्रिकेट शृङ्खला : माल्दिभ्सविरुद्ध नेपाल ‘ए’ को जित",
+              "url": "https://khabarhub.com/2026/09/1056513/",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-09T21:35:15+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-3.txt",
+          "text_chars": 1257,
+          "text_excerpt": "टी–२० क्रिकेट शृङ्खला : माल्दिभ्सविरुद्ध नेपाल ‘ए’ को जित, सन्ताेष यादवले लिए पाँच विकेट\nकाठमाडौँ। भुटानमा जारी गेलेफु पुरुष टी–२० अन्तर्राष्ट्रिय क्रिकेट शृङ्खलामा नेपाल ‘ए’ ले तेस्रो जित निकालेको छ । तेस्रो जित निकाल्ने क्रममा नेपाल ‘ए’ ले बुधबार माल्दिभ्सलाई १७० रनले हराएकाे हाे।\nनेपालले यसअघि पहिलो खेलमा भुटान र दोस्रो खेलमा थाइल्याण्डलाई हराएको थियो । तेस्रो खेलमा भने नेपाल बहराइनसँग पराजित भएको थियो ।\nमाल्दिभ्सले भने चार खेल खेल्दा चार वटै खेलमा पराजय व्यहोरेको छ । चौथो खेलमा नेपाल ‘ए’ ले दिएको २७२ रनको लक्ष्य पछ्याएको माल्दिभ्स १७.४ ओभरमा १ सय १ रनमै अलआउट भयो ।\nउसका लागि इब्राहिम शाओफले २६ बलमा तीन छक्कासहित सर्वाधिक २७ रन बनाए । नेपालका लागि बलिङतर्फ कप्तान सन्तोष यादवले पाँच, रपेश सिंहले दुई तथा प्रतिश जिसी, अशोक धामी र दीपेश कँडेलले एक–एक विकेट लिए\nत्यसअघि गेलेफु अन्तर्राष्ट्रिय क्रिकेट मैदानमा टस जितेर पहिला ब्याटिङ रोजेको नेपाल ‘ए’ ले निर्धारित २० ओभरमा तीन विकेट गुमाएर २७१ रन बनायो । नेपालका लागि अर्जुन घर्ती मगरले ७३, दीपक डुम्रेले ६७, विवेक यादवले अविजित ६३ र दीपक बोहराले ५७ रन बनाए ।\nमाल्दिभ्सका लागि बलिङतर्फ इब्राहिम रिजान,प्रगीथ गुणतिलके र मलिन्दा वेदागेले समान एक–एक विकेट लिए ।\nनेपाल ‘ए’ ले पहिलोपटक भुटानमा क्रिकेट खेलिरहेको हो । यस प्रतियोगितामा नेपाल ‘ए’ सहित माल्दिभ्स, बहराइन, भुटान र थाइल्याण्डको सहभागिता रहेको छ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-675e613e74a3b3c8540062b0cd228a60acebacf07b9d91a94cead7e2f2e0d4bf"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "नेपाल 'ए' को सानदार जित",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175720",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-09T22:01:32+05:45",
+          "latest_update_npt": "2026-12-09T22:01:32+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "HamroKhelkud"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-4.txt",
+          "text_chars": 1555,
+          "text_excerpt": "नेपाल 'ए' को सानदार जित\nकाठमाडौं (हाम्रो खेलकुद) - नेपाल 'ए' ले गेलेफु मेन्स टी-ट्वान्टी सिरिजमा माल्दिभ्सलाई १ सय ७० रनको फराकिलो अन्तरले हराएको छ।\n४ खेलाडीको अर्धशतक र सन्तोष यादवको ५ विकेट नेपाल `ए´ को जितको प्रमुख कारण बन्यो। टस जितेर पहिले ब्याटिङ गरेको नेपालले २० ओभरमा ३ विकेट गुमाउँदै २ सय ७१ को ठूलो योगफल खडा गर्यो।\nओपनर दीपक बोहरा र अर्जुन घर्तीले पहिलो विकेटको लागि शतकीय साझेदारी गरे। यो क्रममा दुवैले अर्धशतक बनाए। ९.१ ओभरमा १ सय ११ रनको साझेदारी गरेर दीपक बोहरा आउट भए। उनले २६ बल खेल्दै ४ चौका र ५ छक्कासहित ५७ रन बनाए।\nअर्जुन ४५ बल खेल्दै ४ चौका र ६ छक्कासहित टिमको लागि सर्वाधिक ६७ रन जोडेर आउट भए। यसपछि दीपक डुम्रे र विवेक यादवले पनि अर्धशतक बनाए।\nउनीहरुले तेस्रो विकेटको लागि ७३ रनको साझेदारी गरे। दीपकले २९ बल खेल्दै ७ चौका र २ छक्का सहित ६७ रनको पारी खेले। १८ बलको सामना गरेका विवेकले ५ चौका र ६ छक्का सहित विष्फोटक ब्याटिङ गर्दै अविजित ६३ रन जोडे।\nबलिङमा विडेज मालिन्दा, इभराहिम रिजान र प्रगिथ गुनाथिलाकेले १/१ विकेट लिए।\nजितको लागि २ सय ७३ रनको लक्ष्य पछाएको माल्दिभ्स १७ ओभर ४ बलमा सबै विकेट गुमाएर १ सय १ रनमा समेटियो। माल्दिभ्सका कुनै पनि खेलाडी क्रिजमा टिक्न सकेनन्।\nसाओफ हसानले सर्वाधिक २७ रन बनाए। इभराहिम रिजानलर १७ रन, कप्तान उमार एडमले १५ रन र इस्मेल अलिले ११ रन बनाउँदा अन्य खेलाडीले दोहोरो अंकमा रन छुन सकेनन्।\nमाल्दिभ्सलाई १ सत १ रनमा रोक्न सन्तोष नायक बने। ३ ओभर ४ बल बलिङ गर्दै १ मेडन सहित मात्र १० रन दिएर ५ विकेट लिए। रूपेश सिंहले २ विकेट लिए।‌\nबहराइनसँगको हारपछि नेपाल 'ए' ले सानदार कमब्याक गरेको छ। चौथो खेलमा तेस्रो जितकासाथ नेपाल 'ए' ६ अंक सहित अंक तालिका",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-4398c83eee8291350fcc899f45fd04cf55265b388e6f249477cbb08523ba504d"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "बुद्धिचाल पुरुष खुला क्लासिकलमा रुपेश र पूजालाई अग्रता",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/610725/rupesh-and-pooja-take-the-lead-in-the-buddhichal-mens-open-classical",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:49:25+05:45",
+          "latest_update_npt": "2026-12-09T21:49:25+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "कालिकोट । दसौँ राष्ट्रिय खेलकुदअन्तर्गत कालिकोटमा जारी बुद्धिचालको पुरुष खुला क्लासिकलमा नेपाल आर्मीका रुपेश जैशवालले एकल अग्रता कायम गरेका छन् । रुपेसले बुधवार भएको तेस्रो चरणको खेलमा एपिएफका प्रकाश नेपाललाई हराए भने चौथो चरणमा आफ्नै",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-5.txt",
+          "text_chars": 1136,
+          "text_excerpt": "बुद्धिचाल पुरुष खुला क्लासिकलमा रुपेश र पूजालाई अग्रता\nसारांश\n- कालिकोटमा जारी बुद्धिचालको पुरुष खुला क्लासिकलमा नेपाल आर्मीका रुपेश जैशवालले एकल अग्रता कायम गरेका छन् ।\n- यसैगरी, महिला क्लासिकलमा कोसीकी पूजा भण्डारीले ४ अंकसहित अग्रता कायम गरेकी छिन् ।\n- पुरुष खुला क्लासिकलमा २२ खेलाडी र महिला क्लासिकलमा २० खेलाडी सहभागी छन् ।\nकालिकोट । दसौँ राष्ट्रिय खेलकुदअन्तर्गत कालिकोटमा जारी बुद्धिचालको पुरुष खुला क्लासिकलमा नेपाल आर्मीका रुपेश जैशवालले एकल अग्रता कायम गरेका छन् । रुपेसले बुधवार भएको तेस्रो चरणको खेलमा एपिएफका प्रकाश नेपाललाई हराए भने चौथो चरणमा आफ्नै टोलीका रिसन थापासँग जित हात पारे ।\nप्रकाश र रिसनको ३ अंक छ । यसैगरी, पुलिसका पुरुषोत्तम सिलवाल र सबिन चन्द्र घिमिरेको पनि ३ अंक छ । स्विस लिग प्रणालीमा जारी खेल ७ चरणको हुने छ । यस स्पर्धामा २२ खेलाडीको सहभागिता छ ।\nमहिला क्लासिकलमा कोसीकी पूजा भण्डारीले ४ अंकसहित अग्रता कायम गरेकी छिन् । उनले तेस्रो चरणमा मधेसकी स्नेहा यादव र चौथो चरणमा एपिएफकी पूर्णिमा गुरुङलाई पराजित गरिन् ।\nपूजालाई पछ्याउने क्रममा आर्मीकी विनीता कपालीले ३ अंक जोडेकी छिन् । विनीताले बुधबार पुलिसकी सुशीला गुरुङलाई हराइन् भने मधेसकी स्नेहा यादवसँग बराबरी गरिन् । सो स्पर्धामा २० खेलाडी सहभागी छन् ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-3ff7dec77fd69abc8a6a58be106ee4bcb46fae530648c66d7880187bc043d98e"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "दोस्रो जुनियर रोलबल विश्वकपमा नेपालको पुरुष टोली पाँचौँ र महिला टोली चौथो breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4aqcxmhg22q",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-09T21:46:19+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:48:21+05:45",
+          "latest_update_npt": "2026-12-09T21:48:21+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?",
+          "related": [
+            {
+              "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-09T21:48:21+05:45"
+            },
+            {
+              "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-09T21:48:21+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 4466,
+          "text_excerpt": "- Published\nBack in 2013, Ryan Gauld was dubbed 'Mini Messi' when he made his breakthough at Dundee United. Big name to live up to at 17 years old.\nFast-forward 13 years, the MLS title that Lionel Messi himself will miss out on this year with Inter Miami is within reach of a now veteran 30-year-old Gauld and his Vancouver Whitecaps side.\nThe Canadian side are favourites to take the title, just two wins away from glory.\nDespite having the household name of Thomas Muller on their roster, it was captain Gauld who stole the show in their Western Conference semi-finals win over San Jose Earthquakes, with three assists and a goal.\nIt was the kind of dominant performance Messi himself would have been proud of but how has the little Scot found himself here after all these years?\nThriving in North America\nGauld's move to the MLS came nine years into his career.\nThe former boy wonder had not quite burst onto the scene in the way everyone expected after leaving United, but the move to North America in 2021 marked a new start for the attacking midfielder.\nSince arriving in Vancouver, Gauld has won the club player of the year award three times, has had the most assists in franchise history by some distance (51), and was named club captain in 2024.\nHe spent seven months out in 2025 before a handful of appearances off the bench on the road to an MLS Cup final defeat against Inter Miami, then seven months out in 2026 following knee surgery.\nThe comeback since that injury has been remarkable.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8daac9f95bdf31c935dcbf1d62c158415a5b5b6a1d6344ad82c13121cb4b89ad"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "Bowlers shine but familiar errors hurt England in warm-up",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:28:00+05:45",
+          "latest_update_npt": "2026-12-09T21:28:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Cricket"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban.",
+          "related": [
+            {
+              "title": "Bowlers shine but familiar errors hurt England in warm-up",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Cricket",
+              "tier": 3,
+              "published_npt": "2026-12-09T21:28:00+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 2494,
+          "text_excerpt": "- Published\nThree-day warm-up, Durban\nCSA Invitation XI 52: Sadler 14; Atkinson 4-15, Lawrence 3-6, Cook 2-6\nEngland 232-6: Cox 79, Lawrence 40\nEngland lead by 180 runs\nEngland dismissed a Cricket South Africa XI for 52 but familiar batting errors prevented further time in the middle on day one of their warm-up in Durban.\nJoe Root, who has nine lbws from 12 Test dismissals this year, was pinned in front by left-armer Akhona Mnyaka for 15 in England's only match before their Test series against South Africa begins next week.\nHarry Brook also edged behind with the wicketkeeper stood up to the stumps for 20. Brook is averaging 27.40 when the keeper is stood up in Tests since the start of last year's Ashes.\nEarlier, Emilio Gay made only three and fellow opener Ben Duckett five, with Gay guilty of a loose drive to be bowled through the gate by seamer Leo Sadler.\nDuckett chipped a catch back to Mnyaka off a leading edge while trying to work the ball off his hip.\nJordan Cox did spend 69 balls in the middle for 79 runs before being bowled attempting a reverse-sweep to spinner Tshepo Ntuli.\nThere were also contributions of 40 from Dan Lawrence, 36 not out by Jamie Smith and 22 not out by spinner Liam Patterson-White as England reached 232-6 at the close.\nMore encouraging was England's performance with the ball, albeit against an inexperienced CSA XI.\nSeamer Gus Atkinson, opening the bowling with Ollie Robinson, took a wicket with his second ball and finished with 4-15.\nRobinson took o",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-541ff2212cf140609197d81de6bb234ef377e3229e02f0249a8230cdb02e03f5"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "Penalty threshold much lower this term - Rangers boss McInnes",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ckzd92m1944zo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-09T21:20:48+05:45",
+          "latest_update_npt": "2026-12-09T21:20:48+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Derek McInnes believes the bar for penalty awards has been set significantly lower this season as he questions the \"outrage\" around recent Rangers spot-kicks.",
+          "related": [
+            {
+              "title": "Everybody must see penalty threshold 'immensely' lower this term - McInnes",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ckzd92m1944zo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport",
+              "tier": 3,
+              "published_npt": "2026-12-09T21:20:48+05:45"
+            },
+            {
+              "title": "Penalty threshold much lower this term - McInnes",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ckzd92m1944zo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-09T21:20:48+05:45"
+            },
+            {
+              "title": "Everybody must see penalty threshold 'immensely' lower this term - McInnes",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ckzd92m1944zo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-09T21:20:48+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 3778,
+          "text_excerpt": "- Published\nRangers manager Derek McInnes believes \"everybody must see\" that the \"threshold is lower\" for penalty kick awards this season.\nBoth of the Ibrox side's goals in Monday's 2-1 Scottish Premiership win at Hibernian came from the penalty spot. A VAR intervention resulted in the first before half-time, following Jason Kerr's challenge on Emmanuel Fernandez, and referee Matthew MacDermid penalised Callum Wright for a tug on Djeidi Gassama in the second half.\nRyan Naderi scored both but the second was re-taken after Raphael Sallinger blocked but was found, by VAR, to have been off his line.\n\"The outpouring of anger and comment from people in the business, I find it a bit strange to be honest because I don't see the same condemnation and outrage for other decisions,\" McInnes said before Sunday's League Cup final with Hibs.\n\"The threshold for penalty kicks this season everybody needs to understand it and I think we all agree has been lowered immensely. At this stage last season, the exact same amount of games played, we had 10 penalties less awarded.\n\"If that plays out to have 25 more penalties awarded over the course of the season, now that's not because teams have become dirtier or less disciplined. It's because the threshold is lower. Everybody must see that.\n\"When I look at the penalty kicks, yes, to the naked eye, do we all really want to see penalties for this? Probably not but there's a bar been set.\n\"Just a couple of weeks ago against Falkirk, we had two penalties ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c7b762dff5742a1961912168c9dd674328243a874809d42e0c28bab949d9b756"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "Spanish Supreme Court upholds Alves' rape acquittal",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-09T20:06:07+05:45",
+          "latest_update_npt": "2026-12-09T20:06:07+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court.",
+          "related": [
+            {
+              "title": "Spanish Supreme Court upholds Alves' rape acquittal",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-09T20:06:07+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 1444,
+          "text_excerpt": "- Published\nThe acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge has been upheld by Spain's Supreme Court.\nThe court unanimously confirmed the decision taken by Catalonia's High Court of Justice in March 2025 to overturn Alves' conviction for raping a woman in a Barcelona nightclub.\nAlves had initially been sentenced to four-and-a-half years in prison in February 2024 for an incident that occurred in the early hours of 31 December, 2022.\nSpain's Supreme Court found that, when Alves' appeal was upheld, the court made a \"rational assessment in concluding that there was not enough evidence to convict\".\nIts statement, external added: \"At no point does the appeals court state that the complainant lied about the facts.\n\"What it does state is that the complainant's version, which alleges facts that could lead to the defendant's conviction, has not been corroborated by any incriminating evidence that would rationally justify declaring the fundamental right to the presumption of innocence invalidated.\"\nAlves, who made 126 international appearances, was released on bail in March 2024 while his appeal was heard by a higher court.\nDuring his playing career, he enjoyed trophy-laden spells with Sevilla, Barcelona, Juventus and Paris St-Germain.\nAlves joined Mexican club Pumas UNAM on a one-year contract in July 2022 and his contract was terminated immediately after his arrest in January 2023.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-67a99b6b22c67a5ae50c588ab875ddd0399f0213e649b52f02a38825ba37355d"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "Concern or defiance? Man City fans' verdict on the club they love",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-09T19:21:11+05:45",
+          "latest_update_npt": "2026-12-09T19:21:11+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
+          "related": [
+            {
+              "title": "Concern or defiance? Man City fans' verdict on the club they love",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-09T19:21:11+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 4779,
+          "text_excerpt": "- Published\nOn Sunday, the Premier League released a 958-word report detailing how and why Manchester City were found guilty of 114 charges for financial irregularities.\nThe independent commission found the club arranged \"sham contracts\" with a number of commercial partners as part of a scheme to disguise secret funding of more than £830m.\nManchester City deny any wrongdoing and have appealed the verdict, with the outcome of that expected in early 2027.\nThe BBC has spoken to some Manchester City fans to get their thoughts on the report, and whether it has changed their view on the charges.\n'There needs to be accountability'\nNigel Rothband, The Man City Show podcast:\n\"Some of the findings are concerning, and I don't think City fans should automatically dismiss them just because they don't like what they're reading.\n\"However, City strongly disagree with the findings and are challenging them through the appeal process. We need to let that process take its course before reaching any final conclusions.\n\"I'm a City supporter, but I'm not here to defend the club's hierarchy at all costs. If mistakes have been made or rules broken, there needs to be accountability. But equally, City deserve a fair hearing.\n\"This whole affair has dragged on for years and I suspect everyone, including City fans, would like to see it brought to a conclusion.\n\"There could still be serious consequences for the club, but until the appeal process is complete, nobody really knows where this is going to end.\n",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-0234a4a9eadb2a63c4e17dd73fd06a60d8109dbb27658e9dbceb0bfbab6572cd"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    }
+  ]
+}

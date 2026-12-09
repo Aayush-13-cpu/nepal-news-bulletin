@@ -1,0 +1,27 @@
+US House to consider bill with new China tech curbs amid Nvidia scandal
+https://www.investing.com/news/stock-market-news/us-house-set-to-consider-defense-bill-with-new-china-chip-restrictions-5075309
+
+By David Shepardson and Karen Freifeld
+WASHINGTON, Dec 9 (Reuters) - A senior House Republican released the text of a more than 4,000-page annual defense bill on Tuesday that would curb China’s access to American AI chips and strengthen a ban on Chinese vehicles in the US.
+The bill, which the House could vote on as soon as this week, reflects mounting pressure on Washington to crack down on Chinese access to sensitive American technology. That pressure is fueled by a scandal engulfing Nvidia and Megaspeed, a Singaporean customer under investigation by US and Singaporean authorities for smuggling its chips to China.
+Nvidia CEO Jensen Huang admitted to having an affair with Alice Huang, a former Megaspeed executive who some US authorities alleged has ties to Chinese intelligence, which Beijing denies. Reuters has not been able to reach her for comment. Megaspeed said on Wednesday it is undertaking an internal investigation and would fully cooperate with the US government.
+China’s Foreign Ministry expressed opposition on Wednesday to the inclusion of "negative China-related content" in the defense bill, saying China would defend its national sovereignty, security and development interests.
+"Politicizing, instrumentalizing, and weaponizing economic, trade, and technological issues — thereby disrupting and undermining normal scientific and technological exchange and cooperation — serves no party’s interests," Chinese Foreign Ministry spokesperson Mao Ning said at a daily press conference.
+US Representative Mike Rogers, chair of the House Armed Services Committee and an Alabama Republican, released the bill’s text.
+It was not immediately clear what the path forward would be for the House version of the annual defense bill, which must be reconciled with a Senate version and passed by a majority of both chambers of Congress each year. Senate aides said the House version released on Tuesday evening did not reflect a bicameral agreement and the Senate Armed Services Committee released its own version hours later.
+The Senate late Tuesday night released a similar version of the annual defense bill that contain the identical proposed chips restrictions
+Jensen Huang appeared before Congress last week, where he denied sharing sensitive information. He is set to testify behind closed doors on Thursday at a House Intelligence Committee hearing.
+BILL INCLUDES CONGRESSIONAL POWER OVER CHIP EXPORTS
+The defense bill includes measures to give Congress power over advanced chip exports, new requirements for businesses to track their chips to combat smuggling, and the MATCH Act, which would require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines.
+Representative Michael Baumgartner, a Washington Republican, said the MATCH Act would keep the "world’s most advanced microchip manufacturing equipment from being sold to China."
+Chris McGuire, a former White House National Security Council official under President Joe Biden, said the MATCH Act in the bill was softened from the original version but would still require a ban on the use of US technology in exports of several critical advanced tools currently permitted for export to China.
+He said the legislation would ban the export of Nvidia’s Blackwell chips to China for the next 18 months. It would also require the Commerce Department to issue a license requirement for remote access to AI chips.
+The bill also includes a ban on Chinese vehicles in the United States until at least 2042, but would allow the Commerce Department to extend the ban on national security grounds. It could effectively keep Chinese vehicles out of the US market, the world’s most profitable place to sell cars, for at least a generation.
+Automakers, including General Motors and Toyota Motor, have lobbied for the bill and the House is set to hold a separate vote on Wednesday on the ban.
+A regulation imposed by the Biden administration in early 2025 effectively banned most Chinese automakers from selling or building passenger vehicles in the US, citing the risk of sensitive driver data reaching China.
+Should you enter a trade in NVDA right now?
+Get a plan for NVDA before you enter. Swing trading NVDA means hours spent flipping through daily and weekly charts, then days second-guessing the plan once you're in. 
+WarrenAI chart analysis gives you a trading plan for NVDA in under 60 seconds. It reads multiple timeframes, indicators, patterns, news and fundamental data, and hands you setups with entry, stop-loss and profit targets. 
+Ask twice, get the same plan. Then it helps you stick to it. 
+Set the suggested alerts and you'll know when NVDA hits your levels, without watching the screen all week. 
+Now 55% off for a limited time.

@@ -1,0 +1,12 @@
+Anthropic bars Claude use for new methods to break encryption
+https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418
+
+Dec 8 (Reuters) - Anthropic said on Tuesday it is barring the use of its Claude AI models to develop new or improved methods for breaking widely used cryptography, and has expanded cyber safeguards to enforce the ban.
+The move comes as AI models grow more capable at advanced mathematics, raising concern among security researchers that they could eventually help crack the encryption that protects banking, messaging and government communications.
+The company said the changes address the accelerating mathematical capabilities of advanced models. The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and apply to all customers, including those in its Cyber Verification Program.
+Reuters reported on Monday that the US National Security Agency was considering restrictions on AI-powered cryptography research and that Anthropic and OpenAI had already paused some related work at the agency’s request.
+Should you invest $2,000 in ANT right now?
+That's one option. But ProPicks AI re-evaluates ANT alongside thousands of other companies every month, using 100+ financial metrics, and it may have found you a better stock. 
+ProPicks AI looks past headlines and Reddit to fundamentals, momentum and valuation. You get the rationale behind every pick, so you can check the logic before you act on it. Over three years, our strategies have returned 2.3X the S&P 500's returns. 
+Find out whether ANT made this month's lists, and which stocks in the same space did. 
+Now 55% off for our extended Cyber Monday sale!

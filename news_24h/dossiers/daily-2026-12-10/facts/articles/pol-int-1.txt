@@ -1,0 +1,29 @@
+Flights cancelled across Japan after outage hits travel software firm Amadeus
+https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss
+
+- Published
+More than 110 flights were cancelled in Japan after computer glitches with airline boarding and baggage systems caused disruption at dozens of airports.
+Five airlines were hit, including the country's two biggest, Japan Airlines and All Nippon Airways (ANA), which say the glitches have now been resolved – although passengers have been warned delays and cancellations may go on for days.
+Spanish IT firm Amadeus, whose system outage led to the disruption, said it was not due to a cyber incident or security breach.
+More than 50 airports and some 14,000 travellers across Japan were affected, according to Japan Airlines – including Haneda Airport in Tokyo, the country's busiest flight hub.
+There were huge queues of stranded passengers in departure halls as the year-end holiday season begins.
+At Haneda, one of the country's main international gateways, travellers spoke about worries over missing work or having to find accommodation. Many were trying to get refunds or flight changes.
+Other parts of the airport, which handled more than 91 million passengers in 2025, were eerily quiet because so many flights had been cancelled.
+One American traveller Carol Acosta was on her way to visit her son in southern Japan for Christmas but found herself scrambling to figure out her connecting flight at Haneda.
+"So I've stood in this line and then I stood in the special help line then got back in this line. And then someone said try and find your own ticket with another airline, so it's just been confusing," she told the BBC.
+Another passenger told local TV station TBS they were trying to return to Okinawa after a holiday and "don't know what to do now".
+"I have work and school tomorrow. I don't know what to do about accommodation either," they said.
+Japan Airlines said earlier on Wednesday there had been a "malfunction in the airport's system equipment" that could cause delays to its flights.
+ANA said it had been experiencing "technical issues" with its baggage check-in system and boarding gate readers.
+"Passengers traveling today are kindly advised to arrive at the airport with plenty of time to spare," ANA said.
+Amid the widespread system outage, Japan Airlines cancelled 84 flights and ANA cancelled two.
+Other local airlines, including Solaseed – an ANA partner airline – Air Do and StarFlyer have also reported malfunctions and advised passengers to check their latest flight status online.
+In a statement, Amadeus said its "system monitoring processes discovered an issue relating to an infrastructure configuration change, which in turn affected some of our customers".
+Later in the day the company said its systems had completely recovered and apologised for the inconvenience caused.
+Founded in 1987 and headquartered in Spain, Amadeus is a travel tech company that provides services such as reservation, ticketing and flight payments. More than 400 airlines around the world use Amadeus, according to its website.
+The disruption on Wednesday comes weeks after Japan Airlines reported a major data breach in its passenger service system, which is run by Amadeus.
+According to Japan Airlines' statement, Amadeus had informed the company that "a portion of customer reservation data had been accessed externally due to unauthorised access to its system."
+At the time, the airline said there was "no evidence to suggest that any customer information has been misused".
+Hong Kong's airport was also briefly affected by outages on Wednesday.
+Cathay Pacific, the city's flagship carrier, told BBC Chinese that a "third-party system issue" disrupted its check-in and boarding services.
+Services "gradually resumed" on Wednesday afternoon, the Hong Kong Airport Authority told BBC Chinese.
