@@ -121,7 +121,9 @@ jobs:
   render:
     needs: [desk, voice]
     if: always() && needs.desk.result == 'success' && (needs.voice.result == 'success' || inputs.audio_run != '')
-    runs-on: ubuntu-latest
+    # ubuntu-latest (26.04) ships ffmpeg 8.0.1, whose filter graph buffered one beat to 15 GB and got the runner killed
+    # (run 48289077483); the same render peaks at 1.5 GB on ffmpeg 7.1 (laptop) and ran on Kaggle's older ffmpeg
+    runs-on: ubuntu-24.04
     timeout-minutes: 340
     env:
       DATE: ${{ needs.desk.outputs.date }}
