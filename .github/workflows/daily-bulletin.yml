@@ -14,6 +14,10 @@ on:
         description: "Voice and render an already pushed dossier (YYYY-MM-DD) without scraping again"
         required: false
         default: ""
+      audio_run:
+        description: "With date: reuse the voice audio of this earlier run id and only render"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -82,6 +86,7 @@ jobs:
 
   voice:
     needs: desk
+    if: inputs.audio_run == ''
     runs-on: ubuntu-latest
     timeout-minutes: 340
     strategy:
@@ -115,6 +120,7 @@ jobs:
 
   render:
     needs: [desk, voice]
+    if: always() && needs.desk.result == 'success' && (needs.voice.result == 'success' || inputs.audio_run != '')
     runs-on: ubuntu-latest
     timeout-minutes: 340
     env:
@@ -134,9 +140,14 @@ jobs:
         with:
           pattern: audio-*
           merge-multiple: true
+          run-id: ${{ inputs.audio_run || github.run_id }}
+          github-token: ${{ github.token }}
           path: ${{ env.D }}/production/audio
       - name: Verify, render, package
         run: |
+          ffmpeg -version | head -1
+          # resource trace: the runner was shut down 18-35 s into the render twice (run 48280814742)
+          (while sleep 3; do echo "MON mem $(free -m | awk 'NR==2{print $3"/"$2}')MB disk $(df -m / | awk 'NR==2{print $4}')MB-free top: $(ps -eo rss=,comm= --sort=-rss | head -3 | awk '{printf "%s:%dMB ", $2, $1/1024}')"; done) &
           python scripts/verify_dossier.py --mode daily_news "$D"
           python news_24h/scripts/render_bulletin.py "$D"
           python news_24h/scripts/package_youtube.py "$D"
