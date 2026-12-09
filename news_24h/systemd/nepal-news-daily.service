@@ -14,4 +14,8 @@ TimeoutStartSec=9h
 Nice=5
 # 2026-12-08: the scrape hit 3.6 GB and the kernel OOM-killed the whole unit (EXIT trap never ran, no gap log).
 # Soft ceiling: above it the kernel reclaims/throttles this unit instead of killing it; browsers are also capped in fetch_engine.
-MemoryHigh=4G
+# 2026-12-09: with Docker stacks + editor also resident, 4G soft never bit: the 7.2 GB laptop froze at 01:39 (hard reset).
+# Hard cap: past MemoryMax only this unit is reclaimed/OOM-killed, never the desktop; one browser at a time.
+MemoryHigh=2500M
+MemoryMax=3500M
+Environment=FETCH_MAX_BROWSERS=1
