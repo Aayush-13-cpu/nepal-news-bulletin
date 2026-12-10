@@ -1,29 +1,32 @@
-Flights cancelled across Japan after outage hits travel software firm Amadeus
-https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss
+More kids on Instagram and TikTok than before Australia's social media ban, survey shows
+https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss
 
 - Published
-More than 110 flights were cancelled in Japan after computer glitches with airline boarding and baggage systems caused disruption at dozens of airports.
-Five airlines were hit, including the country's two biggest, Japan Airlines and All Nippon Airways (ANA), which say the glitches have now been resolved – although passengers have been warned delays and cancellations may go on for days.
-Spanish IT firm Amadeus, whose system outage led to the disruption, said it was not due to a cyber incident or security breach.
-More than 50 airports and some 14,000 travellers across Japan were affected, according to Japan Airlines – including Haneda Airport in Tokyo, the country's busiest flight hub.
-There were huge queues of stranded passengers in departure halls as the year-end holiday season begins.
-At Haneda, one of the country's main international gateways, travellers spoke about worries over missing work or having to find accommodation. Many were trying to get refunds or flight changes.
-Other parts of the airport, which handled more than 91 million passengers in 2025, were eerily quiet because so many flights had been cancelled.
-One American traveller Carol Acosta was on her way to visit her son in southern Japan for Christmas but found herself scrambling to figure out her connecting flight at Haneda.
-"So I've stood in this line and then I stood in the special help line then got back in this line. And then someone said try and find your own ticket with another airline, so it's just been confusing," she told the BBC.
-Another passenger told local TV station TBS they were trying to return to Okinawa after a holiday and "don't know what to do now".
-"I have work and school tomorrow. I don't know what to do about accommodation either," they said.
-Japan Airlines said earlier on Wednesday there had been a "malfunction in the airport's system equipment" that could cause delays to its flights.
-ANA said it had been experiencing "technical issues" with its baggage check-in system and boarding gate readers.
-"Passengers traveling today are kindly advised to arrive at the airport with plenty of time to spare," ANA said.
-Amid the widespread system outage, Japan Airlines cancelled 84 flights and ANA cancelled two.
-Other local airlines, including Solaseed – an ANA partner airline – Air Do and StarFlyer have also reported malfunctions and advised passengers to check their latest flight status online.
-In a statement, Amadeus said its "system monitoring processes discovered an issue relating to an infrastructure configuration change, which in turn affected some of our customers".
-Later in the day the company said its systems had completely recovered and apologised for the inconvenience caused.
-Founded in 1987 and headquartered in Spain, Amadeus is a travel tech company that provides services such as reservation, ticketing and flight payments. More than 400 airlines around the world use Amadeus, according to its website.
-The disruption on Wednesday comes weeks after Japan Airlines reported a major data breach in its passenger service system, which is run by Amadeus.
-According to Japan Airlines' statement, Amadeus had informed the company that "a portion of customer reservation data had been accessed externally due to unauthorised access to its system."
-At the time, the airline said there was "no evidence to suggest that any customer information has been misused".
-Hong Kong's airport was also briefly affected by outages on Wednesday.
-Cathay Pacific, the city's flagship carrier, told BBC Chinese that a "third-party system issue" disrupted its check-in and boarding services.
-Services "gradually resumed" on Wednesday afternoon, the Hong Kong Airport Authority told BBC Chinese.
+More Australian kids were using platforms like Instagram and TikTok six months after Australia's social media ban for children began than before it, according to a report by the country's online safety watchdog.
+The report, compiled by eSafety from a survey of more than 1,400 kids under 16, found that "many aspects of children's digital lives remained broadly unchanged".
+The same day the report was released, TikTok became the first company to be fined for alleged offences linked to the ban, with the regulator investigating compliance accusing it of failing to hand over documents.
+A TikTok spokesperson told the BBC the company takes its "obligations under the law extremely seriously".
+The company said it would work "to satisfy [the] requirements for document production" after it was fined A$364,000 (£184,122; $239,814).
+Prime Minister Anthony Albanese said TikTok's fine was the first time the law had been used to hold a tech giant to account for "failing to act". He warned if the firm failed to co-operate in the future, it "won't be the last".
+The size of the fine is tiny compared to the billions of dollars that Bytedance, Tiktok's parent company, makes each year.
+But Communications Minister Anika Wells described the move as a "shot across the bow to big tech".
+News of the fine comes as Australia marks the first anniversary of the legislation - which bars children under 16 from having accounts on 10 platforms.
+Last week, Wells admitted the ban was "not working as well as I would have liked", but said the blame lay with tech firms rather than children, parents, teachers or the law itself.
+The six-month snapshot report by eSafety on Thursday found almost 30% of children had a social media account shut down or deactivated because of the restrictions.
+However, that doesn't mean that 30% are now offline. Many who lose accounts have been able to create new ones, or pivot to accounts on other platforms, the report noted.
+Overall, the number of children aged 10 to 15 who had visited at least one of the banned social media sites in the previous four weeks had dropped just 3% since the ban started, to 81%.
+On an individual platform level, usage of YouTube and Snapchat declined slightly. But more children reported using all the other eight banned platforms - Facebook, Instagram, Threads, TikTok, X, Reddit and streaming platforms Kick and Twitch - than before the ban.
+There was a slight drop in children's exposure to some online harms, like cyberbullying, and a small decrease in psychological distress was observed.
+But there was no change in broader indicators spanning wellbeing, sleep, self-esteem, attention, connection, loneliness and offline activities.
+The number of parents unaware that their child used social media increased, and conversations between parents and children about online safety decreased.
+The Australian government has repeatedly said the law is about creating cultural change which takes time, but Wells has said it is starting to work.
+"Teachers are arbitrating less fights about what happened on Snapchat last night. Parents are noticing better sleep, less bullying," she told Reuters this week.
+Australia was the first country to introduce such a policy but other governments around the world have been weighing similar measures.
+The UK government has announced under-16s will be banned from social media from 26 May 2027.
+Its ban will aim to protect children from harmful content and abuse, and the government estimates about 200 services could meet its criteria and become unavailable to children.
+The list of platforms affected has not been released but YouTube, X, Facebook, TikTok, Instagram and Snapchat are likely to be included.
+In September, Australia's eSafety was given extra powers to obtain information and monitor compliance.
+Its commissioner Julie Inman Grant said it was carrying out investigations into the compliance of Facebook, Instagram, Snapchat, TikTok and YouTube, and had "compelled" the platforms to "provide thousands of documents".
+"Unwinding decades of social media entrenchment will take time, as will any legal process," she said.
+"We are playing the long game, and we will continue to use our powers to the fullest extent to hold these companies to account."
+She said there was evidence some platforms were improving measures to detect under-aged users and introducing new verification techniques because of "consistent regulatory pressure".

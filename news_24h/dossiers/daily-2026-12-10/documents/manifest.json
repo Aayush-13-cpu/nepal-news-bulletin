@@ -12,6 +12,19 @@
       "fetched_via": "tier1_http",
       "encoding_detected": "preeti",
       "extracted_text_file": "ce2955093abbe7de9001928546be0d0153374fae349e988982177e5b8ad93f11.pdf.unicode.txt"
+    },
+    {
+      "doc_id": "doc-a870441e8b22171d3da6b0709e630801a4bf6a4d72f0c3e84aedd8a4f5eff48f",
+      "filename": "a870441e8b22171d3da6b0709e630801a4bf6a4d72f0c3e84aedd8a4f5eff48f.pdf",
+      "source_url": "https://nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-17",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-10T06:09:32.315201+00:00",
+      "sha256": "a870441e8b22171d3da6b0709e630801a4bf6a4d72f0c3e84aedd8a4f5eff48f",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "preeti",
+      "extracted_text_file": "a870441e8b22171d3da6b0709e630801a4bf6a4d72f0c3e84aedd8a4f5eff48f.pdf.unicode.txt"
     }
   ]
 }

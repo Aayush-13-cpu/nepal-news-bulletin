@@ -1,12 +1,30 @@
-Anthropic bars Claude use for new methods to break encryption
-https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418
+Bitcoin technical outlook after short-lived bounce above $50k
+https://www.investing.com/news/stock-market-news/bitcoin-technical-outlook-after-shortlived-bounce-above-50k-93CH-5078129
 
-Dec 8 (Reuters) - Anthropic said on Tuesday it is barring the use of its Claude AI models to develop new or improved methods for breaking widely used cryptography, and has expanded cyber safeguards to enforce the ban.
-The move comes as AI models grow more capable at advanced mathematics, raising concern among security researchers that they could eventually help crack the encryption that protects banking, messaging and government communications.
-The company said the changes address the accelerating mathematical capabilities of advanced models. The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and apply to all customers, including those in its Cyber Verification Program.
-Reuters reported on Monday that the US National Security Agency was considering restrictions on AI-powered cryptography research and that Anthropic and OpenAI had already paused some related work at the agency’s request.
-Should you invest $2,000 in ANT right now?
-That's one option. But ProPicks AI re-evaluates ANT alongside thousands of other companies every month, using 100+ financial metrics, and it may have found you a better stock. 
-ProPicks AI looks past headlines and Reddit to fundamentals, momentum and valuation. You get the rationale behind every pick, so you can check the logic before you act on it. Over three years, our strategies have returned 2.3X the S&P 500's returns. 
-Find out whether ANT made this month's lists, and which stocks in the same space did. 
-Now 55% off for our extended Cyber Monday sale!
+Investing.com -- Bitcoin (BTC/USD) did poke above $50,000 on Wednesday, hitting a short-lived peak of $51,152 before paring gains.
+The latest price is $48,867 (+2.62%, as of Dec 9, 11:12 PM EST). That puts it back under the round number and well below every key moving average. The technical picture is a bounce inside a downtrend.
+The Damage Done
+- Weekly drop: The slide from $59,000 to a $41,379 low on Dec 5 was significant, with daily volume spiking to 7,908 that day. Bitcoin is down 33.8% over one month and 46.9% over one year.
+- Daily gauges: The daily summary reads Strong Sell, and 11 of 12 moving averages say sell.
+- Moving averages: The daily 20 EMA sits at $54,601, the 50 SMA at $66,505 and the 200 SMA at $70,220. Price is far under all three.
+- Trend strength: The daily ADX is 51.9 with -DI (34.5) far above +DI (15.3). That reads as a strong, established downtrend.
+- Momentum: The daily RSI is 32.2, up from an oversold 11.2 on Dec 5. The weekly RSI is 31.1 with stochastics oversold, which is why a bounce was likely.
+- Warning sign: Daily Stochastic RSI is overbought at 90.7 after the quick rebound. That suggests the bounce is short-term stretched.
+Headwinds in the Tape
+Rates: The Fed hiked and projected two more hikes in 2027. Bitcoin pared gains on that news (Read more, Dec 8, 2026). GameStop also sold all its Bitcoin in Q3, presenting more selling pressure.
+Encryption fears: The selloff began after warnings on AI and quantum risks to blockchain cryptography. No compromise has been demonstrated, and Anthropic called the risks theoretical (Read more, Dec 7, 2026). Standard Chartered cut its year-end target to $60,000 from $100,000 (Read more, Dec 5, 2026). Developers are targeting draft quantum-resistant upgrade proposals by the end of January 2027.
+Those fears eased as no evidence emerged of a break. But the rate path is a slower-burning pressure, and it still caps rallies.
+Levels That Matter
+- Resistance: $51,000–53,700 is the gap zone from the Dec 3–4 breakdown, and Wednesday’s rejection happened inside it. Next is the daily 20 EMA near $54,600. Daily pivot resistance sits at $52,133.
+- Support: $46,050–47,500 held on Dec 7–8. Below it, the Dec 5 low of $41,379 is the line in the sand. Deribit options data cited by Investing.com showed roughly $160M of bearish bets at $40,000.
+- Bull case: A move through ~$53,700 would show the relief bounce gaining traction. It would aim for the 20 EMA, with the weekly oversold readings supporting a squeeze.
+- Bear case: A lower high under $51,000 followed by a break of $46,000 would point back toward $41,379. The ATR of about $3,500 means such moves can happen quickly.
+Bitcoin (BTC/USD) breaking above the $53,700 resistance would signal the bounce is extending. Bitcoin (BTC/USD) dropping below the $46,050 support would reopen the path to the $41,379 low.
+Bottom line: The trend remains bearish, with oversold weekly momentum offering only a bounce. Rate hikes and unresolved cryptography headlines argue for caution until price reclaims the $54,600 area.
+This article was generated with the support of AI and reviewed by an editor. For more information see our T&C.
+72,000 stocks. Which winners did you miss this month?
+You read the filings. You check the numbers. You form a view. One person can do that properly for a handful of companies. 
+ProPicks AI does it across 72,000 of them globally, with newly updated stock lists every month that cover a diverse range of approaches, from small and mid-caps, to energy and health sectors, to dividend-focused and beyond.  
+Each pick is selected on 100+ financial metrics, with a clearly explained so you can check it before you act. 
+Over three years, our flagship Tech Titans strategy has returned 2.3X the S&P 500's returns. 
+Now 55% off for a limited time.

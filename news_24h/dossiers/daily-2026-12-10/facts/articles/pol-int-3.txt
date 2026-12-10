@@ -1,31 +1,29 @@
-Anthropic tries to block Claude AI from being used to crack security systems
-https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss
+Flights cancelled across Japan after outage hits travel software firm Amadeus
+https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss
 
 - Published
-Artificial intelligence (AI) giant Anthropic has announced safety measures to try to stop its Claude models from being used to find ways to break into crucial digital security systems.
-Anthropic and rival OpenAI have both recently warned that AI could be used to target newly discovered vulnerabilities across the internet and called for urgent action.
-Sam McCandlish, Anthropic's chief architect, said that AI's capabilities in maths and cryptography were "improving rapidly" and its safeguards "need to keep pace".
-Cryptography uses complex maths to protect data from unauthorised access, including information stored or transmitted by banking apps and online databases.
-McCandlish said: "Our goal is to make Claude as hard as possible to misuse while putting increasingly powerful AI in the hands of defenders."
-His comments came after Microsoft president Brad Smith told the BBC that the world is on "borrowed time" as he called for global action to address AI's risks.
-Writing on social media platform X, McCandlish said Anthropic had expanded its cyber-security safeguards for AI models Claude Fable 5.2, Claude Opus 5.5, and Claude Mythos 5.2 and has also updated the firm's usage policy.
-He added: "We aim to stop Claude from being used to advance methods to break the cryptography that the world's digital infrastructure depends on."
-Ian Murray, the minister for digital government and data, welcomed Anthropic's announcement and said he would "encourage all AI companies to do the same".
-He told MPs the government knew what AI firms found which led to last week's warnings from US tech giants about encryption - though he did not share the findings for security reasons.
-He said it would be part of the prime minister's agreement on international AI standards, which he wants to reach at next year's G20 summit.
-Last week the US National Security Agency (NSA) issued a warning that recent but undisclosed findings by leading AI companies could pose "a significant threat" to digital systems that contain sensitive information.
-While there was no "immediate and widespread threat", the agency said, it is "incumbent upon industry and the government to work together" to address the issues.
-OpenAI and Anthropic later said they were responsible for discoveries that prompted the NSA's warning.
-They added that they had been working with the government on "what to disclose and when, while emphasising the need to move responsibly and quickly".
-Speaking to the BBC Radio 4's World at One, Smith warned that left unchecked, AI could create problems like a cyber-attack on a city's water supply as soon as 2027.
-He said his biggest concern was the next stage of AI development, when the technology could learn to improve itself, potentially creating greater risks.
-"I think the fundamental question for all of us is, are we going to wait for something truly catastrophic to happen, or will we act before there is this kind of accident?"
-In June, Anthropic suspended some of its AI platforms after US authorities imposed an export ban on its most advanced models over concerns that they could be used by hackers to target computer systems.
-The restrictions were lifted several weeks later after the US Department of Commerce said Anthropic had addressed the risks.
-Other major tech firms, including Amazon and Google, that are all competing to develop increasingly advanced AI models, have also called for stronger guardrails.
-Industry experts have also raised concerns that the technology could pose an existential threat to humanity.
-Tech companies are racing to develop advanced AI models while, at the same time, raising concerns.
-Some critics have said it benefits AI companies to keep people focused on potential risks to distract from other worries about the technology.
-Others have also said that some warnings could be "PR and marketing" for AI giants to boost investments and show how powerful their models are.
-The NSA has urged firms, especially critical infrastructure operators, to turn to a new generation of cyber-security systems - called post-quantum cryptography - as a way to address the threat "before outdated systems can be exploited".
-There have been fears that next-generation quantum computers could eventually be powerful enough to break into systems guarding bank transfers and online conversations.
+More than 110 flights were cancelled in Japan after computer glitches with airline boarding and baggage systems caused disruption at dozens of airports.
+Five airlines were hit, including the country's two biggest, Japan Airlines and All Nippon Airways (ANA), which say the glitches have now been resolved – although passengers have been warned delays and cancellations may go on for days.
+Spanish IT firm Amadeus, whose system outage led to the disruption, said it was not due to a cyber incident or security breach.
+More than 50 airports and some 14,000 travellers across Japan were affected, according to Japan Airlines – including Haneda Airport in Tokyo, the country's busiest flight hub.
+There were huge queues of stranded passengers in departure halls as the year-end holiday season begins.
+At Haneda, one of the country's main international gateways, travellers spoke about worries over missing work or having to find accommodation. Many were trying to get refunds or flight changes.
+Other parts of the airport, which handled more than 91 million passengers in 2025, were eerily quiet because so many flights had been cancelled.
+One American traveller Carol Acosta was on her way to visit her son in southern Japan for Christmas but found herself scrambling to figure out her connecting flight at Haneda.
+"So I've stood in this line and then I stood in the special help line then got back in this line. And then someone said try and find your own ticket with another airline, so it's just been confusing," she told the BBC.
+Another passenger told local TV station TBS they were trying to return to Okinawa after a holiday and "don't know what to do now".
+"I have work and school tomorrow. I don't know what to do about accommodation either," they said.
+Japan Airlines said earlier on Wednesday there had been a "malfunction in the airport's system equipment" that could cause delays to its flights.
+ANA said it had been experiencing "technical issues" with its baggage check-in system and boarding gate readers.
+"Passengers traveling today are kindly advised to arrive at the airport with plenty of time to spare," ANA said.
+Amid the widespread system outage, Japan Airlines cancelled 84 flights and ANA cancelled two.
+Other local airlines, including Solaseed – an ANA partner airline – Air Do and StarFlyer have also reported malfunctions and advised passengers to check their latest flight status online.
+In a statement, Amadeus said its "system monitoring processes discovered an issue relating to an infrastructure configuration change, which in turn affected some of our customers".
+Later in the day the company said its systems had completely recovered and apologised for the inconvenience caused.
+Founded in 1987 and headquartered in Spain, Amadeus is a travel tech company that provides services such as reservation, ticketing and flight payments. More than 400 airlines around the world use Amadeus, according to its website.
+The disruption on Wednesday comes weeks after Japan Airlines reported a major data breach in its passenger service system, which is run by Amadeus.
+According to Japan Airlines' statement, Amadeus had informed the company that "a portion of customer reservation data had been accessed externally due to unauthorised access to its system."
+At the time, the airline said there was "no evidence to suggest that any customer information has been misused".
+Hong Kong's airport was also briefly affected by outages on Wednesday.
+Cathay Pacific, the city's flagship carrier, told BBC Chinese that a "third-party system issue" disrupted its check-in and boarding services.
+Services "gradually resumed" on Wednesday afternoon, the Hong Kong Airport Authority told BBC Chinese.
