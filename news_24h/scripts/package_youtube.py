@@ -134,7 +134,7 @@ def package(dossier):
     summary = re.split(r"(?<=[।?!])\s+", recap["narration_text_ne"].strip())[1:] if recap else []
     if not summary:
         summary = list(dict.fromkeys(b["lower_third_title_ne"] for b in board if b.get("story_id")))[:3]
-    lines = [f"{CHANNEL} — विगत २४ घण्टाका प्रमुख समाचार, {day_ne}।", "", *summary, "", "अध्यायहरू:",
+    lines = [f"{CHANNEL} — {rb.TAGLINE_NE.format(rb.window(dossier))}, {day_ne}।", "", *summary, "", "अध्यायहरू:",
              *[f"{stamp(t)} {name}" for t, name in marks]]
     if not exact:
         lines.append("(chapter times estimated: narration audio not found; regenerate after the render)")

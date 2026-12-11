@@ -39,7 +39,11 @@ FONT_DIRS = [Path(p) for p in os.environ.get("NEWS_FONT_DIR", "").split(":") if 
             [Path("/usr/share/fonts/truetype/noto"), Path("/usr/share/fonts/opentype/noto")]
 SCHEMA = Path(__file__).resolve().parent.parent / "sources/segments_schema.json"
 BRAND = ("KHULLA", "MANCH")
-TAGLINE_NE = "विगत २४ घण्टाका प्रमुख समाचार"
+TAGLINE_NE = "विगत {} घण्टाका प्रमुख समाचार"   # १२ for the -am/-pm editions, २४ otherwise (window())
+
+
+def window(dossier):
+    return "१२" if re.search(r"-(am|pm)$", dossier.name) else "२४"
 # Khulla Manch theme, sampled from the channel logo: deep teal -> teal field, gold accents, cream text (names kept from the old palette)
 NAVY, BLUE, YELLOW, WHITE = (0, 50, 55), (1, 70, 74), (248, 173, 2), (252, 243, 223)
 LOGO = Path(__file__).resolve().parent.parent / "sources/brand/khulla_manch_logo.png"   # shipped to Kaggle with news_24h/sources
@@ -704,7 +708,7 @@ def render(dossier):
                 show_ticker = False
                 first_end = cuts[1] - 0.1 if len(parts) > 1 else secs
                 if beat["segment"] == "open":
-                    items.append((png("mark"), title_card("", TAGLINE_NE, png("mark"), mark=True), 0.95, first_end, "up"))
+                    items.append((png("mark"), title_card("", TAGLINE_NE.format(window(dossier)), png("mark"), mark=True), 0.95, first_end, "up"))
                     items.append((png("ai"), corner_tag(AI_NOTICE, 40, png("ai")), 0.5, min(secs, AI_NOTICE_SECS), None))
                 else:
                     items.append((png("mark"), title_card(beat.get("lower_third_title_ne") or "मुख्य समाचार", today_ne, png("mark")), 0.15, first_end, "up"))
@@ -724,7 +728,7 @@ def render(dossier):
                         items.append((png(f"h{k}"), sentence_card(headline, png(f"h{k}")), cuts[k], cuts[k + 1] if k + 1 < len(parts) else secs, "up"))
             elif beat["segment"] == "close":
                 show_ticker = False
-                items.append((png("mark"), title_card("", TAGLINE_NE, png("mark"), mark=True), 0.3, secs, "up"))
+                items.append((png("mark"), title_card("", TAGLINE_NE.format(window(dossier)), png("mark"), mark=True), 0.3, secs, "up"))
             elif kind == "SEGMENT_BUMPER":
                 show_ticker = False
                 items.append((png("t"), title_card(label or beat.get("lower_third_title_ne", ""), today_ne, png("t")), 0.15, secs, "up"))
