@@ -1,11 +1,12 @@
 [Unit]
-Description=Build the Nepal daily news bulletin overnight (21:00 NPT) for the 05:00 upload
+Description=Start the 12-hour Nepali news editions on GitHub (05:00 and 17:00 uploads)
 
 [Timer]
-# 21:00 NPT: the Nepali news day is closed; scrape + desk take ~45 min, the Kaggle GPU queue + render 1.5-6 h,
-# so the MP4 is ready for the 05:00 upload (the dossier is named for that morning, see run_daily_news.sh)
-OnCalendar=*-*-* 21:00:00 Asia/Kathmandu
-# machine asleep at 21:00 -> run on next wake/boot (a run before 16:00 NPT names that same day)
+# bulletin.sh only starts the GitHub build and waits (no local scraping/rendering, nothing heavy on the laptop).
+# 02:30 run -> daily-YYYY-MM-DD-am (last 12 h) for the 05:00 upload; 14:30 run -> -pm for 17:00. A run takes 1.5-2.5 h.
+OnCalendar=*-*-* 02:30:00 Asia/Kathmandu
+OnCalendar=*-*-* 14:30:00 Asia/Kathmandu
+# laptop asleep or off at the time -> run on next wake/boot
 Persistent=true
 
 [Install]

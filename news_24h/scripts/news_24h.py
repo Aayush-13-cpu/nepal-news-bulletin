@@ -258,7 +258,8 @@ def previous_coverage(dossier, days):
     for prev in dossier.parent.glob("daily-*"):
         found = re.search(r"\d{4}-\d{2}-\d{2}", prev.name)
         facts = prev / "facts/breaking_24h_segmented.json"
-        if not found or not 0 < (today - datetime.strptime(found.group(0), "%Y-%m-%d").date()).days <= days or not facts.is_file():
+        # names sort by date then edition (-am < -pm), so an earlier name is earlier coverage, the same day's morning included
+        if not found or prev.name >= dossier.name or (today - datetime.strptime(found.group(0), "%Y-%m-%d").date()).days > days or not facts.is_file():
             continue
         for bucket in json.loads(facts.read_text(encoding="utf-8")).get("buckets", []):
             for story in bucket.get("stories", []):

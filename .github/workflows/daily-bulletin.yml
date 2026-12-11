@@ -1,15 +1,14 @@
 name: daily-bulletin
-# The whole daily bulletin on GitHub runners (no Kaggle, no laptop): scrape + news desk -> voice (8 parallel CPU shards)
-# -> 1080p render -> YouTube package -> a public release carrying the MP4. Upload to YouTube stays manual.
+# The bulletin on GitHub runners, started from the laptop terminal by news_24h/bulletin.sh (no schedule here: GitHub's
+# cron fired 14.5 h late on 2026-12-10 and rebuilt a released day). Scrape + open-source news desk (Gemma 4 26B-A4B,
+# CPU) -> Microsoft Nepali neural voice (edge-tts) -> 1080p render -> YouTube package -> public release with the MP4.
+# No paid service. Upload to YouTube stays manual.
 on:
-  schedule:
-    - cron: "15 15 * * *"   # 21:00 NPT; the dossier is named for the next morning, MP4 ready well before 05:00
   workflow_dispatch:
     inputs:
-      open_desk:
-        description: "Skip the Claude desk and write with the open model (tests the fallback)"
-        type: boolean
-        default: false
+      hours:
+        description: "News window: 12 (two editions a day, -am/-pm) or 24"
+        default: "12"
       date:
         description: "Voice and render an already pushed dossier (YYYY-MM-DD) without scraping again"
         required: false
@@ -40,7 +39,10 @@ jobs:
       - id: date
         env:
           GIVEN: ${{ inputs.date }}
-        run: echo "date=${GIVEN:-$(TZ=Asia/Kathmandu date -d '+8 hours' +%Y-%m-%d)}" >> "$GITHUB_OUTPUT"
+          HOURS: ${{ inputs.hours }}
+        run: |   # same ids as run_daily_news.sh: 12 h -> broadcast date + am/pm, 24 h -> broadcast morning
+          if [ "$HOURS" = 12 ]; then ID=$(TZ=Asia/Kathmandu date -d '+3 hours' +%Y-%m-%d-%P); else ID=$(TZ=Asia/Kathmandu date -d '+8 hours' +%Y-%m-%d); fi
+          echo "date=${GIVEN:-$ID}" >> "$GITHUB_OUTPUT"
       - if: inputs.date == ''
         uses: actions/setup-python@v5
         with:
@@ -59,9 +61,6 @@ jobs:
           .venv/bin/scrapling install || echo "::warning::scrapling browser setup failed (stealth tier unavailable)"
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
       - if: inputs.date == ''
-        name: Claude Code (news desk)
-        run: npm install -g @anthropic-ai/claude-code
-      - if: inputs.date == ''
         name: Disk for the open-desk model (13.6 GB)
         run: sudo mkdir -p /mnt/hf && sudo chown "$USER" /mnt/hf
       - id: run
@@ -70,8 +69,7 @@ jobs:
         env:
           RENDER: github
           DATE: ${{ steps.date.outputs.date }}
-          FORCE_OPEN_DESK: ${{ inputs.open_desk && '1' || '' }}
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          HOURS: ${{ inputs.hours }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           HF_HOME: /mnt/hf
         run: |
@@ -92,11 +90,7 @@ jobs:
     needs: desk
     if: inputs.audio_run == ''
     runs-on: ubuntu-latest
-    timeout-minutes: 340
-    strategy:
-      fail-fast: true
-      matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    timeout-minutes: 120
     env:
       D: news_24h/dossiers/daily-${{ needs.desk.outputs.date }}
     steps:
@@ -105,22 +99,17 @@ jobs:
           ref: ${{ needs.desk.outputs.sha }}
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-      - name: Indic Parler-TTS (CPU)
+          python-version: "3.13"
+      - name: Microsoft Nepali neural voice (edge-tts)
         run: |
-          # torch + torchaudio together from the CPU index: a PyPI torchaudio is the CUDA build (libcudart.so.13, run 48241619253)
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile numpy
-          pip install -q -U "protobuf>=5.26"   # parler's audiotools pins protobuf<3.20; transformers needs >=5.26
-      - name: Voice beats ${{ matrix.shard }}, ${{ matrix.shard }}+8, ...
-        env:
-          HF_TOKEN: ${{ secrets.HF_TOKEN }}
-        run: python news_24h/scripts/voice_open.py "$D" --shard ${{ matrix.shard }}/8 --device cpu
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          pip install -q edge-tts==7.4.2 numpy==2.5.5
+      - name: Voice every beat
+        run: python news_24h/scripts/voice_open.py "$D" --engine edge
       - uses: actions/upload-artifact@v4
         with:
-          name: audio-${{ matrix.shard }}
+          name: audio-0
           path: ${{ env.D }}/production/audio/
-          if-no-files-found: ignore   # a shard can have no beats on a short day
 
   render:
     needs: [desk, voice]

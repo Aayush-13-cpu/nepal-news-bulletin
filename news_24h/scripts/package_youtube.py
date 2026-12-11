@@ -116,7 +116,8 @@ def package(dossier):
     day = re.search(r"\d{4}-\d{2}-\d{2}", dossier.name).group(0)
     try:
         from desk_open import bs_date
-        day_ne = bs_date(day)
+        from desk_open import edition
+        day_ne = bs_date(day) + (f" ({edition(dossier.name)[0]})" if edition(dossier.name)[0] else "")
     except Exception:                                  # nepali_datetime missing: the AD date, in Devanagari digits
         day_ne = day.translate(rb.DEVANAGARI_DIGITS)
     out = dossier / "production"

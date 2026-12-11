@@ -92,7 +92,7 @@ def voice_qc_deps():
 
 
 def voice(dossier):
-    env = {**os.environ, "NEWS_TTS_MODEL": voice_model()}
+    env = {**os.environ, "NEWS_TTS_MODEL": voice_model(), "NEWS_TTS_ENGINE": "parler"}
     n = gpus()
     qc = env.get("NEWS_VOICE_QC") == "1"
     if qc and not n:

@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
-# Daily Nepali news bulletin: scrape (24h) -> asset check -> news-desk agent -> full verify -> Kaggle render -> GitHub backup; gap audit always runs on exit.
+# Nepali news bulletin: scrape (HOURS=12 default, or 24) -> asset check -> news-desk agent -> full verify -> Kaggle render -> GitHub backup; gap audit always runs on exit.
 # RENDER=github (.github/workflows/daily-bulletin.yml): stop after the dossier push; the workflow voices and renders it on CPU runners.
 set -euo pipefail
 ROOT_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 PROJECT_DIR=$(dirname -- "$ROOT_DIR")
-HOURS=${HOURS:-24}
-DATE=${DATE:-$(TZ=Asia/Kathmandu date -d '+8 hours' +%Y-%m-%d)}   # the broadcast morning: a 21:00 run makes tomorrow's bulletin
+HOURS=${HOURS:-12}
+# dossier id: 12 h editions are named for their broadcast (02:30 run -> YYYY-MM-DD-am for 05:00, 14:30 -> -pm for 17:00);
+# 24 h bulletins for the broadcast morning (a 21:00 run makes tomorrow's)
+if [[ $HOURS == 12 ]]; then EDITION=$(TZ=Asia/Kathmandu date -d '+3 hours' +%Y-%m-%d-%P); else EDITION=$(TZ=Asia/Kathmandu date -d '+8 hours' +%Y-%m-%d); fi
+DATE=${DATE:-$EDITION}
 DOSSIER_DIR="$ROOT_DIR/dossiers/daily-$DATE"
 mkdir -p "$DOSSIER_DIR"/{documents,images,clips,facts,production} "$PROJECT_DIR/logs"
 LOG_FILE="$PROJECT_DIR/logs/daily-${DATE}_$(date -u +%Y%m%dT%H%M%SZ)_$$.log"
@@ -33,7 +36,7 @@ python3 "$PROJECT_DIR/scripts/verify_dossier.py" --mode daily_assets "$DOSSIER_D
 
 CURRENT_STAGE=news_desk
 DESK=claude
-if [[ -n ${FORCE_OPEN_DESK:-} ]] || ! (cd "$ROOT_DIR" && claude -p "Dossier: dossiers/daily-$DATE. Write DAILY_BRIEF_NE.md, production/narration_script_ne.txt and production/storyboard.json from facts/breaking_24h_segmented.json, then run the daily verifier until it passes." \
+if [[ -z ${USE_CLAUDE:-} ]] || ! (cd "$ROOT_DIR" && claude -p "Dossier: dossiers/daily-$DATE. Write DAILY_BRIEF_NE.md, production/narration_script_ne.txt and production/storyboard.json from facts/breaking_24h_segmented.json, then run the daily verifier until it passes." \
         --agent news-desk --permission-mode acceptEdits \
         --allowedTools "Read,Write,Edit,Glob,Grep,Bash(python3 ../scripts/verify_dossier.py:*),Bash(python3 ../scripts/audit_logger.py:*)") \
    || ! python3 "$PROJECT_DIR/scripts/verify_dossier.py" --mode daily_news "$DOSSIER_DIR"; then

@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Open-source Nepali narration: storyboard beats -> production/audio/BEAT_xx.wav.
 
-voice_open.py <dossier> [--shard i/N]
+voice_open.py <dossier> [--shard i/N] [--engine edge|parler]
+
+Default engine (2026-12-11): Microsoft's Nepali neural voice via edge-tts (ne-NP-HemkalaNeural; free, no key, needs
+internet, not open source) -- far more fluent Nepali than Parler. --engine parler (or NEWS_TTS_ENGINE=parler) keeps:
 
 Model: AI4Bharat Indic Parler-TTS (Apache-2.0; Nepali is an officially supported language). One fixed speaker
 description keeps the anchor voice consistent. Text is spoken sentence by sentence (Parler drifts on long inputs),
@@ -9,10 +12,13 @@ each sentence is checked against its expected length and regenerated with a new 
 then silence-trimmed and joined with natural pauses. With N GPUs, run N shards in parallel (the kernel does).
 """
 import argparse
+import asyncio
 import json
 import os
 import re
+import subprocess
 import sys
+import time
 import wave
 from pathlib import Path
 
@@ -159,6 +165,40 @@ class Voice:
         return [a[: int(lengths[i])] if lengths is not None else a for i, a in enumerate(audios)]
 
 
+class EdgeVoice:
+    """Same speak() interface as Voice; deterministic, so the retry seeds in _generate change nothing."""
+    sr = 24000
+
+    def __init__(self, name=os.environ.get("NEWS_EDGE_VOICE", "ne-NP-HemkalaNeural")):
+        import edge_tts
+        self.edge_tts, self.name = edge_tts, name
+
+    async def _mp3(self, text):
+        data = b""
+        async for chunk in self.edge_tts.Communicate(text, self.name).stream():
+            if chunk["type"] == "audio":
+                data += chunk["data"]
+        return data
+
+    def speak(self, texts, seed):
+        out = []
+        for text in texts:
+            for attempt in range(5):                   # the service drops a request now and then
+                try:
+                    mp3 = asyncio.run(self._mp3(text))
+                    if mp3:
+                        break
+                except Exception as error:
+                    print(f"  edge-tts retry {attempt + 1}: {error}", flush=True)
+                time.sleep(2 ** attempt)
+            else:
+                raise SystemExit(f"edge-tts failed 5 times for: {text[:60]}")
+            pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-ac", "1", "-ar", str(self.sr), "-f", "f32le", "pipe:1"],
+                                 input=mp3, capture_output=True, check=True).stdout
+            out.append(np.frombuffer(pcm, np.float32).copy())
+        return out
+
+
 def character_error_rate(expected, actual):
     """Character error rate, kept dependency-free for the Kaggle round-trip check."""
     expected, actual = " ".join(expected.split()), " ".join(actual.split())
@@ -264,17 +304,21 @@ def main():
     parser.add_argument("--shard", default="0/1", help="i/N: this process voices beats i, i+N, ... (one per GPU)")
     parser.add_argument("--device", default=None)
     parser.add_argument("--qc-output", type=Path)
+    parser.add_argument("--engine", choices=("edge", "parler"), default=os.environ.get("NEWS_TTS_ENGINE", "edge"))
     args = parser.parse_args()
     index, total = map(int, args.shard.split("/"))
     board = json.loads((args.dossier_dir / "production/storyboard.json").read_text(encoding="utf-8"))
     out = args.dossier_dir / "production/audio"
     out.mkdir(parents=True, exist_ok=True)
-    import torch
-    device = args.device or ("cuda" if torch.cuda.is_available() else "cpu")
+    if args.engine == "edge":
+        device = "cpu"
+    else:
+        import torch
+        device = args.device or ("cuda" if torch.cuda.is_available() else "cpu")
     if os.environ.get("NEWS_VOICE_QC") == "1" and not device.startswith("cuda"):
         raise SystemExit("NEWS_VOICE_QC=1 requires a GPU")
     transcriber = faster_whisper_transcriber() if os.environ.get("NEWS_VOICE_QC") == "1" else None
-    voice, qc_rows = Voice(device), []
+    voice, qc_rows = (EdgeVoice() if args.engine == "edge" else Voice(device)), []
     for beat in board[index::total]:
         path = out / f"{beat['beat_id']}.wav"
         if path.is_file() and not transcriber:

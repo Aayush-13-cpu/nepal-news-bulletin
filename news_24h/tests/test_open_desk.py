@@ -13,8 +13,8 @@ SCHEMA = json.loads(d.SCHEMA.read_text(encoding="utf-8"))
 RICH = "प्रधानमन्त्रीले आज संसदमा बजेट प्रस्तुत गर्नुभयो र १२०० अर्ब रुपैयाँको योजना ल्याउनुभयो। " * 12
 
 
-def story(sid, img=True, official=False, outlets=2):
-    return {"story_id": sid, "headline": f"शीर्षक {sid}", "lang": "ne", "outlet": "A", "corroborating_outlets": ["A", "B"][:outlets],
+def story(sid, img=True, official=False, outlets=2, value=5, chars=3000):
+    return {"news_value": value, "text_chars": chars, "story_id": sid, "headline": f"शीर्षक {sid}", "lang": "ne", "outlet": "A", "corroborating_outlets": ["A", "B", "C"][:outlets],
             "published_npt": "2026-12-01T10:00:00+05:45", "url": f"https://x.test/{sid}", "official_tier1": official,
             "single_source_tier3": outlets == 1, "velocity_score": 3, "outlet_count": outlets, "img_ids": ["img-1"] if img else [],
             "doc_ids": [], "related": [], "text_file": None, "summary": "छोटो सार"}
@@ -40,22 +40,31 @@ def task(words=20, single=False):
 
 
 GOOD = {"headline_ne": "संसदमा बजेट प्रस्तुत", "source_ne": "सेतोपाटी", "brief": "प्रधानमन्त्रीले बजेट ल्याउनुभयो।",
-        "beat1": "प्रधानमन्त्रीले आज संसदमा बजेट प्रस्तुत गर्नुभयो। " * 3, "beat2": "उहाँले १२०० अर्ब रुपैयाँको योजना ल्याउनुभयो। " * 3}
+        "beat1": "प्रधानमन्त्रीले आज संसदमा बजेट प्रस्तुत गर्नुभयो। " * 3, "beat2": "उहाँले १२०० अर्ब रुपैयाँको योजना ल्याउनुभयो। " * 3,
+        "beat3": "विपक्षीले बजेटको आलोचना गरे र सत्ता पक्षले बचाउ गर्‍यो। " * 3,
+        "tease_ne": "संसदमा नयाँ बजेट, के छ योजनामा", "recap_ne": "प्रधानमन्त्रीले संसदमा बजेट प्रस्तुत गर्नुभयो।",
+        "value_kind": "data", "value_ne": "बजेटको आकार १२०० अर्ब रुपैयाँ छ।"}
 
 
 class Plan(unittest.TestCase):
-    def test_structure_and_thin_budget(self):
-        beats, tasks = d.build_plan(data((("political", "national"), [story("p1"), story("p2", img=False)]),
-                                         (("sports", "international"), [story("s1")])), SCHEMA)
-        tasks[0]["source"], tasks[1]["source"], tasks[2]["source"] = RICH, "छोटो सार", RICH
-        d.budget(beats, tasks)
-        parts = [(b["part"], b.get("story_id")) for b in beats]
-        self.assertEqual((parts[0], parts[-1]), (("intro", None), ("outro", None)))
-        self.assertNotIn(("story2", "p2"), parts)                      # thin source -> one beat only
-        self.assertTrue(tasks[1]["single_beat"])
-        self.assertEqual([b["beat_id"] for b in beats], [f"BEAT_{i:02d}" for i in range(1, len(beats) + 1)])
-        self.assertEqual(next(b for b in beats if b.get("story_id") == "p2")["visual_type"], "DATA_CARD")
-        self.assertEqual(next(b for b in beats if b.get("story_id") == "s1")["audio_cue"], "bed_sports")
+    def test_caps_lead_focus_and_thin_budget(self):
+        sports = [story(f"s{i}", value=9) for i in range(6)]
+        world = [story(f"w{i}", value=8) for i in range(9)]
+        home = [story("p1", value=7, outlets=3), story("p2", value=6, img=False, chars=100), story("p3", value=4)]
+        tasks = d.build_tasks(data((("political", "national"), home), (("sports", "national"), sports), (("political", "international"), world)))
+        ids = [t["story_id"] for t in tasks]
+        self.assertLessEqual(len(ids), 16)
+        self.assertEqual(sum(i.startswith("s") for i in ids), 4)                           # sports cap
+        self.assertLessEqual(sum(i.startswith("w") for i in ids), 0.4 * len(ids))           # international cap
+        self.assertIn("p3", ids)                                                            # kept over the capped high scorers
+        self.assertEqual([t["story_id"] for t in tasks if t["focus"]], ["p1"])              # most outlets, not the lead
+        self.assertNotIn("p2", ids)                                                         # headline-only: 12 stories with text is enough
+        for t in tasks:
+            t["source"] = "छोटो सार" if t["story_id"] == "p3" else RICH
+        d.budget(tasks)
+        self.assertTrue(next(t for t in tasks if t["story_id"] == "p3")["single_beat"])
+        self.assertEqual(d.visual_for(story("x", img=False))[0], "DATA_CARD")
+        self.assertEqual(next(t for t in tasks if t["story_id"] == "s0")["cue"], "bed_sports")
 
 
 class Guards(unittest.TestCase):
@@ -80,16 +89,22 @@ class Guards(unittest.TestCase):
         self.assertFalse(any(i.startswith("FATAL") for i in issues))
         self.assertEqual(out["source_ne"], "Setopati")
 
-    def test_compose_matches_contract(self):
-        beats, tasks = d.build_plan(data((("political", "national"), [story("p1")])), SCHEMA)
-        tasks[0]["source"] = RICH
-        d.budget(beats, tasks)
-        plan_data = {"beats": beats, "tasks": tasks, "social": {}, "generated_at_npt": "2026-12-01T05:00:00+05:45"}
-        board = d.compose(plan_data, {"p1": GOOD}, SCHEMA)
+    def test_compose_matches_contract_and_running_order(self):
+        import verify_dossier as v
+        stories = [story("p1", value=9), story("p2", value=7, outlets=3), story("p3", value=5), story("p4", value=3), story("p5", value=2)]
+        tasks = d.build_tasks(data((("political", "national"), stories)))
+        for t in tasks:
+            t["source"] = RICH
+        d.budget(tasks)
+        plan_data = {"tasks": tasks, "social": {}, "generated_at_npt": "2026-12-01T05:00:00+05:45"}
+        board = d.compose(plan_data, {t["story_id"]: GOOD for t in tasks}, SCHEMA)
         self.assertEqual(set(board[0]), {"beat_id", "segment", "scope", "story_id", "narration_text_ne", "estimated_duration_sec", "visual_type",
                                          "asset_ref", "lower_third_title_ne", "lower_third_source_ne", "audio_cue"})
         self.assertIn("२०८३ मंसिर १५", board[0]["narration_text_ne"])
         self.assertNotRegex("".join(b["narration_text_ne"] for b in board), r"[0-9]")   # spoken digits are Devanagari
+        self.assertEqual([b.get("role") for b in board if b.get("story_id") == "p2"], ["focus"] * 3)
+        errors = v.programme_checks(board, {s["story_id"]: s for s in stories})
+        self.assertEqual([e for e in errors if "estimated length" not in e], [])        # five fake stories are too short, nothing else
 
     def test_photos_capped_second_beats_first(self):
         row = lambda v, s: {"visual_type": v, "asset_ref": "img-x" if v == "IMAGE_PAN" else None, "estimated_duration_sec": s}

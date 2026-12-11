@@ -1,21 +1,12 @@
 [Unit]
-Description=Nepal daily news bulletin (scrape -> news desk -> verify)
+Description=Nepali news edition: build on GitHub runners, download the MP4 into the dossier
 Wants=network-online.target
 After=network-online.target
 
 [Service]
 Type=oneshot
-WorkingDirectory=/home/sisyphus/Music/live/news channel/news_24h
-# claude (news-desk stage) lives in ~/.local/bin, which a systemd user unit does not have on PATH by default
+WorkingDirectory=/home/sisyphus/Music/live/news channel
 Environment=PATH=/home/sisyphus/.local/bin:/usr/local/bin:/usr/bin:/bin
-ExecStart="/home/sisyphus/Music/live/news channel/news_24h/run_daily_news.sh"
-# Kaggle GPU queue + voice + render
-TimeoutStartSec=9h
+ExecStart="/home/sisyphus/Music/live/news channel/news_24h/bulletin.sh" 12
+TimeoutStartSec=6h
 Nice=5
-# 2026-12-08: the scrape hit 3.6 GB and the kernel OOM-killed the whole unit (EXIT trap never ran, no gap log).
-# Soft ceiling: above it the kernel reclaims/throttles this unit instead of killing it; browsers are also capped in fetch_engine.
-# 2026-12-09: with Docker stacks + editor also resident, 4G soft never bit: the 7.2 GB laptop froze at 01:39 (hard reset).
-# Hard cap: past MemoryMax only this unit is reclaimed/OOM-killed, never the desktop; one browser at a time.
-MemoryHigh=2500M
-MemoryMax=3500M
-Environment=FETCH_MAX_BROWSERS=1

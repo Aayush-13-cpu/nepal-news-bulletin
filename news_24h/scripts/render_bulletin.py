@@ -671,7 +671,7 @@ def render(dossier):
     day = match.group(0) if match else date.today().isoformat()
     today_ne = day.translate(DEVANAGARI_DIGITS)
     files = assets(dossier)
-    out = dossier / f"production/khullamunch_daily_{day}.mp4"
+    out = dossier / f"production/khullamunch_daily_{dossier.name.removeprefix('daily-') if match else day}.mp4"   # -am/-pm editions stay apart
     voices = [wav_float(audio_dir / f"{b['beat_id']}.wav") for b in board]
     plans = plan(board, [len(v) / SR for v in voices])
     total = sum(p["frames"] for p in plans) / FPS
