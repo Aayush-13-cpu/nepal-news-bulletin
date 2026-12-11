@@ -32,7 +32,7 @@ def repeated_stories(board):
     found = []
     for n, (i, a) in enumerate(beats):
         for j, b in beats[n + 1:]:
-            if j - i == 1: continue
+            if j - i == 1 or (a.get("story_id") and all(board[k].get("story_id") == a["story_id"] for k in range(i, j + 1))): continue   # one story's own run of beats (the focus has 3-4)
             shared = len(words[i] & words[j])
             overlap, contained = shared / max(1, len(words[i] | words[j])), shared / max(1, min(len(words[i]), len(words[j])))
             if a.get("lower_third_title_ne") == b.get("lower_third_title_ne") or (min(len(words[i]), len(words[j])) >= REPEAT_MIN_WORDS and (overlap >= REPEAT_OVERLAP or contained >= REPEAT_CONTAINED)):

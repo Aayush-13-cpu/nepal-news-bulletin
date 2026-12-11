@@ -207,6 +207,9 @@ class VerifyDaily(unittest.TestCase):
         reused_title = [beat(1, "दुर्घटना", story), beat(2, "मौद्रिक नीति", other), beat(3, "दुर्घटना", other)]
         self.assertEqual(len(v.repeated_stories(reused_title)), 1)
         self.assertEqual(v.repeated_stories(same_story_twice[:3]), [])
+        focus = [{**beat(i, "विश्लेषण: दुर्घटना", story), "story_id": "s1"} for i in (1, 2, 3)]
+        self.assertEqual(v.repeated_stories(focus), [])                  # the focus story's own 3 beats in a row
+        self.assertEqual(len(v.repeated_stories([*focus[:2], beat(3, "मौद्रिक नीति", other), {**focus[2], "beat_id": "BEAT_04"}])), 2)
         retold = story + " उद्धार टोलीले थप तीनजनालाई गम्भीर अवस्थामा काठमाडौँ ल्याएको र सरकारले मृतकका परिवारलाई राहत घोषणा गरेको छ।"
         self.assertEqual(len(v.repeated_stories([beat(1, "क", story), beat(2, "ख", other), beat(3, "ग", retold)])), 1)   # retold with extra detail
 

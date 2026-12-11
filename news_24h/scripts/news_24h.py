@@ -130,14 +130,19 @@ def poll(feed, templates, dossier):
 
 # ---------- classify & cluster ----------
 
+# a Nepali keyword counts only as a whole word plus case endings: "खेल" must not match खेलिरहेको (gambling), "सुन" not सुन्तला
+NE_ENDINGS = r"\u094d?(?:हरू|हरु)?(?:को|का|की|मा|ले|लाई|बाट|सँग|संग|देखि|सम्म|भन्दा|द्वारा|पछि|अघि|भित्र|तर्फ|प्रति|माथि|बीच|विरुद्ध|कै|नै|मै)*"
+
+
 def compile_schema(schema):
     rx = lambda words: re.compile(r"\b(?:" + "|".join(re.escape(w) for w in words) + r")\b") if words else None
-    return {"segments": {name: (seg["keywords_ne"], rx(seg["keywords_en"])) for name, seg in schema["segments"].items()},
+    ne_rx = lambda words: re.compile(r"(?<![\u0900-\u097f])(" + "|".join(re.escape(w) for w in words) + ")" + NE_ENDINGS + r"(?![\u0900-\u097f])") if words else None
+    return {"segments": {name: (ne_rx(seg["keywords_ne"]), rx(seg["keywords_en"])) for name, seg in schema["segments"].items()},
             "order": schema["segment_order"], "national": schema["national_markers"], "foreign": schema["foreign_markers"]}
 
 
-def hits(text, ne_words, en_rx):
-    return sum(w in text for w in ne_words) + (len(set(en_rx.findall(text))) if en_rx else 0)
+def hits(text, ne_rx, en_rx):
+    return sum(len(set(r.findall(text))) for r in (ne_rx, en_rx) if r)
 
 
 def classify(item, rules):
