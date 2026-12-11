@@ -166,37 +166,56 @@ class Voice:
 
 
 class EdgeVoice:
-    """Same speak() interface as Voice; deterministic, so the retry seeds in _generate change nothing."""
+    """Reads a whole beat in one request: the neural voice keeps its own intonation across sentences (fluent, not
+    stitched), and its SentenceBoundary events give the sentence timings the renderer cuts pictures on."""
     sr = 24000
+    RATE, PITCH = "+5%", "+3Hz"     # a little brighter and livelier than the neutral default (2026-12-11, user: more emotion)
 
     def __init__(self, name=os.environ.get("NEWS_EDGE_VOICE", "ne-NP-HemkalaNeural")):
         import edge_tts
         self.edge_tts, self.name = edge_tts, name
 
-    async def _mp3(self, text):
-        data = b""
-        async for chunk in self.edge_tts.Communicate(text, self.name).stream():
+    async def _stream(self, text):
+        data, bounds = b"", []
+        async for chunk in self.edge_tts.Communicate(text, self.name, rate=self.RATE, pitch=self.PITCH).stream():
             if chunk["type"] == "audio":
                 data += chunk["data"]
-        return data
+            elif chunk["type"] == "SentenceBoundary":
+                bounds.append((chunk["offset"] / 1e7, (chunk["offset"] + chunk["duration"]) / 1e7, chunk["text"]))
+        return data, bounds
 
-    def speak(self, texts, seed):
-        out = []
-        for text in texts:
-            for attempt in range(5):                   # the service drops a request now and then
-                try:
-                    mp3 = asyncio.run(self._mp3(text))
-                    if mp3:
-                        break
-                except Exception as error:
-                    print(f"  edge-tts retry {attempt + 1}: {error}", flush=True)
-                time.sleep(2 ** attempt)
-            else:
-                raise SystemExit(f"edge-tts failed 5 times for: {text[:60]}")
-            pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-ac", "1", "-ar", str(self.sr), "-f", "f32le", "pipe:1"],
-                                 input=mp3, capture_output=True, check=True).stdout
-            out.append(np.frombuffer(pcm, np.float32).copy())
-        return out
+    def beat(self, text):
+        """-> (audio, [[start, end] per sentence] or [] when they cannot be matched; the renderer then finds the pauses)."""
+        for attempt in range(5):                       # the service drops a request now and then
+            try:
+                mp3, bounds = asyncio.run(self._stream(text))
+                if mp3:
+                    break
+            except Exception as error:
+                print(f"  edge-tts retry {attempt + 1}: {error}", flush=True)
+            time.sleep(2 ** attempt)
+        else:
+            raise SystemExit(f"edge-tts failed 5 times for: {text[:60]}")
+        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-ac", "1", "-ar", str(self.sr), "-f", "f32le", "pipe:1"],
+                             input=mp3, capture_output=True, check=True).stdout
+        audio = level(np.frombuffer(pcm, np.float32).copy(), self.sr)
+        return (audio / (np.abs(audio).max() or 1.0) * 0.89).astype(np.float32), match_sentences(sentences(text), bounds)
+
+
+def sentences(text):
+    return [x for x in re.split(r"(?<=[।?!])\s+", text.strip()) if x.strip()]    # the renderer's split (render_bulletin.SENTENCE)
+
+
+def match_sentences(ours, bounds):
+    """Voice sentence events -> one [start, end] per sentence of ours, by text position (the voice also breaks after
+    abbreviations such as वि.सं., so the counts can differ)."""
+    ends = np.cumsum([len(x.replace(" ", "")) for x in ours])
+    spans, pos = [[None, None] for _ in ours], 0
+    for start, end, text in bounds:
+        i = min(int(np.searchsorted(ends, pos, side="right")), len(ours) - 1)
+        spans[i] = [round(start if spans[i][0] is None else spans[i][0], 3), round(end, 3)]
+        pos += len(text.replace(" ", ""))
+    return spans if ours and all(x[0] is not None for x in spans) else []
 
 
 def character_error_rate(expected, actual):
@@ -232,6 +251,9 @@ def _generate(voice, pieces, indexes, seed):
 
 def synth_beat(voice, text, transcriber=None, return_qc=False):
     """-> (audio, [[start, end] seconds per sentence]); the renderer cuts pictures on those sentence times."""
+    if hasattr(voice, "beat"):                     # edge: the whole beat at once
+        audio, spans = voice.beat(say_numbers(say_text(text)))
+        return (audio, spans, []) if return_qc else (audio, spans)
     pieces = chunks(say_numbers(say_text(text)))   # same । ? ! sentence breaks as captions, so renderer cuts still line up
     results = _generate(voice, pieces, range(len(pieces)), 1000)
     results = [level(results[i], voice.sr) for i in range(len(pieces))]

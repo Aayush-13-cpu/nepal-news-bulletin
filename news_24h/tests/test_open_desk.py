@@ -122,6 +122,13 @@ class Voice(unittest.TestCase):
         self.assertTrue(all(len(p.split()) <= v.MAX_WORDS for p, _ in parts))
         self.assertEqual(parts[-1][1], v.SENTENCE_PAUSE)
 
+    def test_edge_sentence_events_match_our_sentences(self):
+        import voice_open as v
+        ours = v.sentences("नमस्कार, आज वि.सं. २०८३ मंसिर। पहिलो समाचार। दोस्रो समाचार।")
+        events = [(0.1, 1.0, "नमस्कार, आज वि.सं."), (1.0, 2.0, "२०८३ मंसिर।"), (2.1, 3.0, "पहिलो समाचार।"), (3.1, 4.0, "दोस्रो समाचार।")]
+        self.assertEqual(v.match_sentences(ours, events), [[0.1, 2.0], [2.1, 3.0], [3.1, 4.0]])   # the abbreviation split folds back
+        self.assertEqual(v.match_sentences(ours, events[:2]), [])                                 # unmatched: renderer finds the pauses
+
     def test_level_evens_loudness_and_fades_edges(self):
         import voice_open as v
         sr = 1000

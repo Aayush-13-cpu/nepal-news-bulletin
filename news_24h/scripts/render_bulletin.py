@@ -9,7 +9,7 @@ production/pages/ (desk_open.py plan).
 Picture: every beat is cut on its sentences: the open shows each headline's own picture as it is read, data cards bring
 each sentence in as it is spoken, a story running over several beats keeps one continuous camera move. Lower thirds
 slide in, a ticker scrolls, and a blue/yellow brand wipe (with a whoosh) covers every change of story.
-Sound: one programme-long narration track (EQ, gentle compression) over a synthesized news bed that ducks under the
+Sound: one programme-long narration track (EQ, gentle compression) over the channel's news music (bgm/*.mp3; else a synthesized bed) that ducks under the
 voice, with stings on the open, segment bumpers and close; -14 LUFS with a true peak no higher than -1 dBTP. Segments are encoded silent and the single audio
 track is laid on at the end, so picture and voice stay frame-exact over the whole bulletin.
 Writes production/khullamunch_daily_<date>.mp4; raw assets are only read. Requires ffmpeg, numpy and Pillow (with raqm).
@@ -38,6 +38,8 @@ WIPE_IN, WIPE_OUT, XFADE = 0.45, 0.35, 0.4
 FONT_DIRS = [Path(p) for p in os.environ.get("NEWS_FONT_DIR", "").split(":") if p] + \
             [Path("/usr/share/fonts/truetype/noto"), Path("/usr/share/fonts/opentype/noto")]
 SCHEMA = Path(__file__).resolve().parent.parent / "sources/segments_schema.json"
+BGM = sorted((Path(__file__).resolve().parents[2] / "bgm").glob("*.mp3"))   # the channel's news music; none -> synthesized beds
+BGM_RMS, BGM_FADE_IN, BGM_FADE_OUT, BGM_XFADE = 0.05, 1.2, 1.5, 2.0   # -26 dBFS before ducking; the sidechain takes ~10 dB more under speech
 BRAND = ("KHULLA", "MANCH")
 TAGLINE_NE = "विगत {} घण्टाका प्रमुख समाचार"   # १२ for the -am/-pm editions, २४ otherwise (window())
 
@@ -583,12 +585,25 @@ def bed_loop(cue):
     return out / (np.abs(out).max() or 1) * 0.5
 
 
+def bgm_track(n):
+    """n samples of the news music at one level, looped with a crossfade so the seam is not heard."""
+    music = wav_float(BGM[0])
+    voiced = music[np.abs(music) > 0.05 * (np.abs(music).max() or 1)]
+    music = music * (BGM_RMS / (float(np.sqrt(np.mean(voiced ** 2))) or 1))
+    xf = int(BGM_XFADE * SR)
+    out = music
+    while len(out) < n:
+        ramp = np.linspace(0, 1, xf, dtype=np.float32)
+        out = np.concatenate([out[:-xf], out[-xf:] * ramp[::-1] + music[:xf] * ramp, music[xf:]])
+    return out[:n].astype(np.float32)
+
+
 def soundtrack(board, plans, voices, total):
     """-> (voice, music & effects) programme tracks at SR."""
     n = int(total * SR) + SR
     voice, mfx = np.zeros(n, np.float32), np.zeros(n, np.float32)
     swoosh, loops = whoosh(), {}
-    run_start = None
+    run_start, music, cursor = None, bgm_track(n) if BGM else None, 0
     for i, (beat, p) in enumerate(zip(board, plans)):
         mix_at(voice, voices[i], p["start"] + p["lead"])
         cue = beat["audio_cue"]
@@ -599,13 +614,18 @@ def soundtrack(board, plans, voices, total):
         nxt = board[i + 1]["audio_cue"] if i + 1 < len(board) else None
         if cue in BEDS:
             run_start = p["start"] if run_start is None else run_start
-            if nxt != cue:                        # end of a bed run: tile the loop over it with fades
-                loop = loops.setdefault(cue, bed_loop(cue))
+            if (nxt not in BEDS) if music is not None else (nxt != cue):   # end of a bed run: music over it with fades
                 a, b = int(run_start * SR), int((p["start"] + p["frames"] / FPS) * SR)
-                seg = np.resize(loop, b - a) * 0.5
-                fade = min(len(seg) // 2, int(0.8 * SR))
-                seg[:fade] *= np.linspace(0, 1, fade)
-                seg[len(seg) - fade:] *= np.linspace(1, 0, fade)
+                if music is not None:             # one track under every story; it continues where the last run stopped
+                    seg, cursor = music[cursor:cursor + b - a].copy(), cursor + b - a
+                    seg = np.pad(seg, (0, b - a - len(seg)))
+                    fade_in, fade_out = int(BGM_FADE_IN * SR), int(BGM_FADE_OUT * SR)
+                else:
+                    seg = np.resize(loops.setdefault(cue, bed_loop(cue)), b - a) * 0.5
+                    fade_in = fade_out = int(0.8 * SR)
+                fade_in, fade_out = min(len(seg) // 2, fade_in), min(len(seg) // 2, fade_out)
+                seg[:fade_in] *= np.linspace(0, 1, fade_in)
+                seg[len(seg) - fade_out:] *= np.linspace(1, 0, fade_out)
                 mfx[a:b] += seg
                 run_start = None
     return voice, mfx
