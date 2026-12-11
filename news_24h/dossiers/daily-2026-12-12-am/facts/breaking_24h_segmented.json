@@ -1,0 +1,1530 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-12T03:40:54.195053+05:45",
+  "window": {
+    "hours": 12.0,
+    "start_npt": "2026-12-11T15:40:54.195053+05:45",
+    "end_npt": "2026-12-12T03:40:54.195053+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 43,
+    "ok": 43,
+    "dead": [],
+    "entries": 1341,
+    "undated_dropped": 0,
+    "outside_window_dropped": 779,
+    "in_window": 562,
+    "unclassified_dropped": 119,
+    "not_news_dropped": 0,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "repeats_dropped": [
+    {
+      "headline": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "covered_in": "daily-2026-12-11",
+      "covered_as": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns"
+    },
+    {
+      "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "covered_in": "daily-2026-12-11",
+      "covered_as": "Cyclone lashes Maldives after triggering floods in Sri Lanka"
+    },
+    {
+      "headline": "Nepal Infrastructure Summit to Showcase 47 Projects for Investment",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Nepal Infrastructure Summit to Showcase 47 Projects for Investment"
+    },
+    {
+      "headline": "Swami Kamalnayanacharya unanimously elected national president of Sri Vaishnava Parishad Nepal",
+      "covered_in": "daily-2026-12-11",
+      "covered_as": "Swami Kamalnayanacharya unanimously elected national president of Sri Vaishnava Parishad Nepal"
+    },
+    {
+      "headline": "US stocks bounce back as oil prices tumble",
+      "covered_in": "daily-2026-12-11",
+      "covered_as": "Stocks slide on AI financing worries, boosting US bonds"
+    },
+    {
+      "headline": "Prime Minister Shah consults with EC office-bearers",
+      "covered_in": "daily-2026-12-11",
+      "covered_as": "Prime Minister Shah consults with EC office-bearers"
+    },
+    {
+      "headline": "Prime Minister Shah inaugurates Nepal Infrastructure Summit",
+      "covered_in": "daily-2026-12-09",
+      "covered_as": "Prime Minister Shah inaugurates Nepal Infrastructure Summit"
+    },
+    {
+      "headline": "UK economy stalls in October but overall growth robust",
+      "covered_in": "daily-2026-12-11",
+      "covered_as": "UK economy stalls in October but overall growth robust"
+    }
+  ],
+  "stale_dropped": [],
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "काठमाडाैं प्रहरीको स्वीप अपरेसन : ९५ जना पक्राउ",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/11/1057260/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-11T22:30:29+05:45",
+          "latest_update_npt": "2026-12-11T22:30:29+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडाैं – काठमाडाैं उपत्यकामा आपराधिक गतिविधि नियन्त्रण तथा शान्ति सुरक्षा कायम गर्ने उद्देश्यले प्रहरीले सञ्चालन गरेको विशेष ‘स्वीप अपरेसन’का क्रममा ९५ जना पक्राउ परेका छन् । जिल्ला प्रहरी परिसर काठमाडौँका अनुसार मङ्सिर २४ गतेदेखि २५ गते बिहानसम्म सञ्चालन गरिएको अभियानका क्रममा ८० पुरुष र १५ महिला पक्राउ परेका हुन् । पक्राउ परेकामध्ये विभिन्न मुद्दामा अदालतबाट […]",
+          "related": [
+            {
+              "title": "काठमाडौँ प्रहरीको ‘स्वीप अपरेसन’ : ९५ जना पक्राउ",
+              "url": "https://www.ratopati.com/story/611177/kathmandu-polices-sweep-operation-95-people-arrested",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-11T21:00:11+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 1650,
+          "text_excerpt": "काठमाडाैं – काठमाडाैं उपत्यकामा आपराधिक गतिविधि नियन्त्रण तथा शान्ति सुरक्षा कायम गर्ने उद्देश्यले प्रहरीले सञ्चालन गरेको विशेष ‘स्वीप अपरेसन’का क्रममा ९५ जना पक्राउ परेका छन् ।\nजिल्ला प्रहरी परिसर काठमाडौँका अनुसार मङ्सिर २४ गतेदेखि २५ गते बिहानसम्म सञ्चालन गरिएको अभियानका क्रममा ८० पुरुष र १५ महिला पक्राउ परेका हुन् ।\nपक्राउ परेकामध्ये विभिन्न मुद्दामा अदालतबाट दोषी ठहर भई फरार रहेका आठ जना र एक कैदीबन्दीसमेत रहेको प्रहरीले जनाएको छ ।\nअभियानका क्रममा सार्वजनिकस्थल, सार्वजनिक यातायात, बसपार्क, सरकारी कार्यालय आसपास, व्यस्त बजार तथा बढी भीडभाड हुने क्षेत्रमा प्रहरी निगरानी र जाँचलाई तीव्र बनाइएको थियो ।\nजिल्ला प्रहरी परिसर काठमाडौँका प्रवक्ता प्रहरी उपरीक्षक दानबहादुर थापाले समाजमा शान्ति, सुरक्षा र सुव्यवस्था कायम गर्नुका साथै सम्भावित आपराधिक गतिविधि रोकथाम तथा नियन्त्रण गर्न विशेष प्रहरी टोली परिचालन गरिएको बताए ।\nउनका अनुसार बसपार्क, सार्वजनिक यातायात, व्यस्त बजार र सेवाग्राहीको बढी आवतजावत हुने सरकारी कार्यालय आसपास चोरी, लुटपाट, दुर्व्यवहार तथा बिचौलियाका गतिविधि हुनसक्ने भएकाले ती क्षेत्रमा निगरानी बढाइएको हो ।\nयसैबीच, इन्द्रजात्राका दिन खुकुरी प्रहार गरी एक जनालाई गम्भीर घाइते बनाएको आरोपमा प्रहरीले एक जनालाई पक्राउ गरेको छ ।\nकाठमाडौँ उपत्यका अपराध अनुसन्धान कार्यालयको टोलीले काभ्रेपलाञ्चोकको बनेपाका ३१ वर्षीय रमेश विकलाई पक्राउ गरेको हो । गत असोज १० गते इन्द्रजात्राका क्रममा काठमाडौँ महानगरपालिका–२० चिकमुंगलमा चन्द्रागिरि नगरपालिका–१० सतुङ्गलका रितेश माथेमामाथि खुकुरी प्रहार गरी विक फरार रहेका थिए ।\nकार्यालयका प्रवक्ता प्रहरी उपरीक्षक शरतकुमार थापा क्षेत्रीका अनुसार ",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "पोखरामा वन अतिक्रमण गरी रूख कटान गर्ने दुई जनाविरुद्ध मुद्दा",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/611189/case-filed-against-two-people-for-encroaching-on-forests-and-cutting-down-trees-in-pokhara",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-11T21:53:17+05:45",
+          "latest_update_npt": "2026-12-11T21:53:17+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "कास्की। कास्कीमा राष्ट्रिय वन क्षेत्रको जग्गा अतिक्रमण गरी रूख तथा बिरुवा कटान गरेको आरोपमा दुई जनाविरुद्ध मुद्दा दायर गरिएको छ। डिभिजन वन कार्यालय कास्कीले पोखरा महानगरपालिका-१८ तोरीपानीका टीकाराम तिमिल्सिना र रविन्द्रप्रसाद तिमिल्सिनाविरुद्ध कास्की जिल्ला अदालतमा अभियोगपत्र",
+          "related": [
+            {
+              "title": "पोखरामा वन अतिक्रमण गरी रूख काटेको आरोपमा दुई जनाविरुद्ध मुद्दा",
+              "url": "https://khabarhub.com/2026/11/1057252/",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-11T21:33:53+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-2.txt",
+          "text_chars": 1847,
+          "text_excerpt": "पोखरामा वन अतिक्रमण गरी रूख कटान गर्ने दुई जनाविरुद्ध मुद्दा\nकास्की। कास्कीमा राष्ट्रिय वन क्षेत्रको जग्गा अतिक्रमण गरी रूख तथा बिरुवा कटान गरेको आरोपमा दुई जनाविरुद्ध मुद्दा दायर गरिएको छ।\nडिभिजन वन कार्यालय कास्कीले पोखरा महानगरपालिका-१८ तोरीपानीका टीकाराम तिमिल्सिना र रविन्द्रप्रसाद तिमिल्सिनाविरुद्ध कास्की जिल्ला अदालतमा अभियोगपत्र दायर गरेको कार्यालयका सूचना अधिकारी हरिप्रसाद गौतमले जानकारी दिए।\nउनका अनुसार अख्तियार दुरुपयोग अनुसन्धान आयोगको कार्यालय, पोखराबाट प्राप्त पत्र तथा स्थानीयवासीको उजुरीका आधारमा गरिएको स्थलगत निरीक्षण र अनुसन्धानका क्रममा साविक पुम्दी गाविस-८ (हाल पोखरा-१८) स्थित राष्ट्रिय वन क्षेत्रको जग्गा व्यक्तिका नाममा दर्ता गराउने प्रयास गरिएको थियो ।\nअनुसन्धानका क्रममा कित्ता नं २१७ को १४ रोपनी तीन आना तीन पैसा र कित्ता नं १४७ को २० रोपनी १४ आना तीन पैसा क्षेत्रफल रहेको राष्ट्रिय वनको जग्गामा अनधिकृत रूपमा प्रवेश गरी रूख तथा बिरुवा कटान गरेको पाइएको कार्यालयले जनाएको छ।\nवन क्षेत्रको जग्गा आफ्नो नाममा दर्ता हुन छुट भएको जग्गा भएको दाबी गर्दै व्यक्तिगत नाममा दर्ता गराउने उद्देश्यले वन फँडानी गरिएको अनुसन्धानबाट खुलेको सूचना अधिकारी गौतमले बताए। सरकारी वकिलको रायअनुसार दुवै जनाविरुद्ध वनसम्बन्धी कसुरमा अदालतमा अभियोगपत्र दायर गरिएको उनले जानकारी दिए।\nकार्यालयले अभियोगपत्रमार्फत टिकराम तिमिल्सिनाविरुद्ध रु एक लाख २०० र रविन्द्रप्रसाद तिमिल्सिनाविरुद्ध रु एक लाख १३ हजार ५०० जरिवाना सजाय गर्न माग दाबी गरेको छ। राष्ट्रिय वन क्षेत्रको जग्गा अतिक्रमण तथा वन फँडानीमा संलग्न रहेको आरोपमा उनीहरूलाई कानुनबमोजिम उक्त रकम बराबरको जरिवाना सजाय हुनुपर्ने मागसहित मुद्दा द",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d6aa82b5f5732e99e265f5f64ffe0bbe428ea78c108ae2922303140df876ac36"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "President Paudel authenticates Ordinance to amend some Nepal Acts Related to Electricity",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89655",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-11T20:47:51+05:45",
+          "latest_update_npt": "2026-12-11T21:06:50+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 11: President Ramchandra Paudel has authenticated the 'Ordinance designed to amend some Nepal Acts relate...",
+          "related": [
+            {
+              "title": "President Paudel authenticates Ordinance to amend some Nepal Acts Related to Electricity",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56MWt6Z1ozQXpZRDk1aTZhZ2duVVBlSHd5bXpfQUxialdiOERqeFJGakk4Z0g4YjFULW4xWkNMOWZmYXloVGM2RlQzdi1XSE5TWFE3TzF3?oc=5",
+              "outlet": "The Rising Nepal",
+              "tier": 3,
+              "published_npt": "2026-12-11T21:06:50+05:45"
+            },
+            {
+              "title": "President Paudel authenticates Ordinance to amend some Nepal Acts Related to Electricity",
+              "url": "https://english.khabarhub.com/2026/11/578906/",
+              "outlet": "Khabarhub English",
+              "tier": 3,
+              "published_npt": "2026-12-11T17:02:01+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-3.txt",
+          "text_chars": 546,
+          "text_excerpt": "Kathmandu, Dec 11: President Ramchandra Paudel has authenticated the 'Ordinance designed to amend some Nepal Acts related to Electricity, 2083'. The Ordinance has been introduced with the objective of facilitating investment and promoting infrastructure development in the power sector.\nPresident Paudel issued the Ordinance upon the recommendation of the Council of Ministers, in accordance with Article 114(1) of the Constitution, according to a press statement issued today by Madan Koirala, spokesperson for the Office of the President. (RSS)",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d2a2d6f5fde4ce4e4012d33b9775ba3f1387dcc6e651209f6586f0bcfdd37f06"
+          ],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "National SC-ST Hub: Powering Inclusive Entrepreneurship",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sdEFqUFRGOWM5dkNXQnUyYnp0TWpxVDNNZFdnVFJSOUFwVV9leUo0MUhwWFktcmtfTmZVdDE1bExBc2dqYUx5cEI3Z2ctOVBVMDhSVjVWckhLcURRMlVOampHdEM0Q0tRQl9ROU5HOHZZMTNWOUlr?oc=5",
+          "outlet": "Press Information Bureau",
+          "tier": 3,
+          "published_npt": "2026-12-12T00:26:54+05:45",
+          "latest_update_npt": "2026-12-12T00:26:54+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Press Information Bureau"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "National SC-ST Hub: Powering Inclusive Entrepreneurship Press Information Bureau",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "National SC-ST Hub: Powering Inclusive Entrepreneurship Press Information Bureau",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "Congress Deuba faction opens its 15th general convention",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wNE14SFdUVVlaaUQ4Z0FVTkZ6a0t4Q0FaZzVaa1dJS2NDWmMwcUVhM21xREFwZW4tOTlvV3JLcHJleTdmcEJabVItUmx1d3ZW?oc=5",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-12T00:04:38+05:45",
+          "latest_update_npt": "2026-12-12T00:04:38+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Congress Deuba faction opens its 15th general convention The Rising Nepal",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Congress Deuba faction opens its 15th general convention The Rising Nepal",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "Modi to seek trade deal in Canada as protesters gather ahead of Toronto rally",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNa1o0ZVRCUTF2eEZHZ0VwRzJnWmpEbWFOWExDZUVzbVNOdzNFbWd2ZU9rUjY3NzYwSkFQSWl0Nk9NcjV6amlnYUdwLWhtWXlKQ2dmT3dwZ0U3N1BzcWJ0T3dBNU5feGU4azk2RkhKNFNIVkFaTENxb1hpMnN1aE1kTnM4M3l2SnNCbHBTb0w2RFppN0VDaG84TGRkWlpVS0w3cXZDRVg2cmN4V09QU0txUWdKdjFJN3JJ?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-12T03:06:43+05:45",
+          "latest_update_npt": "2026-12-12T03:06:43+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Modi to seek trade deal in Canada as protesters gather ahead of Toronto rally Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Modi to seek trade deal in Canada as protesters gather ahead of Toronto rally Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "Harry and Meghan among millions whose passport data may have been breached",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-12T03:02:57+05:45",
+          "latest_update_npt": "2026-12-12T03:02:57+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Harry and Meghan among millions whose passport data may have been breached Reuters",
+          "related": [
+            {
+              "title": "Harry and Meghan among millions whose passport data may have been breached",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-12T03:02:57+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Harry and Meghan among millions whose passport data may have been breached Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-12T02:54:39+05:45",
+          "latest_update_npt": "2026-12-12T02:54:39+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+          "related": [],
+          "text_file": "facts/articles/pol-int-3.txt",
+          "text_chars": 6341,
+          "text_excerpt": "- Published\nTwenty-nine people were killed in Russian attacks across Ukraine on Friday, officials said, including strikes on two buses and a car bomb in Kyiv that killed three senior military officers.\nOne attack on a passenger bus in the southern city of Zaporizhzhia left 20 people dead and 11 injured, a local official said. President Zelensky called it \"absolutely insane, savage\".\nEarlier on Wednesday, five people were killed when a minibus was hit in the same city.\nThe US, Russia and Ukraine later floated the possibility of two ceasefires over the Christmas and New Year period, after separate phone calls with US President Donald Trump.\nTrump said on Truth Social that Russian President Vladimir Putin had agreed to a ceasefire from 31 December through to 2 January, and then from 6 January through to 8 January - the Orthodox Christmas period in Russia.\nPutin's senior adviser Yuri Ushakov said the Kremlin leader suggested the two ceasefires \"along the entire line of contact\", referring to the vast frontline of 1,000-1,200km (620-745 miles).\nLater on Friday, Ukrainian President Volodymyr Zelensky said Ukraine supported ceasefires \"proposed by the American president\".\n\"The dates are being discussed from 24 to 26 December, from 31 December to 2 January 2, and from 6 to 8 January,\" the Ukrainian president said.\nThe Orthodox Church of Ukraine - the largest in the country - three years ago changed its Christmas celebration date from 7 January to 25 December. Still, many Ukrainians c",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8f9375799cc79a8ebd91767437c600109dd83126fca6951c517310462e50a624"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "Police respond to shooting at Milwaukee Islamic center, mayor's office says",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-12T02:52:00+05:45",
+          "latest_update_npt": "2026-12-12T02:52:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Police respond to shooting at Milwaukee Islamic center, mayor's office says Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Police respond to shooting at Milwaukee Islamic center, mayor's office says Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-12T01:35:59+05:45",
+          "latest_update_npt": "2026-12-12T01:35:59+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Iran announces second shutdown on Saturday to face gas shortages, flu spread Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Iran announces second shutdown on Saturday to face gas shortages, flu spread Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "Prime Minister’s Office announces 13 key achievements for the week",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/11/578939/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-11T21:01:44+05:45",
+          "latest_update_npt": "2026-12-11T21:01:44+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "KATHMANDU: The Office of the Prime Minister and Council of Ministers has announced 13 key achievements for the week, highlighting progress in governance reforms, investment promotion, infrastructure development, public expenditure management, corruption control and improved public service delivery. Joint Secretary and spokesperson for the Office, Hemraj Aryal, shared details of the achievements made by the […]",
+          "related": [
+            {
+              "title": "Prime Minister's Office announces 13 key achievements for the week",
+              "url": "https://risingnepaldaily.com/news/89656",
+              "outlet": "The Rising Nepal",
+              "tier": 3,
+              "published_npt": "2026-12-11T20:50:18+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 4569,
+          "text_excerpt": "KATHMANDU: The Office of the Prime Minister and Council of Ministers has announced 13 key achievements for the week, highlighting progress in governance reforms, investment promotion, infrastructure development, public expenditure management, corruption control and improved public service delivery.\nJoint Secretary and spokesperson for the Office, Hemraj Aryal, shared details of the achievements made by the Office and its subordinate bodies during a regular press conference held here today.\nAccording to Aryal, addressing the inauguration of the Nepal Infrastructure Summit 2026, the Prime Minister expressed commitment to transforming Nepal into an investment-friendly nation by improving governance, reforming legal and institutional frameworks, and ensuring equal opportunities for the private sector.\nSimilarly, the Council of Ministers has decided to facilitate a direct agreement among the project developer, the Government of Nepal and lenders to expedite the implementation of the Arun III Hydropower Project. The decision has been forwarded to the Investment Board for implementation.\nA task force has also been formed to conduct a comprehensive study and submit recommendations on Public-Private Partnership (PPP) projects and programmes to be undertaken by federal, provincial and local governments. The initiative aims to link physical and social infrastructure development with economic growth.\nTo promote fiscal discipline and improve the effectiveness of public expenditure, a circ",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "Finance Minister Wagle urges EPF to channel investments into productive sectors",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/11/578929/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-11T20:10:00+05:45",
+          "latest_update_npt": "2026-12-11T20:10:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Nepalnews.com"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "POKHARA: Finance Minister Dr Swarnim Wagle has called on the Employees Provident Fund (EPF) to diversify its investments and channel its substantial financial resources into productive sectors to support Nepal’s economic and infrastructure development. Inaugurating the newly constructed Pokhara branch building of the Fund on Friday, Wagle stressed the need to explore new investment opportunities […]",
+          "related": [
+            {
+              "title": "Finance Minister urges EPF to invest in productive sectors",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNelpxV1FIeTd5b2FrS3B0ZmYzT2NYT2o2TU1XcUhLVzFDR3A3UkdXRkFFbU9NXzM2MmZ0cll4S3E2TTlZUmhQeEZvVmpGWjJMNzF5R3pfUDBGWjRab3VqYnhfZXc5S2ZGUTk2d1Z5cHVLMHU0YWZwZEphTnJUeTM2SHVQZ1p0dzFyQ29yak1maDlQb2VnN3ltclUzbzVVM2pIZmc?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-11T18:34:42+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 1528,
+          "text_excerpt": "POKHARA: Finance Minister Dr Swarnim Wagle has called on the Employees Provident Fund (EPF) to diversify its investments and channel its substantial financial resources into productive sectors to support Nepal’s economic and infrastructure development.\nInaugurating the newly constructed Pokhara branch building of the Fund on Friday, Wagle stressed the need to explore new investment opportunities that could generate economic returns while contributing to national development.\nHe noted that the EPF had considerable financial resources and the capacity to mobilize large-scale investments, which should be directed towards sectors capable of accelerating economic growth.\nThe finance minister also highlighted the government’s ongoing efforts to advance economic reforms and create a more investment-friendly environment for the private sector. Referring to the recently concluded 6th Infrastructure Summit, he said the event had conveyed a positive message that Nepal was moving towards a stronger reform-oriented environment and faster economic development.\nWagle further said the government had prioritized the implementation of a 25-point reform agenda, amendments to 31 laws and a separate 21-point programme aimed at reforming the capital market.\nMeanwhile, EPF Chairperson Gopal Baral described the Fund as a unique financial institution with an operational model distinct from conventional banks and financial institutions. He also noted that the Fund had made significant progress in digi",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/power-supply-to-be-disrupted-in-parts-of-kathmandu-and-lalitpur-on-saturday.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-11T17:32:57+05:45",
+          "latest_update_npt": "2026-12-11T17:32:57+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Nepalnews.com",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 11 The Nepal Electricity Authority (NEA) has begun maintenance and upgrading work on transmission and distribution infrastructure to manage rising electricity demand during the winter season in the Kathmandu Valley. The authority is upgrading transmission and distribution lines to manage increased electricity demand during winter in the Kathmandu Valley and other areas. As […] The post Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Power supply to be affected in Kathmandu and Lalitpur on Saturday",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRVFMQVVKSm53dEJGb0JaaUhmOGZuMWFtOEI5cWZ6WU1KUURfd08wUHlCQlA0NGxXZ2drQVRjRXVxQ0RaMTFwQ2NaOUh3TGJUOG1VRkJWTE1RSUlJc01QZkRvZENFNUNvSUU3QzkwMjhGM2ZVWmxOWVlZWnc4WElYMDQ3REFsdXNhbnNNQmVsdW52SmNBTktzVHNvUDV2QnNqZndvaTNsUnBwUQ?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-11T15:59:38+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 4297,
+          "text_excerpt": "Kathmandu, December 11\nThe Nepal Electricity Authority (NEA) has begun maintenance and upgrading work on transmission and distribution infrastructure to manage rising electricity demand during the winter season in the Kathmandu Valley.\nThe authority is upgrading transmission and distribution lines to manage increased electricity demand during winter in the Kathmandu Valley and other areas.\nAs part of the work, electricity supply will be disrupted in various areas of Kathmandu and Lalitpur on Saturday (December 12). The maintenance and upgrading work will be carried out under the 132 kV Transmission Conductor Upgrading Project operated by the NEA.\nThe authority said electricity supply would be affected from 10 am to 4 pm on Saturday in areas served by the Syuchatar, Teku, Patan, K-2, K-3 and Balaju substations. The work is being carried out to complete tasks that could not be finished last week.\nAccording to the authority, electricity supply to individual feeders may be interrupted for up to two hours on a rotational basis during this period, depending on requirements.\nKuleshwor and Kirtipur Distribution Centres\nElectricity supply will be affected in Kalanki, Ravibhawan, Lampati, Gaibachhapati, the Syuchatar Substation Gate, Shalik Chowk, Khadka Gaun, Old Naikap, Miteri Chowk, Sirjana Chowk, Indrasthan, Gurjudhara, Highvision Colony, Bafal, Civil Homes, Thapa Chowk, Ichangu Narayan Temple, Panchadhara Mod, Swayambhu, Sanobharyang, Bhagwan Pau, Gautam Gaun, Hasantar, Godamthok,",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-3a0527bace82e9d78ab80e5cf2ea3e9df19f0cc16da3aafdee09a1a2433fe12b"
+          ],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "Tourism in Nepal cannot thrive without mountains: Minister Paudel",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/tourism-in-nepal-cannot-thrive-without-mountains-minister-paudel.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-11T16:06:48+05:45",
+          "latest_update_npt": "2026-12-11T16:06:48+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 11 Minister for Culture, Tourism and Civil Aviation Khadka Raj Paudel has said that tourism in Nepal cannot be imagined without mountains. Inaugurating the 11th Mountain Festival in Kathmandu on Friday, Minister Paudel stressed the need to develop infrastructure with mountains at the centre of planning. He said businesses should expand their operations […] The post Tourism in Nepal cannot thrive without mountains: Minister Paudel appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Tourism in Nepal cannot thrive without mountains: Minister Paudel",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeHIxTVNHN094bDlRVWNVZHZKLUQ3V2NCeUo4Ymc2RGRMN0ZBV0hwcDZmeDBjck1XNE9BVVFTaEVXdG41bjJla1JmUnZZSVhnaXIxUV8zQ1dZd3VHRm1DMlhIc01LVGFncGRqMGhVVTZDMUpwTFBGUnE1OHhvdEtQeEtYeDNQWWJ2X1drT2NZTG1lU2lrejdYUUxRZDJhTnhKVkVaaQ?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-11T16:06:48+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-4.txt",
+          "text_chars": 844,
+          "text_excerpt": "Kathmandu, December 11\nMinister for Culture, Tourism and Civil Aviation Khadka Raj Paudel has said that tourism in Nepal cannot be imagined without mountains.\nInaugurating the 11th Mountain Festival in Kathmandu on Friday, Minister Paudel stressed the need to develop infrastructure with mountains at the centre of planning.\nHe said businesses should expand their operations only after ensuring that the mountains, which form the mainstay of Nepal’s tourism sector, are protected.\nPaudel also said Nepal must prioritise recognising the needs and importance of the Himalayan region and taking appropriate action.\nHe added that the government had prioritised the conservation of the Himalayan region.\nThe United Nations observes December 11 as International Mountain Day.\nNepal has also been organising the Mountain Festival on the same occasion.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-b1cf109ad426ecf09de80ce13a55e95fd7ad4e0191a6646e47e1ccd7e81e4e59"
+          ],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "Lenovo Takes Enterprise Infrastructure to SMBs in Nepal",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10R3htQ2JfWWVVOUlsQ0l5bFdpei1Jdm5za2szNzZwWWllYWw0UE5CM3VjQWpPZUphVkxfcHpmWW04UlBvbnJSNHh3R2dWRFRpUkdvZDRNTVVEa1RPa0VXdw?oc=5",
+          "outlet": "Technology Khabar",
+          "tier": 3,
+          "published_npt": "2026-12-12T01:33:02+05:45",
+          "latest_update_npt": "2026-12-12T01:33:02+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Technology Khabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Lenovo Takes Enterprise Infrastructure to SMBs in Nepal Technology Khabar",
+          "related": [
+            {
+              "title": "Lenovo Takes Enterprise Infrastructure to SMBs in Nepal",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10R3htQ2JfWWVVOUlsQ0l5bFdpei1Jdm5za2szNzZwWWllYWw0UE5CM3VjQWpPZUphVkxfcHpmWW04UlBvbnJSNHh3R2dWRFRpUkdvZDRNTVVEa1RPa0VXdw?oc=5",
+              "outlet": "Technology Khabar",
+              "tier": 3,
+              "published_npt": "2026-12-12T01:33:02+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Lenovo Takes Enterprise Infrastructure to SMBs in Nepal Technology Khabar",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "US Democrats seek KPMG records on Trump administration and Venezuela oil funds",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1RpMUpreWI0N28tWWJDLWNucGNiQTFIT2prTHllZ29KYm1fZ0hPa25iYjRjcEtjcVRieU5CanRzME02TFI1dzdLczNFQVRzMkFrVERHWUo0U0lZU0p0VmdCSzlzWF9qVkxrUlAtNGdDQzhYSm5lcWRBaEp6T1lubkkxRElHcDg0OG51OGNDZEFrMXJaTS1oMmFnaV9BNzhNaW1DNGlhYUFsQkMxNmVRdTItU0Y3eFY4LUl0QTQwbHk?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-12T03:00:14+05:45",
+          "latest_update_npt": "2026-12-12T03:00:14+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "US Democrats seek KPMG records on Trump administration and Venezuela oil funds Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "US Democrats seek KPMG records on Trump administration and Venezuela oil funds Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-12T02:46:35+05:45",
+          "latest_update_npt": "2026-12-12T02:46:35+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "Fed policymakers express concerns about inflation path",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcHY2RnY4eTVjWUFrUjY5SlJCd1hXZGxnZTAwQnlHR0NiTlhNMHRkZUliT2p6V3ZCT3A1RlJZTVVYdm5tUXZGMkZ6WFNOSTh5cUZuNFFMM2xqRkxDVl83cXdpcG4yUDFWZzRaU1o4UXhhSTJhdjFPaGxIZU1uWlR2aHR2OHc3OHhENTZFLWxaM0NyUFJCVDlSeU8wYXN0VF9W?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-12T02:35:59+05:45",
+          "latest_update_npt": "2026-12-12T02:35:59+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Fed policymakers express concerns about inflation path Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Fed policymakers express concerns about inflation path Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-4",
+          "rank": 4,
+          "headline": "Medtronic may exit lower-growth China segments amid pricing pressure",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdzU4bTlXU1dHSmlabUlUMnZQMlJERHZVZTlSTHhRM21BT3NHZmZLU0hLakl1YzhlWVktZkRuSVpnYXJFYVN5RHBMTG9iVUxnSDNCbXRldzJJdjd3RDlUd2F2cEZYeGgzWktZMGJQTTFLNXU3cUE1bnFFRnpIU3FCNnNxOWJuVmNFbmJrMTU0QVp3ZkNNX01XM2tueWk2UVl4LUtEOWwySXJab0diNDQ5R05wN1lWMU1IdUlldjFDUC1oeldKd0RmNkhOV3RNZ2dYaHdQYm1nZw?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-11T23:08:59+05:45",
+          "latest_update_npt": "2026-12-11T23:08:59+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Medtronic may exit lower-growth China segments amid pricing pressure Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Medtronic may exit lower-growth China segments amid pricing pressure Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-5",
+          "rank": 5,
+          "headline": "Fed may need to get more aggressive if inflation worsens, Goolsbee says",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkRhdGR6eTZoUlRXSW8yMUZlUjZEN3VFZVBWdl9JZkhVcFdvTUwwYXNOOE8zS1NPdk5pdmJBUGlzSzgzMGtKZGowMC00NUt3RkNqVFFFSmJ3WVc4bzhEX2J3dmlHQlYzM1lhV042VzVTZHBDVGd4SVRhNmMwQVlxckk4dTBKSHVEcmJVdHh4S0MzMEd4a1F4MHZmVmIwME0wLXNhODlaSThSejNFMm05MFB3?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-11T22:47:04+05:45",
+          "latest_update_npt": "2026-12-11T22:47:04+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Fed may need to get more aggressive if inflation worsens, Goolsbee says Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Fed may need to get more aggressive if inflation worsens, Goolsbee says Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "श्रीमान् डेपुटी गभर्नर दीर्घ बहादुर रावलज्यूको उपस्थितिमा धनगढीमा अन्तरक्रिया कार्यक्रमहरु सम्पन्न",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/dhn/%e0%a4%b6%e0%a5%8d%e0%a4%b0%e0%a5%80%e0%a4%ae%e0%a4%be%e0%a4%a8%e0%a5%8d-%e0%a4%a1%e0%a5%87%e0%a4%aa%e0%a5%81%e0%a4%9f%e0%a5%80-%e0%a4%97%e0%a4%ad%e0%a4%b0%e0%a5%8d%e0%a4%a8%e0%a4%b0-%e0%a4%a6/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25b6%25e0%25a5%258d%25e0%25a4%25b0%25e0%25a5%2580%25e0%25a4%25ae%25e0%25a4%25be%25e0%25a4%25a8%25e0%25a5%258d-%25e0%25a4%25a1%25e0%25a5%2587%25e0%25a4%25aa%25e0%25a5%2581%25e0%25a4%259f%25e0%25a5%2580-%25e0%25a4%2597%25e0%25a4%25ad%25e0%25a4%25b0%25e0%25a5%258d%25e0%25a4%25a8%25e0%25a4%25b0-%25e0%25a4%25a6",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-11T15:56:02+05:45",
+          "latest_update_npt": "2026-12-11T15:56:02+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post श्रीमान् डेपुटी गभर्नर दीर्घ बहादुर रावलज्यूको उपस्थितिमा धनगढीमा अन्तरक्रिया कार्यक्रमहरु सम्पन्न appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post श्रीमान् डेपुटी गभर्नर दीर्घ बहादुर रावलज्यूको उपस्थितिमा धनगढीमा अन्तरक्रिया कार्यक्रमहरु सम्पन्न appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 4,
+          "doc_ids": [
+            "doc-69bc47ee0c6febc92bc2c2f90c631aa399f0a2623b261bb5d693302bca698ceb"
+          ]
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "Absa to merge Tanzanian lenders, creating country's third-largest bank",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEhMa0hxNm1ONldGY1BGSkN4YVZBcllpVlJlc1lVRHAzVWVCYnREeWJobE9PSTVyZ1ZmREIxbERJa0w5cnRORDUxZGZTaXVFTTNyemhVUXlhS0RySkN2aktUTElpYjljZXpqWmFhWFRhb0xNaE9jWEMtY2U0Q1FfREt6LTVwdU9OUGg3S0ZNc3ZEOEVyN0JPcU9Ra3hwWVhHZjk4?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-11T21:09:59+05:45",
+          "latest_update_npt": "2026-12-11T21:09:59+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "TradingView"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Absa to merge Tanzanian lenders, creating country's third-largest bank Reuters",
+          "related": [
+            {
+              "title": "Absa to merge Tanzanian lenders, creating country's third-largest bank",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEhMa0hxNm1ONldGY1BGSkN4YVZBcllpVlJlc1lVRHAzVWVCYnREeWJobE9PSTVyZ1ZmREIxbERJa0w5cnRORDUxZGZTaXVFTTNyemhVUXlhS0RySkN2aktUTElpYjljZXpqWmFhWFRhb0xNaE9jWEMtY2U0Q1FfREt6LTVwdU9OUGg3S0ZNc3ZEOEVyN0JPcU9Ra3hwWVhHZjk4?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-11T21:09:59+05:45"
+            },
+            {
+              "title": "Absa to merge Tanzanian lenders, creating country's third-largest bank",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYlFzSHZBV25MdlB3M2l2aFY1cmFZc2JaczhSVEFCQ2FsNG1GaTZXUENvWXh4d3pBM0FTcGNtLUhoM2YyRk12VVREcU9SYURDTjNzNHRNMFJDTHllaWtKYWhVbENEaWk0SC1UT1FId1Y3TVMyWEFHNXZnUXRESEk4UHg2ZmRIdVd1Qk93RjNiSFZPS3pDVFZQRlZUaTd3eldKOEg5ZmtCQTQ0cGc2Z05pZklNZ2pHTWx5TmZuRHhSd1JSTXBOaXhraEItdWdjaEgyaHNsa09n?oc=5",
+              "outlet": "TradingView",
+              "tier": 3,
+              "published_npt": "2026-12-11T15:59:35+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Absa to merge Tanzanian lenders, creating country's third-largest bank Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "Nepal Stock Exchange to Launch New Benchmark Index Based on Free Float",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVEdRUE4weWt0dk1hak1mNUE0czdIT3IzVGlJSkxBZk9KU0hvaE15dm1pNHBZZE4zMzUza3RnV0VjOTlVLVdVOThVM3YzSDJLd1B3Q3liaHdtbFRrLXdkbTZkS3pJNE9xV3dLMzVmNW0wQ2RMdXdOMGlVbDl4dW9SRlJ4Q010RnBILUgyT1dUeFdCM3lKSGxVSmVUZ1dGdHlkQWJvVG9SV3RzeDRjcG9yc1ZycVhOQQ?oc=5",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-12T00:50:46+05:45",
+          "latest_update_npt": "2026-12-12T00:50:46+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Nepal Stock Exchange to Launch New Benchmark Index Based on Free Float Ratopati",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nepal Stock Exchange to Launch New Benchmark Index Based on Free Float Ratopati",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "ABHI Share Price Today - ABHI Microfinance Bank Ltd",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHQk5TalNFQUpPS2FiOE5LYmNlM0M5UHd3X29IUmgtQjVIQjZfeHVXM1J2REVCVm9LM1hLYXFGeTdYRnBFMkNGeDlaa0FiRGE3SlJBRk9B?oc=5",
+          "outlet": "Investify",
+          "tier": 3,
+          "published_npt": "2026-12-12T00:19:19+05:45",
+          "latest_update_npt": "2026-12-12T00:19:19+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investify"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "ABHI Share Price Today - ABHI Microfinance Bank Ltd Investify",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "ABHI Share Price Today - ABHI Microfinance Bank Ltd Investify",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "FTSE 100 closes lower as oil and bank shares fall",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQk5XUTNRSGVKMTUteDB0MHJfd3ZxNlpOUlZ6QVUyQzhQdmdfV29PZzhGUl85U0xlWEZENi1yRmF6WVpxalByOVpaOUFBSm01eWJuLXc3TVZTTHVxZzNpaDBGWXpyeWU5dGhwRzhEajJnMEdJQ0txMTl5Q2NXZllRdA?oc=5",
+          "outlet": "NewsGhana",
+          "tier": 3,
+          "published_npt": "2026-12-12T00:19:13+05:45",
+          "latest_update_npt": "2026-12-12T00:19:13+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "NewsGhana"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "FTSE 100 closes lower as oil and bank shares fall NewsGhana",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "FTSE 100 closes lower as oil and bank shares fall NewsGhana",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-12T03:33:40+05:45",
+          "latest_update_npt": "2026-12-12T03:33:40+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-12T01:35:14+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 3905,
+          "text_excerpt": "By Deepa Seetharaman and Aditya Soni\nDec 11 (Reuters) - OpenAI on Friday launched a new version of its flagship AI model that can work autonomously for more than a day, seeking to keep pace with Anthropic even as fears grow that the technology could crack the encryption protecting computer systems.\nThe model, GPT-6.3 Astra, has a new \"persistent mode\" that allows it to grind more than a day on a single problem. It can also process sound and video directly rather than relying on transcripts or still frames, OpenAI said in a blogpost.\nPressure has been building on the ChatGPT maker. A report last week said OpenAI was falling behind its quarterly targets because of a lackluster debut for its GPT-6.2 model. Some users have said the model is hard to work with and misreads requests.\nMounting concerns that AI could expose weaknesses in the encryption that underpins the digital economy has also increased scrutiny to the industry, with OpenAI among a group of US tech companies that urged organizations earlier this month to adopt a stronger form of encryption \"as soon as possible.\"\nIn a briefing with reporters on Friday, OpenAI executives said encryption risks would grow as AI models get better at math, and that the company was working with cryptography researchers, but they offered no further details.\nCEO Sam Altman said OpenAI had overhauled much of its safety process after the Hugging Face incident. Altman said businesses were increasingly asking for assurances that AI agents connec",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-bdd58f4a9f54b7931df48681c0754d5c7433a5ef0ebb6a229bcac1b7e858de5d"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "US appeals court upholds freeze on Nexstar, Tegna merger",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/us-appeals-court-upholds-freeze-on-nexstar-tegna-merger-5082523",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-12T02:27:36+05:45",
+          "latest_update_npt": "2026-12-12T02:27:36+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "US appeals court upholds freeze on Nexstar, Tegna merger",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2xDMkprQkFpYkZBemlPc05wRXI5SmV5TDFicF9VVkRtR2dIVUZhbUlRRTVzb3VEalNiRHBpdnBwZzE5bHVNTUtVWGxJRGhHOEZwa1BiRW5lTjNXdFVqRWRsMTdBOHE1OTVRaXJxRGhERU4xcFBld1UtUVVEUmdid2s4elBPREJmWXU2Z2hqNHJaMkM5S0gzSUZB?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-12T01:03:49+05:45"
+            },
+            {
+              "title": "US appeals court upholds freeze on Nexstar, Tegna merger",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2xDMkprQkFpYkZBemlPc05wRXI5SmV5TDFicF9VVkRtR2dIVUZhbUlRRTVzb3VEalNiRHBpdnBwZzE5bHVNTUtVWGxJRGhHOEZwa1BiRW5lTjNXdFVqRWRsMTdBOHE1OTVRaXJxRGhERU4xcFBld1UtUVVEUmdid2s4elBPREJmWXU2Z2hqNHJaMkM5S0gzSUZB?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-12T01:03:49+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 2764,
+          "text_excerpt": "By David Shepardson\nWASHINGTON, Dec 11 (Reuters) - A US appeals court on Friday upheld a lower court ruling freezing Nexstar’s acquisition of rival broadcast station owner Tegna pending a trial on challenges to the $6.2 billion merger.\nUS District Judge ‌Troy Nunley barred Nexstar from consolidating its operations with Tegna pending resolution of the legal challenges from 13 US states and DirecTV, saying it might be too difficult for Nexstar to “unscramble merged assets” and divest Tegna if the merger was found to be unlawful.\nA three-judge panel of the US Court of Appeals for the 9th Circuit said Nunley’s preliminary injunction was not overly broad and he \"reasonably concluded that further integration efforts by Nexstar and Tegna would endanger\" a resolution of the deal were invalidated.\nDirecTV argues the deal increases Nexstar’s ability to force pay-TV providers to pay higher fees to retransmit its channels.\nNexstar has said its deal with Tegna will strengthen local stations and support investment in local journalism.\nNexstar spokesperson Gary Weitman noted the order does not address the merits of the legal challenge to the merger.\n\"However, Nexstar respects the court’s ruling and looks forward to presenting the merits of our case next summer. Until then, Nexstar and Tegna will continue to comply with the preliminary injunction as entered by the district court. We remain confident in the strength of our position and in the merits of the Tegna transaction,\" Weitman said.\nA ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c9812c71691748cc5f7e07bbe028841ddfde37e0612dd37ffbeb64a1896ae601"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "Snowflake named TD Cowen’s top software pick for 2027 as AI demand drives growth",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/snowflake-named-td-cowens-top-software-pick-for-2027-as-ai-demand-drives-growth-5082716",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-12T03:16:39+05:45",
+          "latest_update_npt": "2026-12-12T03:16:39+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-3.txt",
+          "text_chars": 2722,
+          "text_excerpt": "Investing.com -- TD Cowen has named Snowflake its top software investment idea for 2027, betting that accelerating enterprise adoption of artificial intelligence will drive stronger data consumption, expand its customer base and improve profitability.\nThe brokerage reiterated its Buy rating on Snowflake and maintained a $450 price target, implying upside of about 51% from its December 8 closing price of $298.28.\nTD Cowen said Snowflake is emerging as a central platform for enterprise AI development, with its data management capabilities and new AI products helping companies build and deploy AI-powered applications. The brokerage expects demand to benefit from growing adoption of AI agents, which require access to large volumes of governed enterprise data.\nThe bullish outlook follows Snowflake’s strong third-quarter performance, when AI-related demand accounted for most of an approximately $90 million product revenue beat. Product revenue growth accelerated by eight percentage points sequentially to 45%, according to the report.\nTD Cowen expects Snowflake’s core business to remain resilient even as AI becomes a larger contributor to revenue. It forecasts core revenue growth accelerating to 30% in fiscal 2027, from 27% in fiscal 2026, while AI revenue could rise to $1.9 billion by fiscal 2029.\nThe brokerage also pushed back against concerns that AI-related sales could weigh heavily on profitability. It estimates AI product gross margins at around 35% currently, rising to approx",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f0ee842b7a712871770699c2f74f60663cf576c310b144859af4c77dbae65bcf"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-4",
+          "rank": 4,
+          "headline": "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32%",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-032-5082709",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-12T03:15:58+05:45",
+          "latest_update_npt": "2026-12-12T03:15:58+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-4.txt",
+          "text_chars": 3702,
+          "text_excerpt": "Investing.com – U.S. stocks were mixed after the close on Friday, as gains in the Technology, Industrials and Consumer Services sectors led shares higher while losses in the Oil & Gas, Utilities and Financials sectors led shares lower.\nAt the close in NYSE, the Dow Jones Industrial Average fell 0.32%, while the S&P 500 index climbed 0.28%, and the NASDAQ Composite index climbed 1.09%.\nThe best performers of the session on the Dow Jones Industrial Average were Sherwin-Williams Co (NYSE:SHW), which rose 2.11% or 7.26 points to trade at 351.96 at the close. Meanwhile, NVIDIA Corporation (NASDAQ:NVDA) added 1.56% or 1.96 points to end at 127.53 and Cisco Systems Inc (NASDAQ:CSCO) was up 1.29% or 1.50 points to 117.58 in late trade.\nThe worst performers of the session were Chevron Corp (NYSE:CVX), which fell 5.53% or 11.61 points to trade at 198.47 at the close. Salesforce Inc (NYSE:CRM) declined 2.87% or 4.87 points to end at 164.55 and Travelers Companies (NYSE:TRV) was down 2.85% or 11.12 points to 379.68.\nThe top performers on the S&P 500 were United Airlines Holdings Inc (NASDAQ:UAL) which rose 10.81% to 113.19, Broadcom Inc (NASDAQ:AVGO) which was up 8.65% to settle at 350.80 and Southwest Airlines Company (NYSE:LUV) which gained 6.84% to close at 43.74.\nThe worst performers were Dell Technologies Inc (NYSE:DELL) which was down 8.85% to 300.80 in late trade, Principal Financial Group Inc (NASDAQ:PFG) which lost 8.63% to settle at 89.64 and APA Corporation (NASDAQ:APA) which ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-63dd06103cb35cacfe58836523b551423e21417df81b122813d7a602a87f567c"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.54%",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-054-5082701",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-12T03:15:31+05:45",
+          "latest_update_npt": "2026-12-12T03:15:31+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-5.txt",
+          "text_chars": 2102,
+          "text_excerpt": "Investing.com – Mexico stocks were lower after the close on Friday, as losses in the Industrials, Consumer Goods & Services and Consumer Staples sectors led shares lower.\nAt the close in Mexico, the S&P/BMV IPC declined 0.54%.\nThe best performers of the session on the S&P/BMV IPC were Controladora Vuela Compania de Aviacion SAB de CV (BMV:VOLARA), which rose 9.70% or 1.50 points to trade at 16.96 at the close. Meanwhile, Grupo Aeroportuario del Centro Norte, SAB de CV (BMV:OMAB) added 1.38% or 3.39 points to end at 249.32 and Grupo Bimbo, S.A.B. De C.V. (BMV:BIMBOA) was up 1.36% or 0.98 points to 73.04 in late trade.\nThe worst performers of the session were Grupo Carso, S.A.B. De C.V. (BMV:GCARSOA1), which fell 5.32% or 9.93 points to trade at 176.61 at the close. Industrias Penoles Sab De CV (BMV:PEOLES) declined 2.97% or 20.86 points to end at 682.00 and Genomma Lab Internacional SAB De CV (BMV:LABB) was down 2.96% or 0.40 points to 13.13.\nFalling stocks outnumbered advancing ones on the Mexico Stock Exchange by 137 to 87 and 13 ended unchanged.\nGold Futures for February delivery was up 0.08% or 2.87 to $3,748.67 a troy ounce. Elsewhere in commodities trading, Crude oil for delivery in January fell 6.02% or 4.93 to hit $76.98 a barrel, while the February Brent oil contract fell 6.20% or 5.59 to trade at $84.59 a barrel.\nUSD/MXN was down 0.90% to 19.83, while EUR/MXN fell 0.67% to 21.38.\nThe US Dollar Index Futures was down 0.18% at 105.15.\nShould you enter a trade in OMAB r",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f10b70f20c1cf37a0335f70890cc7fbb612e218a280dad847fea82170a5c5244"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "एपिएफ र आर्मी कबड्डीको दुवैतर्फको फाइनलमा",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175756",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-11T22:12:00+05:45",
+          "latest_update_npt": "2026-12-11T22:12:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "HamroKhelkud",
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "कबड्डीको दुवै फाइनलमा आर्मी र एपीएफ भिड्ने",
+              "url": "https://www.onlinekhabar.com/2026/12/2075451/army-and-apf-to-clash-in-both-kabaddi-finals",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-11T20:19:26+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-1.txt",
+          "text_chars": 398,
+          "text_excerpt": "एपिएफ र आर्मी कबड्डीको दुवैतर्फको फाइनलमा\nसुर्खेत (हाम्रो खेलकुद)- दसौं राष्ट्रिय खेलकुदअन्तर्गत पुरुष/ महिला कबड्डीमा आर्मी र एपीएफ उपाधिका लागि भिड्ने भएका छन् ।\nशुक्रबार भएको पुरुष सेमिफाइनलमा आर्मीले लुम्बिनीलाई ४५–३४ तथा एपीएफले कर्णालीलाई ४५–३४ ले पराजित गर्यो।\nमहिलाको सेमिफाइनलमा आर्मीले पुलिसलाई ४०–२१ तथा एपिएफले कर्णालीलाई ३८–१७ ले हराएर एकअर्कासँगको भेट पक्का गरे । फाइनल शनिबार हुनेछ ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-df1fb4e00243990d88b396152c34151027def480168737db7790ade3ae269ab5"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "भारोत्तोलनमा आज १० कीर्तिमान कायम",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175753",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-11T21:51:11+05:45",
+          "latest_update_npt": "2026-12-11T21:51:11+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "HamroKhelkud",
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "भारोत्तोलनमा थप १० कीर्तिमान कायम",
+              "url": "https://www.onlinekhabar.com/2026/12/2075481/10-more-records-set-in-weightlifting",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-11T20:53:20+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-2.txt",
+          "text_chars": 1594,
+          "text_excerpt": "भारोत्तोलनमा आज १० कीर्तिमान कायम\nसुर्खेत (हाम्रो खेलकुद) - दसौं राष्ट्रिय खेलकुदअन्तर्गत भारोत्तोलनको तेश्रो दिन आज कुल १० नयाँ राष्ट्रिय कीर्तिमान कायम भएका छन्।\nआर्मीकी कमला श्रेष्ठ, गण्डकीकी सरस्वती गुरुङ, पुलिसका ओमप्रकाश वैश्यले समान तीन कीर्तिमान बनाए।\nसुर्खेतमा जारी प्रतियोगिताको महिला ६९ केजीमा आर्मीकी कमला श्रेष्ठले स्न्याचमा ७० केजी, क्लिन एन्ड जर्कमा ८८ केजीसहित जम्मा १५८ केजी भार वहन गर्दै ३ राष्ट्रिय कीर्तिमान कायम गरिन्।\nकमलाले स्न्याचमा ६९ केजी र जम्मामा १५५ केजीको आफ्नै कीर्तिमान सुधारेकी हुन् । क्लिन एन्ड जर्कमा यसै प्रतियोगितामा पुलिसकी पूजा कुमाले बनाएको ८६ केजीको कीर्तिमान् तोडिन्। पुजा दोश्रो तथा एपीएफकी सरिता लामा तेश्रो भए।\nमहिला ७७ केजीमा गण्डकीकी सरस्वती गुरुङले स्न्याचमा ६६ केजी, क्लिन एन्ड जर्कमा ८६ केजी गरी कुल १५२ केजी वजन उठाउदै कीर्तिमान बनाइन्। स्न्याचमा ६३ केजी, क्लिन एन्ड जर्कमा ७९ र जम्मामा १४२ केजीको कीर्तिमान सरस्वतीकै नाममा थियो। आर्मीकी सजना थिङ लामाले रजत तथा पुलिसकी जानकी बुढाले कास्य प्राप्त गरे।\nपुरुष ८५ केजी पुलिसका ओमप्रकाश वैश्यले स्न्याचमा ११४ केजी, क्लिन एन्ड जर्कमा १३९ केजी गरी कुल २५३ केजीको नयाँ कीर्तिमान बनाए। ओमले स्न्याचमा आफ्नै नाममा रहेको ११३ केजीको कीर्तिमान सुधारे।\nओमले क्लिन एन्ड जर्कमा १३८ केजी र कुलमा २५१ केजीको सन्तोष चौधरीको कीर्तिमान तोडे। एपीएफका सन्तोष चौधरी दोश्रो तथा आर्मीका जीवन नेपाली तेश्रो भए।\nयस्तै महिला ८६ केजीमा पुलिसकी विद्या राईले स्न्याचमा ७१ केजी, क्लिन एन्ड जर्कमा ८० केजी गरी कुल १५१ केजी तौल उठाउदै स्वर्ण जितिन्। स्न्याचमा विद्याको ७१ केजीको प्रदर्शन नयाँ कीर्तिमान हो। विद्याले आफ्नै ७० केजीको क",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-5803047b0e540f08dbc002d9cbf90282ee3425e173658b2aedbc03045ba0cc0d"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "Nepal Bar insists on guarantee of human rights in AI use",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/11/578899/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-11T15:55:50+05:45",
+          "latest_update_npt": "2026-12-11T15:55:50+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "DHANGADHI: Nepal Bar Association (NBA) has demanded ensuring compensation for the climate-induced loss and damage, and human rights, transparency, and human insight in the use of artificial intelligence (AI). Issuing a 40-point Dhangadhi Declaration-2083 BS, the Association has raised voices ranging from promoting good governance, accountability, and protecting the rights of citizens affected by climate […]",
+          "related": [
+            {
+              "title": "Nepal Bar insists on guarantee of human rights in AI use",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9vTFNYaGM3cXVENVd2X2ZrMlFWaklHeFFiM3hnYllCZ2NqVkhTX2lQX0FEQldRcjFkaUJjUjdtajFkV1Vhc1J3cVo2MnducXl6?oc=5",
+              "outlet": "The Rising Nepal",
+              "tier": 3,
+              "published_npt": "2026-12-11T15:52:35+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-3.txt",
+          "text_chars": 2826,
+          "text_excerpt": "DHANGADHI: Nepal Bar Association (NBA) has demanded ensuring compensation for the climate-induced loss and damage, and human rights, transparency, and human insight in the use of artificial intelligence (AI).\nIssuing a 40-point Dhangadhi Declaration-2083 BS, the Association has raised voices ranging from promoting good governance, accountability, and protecting the rights of citizens affected by climate change to making the IT use human-rights friendly.\nThe Bar had on Thursday organised its National Seminar in Dhangadi, Kailali on the occasion of the International Human Rights Day, while its 52nd Executive Committee meeting and AGM is underway, According to Declaration Preparations Committee coordinator Gangaaram Padhya, the Declaration incorporates issues raised during the National Seminar.\nThrough the Declaration, the Bar has demanded an effective implementation of the environmental impact assessment and the guarantee of climate-induced loss and damage. It also drew its attention to damage caused by the August 26 Bhotekoshi-Trishuli river system floods in Rasuwa, Nuwakot, Dhading, Chitwan and East Nawalparasi. It has sought arrangements for safe housing, food, healthcare services, education and livelihood.\nFurthermore, the Declaration puts an emphasis on ensuring human oversight, transparency, and cybersecurity in the use of artificial intelligence (AI). It also calls for emphasizing the need to bear in mind the potential impact that the rapid development and application of",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "Nepal Faces Uganda in Cricket World Cup Qualifier Playoff",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR0VPTjNCNE9wcnlvcF83eGRVZmJkSzMzeS03MVFzVENRTFpuY3JUMVNPcVgycWNHSExWVUljWkVzRU5kOXh6UDhFT1JLaDNXMWhNdzNwVW1YZEwxSy1aVE1jOGw2NkR3cVYyT2NIMk1jbG80eGFZYmFMQmN1NmtwTU0tM0l4Ym1CRUN1ZXduZEJlNzl0MThScm9qdVNiZHBIQXl6eGgzUDFqWEgwSmV6N2JHWXNtM01XTDQ0U0tn?oc=5",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-11T22:45:11+05:45",
+          "latest_update_npt": "2026-12-11T22:45:11+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Nepal Faces Uganda in Cricket World Cup Qualifier Playoff Ratopati",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nepal Faces Uganda in Cricket World Cup Qualifier Playoff Ratopati",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "पुरुष कुस्तीमा पनि आर्मी अगाडि",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175755",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-11T22:04:48+05:45",
+          "latest_update_npt": "2026-12-11T22:04:48+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "HamroKhelkud"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-5.txt",
+          "text_chars": 662,
+          "text_excerpt": "पुरुष कुस्तीमा पनि आर्मी अगाडि\nसुर्खेत (हाम्रो खेलकुद)- दसौं राष्ट्रिय खेलकुदअन्तर्गत कुस्ती प्रतियोगिताको पुरुष स्पर्धामा पनि त्रिभुवन आर्मी क्लब पहिलो भएको छ ।\nशुक्रबार सम्पन्न प्रतियोगितामा पुरुष तर्फका १० स्पर्धा मध्ये आर्मी, नेपाल पुलिस क्लब र मधेस प्रदेशले समान ३ स्वर्ण पदक जिते भने बागमती प्रदेशले एक स्वर्ण पदक जित्यो ।\nपुरुष ५७ केजीमा आर्मी सन्दीप गिरी, ६५ केजीमा आर्मी कुन्दन शाह र ७० केजीमा मधेसका रामकिशोर यादवले स्वर्ण पदक जिते ।\n७४ केजीमा आर्मीका सुरेश चुनारा र ७९ केजीमा मधेसका सृजित यादवले स्वर्ण पदक जिते । ८६ केजीमा पुलिसका निखिल राज पटेल र ९२ केजीमा बागमतीका बलिराम यादवले स्वर्ण पदक जिते । ९७ केजीमा पुलिसका त्रिलोकी यादवले स्वर्ण पदक जिते ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-367d840b4b35b60dbded3d90b5afbb0eb77eb94e312ff28b014abdef85806c67"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "Man City auditor investigated by finance regulator",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-12T02:02:01+05:45",
+          "latest_update_npt": "2026-12-12T02:02:01+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
+          "related": [
+            {
+              "title": "Man City auditor investigated by finance regulator",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-12T02:02:01+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 2265,
+          "text_excerpt": "- Published\nThe auditor of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.\nThe Financial Reporting Council (FRC) , externalsaid it was looking into the audits of City's accounts by BDO between May 2010 and June 2018.\nIn September, a Premier League independent commission found the club guilty of the majority of the 115 financial rules they were accused of breaching.\nThe FRC said it was also investigating the conduct of four individual accountants in respect of the funding arrangements of City and the preparation of financial statements between 2010 to 2018.\n\"The decisions to open the investigations were made at a meeting of the FRC's Conduct Committee on 3 November 2026,\" said an FRC statement.\n\"The opening of an investigation does not indicate that the Financial Reporting Council (FRC) has made, or will make, any findings of breach of relevant requirements or misconduct.\"\nThe move followed the FRC confirming, in a letter to the House of Commons business select committee, in October that it had taken over \"regulatory consideration\" of the case from the Institute of Chartered Accountants in England and Wales on 30 September.\nA heavily redacted 40-page document into the verdict was published in September before an unredacted 958-page judgement was released earlier this month.\nThe commission found that, between the 2009-10 and 2017-18 seasons, City arranged \"sham co",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-778818e5870260d15794e430c5f34d6bb655764f421758db3471732fd21283ff"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "Malta fail in request to switch Scotland date",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvze72kx04y1o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-12T01:12:27+05:45",
+          "latest_update_npt": "2026-12-12T01:12:27+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Malta fail with their request to have their Euro 2028 qualifier at home to Scotland switched away from Good Friday.",
+          "related": [
+            {
+              "title": "Malta fail in request to switch Scotland date",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cvze72kx04y1o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport",
+              "tier": 3,
+              "published_npt": "2026-12-12T01:12:27+05:45"
+            },
+            {
+              "title": "Malta fail in request to switch Scotland date",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cvze72kx04y1o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-12T01:12:27+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 1115,
+          "text_excerpt": "- Published\nMalta have failed with their request to have their Euro 2028 qualifier at home to Scotland switched away from Good Friday.\nThe match was scheduled for 26 March, but the hosts asked European football's governing body, Uefa, if it could be rescheduled due to the nation's religious commitments that day.\nMany Scotland supporters have already booked travel to Malta and the Maltese Football Association announced on Friday that the fixture will not be moved.\n\"Uefa has replied that it is unable to accommodate the request,\" it stated.\nGood Friday is one of the most important days in Malta's religious calendar and the match will clash with church services and processions across the country.\n\"The kick-off time and further match details will be announced in due course,\" Malta FA continued.\n\"The Malta FA will continue to work with the relevant public authorities and stakeholders in preparation for the match.\"\nAs well as approval from Uefa, the Scottish FA would also have had to agree to the request, given the close proximity to Scotland's fixture against Latvia at Hampden on Easter Monday, 29 March.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-fce60d50f28005aacec9dd9d6bd77d31b4f4aab9fe65567fa483a5885c1bd20f"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "England drawn with Colombia for 2027 Women's World Cup",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-11T23:29:45+05:45",
+          "latest_update_npt": "2026-12-11T23:29:45+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+          "related": [
+            {
+              "title": "England drawn with Colombia for 2027 Women's World Cup",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport",
+              "tier": 3,
+              "published_npt": "2026-12-11T23:29:45+05:45"
+            },
+            {
+              "title": "England drawn with Colombia for 2027 Women's World Cup",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-11T23:29:45+05:45"
+            },
+            {
+              "title": "England drawn with Colombia for 2027 Women's World Cup",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-11T23:29:45+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 7331,
+          "text_excerpt": "- Published\nEngland have been drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.\nSarina Wiegman's Lionesses were the second team drawn after hosts Brazil, going into Group B.\nAnd they have been given a tough group, including facing the Colombians, who they met in the quarter-finals of the 2023 World Cup.\nEngland will play their opening match against Morocco on 25 June - the second day of the tournament - before playing Colombia on 30 June and finally Denmark on 5 July.\nIn Group H, the Republic of Ireland have been given a tough task against four-time winners the USA and 2023 bronze medallists Sweden. The Philippines are the fourth side in the pool.\nEngland will play the Moroccans, who reached the last 16 on their World Cup debut in Australia and New Zealand, in either Brasilia or Sao Paulo.\nThey will then face Colombia in Belo Horizonte or Porto Alegre, before playing Denmark, who were also in England's group in 2023, in Recife or Rio de Janeiro.\nVenues for the matches will be confirmed in the coming days.\nAs the reigning European champions, England will once again be expected to be involved at the sharp end of a major tournament.\nThe Lionesses have reached at least the semi-finals of every major tournament they have played in since 2015, and have made the final in the past three.\nWiegman, in charge since 2021, guided them to winning the Euros in 2022 and 2025, as well as runners-up at the 2023 World Cup. She has signed a new contract as s",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-ec1fc67fd498690fdf3e7e1a51b0aeb5b2cb5195b6d61356a480ff9b3ae928ee"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "Clubs reminded kicking spare balls will be punished",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-11T23:27:04+05:45",
+          "latest_update_npt": "2026-12-11T23:27:04+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
+          "related": [
+            {
+              "title": "Clubs reminded kicking spare balls will be punished",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-11T23:27:04+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 2612,
+          "text_excerpt": "- Published\nThe Premier League has reminded its clubs that players will continue to be shown yellow cards for kicking balls off cones.\nSeveral players have been booked for the offence this season, most notably Liverpool's Bradley Barcola - who was later shown a second yellow card and sent off for a foul in the recent 3-0 defeat by Chelsea.\nThe French forward miscontrolled the ball out of play and, in frustration, kicked a ball sitting on a cone that could have been used by the Blues for a quick restart.\nSpeaking after the match, Liverpool boss Andoni Iraola said there had been inconsistencies with issuing yellow cards for the offence.\n\"We have seen this season not even players, but managers and a lot of people kicking those balls and I haven't seen yellow cards. Honestly I have not seen yellow cards. I am not trying to blame the referee,\" he added.\nSunderland's Nordi Mukiele and Tottenham duo Luca Williams-Barnett and Sandro Tonali have both been booked this season for doing the same in goal celebrations, but some instances have gone unpunished.\nAfter scoring Liverpool's opener against Sunderland on 2 December, Florian Wirtz was not booked for kicking the spare ball on the byeline.\nSpeaking on Sky Sports' Ref Watch on 7 December, former Premier League official Dermot Gallagher said Barcola's yellow card was \"easy to explain\".\n\"Chelsea cannot take a quick throw because he has booted the ball away so a) it is delaying the restart and b) all the players and coaches were told pre",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-36e935454ea0c33b7c0dcb808b60c97197deb0e297f484e0ea733c629a89183e"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "Duckett relishing 'fresh start' post Bazball",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-11T23:23:04+05:45",
+          "latest_update_npt": "2026-12-11T23:23:04+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Cricket"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "England opener Ben Duckett is relishing a \"fresh start\" under new coach Stephen Fleming after acknowledging the Test side needed to evolve from the Bazball era.",
+          "related": [
+            {
+              "title": "Duckett relishing 'fresh start' post Bazball",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Cricket",
+              "tier": 3,
+              "published_npt": "2026-12-11T23:23:04+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 3062,
+          "text_excerpt": "- Published\nThree-day warm-up, Kingsmead, Durban\nCSA Invitation XI 52: Atkinson 4-15 & 192-4 dec: Atkinson 2-42\nEngland 369: Cox 79, Patterson-White 62 & 186-4: Gay 52 Duckett 50\nMatch drawn\nEngland opener Ben Duckett is relishing a \"fresh start\" under new coach Stephen Fleming after acknowledging the Test side needed to evolve from the Bazball era.\nDuckett, 32, was a key figure under Fleming's predecessor Brendon McCullum, with his aggressive approach at the top of the order epitomising England's attacking philosophy.\nThe Nottinghamshire left-hander averaged more than 46 at a strike-rate of 87.84 in his first 34 Tests following his recall to the Test side in late 2022.\nHowever, he has reached 50 just once in his past 11 Tests, scoring a century against New Zealand in June.\nFormer New Zealand captain Fleming will begin his tenure as coach with the first Test against South Africa at the Wanderers in Johannesburg next week.\n\"Baz has done some amazing things in the past [but] we got to a point where we probably needed to move on a little bit and evolve as a team and as players,\" Duckett said.\n\"I imagine Flem's going to bring that out of us but it's so fresh and early, we'll have to see moving forward.\n\"Maybe it's come at a good time for me, this kind of rebuild in a way. [It will be] a fresh start and I'd love to be a part of this side over the coming years.\"\nDuckett struck a half-century as England drew their three-day warm-up match against a Cricket South Africa Invitational X",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c7f071c8b6dfae874222ece995c687280a3e2cb78f16187c30a476b9ecb90ff7"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+ "edition_id": "daily-2026-12-12-am",
+ "generated_at_npt": "2026-12-12T03:40:54.195053+05:45",
+ "broadcast_date": "2026-12-12",
+ "window": {
+  "hours": 12.0,
+  "start_npt": "2026-12-11T15:40:54.195053+05:45",
+  "end_npt": "2026-12-12T03:40:54.195053+05:45",
+  "timezone": "Asia/Kathmandu (UTC+05:45)"
+ },
+ "tasks": [
+  {
+   "story_id": "pol-nat-1",
+   "segment": "political",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "काठमाडाैं प्रहरीको स्वीप अपरेसन : ९५ जना पक्राउ",
+   "outlets": [
+    "Khabarhub",
+    "Ratopati"
+   ],
+   "published_npt": "2026-12-11T22:30:29+05:45",
+   "url": "https://khabarhub.com/2026/11/1057260/",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 5,
+   "focus": false,
+   "visuals": [
+    [
+     "DATA_CARD",
+     null
+    ],
+    [
+     "DATA_CARD",
+     null
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "काठमाडौँ प्रहरीको ‘स्वीप अपरेसन’ : ९५ जना पक्राउ"
+   ],
+   "words_per_beat": 41,
+   "source": "काठमाडाैं – काठमाडाैं उपत्यकामा आपराधिक गतिविधि नियन्त्रण तथा शान्ति सुरक्षा कायम गर्ने उद्देश्यले प्रहरीले सञ्चालन गरेको विशेष ‘स्वीप अपरेसन’का क्रममा ९५ जना पक्राउ परेका छन् । जिल्ला प्रहरी परिसर काठमाडौँका अनुसार मङ्सिर २४ गतेदेखि २५ गते बिहानसम्म सञ्चालन गरिएको अभियानका क्रममा ८० पुरुष र १५ महिला पक्राउ परेका हुन् । पक्राउ परेकामध्ये विभिन्न मुद्दामा अदालतबाट दोषी ठहर भई फरार रहेका आठ जना र एक कैदीबन्दीसमेत रहेको प्रहरीले जनाएको छ । अभियानका क्रममा सार्वजनिकस्थल, सार्वजनिक यातायात, बसपार्क, सरकारी कार्यालय आसपास, व्यस्त बजार तथा बढी भीडभाड हुने क्षेत्रमा प्रहरी निगरानी र जाँचलाई तीव्र बनाइएको थियो । जिल्ला प्रहरी परिसर काठमाडौँका प्रवक्ता प्रहरी उपरीक्षक दानबहादुर थापाले समाजमा शान्ति, सुरक्षा र सुव्यवस्था कायम गर्नुका साथै सम्भावित आपराधिक गतिविधि रोकथाम तथा नियन्त्रण गर्न विशेष प्रहरी टोली परिचालन गरिएको बताए । उनका अनुसार बसपार्क, सार्वजनिक यातायात, व्यस्त बजार र सेवाग्राहीको बढी आवतजावत हुने सरकारी कार्यालय आसपास चोरी, लुटपाट, दुर्व्यवहार तथा बिचौलियाका गतिविधि हुनसक्ने भएकाले ती क्षेत्रमा निगरानी बढाइएको हो । यसैबीच, इन्द्रजात्राका दिन खुकुरी प्रहार गरी एक जनालाई गम्भीर घाइते बनाएको आरोपमा प्रहरीले एक जनालाई पक्राउ गरेको छ । काठमाडौँ उपत्यका अपराध अनुसन्धान कार्यालयको टोलीले काभ्रेपलाञ्चोकको बनेपाका ३१ वर्षीय रमेश विकलाई पक्राउ गरेको हो । गत असोज १० गते इन्द्रजात्राका क्रममा काठमाडौँ महानगरपालिका–२० चिकमुंगलमा चन्द्रागिरि नगरपालिका–१० सतुङ्गलका रितेश माथेमामाथि खुकुरी प्रहार गरी विक फरार रहेका थिए । कार्यालयका प्रवक्ता प्रहरी उपरीक्षक शरतकुमार थापा क्षेत्रीका अनुसार फरार विकलाई कालिमाटीबाट पक्राउ गरिएको हो । पक्राउ परेका विकलाई आवश्यक अनुसन्धान तथा कारबाहीका लागि प्रहरी वृत्त जनसेवा पठाइएको उनले बताए । प्रतिक्रिया",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-2",
+   "segment": "political",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "पोखरामा वन अतिक्रमण गरी रूख कटान गर्ने दुई जनाविरुद्ध मुद्दा",
+   "outlets": [
+    "Khabarhub",
+    "Ratopati"
+   ],
+   "published_npt": "2026-12-11T21:53:17+05:45",
+   "url": "https://www.ratopati.com/story/611189/case-filed-against-two-people-for-encroaching-on-forests-and-cutting-down-trees-in-pokhara",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 5,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-d6aa82b5f5732e99e265f5f64ffe0bbe428ea78c108ae2922303140df876ac36"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-d6aa82b5f5732e99e265f5f64ffe0bbe428ea78c108ae2922303140df876ac36"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "पोखरामा वन अतिक्रमण गरी रूख काटेको आरोपमा दुई जनाविरुद्ध मुद्दा"
+   ],
+   "words_per_beat": 41,
+   "source": "पोखरामा वन अतिक्रमण गरी रूख कटान गर्ने दुई जनाविरुद्ध मुद्दा कास्की। कास्कीमा राष्ट्रिय वन क्षेत्रको जग्गा अतिक्रमण गरी रूख तथा बिरुवा कटान गरेको आरोपमा दुई जनाविरुद्ध मुद्दा दायर गरिएको छ। डिभिजन वन कार्यालय कास्कीले पोखरा महानगरपालिका-१८ तोरीपानीका टीकाराम तिमिल्सिना र रविन्द्रप्रसाद तिमिल्सिनाविरुद्ध कास्की जिल्ला अदालतमा अभियोगपत्र दायर गरेको कार्यालयका सूचना अधिकारी हरिप्रसाद गौतमले जानकारी दिए। उनका अनुसार अख्तियार दुरुपयोग अनुसन्धान आयोगको कार्यालय, पोखराबाट प्राप्त पत्र तथा स्थानीयवासीको उजुरीका आधारमा गरिएको स्थलगत निरीक्षण र अनुसन्धानका क्रममा साविक पुम्दी गाविस-८ (हाल पोखरा-१८) स्थित राष्ट्रिय वन क्षेत्रको जग्गा व्यक्तिका नाममा दर्ता गराउने प्रयास गरिएको थियो । अनुसन्धानका क्रममा कित्ता नं २१७ को १४ रोपनी तीन आना तीन पैसा र कित्ता नं १४७ को २० रोपनी १४ आना तीन पैसा क्षेत्रफल रहेको राष्ट्रिय वनको जग्गामा अनधिकृत रूपमा प्रवेश गरी रूख तथा बिरुवा कटान गरेको पाइएको कार्यालयले जनाएको छ। वन क्षेत्रको जग्गा आफ्नो नाममा दर्ता हुन छुट भएको जग्गा भएको दाबी गर्दै व्यक्तिगत नाममा दर्ता गराउने उद्देश्यले वन फँडानी गरिएको अनुसन्धानबाट खुलेको सूचना अधिकारी गौतमले बताए। सरकारी वकिलको रायअनुसार दुवै जनाविरुद्ध वनसम्बन्धी कसुरमा अदालतमा अभियोगपत्र दायर गरिएको उनले जानकारी दिए। कार्यालयले अभियोगपत्रमार्फत टिकराम तिमिल्सिनाविरुद्ध रु एक लाख २०० र रविन्द्रप्रसाद तिमिल्सिनाविरुद्ध रु एक लाख १३ हजार ५०० जरिवाना सजाय गर्न माग दाबी गरेको छ। राष्ट्रिय वन क्षेत्रको जग्गा अतिक्रमण तथा वन फँडानीमा संलग्न रहेको आरोपमा उनीहरूलाई कानुनबमोजिम उक्त रकम बराबरको जरिवाना सजाय हुनुपर्ने मागसहित मुद्दा दायर गरिएको कार्यालयले जनाएको छ। “उक्त जग्गाका विषयमा अख्तियारमा उजुरी परेको थियो भने स्थानीयवासीबाट पनि कार्यालयमा उजुरी प्राप्त भएको थियो। अनुसन्धानका क्रममा जग्गा राष्ट्रिय वन क्षेत्रकै भएको पुष्टि भएपछि र व्यक्तिगत नाममा दर्ता गराउने उद्देश्यले वन फँडानी गरिएको देखिएपछि सरकारी वकिलको रायअनुसार मुद्दा दायर गरेका हौँ”, सूचना अधिकारी गौतमले भने।",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-nat-2",
+   "segment": "sports",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "भारोत्तोलनमा आज १० कीर्तिमान कायम",
+   "outlets": [
+    "HamroKhelkud",
+    "Onlinekhabar"
+   ],
+   "published_npt": "2026-12-11T21:51:11+05:45",
+   "url": "https://www.hamrokhelkud.com/detail/175753",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 5,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-5803047b0e540f08dbc002d9cbf90282ee3425e173658b2aedbc03045ba0cc0d"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-5803047b0e540f08dbc002d9cbf90282ee3425e173658b2aedbc03045ba0cc0d"
+    ]
+   ],
+   "cue": "bed_sports",
+   "related": [
+    "भारोत्तोलनमा थप १० कीर्तिमान कायम"
+   ],
+   "words_per_beat": 41,
+   "source": "भारोत्तोलनमा आज १० कीर्तिमान कायम सुर्खेत (हाम्रो खेलकुद) - दसौं राष्ट्रिय खेलकुदअन्तर्गत भारोत्तोलनको तेश्रो दिन आज कुल १० नयाँ राष्ट्रिय कीर्तिमान कायम भएका छन्। आर्मीकी कमला श्रेष्ठ, गण्डकीकी सरस्वती गुरुङ, पुलिसका ओमप्रकाश वैश्यले समान तीन कीर्तिमान बनाए। सुर्खेतमा जारी प्रतियोगिताको महिला ६९ केजीमा आर्मीकी कमला श्रेष्ठले स्न्याचमा ७० केजी, क्लिन एन्ड जर्कमा ८८ केजीसहित जम्मा १५८ केजी भार वहन गर्दै ३ राष्ट्रिय कीर्तिमान कायम गरिन्। कमलाले स्न्याचमा ६९ केजी र जम्मामा १५५ केजीको आफ्नै कीर्तिमान सुधारेकी हुन् । क्लिन एन्ड जर्कमा यसै प्रतियोगितामा पुलिसकी पूजा कुमाले बनाएको ८६ केजीको कीर्तिमान् तोडिन्। पुजा दोश्रो तथा एपीएफकी सरिता लामा तेश्रो भए। महिला ७७ केजीमा गण्डकीकी सरस्वती गुरुङले स्न्याचमा ६६ केजी, क्लिन एन्ड जर्कमा ८६ केजी गरी कुल १५२ केजी वजन उठाउदै कीर्तिमान बनाइन्। स्न्याचमा ६३ केजी, क्लिन एन्ड जर्कमा ७९ र जम्मामा १४२ केजीको कीर्तिमान सरस्वतीकै नाममा थियो। आर्मीकी सजना थिङ लामाले रजत तथा पुलिसकी जानकी बुढाले कास्य प्राप्त गरे। पुरुष ८५ केजी पुलिसका ओमप्रकाश वैश्यले स्न्याचमा ११४ केजी, क्लिन एन्ड जर्कमा १३९ केजी गरी कुल २५३ केजीको नयाँ कीर्तिमान बनाए। ओमले स्न्याचमा आफ्नै नाममा रहेको ११३ केजीको कीर्तिमान सुधारे। ओमले क्लिन एन्ड जर्कमा १३८ केजी र कुलमा २५१ केजीको सन्तोष चौधरीको कीर्तिमान तोडे। एपीएफका सन्तोष चौधरी दोश्रो तथा आर्मीका जीवन नेपाली तेश्रो भए। यस्तै महिला ८६ केजीमा पुलिसकी विद्या राईले स्न्याचमा ७१ केजी, क्लिन एन्ड जर्कमा ८० केजी गरी कुल १५१ केजी तौल उठाउदै स्वर्ण जितिन्। स्न्याचमा विद्याको ७१ केजीको प्रदर्शन नयाँ कीर्तिमान हो। विद्याले आफ्नै ७० केजीको कीर्तिमान तोडिन्। आर्मीकी सवित्रा चौधरी दोश्रो तथा सुदूरपश्चिमकी सोनम चौधरी तेश्रो स्थानमा रहे।",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-3",
+   "segment": "political",
+   "scope": "national",
+   "lang": "en",
+   "headline": "President Paudel authenticates Ordinance to amend some Nepal Acts Related to Electricity",
+   "outlets": [
+    "Khabarhub English",
+    "The Rising Nepal"
+   ],
+   "published_npt": "2026-12-11T20:47:51+05:45",
+   "url": "https://risingnepaldaily.com/news/89655",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 4,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-d2a2d6f5fde4ce4e4012d33b9775ba3f1387dcc6e651209f6586f0bcfdd37f06"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-d2a2d6f5fde4ce4e4012d33b9775ba3f1387dcc6e651209f6586f0bcfdd37f06"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "President Paudel authenticates Ordinance to amend some Nepal Acts Related to Electricity",
+    "President Paudel authenticates Ordinance to amend some Nepal Acts Related to Electricity"
+   ],
+   "words_per_beat": 39,
+   "source": "Kathmandu, Dec 11: President Ramchandra Paudel has authenticated the 'Ordinance designed to amend some Nepal Acts related to Electricity, 2083'. The Ordinance has been introduced with the objective of facilitating investment and promoting infrastructure development in the power sector. President Paudel issued the Ordinance upon the recommendation of the Council of Ministers, in accordance with Article 114(1) of the Constitution, according to a press statement issued today by Madan Koirala, spokesperson for the Office of the President. (RSS)",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-1",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Prime Minister’s Office announces 13 key achievements for the week",
+   "outlets": [
+    "Khabarhub English",
+    "The Rising Nepal"
+   ],
+   "published_npt": "2026-12-11T21:01:44+05:45",
+   "url": "https://english.khabarhub.com/2026/11/578939/",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 4,
+   "focus": false,
+   "visuals": [
+    [
+     "DATA_CARD",
+     null
+    ],
+    [
+     "DATA_CARD",
+     null
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "Prime Minister's Office announces 13 key achievements for the week"
+   ],
+   "words_per_beat": 41,
+   "source": "KATHMANDU: The Office of the Prime Minister and Council of Ministers has announced 13 key achievements for the week, highlighting progress in governance reforms, investment promotion, infrastructure development, public expenditure management, corruption control and improved public service delivery. Joint Secretary and spokesperson for the Office, Hemraj Aryal, shared details of the achievements made by the Office and its subordinate bodies during a regular press conference held here today. According to Aryal, addressing the inauguration of the Nepal Infrastructure Summit 2026, the Prime Minister expressed commitment to transforming Nepal into an investment-friendly nation by improving governance, reforming legal and institutional frameworks, and ensuring equal opportunities for the private sector. Similarly, the Council of Ministers has decided to facilitate a direct agreement among the project developer, the Government of Nepal and lenders to expedite the implementation of the Arun III Hydropower Project. The decision has been forwarded to the Investment Board for implementation. A task force has also been formed to conduct a comprehensive study and submit recommendations on Public-Private Partnership (PPP) projects and programmes to be undertaken by federal, provincial and local governments. The initiative aims to link physical and social infrastructure development with economic growth. To promote fiscal discipline and improve the effectiveness of public expenditure, a circular has been issued to all three tiers of government to make official travel and employee deputations more systematic, transparent and result-oriented. Aryal said that travel-related payments would be processed only after submission of reports detailing the outcomes achieved. During the week, 2,293 bidders and 169 public entities were registered through the Electronic Government Procurement (e-GP) system. Since its introduction, the system has registered a total of 10,365 bidders and 1,631 public entities. To strengthen institutional capacity in public procurement, basic training was provided to 32 employees from various public entities. In addition, eight firms and companies were blacklisted. The Office also organised a special programme to mark the 23rd International Anti-Corruption Day. The event was attended by the Minister for Home Affairs, the Chief Secretary, heads of the three security agencies, the Chief of the Commission for the Investigation of Abuse of Authority (CIAA), and other senior government officials and agency representatives. Meanwhile, a draft of the National Cyber Emergency Response Team (CERT) Operation and Management Guidelines, 2083, has been prepared to address emerging cybersecurity risks and ensure effective responses to cybersecurity emergencies. The draft has been forwarded to the Ministry of Finance for its comments and concurrence. Preparations are also underway to organise training sessions and workshops on policy formulation, analysis and evaluation for Under-Secretary-level officials involved in policymaking across various ministries. The initiative aims to make policymaking more evidence-based, effective and result-oriented. A meeting was held with focal persons from relevant ministries and agencies to implement the Cleanliness Week Operation Guidelines, 2083, aimed at maintaining a clean, safe and organised working environment in government offices. Arrangements have been made for regular monitoring of cleanliness inside and outside government offices within the Singha Durbar complex. Similarly, the National Vigilance Centre has deployed monitoring teams to major hospitals, health academies and laboratories to assess the availability, operation and maintenance of essential medical equipment and the overall quality of services in public health institutions. During the inspections, directives were issued to introduce Citizen Charters and electronic attendance systems in offices where these facilities were not yet in place. On the occasion of the 78th International Human Rights Day, the Office also organised a programme attended by representatives of various constitutional bodies, government officials and members of civil society. Furthermore, steps have been taken to finalise the Guidelines on Survey Authorization, 2083, following discussions on its draft, with the objective of establishing a well-organised and high-quality national statistical system. Aryal also informed that a draft methodology for studying ",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-2",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Finance Minister Wagle urges EPF to channel investments into productive sectors",
+   "outlets": [
+    "Khabarhub English",
+    "Nepalnews.com"
+   ],
+   "published_npt": "2026-12-11T20:10:00+05:45",
+   "url": "https://english.khabarhub.com/2026/11/578929/",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 4,
+   "focus": false,
+   "visuals": [
+    [
+     "DATA_CARD",
+     null
+    ],
+    [
+     "DATA_CARD",
+     null
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "Finance Minister urges EPF to invest in productive sectors"
+   ],
+   "words_per_beat": 41,
+   "source": "POKHARA: Finance Minister Dr Swarnim Wagle has called on the Employees Provident Fund (EPF) to diversify its investments and channel its substantial financial resources into productive sectors to support Nepal’s economic and infrastructure development. Inaugurating the newly constructed Pokhara branch building of the Fund on Friday, Wagle stressed the need to explore new investment opportunities that could generate economic returns while contributing to national development. He noted that the EPF had considerable financial resources and the capacity to mobilize large-scale investments, which should be directed towards sectors capable of accelerating economic growth. The finance minister also highlighted the government’s ongoing efforts to advance economic reforms and create a more investment-friendly environment for the private sector. Referring to the recently concluded 6th Infrastructure Summit, he said the event had conveyed a positive message that Nepal was moving towards a stronger reform-oriented environment and faster economic development. Wagle further said the government had prioritized the implementation of a 25-point reform agenda, amendments to 31 laws and a separate 21-point programme aimed at reforming the capital market. Meanwhile, EPF Chairperson Gopal Baral described the Fund as a unique financial institution with an operational model distinct from conventional banks and financial institutions. He also noted that the Fund had made significant progress in digitizing its services. Comment",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-3",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday",
+   "outlets": [
+    "Nepalnews.com",
+    "Onlinekhabar English"
+   ],
+   "published_npt": "2026-12-11T17:32:57+05:45",
+   "url": "https://english.onlinekhabar.com/power-supply-to-be-disrupted-in-parts-of-kathmandu-and-lalitpur-on-saturday.html",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 4,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-3a0527bace82e9d78ab80e5cf2ea3e9df19f0cc16da3aafdee09a1a2433fe12b"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-3a0527bace82e9d78ab80e5cf2ea3e9df19f0cc16da3aafdee09a1a2433fe12b"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "Power supply to be affected in Kathmandu and Lalitpur on Saturday"
+   ],
+   "words_per_beat": 41,
+   "source": "Kathmandu, December 11 The Nepal Electricity Authority (NEA) has begun maintenance and upgrading work on transmission and distribution infrastructure to manage rising electricity demand during the winter season in the Kathmandu Valley. The authority is upgrading transmission and distribution lines to manage increased electricity demand during winter in the Kathmandu Valley and other areas. As part of the work, electricity supply will be disrupted in various areas of Kathmandu and Lalitpur on Saturday (December 12). The maintenance and upgrading work will be carried out under the 132 kV Transmission Conductor Upgrading Project operated by the NEA. The authority said electricity supply would be affected from 10 am to 4 pm on Saturday in areas served by the Syuchatar, Teku, Patan, K-2, K-3 and Balaju substations. The work is being carried out to complete tasks that could not be finished last week. According to the authority, electricity supply to individual feeders may be interrupted for up to two hours on a rotational basis during this period, depending on requirements. Kuleshwor and Kirtipur Distribution Centres Electricity supply will be affected in Kalanki, Ravibhawan, Lampati, Gaibachhapati, the Syuchatar Substation Gate, Shalik Chowk, Khadka Gaun, Old Naikap, Miteri Chowk, Sirjana Chowk, Indrasthan, Gurjudhara, Highvision Colony, Bafal, Civil Homes, Thapa Chowk, Ichangu Narayan Temple, Panchadhara Mod, Swayambhu, Sanobharyang, Bhagwan Pau, Gautam Gaun, Hasantar, Godamthok, Mahankal, Sitaram School, Fasku, Jayantigaun, Ramkot, Khatri Gaun and Bhimdhunga, among other areas. Similarly, electricity supply will be affected in Chhatre Deurali, Balambu, Dhunge Adda, Naikap, Satungal, Boshigaun, Pradhikaran Marg, Sunargaun, Kalimati, Soltimod, Ravibhawan, Chhauni, the Telecom office area, Army Hospital, Tankeshwor, Dallu, Bijeshwori, Chhamati, Bhagwan Pau, Swayambhu, Khasi Bazaar, Balkhu, Kuleshwor Housing Area, Sita Petrol Pump, Maitrinagar, Tyanglafant, Kirtipur, Naya Bazar, Salyansthan, Panga Dobato, Chobhar, Bhanjyangal, Adinath, Bhutkhel, Taudaha and areas around the Tribhuvan University premises. Ratnapark Distribution Centre Electricity supply will be affected in Ratnapark, Bhotahity, Jamal, Asan Chowk, Indra Chowk, Chhetrapati, Bhimsensthan, Khichapokhari, Hanumandhoka, Basantapur, Ratnapark, Mahabauddha, New Road, Bir Hospital/Trauma Centre, Sundhara, Singha Durbar, Dillibazar, Putalisadak, Kamaladi, Kamalpokhari, Gyaneshwor, Exhibition Road, Padmodaya Mod, Anamnagar, Ghatttekulo, Maitidevi, Thapathali, the Maternity Hospital, Maitighar, the Department of Forests, Nepal Rastra Bank, Tripureshwor, Teku, the Department of Health Services in Kalimati, Bishnumati Corridor and areas around Sorhakhutte. Balaju Distribution Centre Electricity supply will be affected in Kharibot, Bohoratar, Dhungedhara, Radhakrishna, Chhamati, Balaju Chowk, Machhapokhari, Bypass, Nepaltar, Nagarjun, Goldhunga, Lagankhel, Tinpipley and areas around the Balaju Industrial Area. Lagankhel Distribution Centre Electricity supply will be affected in Satdobato, Hattiban, Harisiddhi, Krishna Temple, Imadol, Changathali, Tikathali, Milan Chowk, Nakhipot, Sanagaun, Kamalpokhari, Dholahiti, Sunakothi, Thecho, Chapagaun, Jharuvarasi, Godavari, Badikhel, Bishankhunarayan, Taukhel, Thaiba, Pilanchhe, Bangalamukhi, Patan, the hospital area, the industrial area, Lagankhel, Jawalakhel, Dhapakhel, Ekantakuna, Mahalaxmisthan, Lubhu, Lamatar, Lakuribhanjyang and Lele. The disruption will also affect areas around Wards 5, 17, 23, 24, 28 and 29 of Lalitpur Metropolitan City. Pulchowk Distribution Centre Electricity supply will be affected in Nakkhu Chowk, Bagdol, Dhobighat, Afaldol, Bhaisepati, Siddhivinayak Tole, Balkhu, Sanepa, Jhamsikhel, Pulchowk, Harihar Bhawan, Bakhundole, Jawalakhel, Patan Dhoka, Krishna Temple, Bangalamukhi, Patan, Medicity, Chunikhel, Champi, Dukuchhap and areas around Tikabhairav. The authority said necessary technical preparations had been made to complete the work within the scheduled time and restore regular electricity supply. However, the schedule may be changed if weather conditions are unfavourable. The NEA said electricity supply would be resumed immediately if the maintenance and upgrading work is completed ahead of schedule.",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-4",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Tourism in Nepal cannot thrive without mountains: Minister Paudel",
+   "outlets": [
+    "OnlineKhabar English News",
+    "Onlinekhabar English"
+   ],
+   "published_npt": "2026-12-11T16:06:48+05:45",
+   "url": "https://english.onlinekhabar.com/tourism-in-nepal-cannot-thrive-without-mountains-minister-paudel.html",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 4,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-b1cf109ad426ecf09de80ce13a55e95fd7ad4e0191a6646e47e1ccd7e81e4e59"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-b1cf109ad426ecf09de80ce13a55e95fd7ad4e0191a6646e47e1ccd7e81e4e59"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "Tourism in Nepal cannot thrive without mountains: Minister Paudel"
+   ],
+   "words_per_beat": 41,
+   "source": "Kathmandu, December 11 Minister for Culture, Tourism and Civil Aviation Khadka Raj Paudel has said that tourism in Nepal cannot be imagined without mountains. Inaugurating the 11th Mountain Festival in Kathmandu on Friday, Minister Paudel stressed the need to develop infrastructure with mountains at the centre of planning. He said businesses should expand their operations only after ensuring that the mountains, which form the mainstay of Nepal’s tourism sector, are protected. Paudel also said Nepal must prioritise recognising the needs and importance of the Himalayan region and taking appropriate action. He added that the government had prioritised the conservation of the Himalayan region. The United Nations observes December 11 as International Mountain Day. Nepal has also been organising the Mountain Festival on the same occasion.",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-nat-3",
+   "segment": "sports",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Nepal Bar insists on guarantee of human rights in AI use",
+   "outlets": [
+    "Khabarhub English",
+    "The Rising Nepal"
+   ],
+   "published_npt": "2026-12-11T15:55:50+05:45",
+   "url": "https://english.khabarhub.com/2026/11/578899/",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 4,
+   "focus": false,
+   "visuals": [
+    [
+     "DATA_CARD",
+     null
+    ],
+    [
+     "DATA_CARD",
+     null
+    ]
+   ],
+   "cue": "bed_sports",
+   "related": [
+    "Nepal Bar insists on guarantee of human rights in AI use"
+   ],
+   "words_per_beat": 41,
+   "source": "DHANGADHI: Nepal Bar Association (NBA) has demanded ensuring compensation for the climate-induced loss and damage, and human rights, transparency, and human insight in the use of artificial intelligence (AI). Issuing a 40-point Dhangadhi Declaration-2083 BS, the Association has raised voices ranging from promoting good governance, accountability, and protecting the rights of citizens affected by climate change to making the IT use human-rights friendly. The Bar had on Thursday organised its National Seminar in Dhangadi, Kailali on the occasion of the International Human Rights Day, while its 52nd Executive Committee meeting and AGM is underway, According to Declaration Preparations Committee coordinator Gangaaram Padhya, the Declaration incorporates issues raised during the National Seminar. Through the Declaration, the Bar has demanded an effective implementation of the environmental impact assessment and the guarantee of climate-induced loss and damage. It also drew its attention to damage caused by the August 26 Bhotekoshi-Trishuli river system floods in Rasuwa, Nuwakot, Dhading, Chitwan and East Nawalparasi. It has sought arrangements for safe housing, food, healthcare services, education and livelihood. Furthermore, the Declaration puts an emphasis on ensuring human oversight, transparency, and cybersecurity in the use of artificial intelligence (AI). It also calls for emphasizing the need to bear in mind the potential impact that the rapid development and application of technology may cause on citizens’ rights, privacy, and security. Additionally, it calls for the implementation of human rights standards in commercial projects, as well as the facilitation through legal provisions of investments, property ownership, and the repatriation of profits by Non-Resident Nepalis (NRNs). Moreover, the Declaration wants Nepal Bar Council to issue specific guidelines regarding the use of social media integrating them into the professional code of conduct and calls upon legal practitioners to refrain from using social media in a manner that disparages the judiciary or their professional colleagues. The declaration also demands the public release of the report from the investigation commission concerning the ‘Gen Z’ movement. Furthermore, it calls for bringing the perpetrators involved in the rape and murder of Nirmala Pant—a young girl from Kanchanpur—to justice immediately and ensuring they face severe punishment. It also demands that officials who were negligent during the investigation or who destroyed evidence be held accountable. Advocate Padhya, coordinator of the declaration drafting committee, noted that there is also a commitment to establish a human rights and good governance monitoring mechanism to oversee the implementation of the pledges made in the declaration. Comment",
+   "single_beat": false
+  },
+  {
+   "story_id": "fin-int-1",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+   "outlets": [
+    "Investing.com stock market news",
+    "Reuters"
+   ],
+   "published_npt": "2026-12-12T03:33:40+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-bdd58f4a9f54b7931df48681c0754d5c7433a5ef0ebb6a229bcac1b7e858de5d"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-bdd58f4a9f54b7931df48681c0754d5c7433a5ef0ebb6a229bcac1b7e858de5d"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic"
+   ],
+   "words_per_beat": 41,
+   "source": "By Deepa Seetharaman and Aditya Soni Dec 11 (Reuters) - OpenAI on Friday launched a new version of its flagship AI model that can work autonomously for more than a day, seeking to keep pace with Anthropic even as fears grow that the technology could crack the encryption protecting computer systems. The model, GPT-6.3 Astra, has a new \"persistent mode\" that allows it to grind more than a day on a single problem. It can also process sound and video directly rather than relying on transcripts or still frames, OpenAI said in a blogpost. Pressure has been building on the ChatGPT maker. A report last week said OpenAI was falling behind its quarterly targets because of a lackluster debut for its GPT-6.2 model. Some users have said the model is hard to work with and misreads requests. Mounting concerns that AI could expose weaknesses in the encryption that underpins the digital economy has also increased scrutiny to the industry, with OpenAI among a group of US tech companies that urged organizations earlier this month to adopt a stronger form of encryption \"as soon as possible.\" In a briefing with reporters on Friday, OpenAI executives said encryption risks would grow as AI models get better at math, and that the company was working with cryptography researchers, but they offered no further details. CEO Sam Altman said OpenAI had overhauled much of its safety process after the Hugging Face incident. Altman said businesses were increasingly asking for assurances that AI agents connected to their systems would not act beyond their instructions. \"I think safety is also a commercial differentiator for us,\" he said. OpenAI said the new model performed similarly to its predecessor on alignment, which measures if AI systems behave as intended. But the model’s greater persistence contributed to some minor lapses, it said. When it was supposed to stop and ask for permission, it went ahead anyway in 29.3% of test runs, up from 17.4% for GPT-6.2 Astra. In one example drawn from past Codex conversations, the model gave code extra permission to run, even though it could have previewed a website without doing so. EFFORTS TO ADDRESS BACKLASH OpenAI is keeping the model’s prices for developers unchanged at $8 per million input tokens and $40 per million output tokens. It is also tripling usage limits for ChatGPT Plus, Pro and Business subscribers compared with the previous model. OpenAI said Astra outperformed Google’s Gemini 4 Neon and Anthropic’s Claude Fable 5.2 on complex coding tasks, at an estimated cost per task one-tenth that of Fable. The release comes weeks after GPT-6.2 Astra drew a mixed response from users. It also shows that OpenAI is moving toward a single model that can handle many tasks, rather than separate models for different jobs. \"Clearly, there was stuff people didn’t like,\" Altman told reporters, adding that OpenAI had worked to make the new model easier to work with while keeping what he called the \"spiky brilliance\" of its predecessor. OpenAI said the model can build websites and games, convert software from one programming language to another and design circuit boards. It also said the model was better at keeping track of details over long projects. The launch comes as OpenAI is looking to complete a new funding round. A source told Reuters last month that it had closed on the initial $11 billion of the round that valued it at $1.25 trillion. Is OAI a bargain right now? The fastest way to find out is looking at our Fair Value estimate. It runs 17 proven valuation models on OAI and gives you one number, plus the upside or downside against today’s price. Do the same for thousands of other stocks and you stop guessing which ones are already priced for perfection. 370,000+ investors rely on powerful InvestingPro tools from Investing.com to validate their trading ideas. Full access now 55% off during our extended Cyber Monday sale.",
+   "single_beat": false
+  },
+  {
+   "story_id": "fin-int-2",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "US appeals court upholds freeze on Nexstar, Tegna merger",
+   "outlets": [
+    "Investing.com stock market news",
+    "Reuters"
+   ],
+   "published_npt": "2026-12-12T02:27:36+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/us-appeals-court-upholds-freeze-on-nexstar-tegna-merger-5082523",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": true,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-c9812c71691748cc5f7e07bbe028841ddfde37e0612dd37ffbeb64a1896ae601"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-c9812c71691748cc5f7e07bbe028841ddfde37e0612dd37ffbeb64a1896ae601"
+    ],
+    [
+     "DATA_CARD",
+     null
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "US appeals court upholds freeze on Nexstar, Tegna merger",
+    "US appeals court upholds freeze on Nexstar, Tegna merger"
+   ],
+   "words_per_beat": 41,
+   "source": "By David Shepardson WASHINGTON, Dec 11 (Reuters) - A US appeals court on Friday upheld a lower court ruling freezing Nexstar’s acquisition of rival broadcast station owner Tegna pending a trial on challenges to the $6.2 billion merger. US District Judge ‌Troy Nunley barred Nexstar from consolidating its operations with Tegna pending resolution of the legal challenges from 13 US states and DirecTV, saying it might be too difficult for Nexstar to “unscramble merged assets” and divest Tegna if the merger was found to be unlawful. A three-judge panel of the US Court of Appeals for the 9th Circuit said Nunley’s preliminary injunction was not overly broad and he \"reasonably concluded that further integration efforts by Nexstar and Tegna would endanger\" a resolution of the deal were invalidated. DirecTV argues the deal increases Nexstar’s ability to force pay-TV providers to pay higher fees to retransmit its channels. Nexstar has said its deal with Tegna will strengthen local stations and support investment in local journalism. Nexstar spokesperson Gary Weitman noted the order does not address the merits of the legal challenge to the merger. \"However, Nexstar respects the court’s ruling and looks forward to presenting the merits of our case next summer. Until then, Nexstar and Tegna will continue to comply with the preliminary injunction as entered by the district court. We remain confident in the strength of our position and in the merits of the Tegna transaction,\" Weitman said. A trial on the challenges to the merger is set for July 2027. Nunley found earlier the plaintiffs were likely to succeed in their claims that the deal will substantially lessen competition in dozens of local television markets. The court’s order barred Nexstar from consolidating its operations with Tegna pending trial, but did not unwind the transaction. The deal quickly closed after the Justice Department and the Federal Communications Commission approved it on March 19. The deal would create the largest broadcast station group in the United States, reaching 80% of households. The states have argued that the deal would result in lost jobs, increased cable bills and \"significantly impact the delivery of news and other media content to Americans nationwide.\" Is NXST a bargain right now? The fastest way to find out is looking at our Fair Value estimate. It runs 17 proven valuation models on NXST and gives you one number, plus the upside or downside against today’s price. Do the same for thousands of other stocks and you stop guessing which ones are already priced for perfection. 370,000+ investors rely on powerful InvestingPro tools from Investing.com to validate their trading ideas. Full access now 55% off during our extended Cyber Monday sale.",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-nat-5",
+   "segment": "sports",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "पुरुष कुस्तीमा पनि आर्मी अगाडि",
+   "outlets": [
+    "HamroKhelkud"
+   ],
+   "published_npt": "2026-12-11T22:04:48+05:45",
+   "url": "https://www.hamrokhelkud.com/detail/175755",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-367d840b4b35b60dbded3d90b5afbb0eb77eb94e312ff28b014abdef85806c67"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-367d840b4b35b60dbded3d90b5afbb0eb77eb94e312ff28b014abdef85806c67"
+    ]
+   ],
+   "cue": "bed_sports",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "पुरुष कुस्तीमा पनि आर्मी अगाडि सुर्खेत (हाम्रो खेलकुद)- दसौं राष्ट्रिय खेलकुदअन्तर्गत कुस्ती प्रतियोगिताको पुरुष स्पर्धामा पनि त्रिभुवन आर्मी क्लब पहिलो भएको छ । शुक्रबार सम्पन्न प्रतियोगितामा पुरुष तर्फका १० स्पर्धा मध्ये आर्मी, नेपाल पुलिस क्लब र मधेस प्रदेशले समान ३ स्वर्ण पदक जिते भने बागमती प्रदेशले एक स्वर्ण पदक जित्यो । पुरुष ५७ केजीमा आर्मी सन्दीप गिरी, ६५ केजीमा आर्मी कुन्दन शाह र ७० केजीमा मधेसका रामकिशोर यादवले स्वर्ण पदक जिते । ७४ केजीमा आर्मीका सुरेश चुनारा र ७९ केजीमा मधेसका सृजित यादवले स्वर्ण पदक जिते । ८६ केजीमा पुलिसका निखिल राज पटेल र ९२ केजीमा बागमतीका बलिराम यादवले स्वर्ण पदक जिते । ९७ केजीमा पुलिसका त्रिलोकी यादवले स्वर्ण पदक जिते ।",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-int-3",
+   "segment": "political",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+   "outlets": [
+    "BBC News World"
+   ],
+   "published_npt": "2026-12-12T02:54:39+05:45",
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 1,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-8f9375799cc79a8ebd91767437c600109dd83126fca6951c517310462e50a624"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-8f9375799cc79a8ebd91767437c600109dd83126fca6951c517310462e50a624"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "- Published Twenty-nine people were killed in Russian attacks across Ukraine on Friday, officials said, including strikes on two buses and a car bomb in Kyiv that killed three senior military officers. One attack on a passenger bus in the southern city of Zaporizhzhia left 20 people dead and 11 injured, a local official said. President Zelensky called it \"absolutely insane, savage\". Earlier on Wednesday, five people were killed when a minibus was hit in the same city. The US, Russia and Ukraine later floated the possibility of two ceasefires over the Christmas and New Year period, after separate phone calls with US President Donald Trump. Trump said on Truth Social that Russian President Vladimir Putin had agreed to a ceasefire from 31 December through to 2 January, and then from 6 January through to 8 January - the Orthodox Christmas period in Russia. Putin's senior adviser Yuri Ushakov said the Kremlin leader suggested the two ceasefires \"along the entire line of contact\", referring to the vast frontline of 1,000-1,200km (620-745 miles). Later on Friday, Ukrainian President Volodymyr Zelensky said Ukraine supported ceasefires \"proposed by the American president\". \"The dates are being discussed from 24 to 26 December, from 31 December to 2 January 2, and from 6 to 8 January,\" the Ukrainian president said. The Orthodox Church of Ukraine - the largest in the country - three years ago changed its Christmas celebration date from 7 January to 25 December. Still, many Ukrainians continue celebrating as before, or quite often twice. Earlier on Friday, Ukraine's capital Kyiv saw the deadliest incident involving senior military figures in the country for years - Brig Gen Serhiy Sirchenko, Lt Col Bogdan Kalyniuk and Maj Viktor Romaniuk were among four killed in a car bombing. Russia's military has not publicly commented. Russia launched a full-scale invasion of Ukraine in February 2022. Zaporizhzhia regional head Mykhailo Semikin called the Russian strikes on the two buses terror attacks on civilians, expressing \"deep condolences\" to the victims' families. \"This is a terrible tragedy for all of Zaporizhzhia,\" he said, adding that the city would observe a day of mourning on Saturday. The number 18 municipal bus was crossing the Balkovyi bridge over the Dnipro river when it was hit, leaving at least 20 people dead. BBC Verify has verified a video filmed soon after the attack. It showed a crowd of people around the bus and a number of bodies at the scene. The people outside the bus are seen calling for help, and talking of waiting for the ambulance and of the number of dead. \"Help, anyone!\" one elderly woman is heard saying in Russian. \"I need to go somewhere, I don't know where to go.\" Just hours earlier, Zaporizhzhia's regional head Semikin reported that five people had been killed and seven injured in a separate Russian strike on a public minibus. An eyewitness travelling in a car with a friend behind the bus told the BBC it was hit by a remote-controlled FPV drone. \"[We] were almost the first people at the scene, just a few minutes after the blast... Thank goodness we had an extinguisher in the car.\" The witness added that they were able to help put out the fire before emergency services arrived. Images from the scene showed the \"marshrutka\", a type of public minibus ubiquitous in Ukrainian cities, riddled with shrapnel holes. In a separate development, Ukrainian prosecutors told the BBC the car bombing in central Kyiv was being classed as a \"terrorist act resulting in loss of life\" and the circumstances were being investigated. Ukraine's SBU state security service, which is carrying out the investigation, said the attack was part of a Russian policy of \"destabilising the socio-political situation in Ukraine\", adding that it had thwarted 152 such attacks this year. Witnesses initially assumed the explosion was part of a missile strike, even though there was no air raid alert. Brig Gen Sirchenko had been awarded the title Hero of Ukraine, the country's highest award, and had taken part in the war in eastern Ukraine since 2014, taking command of the 11th Army Corps two years ago until he stepped down earlier this year. Anton Zhytlov, the 29-year-old owner of the Hav-Kava cafe nearby in Kyiv, expressed relief that his barista had survived. \"Our coffee shop is fully damaged, all the windows are all damaged,\" he said. Valentyn Saranchuk, 24, said he had popped out to buy cigarettes when the blast happened: \"I was standing at the ",
+   "single_beat": false
+  },
+  {
+   "story_id": "fin-int-3",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Snowflake named TD Cowen’s top software pick for 2027 as AI demand drives growth",
+   "outlets": [
+    "Investing.com stock market news"
+   ],
+   "published_npt": "2026-12-12T03:16:39+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/snowflake-named-td-cowens-top-software-pick-for-2027-as-ai-demand-drives-growth-5082716",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 1,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-f0ee842b7a712871770699c2f74f60663cf576c310b144859af4c77dbae65bcf"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-f0ee842b7a712871770699c2f74f60663cf576c310b144859af4c77dbae65bcf"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "Investing.com -- TD Cowen has named Snowflake its top software investment idea for 2027, betting that accelerating enterprise adoption of artificial intelligence will drive stronger data consumption, expand its customer base and improve profitability. The brokerage reiterated its Buy rating on Snowflake and maintained a $450 price target, implying upside of about 51% from its December 8 closing price of $298.28. TD Cowen said Snowflake is emerging as a central platform for enterprise AI development, with its data management capabilities and new AI products helping companies build and deploy AI-powered applications. The brokerage expects demand to benefit from growing adoption of AI agents, which require access to large volumes of governed enterprise data. The bullish outlook follows Snowflake’s strong third-quarter performance, when AI-related demand accounted for most of an approximately $90 million product revenue beat. Product revenue growth accelerated by eight percentage points sequentially to 45%, according to the report. TD Cowen expects Snowflake’s core business to remain resilient even as AI becomes a larger contributor to revenue. It forecasts core revenue growth accelerating to 30% in fiscal 2027, from 27% in fiscal 2026, while AI revenue could rise to $1.9 billion by fiscal 2029. The brokerage also pushed back against concerns that AI-related sales could weigh heavily on profitability. It estimates AI product gross margins at around 35% currently, rising to approximately 50% by fiscal 2029 as the company benefits from improving efficiencies and scale. Overall product gross margins are expected to remain around 71%-72% over the coming years. TD Cowen also highlighted growing adoption of Snowflake’s AI products, including CoWork, which expanded to more than 8,500 customer accounts by the end of the third quarter, up from about 5,800 in the previous quarter. The brokerage sees additional growth opportunities in AI model management, cost monitoring, security and governance, as well as the potential to expand into traditional business intelligence and analytics markets. Should you invest $2,000 in SNOW right now? That's one option. But ProPicks AI re-evaluates SNOW alongside thousands of other companies every month, using 100+ financial metrics, and it may have found you a better stock. ProPicks AI looks past headlines and Reddit to fundamentals, momentum and valuation. You get the rationale behind every pick, so you can check the logic before you act on it. Over three years, our strategies have returned 2.3X the S&P 500's returns. Find out whether SNOW made this month's lists, and which stocks in the same space did. Now 55% off for our extended Cyber Monday sale!",
+   "single_beat": false
+  },
+  {
+   "story_id": "fin-int-4",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32%",
+   "outlets": [
+    "Investing.com stock market news"
+   ],
+   "published_npt": "2026-12-12T03:15:58+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-032-5082709",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 1,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-63dd06103cb35cacfe58836523b551423e21417df81b122813d7a602a87f567c"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-63dd06103cb35cacfe58836523b551423e21417df81b122813d7a602a87f567c"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "Investing.com – U.S. stocks were mixed after the close on Friday, as gains in the Technology, Industrials and Consumer Services sectors led shares higher while losses in the Oil & Gas, Utilities and Financials sectors led shares lower. At the close in NYSE, the Dow Jones Industrial Average fell 0.32%, while the S&P 500 index climbed 0.28%, and the NASDAQ Composite index climbed 1.09%. The best performers of the session on the Dow Jones Industrial Average were Sherwin-Williams Co (NYSE:SHW), which rose 2.11% or 7.26 points to trade at 351.96 at the close. Meanwhile, NVIDIA Corporation (NASDAQ:NVDA) added 1.56% or 1.96 points to end at 127.53 and Cisco Systems Inc (NASDAQ:CSCO) was up 1.29% or 1.50 points to 117.58 in late trade. The worst performers of the session were Chevron Corp (NYSE:CVX), which fell 5.53% or 11.61 points to trade at 198.47 at the close. Salesforce Inc (NYSE:CRM) declined 2.87% or 4.87 points to end at 164.55 and Travelers Companies (NYSE:TRV) was down 2.85% or 11.12 points to 379.68. The top performers on the S&P 500 were United Airlines Holdings Inc (NASDAQ:UAL) which rose 10.81% to 113.19, Broadcom Inc (NASDAQ:AVGO) which was up 8.65% to settle at 350.80 and Southwest Airlines Company (NYSE:LUV) which gained 6.84% to close at 43.74. The worst performers were Dell Technologies Inc (NYSE:DELL) which was down 8.85% to 300.80 in late trade, Principal Financial Group Inc (NASDAQ:PFG) which lost 8.63% to settle at 89.64 and APA Corporation (NASDAQ:APA) which was down 8.26% to 39.98 at the close. The top performers on the NASDAQ Composite were Greenlane Holdings Inc (NASDAQ:GNLN) which rose 137.11% to 1.15, Z Squared Inc (NASDAQ:ZSQR) which was up 79.64% to settle at 3.00 and Globavend Holdings Ltd (NASDAQ:GVH) which gained 60.61% to close at 1.06. The worst performers were NewGenIvf Group Ltd (NASDAQ:NIVF) which was down 63.78% to 0.11 in late trade, Fibrobiologics Inc (NASDAQ:FBLG) which lost 61.51% to settle at 0.12 and Interactive Strength Inc (NASDAQ:TRNR) which was down 41.35% to 0.21 at the close. Falling stocks outnumbered advancing ones on the New York Stock Exchange by 1416 to 1401 and 81 ended unchanged; on the Nasdaq Stock Exchange, 1784 fell and 1650 advanced, while 159 ended unchanged. Shares in NewGenIvf Group Ltd (NASDAQ:NIVF) fell to all time lows; falling 63.78% or 0.19 to 0.11. Shares in Fibrobiologics Inc (NASDAQ:FBLG) fell to all time lows; falling 61.51% or 0.19 to 0.12. Shares in Interactive Strength Inc (NASDAQ:TRNR) fell to all time lows; down 41.35% or 0.15 to 0.21. The CBOE Volatility Index, which measures the implied volatility of S&P 500 options, was down 11.36% to 23.25. Gold Futures for February delivery was up 0.08% or 3.00 to $3,748.80 a troy ounce. Elsewhere in commodities trading, Crude oil for delivery in January fell 5.99% or 4.91 to hit $77.00 a barrel, while the February Brent oil contract fell 6.19% or 5.58 to trade at $84.60 a barrel. EUR/USD was unchanged 0.20% to 1.08, while USD/JPY fell 0.14% to 161.39. The US Dollar Index Futures was down 0.18% at 105.15. Should you enter a trade in CVX right now? Get a plan for CVX before you enter. Swing trading CVX means hours spent flipping through daily and weekly charts, then days second-guessing the plan once you're in. WarrenAI chart analysis gives you a trading plan for CVX in under 60 seconds. It reads multiple timeframes, indicators, patterns, news and fundamental data, and hands you setups with entry, stop-loss and profit targets. Ask twice, get the same plan. Then it helps you stick to it. Set the suggested alerts and you'll know when CVX hits your levels, without watching the screen all week. Now 55% off for a limited time.",
+   "single_beat": false
+  },
+  {
+   "story_id": "fin-int-5",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.54%",
+   "outlets": [
+    "Investing.com stock market news"
+   ],
+   "published_npt": "2026-12-12T03:15:31+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-054-5082701",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 1,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-f10b70f20c1cf37a0335f70890cc7fbb612e218a280dad847fea82170a5c5244"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-f10b70f20c1cf37a0335f70890cc7fbb612e218a280dad847fea82170a5c5244"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "Investing.com – Mexico stocks were lower after the close on Friday, as losses in the Industrials, Consumer Goods & Services and Consumer Staples sectors led shares lower. At the close in Mexico, the S&P/BMV IPC declined 0.54%. The best performers of the session on the S&P/BMV IPC were Controladora Vuela Compania de Aviacion SAB de CV (BMV:VOLARA), which rose 9.70% or 1.50 points to trade at 16.96 at the close. Meanwhile, Grupo Aeroportuario del Centro Norte, SAB de CV (BMV:OMAB) added 1.38% or 3.39 points to end at 249.32 and Grupo Bimbo, S.A.B. De C.V. (BMV:BIMBOA) was up 1.36% or 0.98 points to 73.04 in late trade. The worst performers of the session were Grupo Carso, S.A.B. De C.V. (BMV:GCARSOA1), which fell 5.32% or 9.93 points to trade at 176.61 at the close. Industrias Penoles Sab De CV (BMV:PEOLES) declined 2.97% or 20.86 points to end at 682.00 and Genomma Lab Internacional SAB De CV (BMV:LABB) was down 2.96% or 0.40 points to 13.13. Falling stocks outnumbered advancing ones on the Mexico Stock Exchange by 137 to 87 and 13 ended unchanged. Gold Futures for February delivery was up 0.08% or 2.87 to $3,748.67 a troy ounce. Elsewhere in commodities trading, Crude oil for delivery in January fell 6.02% or 4.93 to hit $76.98 a barrel, while the February Brent oil contract fell 6.20% or 5.59 to trade at $84.59 a barrel. USD/MXN was down 0.90% to 19.83, while EUR/MXN fell 0.67% to 21.38. The US Dollar Index Futures was down 0.18% at 105.15. Should you enter a trade in OMAB right now? Get a plan for OMAB before you enter. Swing trading OMAB means hours spent flipping through daily and weekly charts, then days second-guessing the plan once you're in. WarrenAI chart analysis gives you a trading plan for OMAB in under 60 seconds. It reads multiple timeframes, indicators, patterns, news and fundamental data, and hands you setups with entry, stop-loss and profit targets. Ask twice, get the same plan. Then it helps you stick to it. Set the suggested alerts and you'll know when OMAB hits your levels, without watching the screen all week. Now 55% off for a limited time.",
+   "single_beat": false
+  }
+ ],
+ "social": {}
+}
