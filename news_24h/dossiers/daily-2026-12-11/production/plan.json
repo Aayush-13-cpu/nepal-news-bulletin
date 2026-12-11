@@ -1,0 +1,598 @@
+{
+ "edition_id": "daily-2026-12-11",
+ "generated_at_npt": "2026-12-11T14:01:03.388488+05:45",
+ "broadcast_date": "2026-12-11",
+ "window": {
+  "hours": 24.0,
+  "start_npt": "2026-12-10T14:01:03.388488+05:45",
+  "end_npt": "2026-12-11T14:01:03.388488+05:45",
+  "timezone": "Asia/Kathmandu (UTC+05:45)"
+ },
+ "tasks": [
+  {
+   "story_id": "pol-nat-1",
+   "segment": "political",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Swami Kamalnayanacharya unanimously elected national president of Sri Vaishnava Parishad Nepal",
+   "outlets": [
+    "Ratopati",
+    "The Rising Nepal"
+   ],
+   "published_npt": "2026-12-11T12:59:34+05:45",
+   "url": "https://risingnepaldaily.com/news/89638",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 5,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-a09a6d07a1cc249a2e9f5320038cb4ed1fd0e9d83c66c8e10cca84a1f69065a8"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-a09a6d07a1cc249a2e9f5320038cb4ed1fd0e9d83c66c8e10cca84a1f69065a8"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "Swami Kamalnayanacharya unanimously elected national president of Sri Vaishnava Parishad Nepal",
+    "Muktinath Baba Muktinayanacharya Unanimously Elected National President of Shri Vaishnav Parishad Nepal"
+   ],
+   "words_per_beat": 41,
+   "source": "Kathmandu, Dec 11: Swami Kamalnayanacharya, the head of the Muktinath Peeth, widely known as Muktinath Baba, has been unanimously elected as the national president of Sri Vaishnava Parishad Nepal. The decision was made during the 14th National General Convention of Sri Vaishnava Parishad Nepal, held at Gajendramoksha Divya Dham in Triveni, Nawalpur. Swami Kamalnayanacharya was elected following a collective request from Sri Vaishnava spiritual leaders, Brahmacharis and Acharyas across Nepal, in recognition of his longstanding contributions to the promotion of the Sri Vaishnava tradition, Vedic Sanatan Dharma, religious values, culture and spiritual awareness in the country. For many years, Swamiji has been actively involved in establishing and supporting religious and spiritual centres, Vedic learning institutions, ashrams and places of pilgrimage. His contributions include the Panchamahalakshmi Sri Peeth at the confluence of Kathmandu and Bhaktapur, Panchakot Sarvasiddhidham in Baglung, and facilities providing accommodation and services to saints, monks and pilgrims travelling to Muktinath. He has also supported cow protection initiatives, Sanskrit education and numerous Vedic learning institutions, alongside the establishment and development of Gajendramoksha Divya Dham in Triveni, Nawalpur. Under Swami Kamalnayanacharya's spiritual vision and leadership, the Ashtachal Dhanadhanyanchal Birat Mahayagya has been underway at Gajendramoksha Divya Dham since November 17. The grand religious event is scheduled to continue until December 15. He has also been leading an initiative to establish a Vedic University, with the vision of positioning Nepal as a leading international destination for Vedic knowledge, philosophy and spiritual learning. Along with the election of the national president, the convention also selected the new central leadership of the organisation. Bhagavatacharya Swami of Jhapa, Dr Purushottamacharya Swami of Kathmandu and Chaturbhujacharya Swami of Shantidham were elected as vice-presidents. Achyutaprapannacharya Swami of Biratnagar was elected general secretary, Ved Prasad Acharya of Chitwan secretary, and Hariprapanna (Dandapani) Neupane of Dhangadhi treasurer. Other central committee members were also elected. Similarly, the fourth national convention of Sri Vaishnava Mahila Parishad Nepal elected a new central working committee under the presidency of Yashoda Kaudinya of Nawalpur. The newly elected women's committee includes Shubha Chapagain of Chitwan as vice-president, Sita Khanal of Bhaktapur as general secretary and Subhadra Acharya of Makwanpur as treasurer, along with other central committee members. The grand religious gathering features the recitation and study of Vedic scriptures, sacred chanting (japa), meditation, fire rituals (havan) and the lighting of 52.5 million oil lamps. Special religious observances, including the worship of 108 young girls (Kanya Puja) and the Dhanadhanyanchal ritual, are also being performed as part of the Mahayagya. A special Pitri Mukti Mahayagya (ancestral liberation ceremony) was also conducted as part of the larger religious event. The ceremony was dedicated to praying for the spiritual liberation, peace and salvation of those who lost their lives in various disasters, including the Bhotekoshi disaster. The ancestral rites included collective prayers for departed family members, recitations of the Shrimad Bhagavata, continuous scriptural recitation (Ekaha Path), annual ancestral offerings and the performance of Narayan Bali rituals. Through these sacred observances, the Mahayagya seeks to promote spiritual awareness, preserve Vedic traditions, honour departed souls and strengthen Nepal's rich religious and cultural heritage.(RSS)",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-2",
+   "segment": "political",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "राप्रपाको राजनीतिक र विधान संशोधन प्रस्ताव पारित",
+   "outlets": [
+    "Khabarhub",
+    "Onlinekhabar"
+   ],
+   "published_npt": "2026-12-11T13:06:27+05:45",
+   "url": "https://khabarhub.com/2026/11/1057022/",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 5,
+   "focus": false,
+   "visuals": [
+    [
+     "DATA_CARD",
+     null
+    ],
+    [
+     "DATA_CARD",
+     null
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "राप्रपाको राजनीतिक र विधान संशोधन प्रस्ताव पास"
+   ],
+   "words_per_beat": 41,
+   "source": "काठमाडौं– राष्ट्रिय प्रजातन्त्र पार्टी (राप्रपा)को आठौँ महाधिवेशनमा पेश हुने राजनीतिक तथा विधान संशोधन प्रस्ताव पारित भएको छ । शुक्रबार पार्टी मुख्यालय धुम्बाराहीमा बसेको पार्टी केन्द्रिय कार्य सम्पादन समितिको बैठकले महाधिवेशनमा पेस गरिने राजनीतिक कार्यपत्र र मस्यौदा विधान माथि छलफल गरी केही सुझावसहित पारित गरिएको अध्यक्ष राजेन्द्र लिङ्देनले जानकारी दिए । अबको मुख्य ध्यान महाधिवेशनलाई सफलतापूर्वक सम्पन्न गर्ने र सबै त्यसैमा केन्द्रित हुने निष्कर्ष निकालिएको उनले बताए । अध्यक्ष लिङ्देनले आफ्नो कार्यकालमा केही उपलब्धि र शिक्षा हासिल भएको तथा आगामी दिनलाई बलियो बनाउन आधार निर्माण भएको बताए । उनले महाधिवेशनले विगतको समीक्षा, भावी योजना र नयाँ नेतृत्व चयन गर्ने स्पष्ट पारे । उनले विधानअनुसार उम्मेदवार बन्न र दाबी गर्न सबै महाधिवेशन प्रतिनिधिले पाउने भएकाले ज्ञानेन्द्र शाहीले अध्यक्षमा उठ्ने इच्छा राख्दा अन्यथा मान्नुपर्ने वा धेरै टिप्पणी गर्नुपर्ने विषय नरहेको तर्क गरे । धैर्यतापूर्वक अघि बढ्न शाहीलाई सुझाव दिइएको उनले बताए । अध्यक्ष लिङ्देनले नेतृत्व सर्वसम्मत हुने वा मतदान प्रक्रियामा जाने भन्ने विषयमा छलफल बाँकी रहेको र प्रतिनिधिहरूको चाहना वा दबाबअनुसार सर्वसम्मतिको सम्भावना पनि नकार्न नसकिने उल्लेख गरे । पार्टीको आन्तरिक विषयमा अध्यक्ष लिङ्देनले अदालतको प्रवेशले दलीय व्यवस्थामाथि प्रश्न उठाउने टिप्पणी गरे । राप्रपाको आठौँ केन्द्रीय महाधिवेशन मंसिर २६ गतेदेखि २८ गतेसम्म काठमाडौंको खुलामञ्चमा आयोजना हुँदैछ । प्रतिक्रिया",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-1",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "en",
+   "headline": "‘Danny Dangerous’ secures Rs 10 million investment from all 5 Sharks on Shark Tank Nepal",
+   "outlets": [
+    "OnlineKhabar English News",
+    "Onlinekhabar English"
+   ],
+   "published_npt": "2026-12-11T13:10:15+05:45",
+   "url": "https://english.onlinekhabar.com/danny-dangerous-secures-rs-10-million-investment-from-all-5-sharks-on-shark-tank-nepal.html",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 5,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-bee45e21b38bc0ed49efd55bd8c029616d1830e4d6ac312eef32e4be67340ea1"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-bee45e21b38bc0ed49efd55bd8c029616d1830e4d6ac312eef32e4be67340ea1"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "‘Danny Dangerous’ secures Rs 10 million investment from all 5 Sharks on Shark Tank Nepal"
+   ],
+   "words_per_beat": 41,
+   "source": "Kathmandu, December 11 For the first time in the history of the business reality show Shark Tank Nepal, a film project has secured investment on the programme. Danny Dangerous, an upcoming film to be produced by Black Horse Pictures Pvt Ltd, has secured a joint investment of Rs 10 million from all five sharks. In the second season of the show, successful Nepali film director Nischal Basnet and actress Swastima Khadka pitched their upcoming film, Danny Dangerous, to the investors. During the presentation, they valued the film project at Rs 50 million and sought an investment of Rs 5 million in exchange for a 10 per cent equity stake. However, all five sharks were impressed by Basnet’s track record, the film’s commercial potential and its creative concept. They subsequently offered twice the amount requested, proposing a joint investment of Rs 10 million. The five sharks — Hemraj Dhakal, Cabinet Shrestha, Saurabh Jyoti, Ritu Singh Vaidya and Anand Bagaria — agreed to invest Rs 10 million collectively in exchange for a 10 per cent stake in the project. With the agreement, the film’s valuation has reached Rs 100 million. This is the first time a film project has been pitched and secured investment on Shark Tank Nepal. Given that the average production budget of Nepali films generally ranges from Rs 20 million to Rs 50 million, Danny Dangerous, with its Rs 100 million valuation, is expected to be among the most heavily invested Nepali film projects to date. The second season of Shark Tank Nepal airs every Wednesday and Thursday at 8 pm on Himalaya Television HD. The episodes are also available on the show’s official YouTube channel following their television broadcast.",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-2",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Budhi Aama Organic Agro secures Rs 6 million investment from Shark Tank Nepal",
+   "outlets": [
+    "OnlineKhabar English News",
+    "Onlinekhabar English"
+   ],
+   "published_npt": "2026-12-11T12:58:30+05:45",
+   "url": "https://english.onlinekhabar.com/budhi-aama-organic-agro-secures-rs-6-million-investment-from-shark-tank-nepal.html",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 5,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-a6c57766b9975999d12f8a4bfd0fb24c737828571ca8079ca2514e66b9d616cc"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-a6c57766b9975999d12f8a4bfd0fb24c737828571ca8079ca2514e66b9d616cc"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "Budhi Aama Organic Agro secures Rs 6 million investment from Shark Tank Nepal"
+   ],
+   "words_per_beat": 41,
+   "source": "Kathmandu, December 11 Budhi Aama Organic Agro, Tourism and Research Pvt Ltd, an organic agricultural producer, has secured Rs 6 million in investment from the second season of Shark Tank Nepal. During Thursday’s episode, the company’s founders, brothers Ramesh Adhikari and Hariram Adhikari, presented their business proposal to the investors, known as sharks. They initially sought an investment of Rs 5 million in exchange for a 10 per cent stake, valuing the company at Rs 50 million. Sharks Cabinet Shrestha and Hemraj Dhakal expressed interest in the company’s business model and brand potential. They offered Rs 6 million for the same 10 per cent equity stake, Rs 1 million more than the founders had requested. The founders accepted the offer, valuing the company at Rs 60 million. The brothers established the company in 2024 in their grandmother’s name. They produce organic agricultural products, including avocados, oranges, sweet oranges, bananas and coffee, alongside dairy farming. Operating on 150 ropanis of ancestral land, the company generated Rs 3.6 million in revenue in fiscal year 2023/24 and Rs 7 million in 2024/25. It has invested Rs 60 million so far and currently operates stores in Kathmandu’s Raniban and Sitapaila. The founders plan to use the new investment for marketing, packaging and expanding their retail network to 10 stores. Shark Tank Nepal Season 2 airs every Wednesday and Thursday at 8 pm on Himalaya Television HD and is also available on the show’s official YouTube channel. The programme features entrepreneurs pitching their business ideas to prominent investors, who assess their potential and offer investments in exchange for equity or as loans.",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-nat-1",
+   "segment": "sports",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "आर्मी र पुलिस पुरुष भलिबलको फाइनलमा",
+   "outlets": [
+    "Bizmandu",
+    "HamroKhelkud"
+   ],
+   "published_npt": "2026-12-11T13:21:19+05:45",
+   "url": "https://www.hamrokhelkud.com/detail/175746",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 5,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-be6ad6256b49f208584db8ef8e07a98b3a83ec1a747c64d4c4fab786469264e5"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-be6ad6256b49f208584db8ef8e07a98b3a83ec1a747c64d4c4fab786469264e5"
+    ]
+   ],
+   "cue": "bed_sports",
+   "related": [
+    "पुरुष भलिबलको फाइनलमा आर्मी र नेपाल पुलिस भिड्ने, बाहिरिए कोशी र गण्डकी"
+   ],
+   "words_per_beat": 41,
+   "source": "आर्मी र पुलिस पुरुष भलिबलको फाइनलमा सुर्खेत (हाम्रो खेलकुद) - दुई विभागीय टोली त्रिभुवन आर्मी क्लब र नेपाल पुलिस क्लब दसौं राष्ट्रिय खेलकुदको पुरूष भलिबलको उपाधिका लागि भिड्ने भएका छन्। कर्णाली रङ्गशाला परिसरमा रहेको कभर्ड हलमा भएको सेमिफाइनलमा आर्मीले कोशी प्रदेशलाई सोझो सेटमा हरायो। पहिलो सेट सहजै २५-१४ ले जितेको आर्मीलाई दोस्रो सेटमा कोशीले केहि चुनौती दियो। तर २६-२४ ले दोस्रो सेट जितेर आर्मीले २-० को अग्रता बनायो। कोशी तेस्रो सेटमा पनि खेलमा फर्कन सकेन। यसपछि तेस्रो सेट पनि २५-२२ ले जित्दै आर्मीले फाइनलमा स्थान सुरक्षित गर्यो। अर्को सेमिफाइनल भने निकै प्रतिस्पर्धात्मक बन्यो। जहाँ पुलिसले गण्डकी प्रदेशलाई ३-२ ले माथ दिंदै अन्तिम दुईको यात्रा तय गर्यो। पुलिसले सुरूवात उत्कृष्ट गर्यो। पहिलो सेट २५-२० र दोस्रो सेट २५-१८ ले जित्दै पुलिसले २-० को अग्रता बनायो। त्यसपछि गण्डकीले कमब्याक गर्यो। तेस्रो सेट २५-१७ र चौथो सेट २५-१८ ले जित्दै खेललाई २-२ को बराबरीमा पुर्यायो खेलको निर्णय पाँचौं सेटबाट भयो। पाँचौं सेट पुलिसले १५-११ ले जित्दै कठिन जित निकाल्यो। पुलिस र आर्मीबीचको फाइनल खेल कर्णाली रङ्गशालामा हुनेछ।",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-int-1",
+   "segment": "political",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+   "outlets": [
+    "BBC Business",
+    "BBC News Asia",
+    "BBC News World"
+   ],
+   "published_npt": "2026-12-11T08:27:20+05:45",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 3,
+   "news_value": 4,
+   "focus": true,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-78aed1dba5ecc1a8a944743b7e6e49ebab9d91285663e2052f8b538cba06ad9f"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-78aed1dba5ecc1a8a944743b7e6e49ebab9d91285663e2052f8b538cba06ad9f"
+    ],
+    [
+     "DATA_CARD",
+     null
+    ]
+   ],
+   "cue": "bed_urgent",
+   "related": [
+    "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    "Huang says Nvidia will overhaul chip sales model amid smuggling concerns"
+   ],
+   "words_per_beat": 41,
+   "source": "- Published Nvidia plans to overhaul how it supplies AI systems to overseas markets, retaining ownership and monitoring where its chips are used, chief executive Jensen Huang has told US lawmakers. \"We are making a significant change in how we do business, to stop diversion and better protect our national security,\" Huang told the House Intelligence Committee on Thursday in prepared remarks before the closed-door classified hearing. The statement came just days after he admitted in a public hearing that the firm's AI chips were smuggled into China, fuelling concerns over national security. In his prepared opening remarks, Huang also apologised for his affair with a woman suspected of being a Chinese spy, and for leaving his devices unmonitored with her in China. China has denied allegations that the woman was a spy. Huang had stepped down from his job as CEO when his affairs came to light, but was reinstated to the top job just 11 days after leaving. Appearing for his third congressional grilling in little more than a week, Huang pledged to ensure Nvidia \"does not do business with bad actors\" and shared his plans to reduce Beijing's access to his company's chips. \"Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it,\" Huang told members of the House Select Committee on Intelligence. He answered questions from lawmakers for several hours behind closed doors before leaving Capitol Hill. After the hearing, lawmakers on both sides of the political aisle did not appear reassured by Huang's testimony. Republican Congressman Pat Fallon told reporters that he was questioning whether there was \"criminal activity or just incredible negligence.\" He added, \"There are days in this job where you get sick to your stomach, and this was one of those days.\" Democratic congressman Ami Bera, who also sat in for Huang's hearing, told the BBC he believes the testimony \"raises more questions than answers\". He added that Huang will be back on Capitol Hill for more testimony. \"I think you will [see] others from Nvidia coming in, because we do have to get to the bottom of what was compromised, how was it compromised, and how do we make sure this doesn't happen again,\" Bera said. Nvidia is at the centre of the AI revolution, with its microchips used to power the technology. The US government has barred the sale of the firm's most advanced chips to entities in China, but Nvidia does sell its chips to legitimate customers, who in some cases appear to have sold them on. The overhaul plans shared by Huang are designed to address concerns that Nvidia chips have been redirected to China through intermediary companies. \"Recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China,\" Huang said in the statement. \"The supply chain for chips and computers is vast and complex. That complexity explains how diversion happens. It does not excuse it.\" Nvidia will also in future share intelligence with the US government \"to detect unauthorised end use\", he told lawmakers. US authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South East Asia, since 2024 over suspicions it had helped to ship Nvidia's advanced chips to China. He previously said Nvidia employees had carried out site visits in Malaysia, where Megaspeed had data centre operations, and had found no evidence of chips being rerouted. Nevertheless reports have suggested, and Huang has conceded, that Nvidia chips have made their way to China. In addition to his comments about chips, Huang also apologised for what he described as his \"poor judgement\" in taking electronic devices to China in a potential security breach. \"I did not protect them the way the leader of a company like NVIDIA must,\" the tech billionaire said of his electronic devices. \"I have seen no evidence that they were compromised, but that is not the standard.\" \"The standard is that it should never have been a question. I should have been more careful,\" he went on to say. It is the first time Huang has apologised for the potential security breach that came to light last week when he was on Capitol Hill publicly testifying about chip smuggling and his extramarital affairs. Congressional scrutiny of the Nvidia scandal is set to intesify in the coming weeks. Next week, Commerce Secretary Howard Lutnick, whose handling of Nvidia e",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-3",
+   "segment": "political",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Shahi announces bid for RPP chair, Lingden urges him to be patient",
+   "outlets": [
+    "Onlinekhabar English"
+   ],
+   "published_npt": "2026-12-11T13:56:47+05:45",
+   "url": "https://english.onlinekhabar.com/shahi-bid-rpp-chair-lingden.html",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-5fe9d734fd1954779b330a46b702e06d26343f8eb0650ef841bbe775187373c5"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-5fe9d734fd1954779b330a46b702e06d26343f8eb0650ef841bbe775187373c5"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "Kathmandu, December 11 Rastriya Prajatantra Party (RPP) spokesperson and parliamentary party leader Gyanendra Shahi has announced his intention to contest for the party chairperson’s position at its upcoming general convention, prompting incumbent chair Rajendra Lingden to advise him to be patient. Shahi met Lingden and informed him of his plan to run for the top post. He also presented his candidacy during a meeting of the party’s Executive Committee on Friday, seeking support from Lingden and former party chairpersons. During the meeting, Shahi urged Lingden to take on a broader, guardian-like role by establishing a Supreme Council to provide overall leadership and guidance to the party. Arguing that the RPP needs generational transition, organisational transformation and ideological revival, Shahi said the party should combine the experience of its existing leadership with the energy of the younger generation to give it new direction and momentum. Lingden, however, advised Shahi to move forward patiently and without wavering. Responding to repeated questions from journalists about Shahi’s candidacy at a press conference, Lingden said he regarded Shahi in a guardian-like capacity. “I consider Gyanendra ji as someone under my care. My suggestion to him is that he should move forward patiently and steadily, without losing his resolve,” Lingden said. Lingden also described Shahi as someone he had been grooming as a potential successor and urged him not to rush into the leadership contest. The RPP’s eighth general convention is scheduled to take place at Khula Manch in Kathmandu from December 12 to 14. Lingden said the party would try to reach a consensus on leadership positions wherever possible, although all qualified members would be free to contest. “When it comes to selecting leadership at the general convention, everyone who meets the qualifications can become a candidate,” he said. Asked whether he would seek another term as chairperson, Lingden said the decision would rest with the convention representatives. “I have not said that I must be made chairperson, nor have I asked anyone to vote for me,” he said with a smile, adding that delegates should use their own judgement when choosing the party’s leadership. Lingden also defended his record of promoting generational inclusion within the party. He said his leadership had brought together members ranging from 87-year-old Pashupati Shamsher Rana to former Miss Nepal Ashma KC. He added that the party had ensured the participation of people under 40 in leadership positions and that more than 60 per cent of participants at the upcoming convention would be young people. “The party is becoming youth-friendly,” Lingden said.",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-4",
+   "segment": "political",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Prime Minister Shah consults with EC office-bearers",
+   "outlets": [
+    "The Rising Nepal"
+   ],
+   "published_npt": "2026-12-11T13:55:20+05:45",
+   "url": "https://risingnepaldaily.com/news/89646",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-c4b8b9ff3cfa17d3bdd7896a050db36c4c67e84be883d991343cb4f6540d4658"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-c4b8b9ff3cfa17d3bdd7896a050db36c4c67e84be883d991343cb4f6540d4658"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "Kathmandu, Dec 11: Prime Minister Balendra Shah held discussion with office-bearers of the Election Commission about the local-level election. Prime Minister Shah discussed with EC bearers at the Office of the Prime Minister and Council of Ministers in Singha Durbar today, said Dipa Dahal, press and research expert to Prime Minister Shah. On the occasion, Prime Minister Shah shared that the government was committed to provide necessary resources to the EC in order to hold the local-level election on the slated time. He mentioned that the government would announce the local-level election date soon. The Prime Minister also enquired about activities carrying out by the EC to make election technology-friendly.(RSS)",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-5",
+   "segment": "political",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "गेटा विश्वविद्यालयमाथि राजनीतिक नगर्न सरकारसँग महरको आग्रह",
+   "outlets": [
+    "Onlinekhabar"
+   ],
+   "published_npt": "2026-12-11T13:53:38+05:45",
+   "url": "https://www.onlinekhabar.com/2026/12/2075122/mahar-urges-government-not-to-politicize-geta-university",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-94ead798134f5a6b109a9fb5fdd516b07a4140804bb893cd6276877efe59909a"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-94ead798134f5a6b109a9fb5fdd516b07a4140804bb893cd6276877efe59909a"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "News Summary Generated by OK AI. Editorially reviewed. - नेपाली कांग्रेसका नेता नैनसिंह महरले गेटास्थित शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालयको अस्तित्व, संरचना र सिटमा प्रतिकूल असर पर्ने निर्णय नगर्न सरकारसँग माग गरेका छन्। - उनले विश्वविद्यालयलाई अन्यत्र सार्ने, सिट खारेज गर्ने वा शैक्षिक कार्यक्रम अन्योलमा पार्ने गतिविधिविरुद्ध सशक्त प्रतिवाद गर्ने बताए। - महरले राजनीतिक स्वार्थ, अपारदर्शी सम्झौता र पर्दापछाडिको चलखेल स्वीकार्य नहुने भन्दै सरकारलाई चोरबाटोबाट हस्तक्षेप नगर्न सचेत गराए। २५ मंसिर, काठमाडौं । नेपाली कांग्रेसका नेता नैनसिंह महरले कैलालीको गेटास्थित शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालयको अस्तित्व, संरचना, निर्धारित सिट र भविष्यमा प्रतिकूल असर पर्ने गरी कुनै पनि निर्णय नगर्न सरकारसँग माग गरेका छन् । दशकौँको संघर्ष, त्याग र बलिदानबाट स्थापित सुदूरपश्चिमको गौरवमाथि राजनीतिक स्वार्थ, अपारदर्शी सम्झौता र पर्दापछाडिको चलखेल स्वीकार्य नहुने उनले बताए । नेता महरले समाजिक सञ्जालमा आफ्नो धारणा राख्दै विश्वविद्यालयलाई कमजोर बनाउने वा यसको उद्देश्यविपरीत सञ्चालन गर्ने कुनै पनि प्रयासको सशक्त प्रतिवाद गरिने बताए । गेटा विश्वविद्यालयलाई अन्यत्र सार्ने, यसको निर्धारित सिट खारेज गर्ने वा शैक्षिक कार्यक्रमलाई अन्योलमा पार्ने गरी भइरहेका गतिविधि तथा सार्वजनिक भएका समाचारप्रति गम्भीर ध्यानाकर्षण भएको उल्लेख गर्दै उनले सरकारलाई कुनै पनि चोरबाटोबाट हस्तक्षेप नगर्न सचेत गराए । प्रतिक्रिया 4",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-int-4",
+   "segment": "political",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+   "outlets": [
+    "BBC News Asia",
+    "BBC News World"
+   ],
+   "published_npt": "2026-12-11T10:02:38+05:45",
+   "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-2564215c935bffa6d61a13a1ecb824c6c17407891b5144d01c4e69477170c767"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-2564215c935bffa6d61a13a1ecb824c6c17407891b5144d01c4e69477170c767"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "Cyclone lashes Maldives after triggering floods in Sri Lanka"
+   ],
+   "words_per_beat": 41,
+   "source": "- Published A cyclone has hit the Maldives on Friday, as the tiny Indian Ocean nation known for luxury tourism declared a state of national disaster. Cyclone Kaani made landfall south of the capital Male, carrying maximum sustained winds of 65-75mph (105-121km/h) with 80mph gusts, the state weather agency said. Maldivian President Mohamed Muizzu warned of \"significant risks\" to life and property as he placed the country under a state of national disaster on Thursday. People have been advised to stay indoors as 4,000 others have been moved to temporary shelters. The tourism ministry ordered hotels and tour operators to suspend water activities such as diving and snorkeling. Just days earlier, Kaani brought torrential rains to Sri Lanka, unleashing floods and landslides that forced hundreds to evacuate. It is one of two cyclones currently swirling over the Indian Ocean, a rare occurence that has fascinated meteorologists and storm watchers. Kaani and Cyclone Bertrand are located on opposite sides of the equator. No cyclone has ever been observed crossing the equator, but Kaani had come close to doing so. Kaani is expected to weaken through Friday as it moves west through the Maldives, though authorities warn that strong winds and rains are expected to continue. The Maldives, made up of around 1,200 low-lying coral islands, is popular among tourists and divers for its pristine beaches, clear waters and marine wildlife. Earlier this week, authorities said they would shut the only bridge linking Maldives' airport to Malé, its capital, if wind speeds exceed 40mph. In Malé, city council workers distributed sandbags to residents people to protect their coastal homes from flooding. On Wednesday, the government asked civil servants to work from home to ensure their safety during the storm, but revoked that order one day later, citing the need to keep public services running to help the public manage the disaster.",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-3",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "प्रविधिमैत्री शिक्षा विस्तारमा पूर्वाधार लगानी र तीनै तहको नीतिमा एकरूपता आवश्यक छ : प्राध्यापक लुइँटेल",
+   "outlets": [
+    "Ratopati"
+   ],
+   "published_npt": "2026-12-11T13:57:15+05:45",
+   "url": "https://www.ratopati.com/story/611061/infrastructure-investment-and-consistency-in-policies-at-all-three-levels-are-necessary-to-expand-technology-friendly-education-professor-luintel",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-0f0fa5f9b8bcb25034716d9d1a2d7cda10fd0c6bf5f782eb790022efd760bcca"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-0f0fa5f9b8bcb25034716d9d1a2d7cda10fd0c6bf5f782eb790022efd760bcca"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "प्रविधिमैत्री शिक्षा विस्तारमा पूर्वाधार लगानी र तीनै तहको नीतिमा एकरूपता आवश्यक छ : प्राध्यापक लुइँटेल सारांश - काठमाडौँ विश्वविद्यालयका प्राध्यापक डा. बालचन्द्र लुइँटेलले शिक्षा क्षेत्रमा प्रविधिको विस्तारका लागि पूर्वाधारमा लगानी र तीनै तहका सरकारबिच शिक्षा नीतिमा एकरूपता आवश्यक रहेको बताएका छन् । - उनले नेपालको भौगोलिक जटिलता, पूर्वाधारको अभाव र तीनै तहका सरकारका फरक–फरक नीतिका कारण शिक्षा क्षेत्रमा चुनौती थपिएको बताए । - उनले प्रविधिमैत्री शिक्षाको विस्तारका लागि पूर्वाधारमा लगानी गर्नुपर्ने, नीति नियम स्पष्ट र एकरूपी बनाउनुपर्ने र अपांगता भएका विद्यार्थीका लागि स्थानीय सामग्रीको उपयोग गरी शिक्षण विधि अपनाउनुपर्नेमा जोड दिए । काठमाडौँ । काठमाडौँ विश्वविद्यालयका प्राध्यापक डा. बालचन्द्र लुइँटेलले शिक्षा क्षेत्रमा प्रविधिको विस्तारका लागि पूर्वाधारमा लगानीसँगै तीनै तहका सरकारबिच शिक्षा नीतिमा एकरूपता आवश्यक रहेको बताएका छन् । शुक्रबार शिक्षा पत्रकार समूहले काठमाडौँमा आयोजना गरेको ‘प्रविधिमैत्री शिक्षा र समावेशिता’ विषयक अन्तरक्रियामा बोल्दै उनले यस्तो बताएका हुन् । नेपालको भौगोलिक जटिलता, पूर्वाधारको अभाव र तीनै तहका सरकारका फरक–फरक नीतिका कारण शिक्षा क्षेत्रमा चुनौती थपिएको उनले बताए । प्रविधिमैत्री शिक्षाको विस्तारका लागि संघीयताको विरोध गर्नुभन्दा शिक्षा क्षेत्रका नीति तथा नियम स्पष्ट र एकरूप बनाउनुपर्नेमा उनको जोड छ । पाठ्यक्रमको प्रभावकारी अनुगमन हुन नसक्दा नेपालको शिक्षा क्षेत्र गुणस्तरीय हुन नसकेको पनि उनले बताए । प्रविधिमैत्री शिक्षामा समावेशितालाई पनि उत्तिकै प्राथमिकता दिनुपर्ने उल्लेख गर्दै उनले विभिन्न प्रकारका अपांगता भएका विद्यार्थीलाई एउटै प्रविधिबाट अध्यापन गराउन सम्भव नहुने र विद्यार्थीको आवश्यकता र अवस्थाअनुसार स्थानीय सामग्रीको उपयोग गरी शिक्षण विधि अपनाउनुपर्ने बताए । उनले भने, ‘प्रविधिमैत्री शिक्षाको विस्तार र विकासका लागि पूर्वाधार क्षेत्रमा लगानी गर्नुपर्ने आवश्यकता रहेको छ । नेपालको भौगोलिक जटिलताको कारणले गर्दा पनि केही समस्या रहेका छन् । हाम्रो नेपालमा रहेको तीन तहको सरकारले आ–आफ्नै नीतिको कारण पनि शिक्षा क्षेत्र जटिल हुँदै गएको छ । संघीयताको विरोध चाहिँ कसैले नगरौँ । तर धेरै नीति नियम स्पष्ट र एकरूपी बनाइएन भने प्रविधिमैत्री शिक्षाको विस्तारका लागि समस्या हुन सक्छ ।’ उनले थपे, ‘नेपालको पाठ्यक्रमको अनुगमन पनि न सरकारले गरेको न अरू कुनै सरोकारवाला निकायले, यदि कसैले आन्दोलन गर्ने भने सरकारले नै ढुङ्गा टेक्नुपर्ने स्थिति छ । प्रविधिको कुरा गर्दा समावेशिताको कुरा पनि हेर्नुपर्ने हुन्छ । विभिन्न वर्गका अपांगता भएका विद्यार्थीलाई एउटै प्रविधिले अध्यापन गर्न सकिँदैन । त्यसकारण स्थानीय सामग्रीको उपयोग गरेर पनि शिक्षण विधि अपनाउनुपर्ने छ ।’ शिक्षा क्षेत्रमा क्रियाशील पत्रकारहरूको संस्था शिक्षा पत्रकार समूहका अध्यक्ष जनक नेपालले प्रविधिको बढ्दो विस्तारलाई शिक्षा क्षेत्रमा कसरी उपयोग गर्न सकिन्छ भन्ने विषयमा सबै पक्ष गम्भीर हुनुपर्ने आवश्यकता रहेको बताए । नेपालको शिक्षा प्रणालीमा अभ्यासमा रहेको शिक्षण सिकाइ प्रक्रियाको समीक्षा गर्नुपर्नेमा पनि उनले जोड दिए । उनले भने, ‘प्रविधिको विस्तार र बढ्दो प्रयोगले हामी शिक्षा क्षेत्रमा तथा बालबालिकाको क्षेत्रमा कसरी उपयोग गर्न सक्छौँ भन्ने कुरामा अब सबै पक्ष गम्भीर हुन जरुरी छ । नेपालको शिक्षा प्रणालीमा हामीले अपनाएको अभ्यास कति उपयोगी छन् भन्ने कुरामा नै छलफल केन्द्रित हुनुपर्छ । अहिलेको शिक्षाको वास्तविक अवस्था र समावेशिताको कुरामा के प्रयोग भइरहेको छ र आजको नेपालको वास्तविक चित्र के हो ? गहिरोसँग छलफल गर्न आवश्यक छ ।’ नेपालको भौगोलिक अवस्था र उपलब्ध स्रोतको अधिकतम उपयोग गर्नुपर्नेमा पनि अध्यक्ष नेपालले जोड दिए ।",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-4",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "नेपाललाई अब चाहिन्छ बौद्धिक रेमिट्यान्स",
+   "outlets": [
+    "Onlinekhabar"
+   ],
+   "published_npt": "2026-12-11T13:43:34+05:45",
+   "url": "https://www.onlinekhabar.com/2026/12/2075035/nepal-now-needs-intellectual-remittances",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-0ee55dca7bf34b0dac30c5552295b2b15d4b438709a1c31add380f5184f67487"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-0ee55dca7bf34b0dac30c5552295b2b15d4b438709a1c31add380f5184f67487"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "News Summary Generated by OK AI. Editorially reviewed. - लेखमा विदेशमा पढ्न र काम गर्न जाने नेपालीले कमाएको धनसँगै ज्ञान, सीप र कार्यसंस्कृति नेपालमा भित्र्याउनुपर्ने बौद्धिक रेमिट्यान्सको आवश्यकता औँल्याइएको छ। - लेखले नेपालमै वा विदेशमा पढ्ने निर्णय गर्दा खर्च, अवसर, अनुसन्धान र अनुभवलाई आधार बनाउनुपर्ने र विदेश जाँदैमा जीवन बन्ने वा नेपाल बस्दैमा बिग्रिने नहुने बताएको छ। - लेखमा १९ वर्षीय नेपाली युवा आदित्य सुवेदी फोर्ब्सको ‘३० अन्डर ३०’ सूचीमा परेको र उनको कम्पनी आर्किटेक्ट ल्याब्सले २ करोड ४० लाख अमेरिकी डलर लगानी जुटाएको उल्लेख छ। छोरा–छोरीले बाह्र कक्षा सकेपछि के पढाउनेभन्दा पनि कहाँ पढाउने भन्ने विषयले आजभोलि नेपाली परिवारमा बढी चर्चा पाउन थालेको छ। नेपालमै पढाउने कि विदेश पठाउने, विदेश पठाउने हो भने कुन देश पठाउने? कतिपय अभिभावक त छोराछोरीले के पढ्ने भन्ने टुङ्गो नलगाउँदै कुन देश पठाउने भन्ने टुङ्गोमा पुगिसकेका हुन्छन्। स्नातक तह पूरा गरेकाहरू स्नातकोत्तर अध्ययनका लागि विदेश जाने सोचमा हुन्छन्। स्नातकोत्तर सकेकाहरू पनि थप अध्ययन, अनुसन्धान वा विद्यावारिधि(पीएचडी) का लागि विदेशमा अवसर खोजिरहेका हुन्छन्। अन्तर्राष्ट्रिय शिक्षाको क्षेत्रमा लामो समयदेखि काम गर्दै गर्दा विभिन्न तहको अध्ययनका लागि विदेश जान चाहने थुप्रै विद्यार्थी तथा अभिभावकसँग भेट भएको छ। उनीहरूका आकांक्षा र योजनाहरू सुन्दै गर्दा कहिलेकाहीँ आफैंलाई प्रश्न गर्न मन लाग्छ – आखिर हामी शिक्षा केका लागि हासिल गर्दैछौं ? शिक्षाको गुणस्तर र आर्जित ज्ञानको उपयोगितासँग हाम्रो सरोकार बढी छ कि शिक्षा हासिल गर्ने मुलुकसँग ? विदेशको सपना कसले देखायो ? हाम्रा राजनीतिक नेताहरूले नेपाललाई कहिले सिंगापुरजस्तो बनाउने सपना देखाए, कहिले स्विट्जरल्यान्डजस्तो। चियागफमै हामी आफैं पनि प्रायः जापानको जस्तो प्रविधि, युरोपको जस्तो जीवनस्तर र अमेरिकाको जस्तो अवसर नेपालमै हुनुपर्ने चर्चा गर्छौं। प्रधानमन्त्री बालेन्द्र शाहदेखि अर्थमन्त्री डा. स्वर्णिम वाग्ले, परराष्ट्रमन्त्री शिशिर खनाललगायत राज्य सञ्चालनको जिम्मेवारीमा रहेका थुप्रै व्यक्तिले विदेशमा उच्च शिक्षा हासिल गरेका छन्। मन्त्रिपरिषद्का सदस्यहरूको शैक्षिक पृष्ठभूमि केलाउँदा झन्डै आधा सदस्यले कुनै न कुनै तहमा विदेशमा अध्ययन गरेको पाइन्छ । प्रशासनिक नेतृत्वमा रहेका थुप्रै वरिष्ठ कर्मचारीले पनि आफ्नो सेवाकालको कुनै न कुनै चरणमा विदेशमा अध्ययन वा तालिम लिएका छन्। विदेशमा आर्जित ज्ञान र अनुभवलाई स्वदेशमा उपयोग गर्ने अभ्यास हाम्रो राज्य सञ्चालनमै पनि छ। यसलाई सकारात्मक रूपमा लिनुपर्छ। हामी आफैंले वर्षौंदेखि गुणस्तरीय जीवन र समृद्धिको अवसरको उदाहरण विदेशमा देखाइरहँदा नयाँ पुस्ताले आफ्नो भविष्य पनि विदेशमै देख्नु अस्वाभाविक होइन। विदेशको समृद्धिको कथा सुनाउँदै हुर्काएको पुस्ताले अस्ट्रेलिया पुग्ने सपना देख्यो भनेर हामीले किन गुनासो गर्ने ? बरु अब हामीले सुनाउने कथा बदल्नुपर्छ। शिक्षा देशमा कि विदेशमा ? नेपालमै पढ्नुका थुप्रै फाइदा छन्। तुलनात्मक रूपमा कम खर्चमा परिवारसँगै बसेर उच्च शिक्षा हासिल गर्न सकिन्छ। त्यहाँको समाज, रोजगारी र व्यावसायिक परिवेशसँग परिचित हुँदै आफ्नो भविष्यको आधार तयार गर्न सकिन्छ। नेपालमै पढेर संसारका प्रतिष्ठित संस्थाहरूमा आफ्नो क्षमता प्रदर्शन गर्ने नेपालीको संख्या पनि सानो छैन। विदेशमा पढ्नुका आफ्नै फाइदा छन्। कतिपय विषयमा अध्ययन, अनुसन्धान र प्रयोगात्मक अभ्यासका लागि नेपालमा भन्दा राम्रा अवसर पाइन्छन्। फरक समाजमा घुलमिल हुन, नयाँ प्रविधि र कार्यसंस्कृति बुझ्न पाइन्छ। अधिकांश लोकप्रिय शैक्षिक गन्तव्यमा पढाइसँगै पार्ट टाइम काम गर्न पाइने सुविधा पनि विद्यार्थीका लागि ठूलो आकर्षण हो। यसबाट आफ्नो खर्च धान्न केही सहज हुनुका साथै कामको अनुभव पनि हासिल हुन्छ। तर ठूलो आर्थिक लगानी, परिवारबाट टाढिनुपर्ने अवस्था र पढाइ तथा कामबीच सन्तुलन मिलाउनुपर्ने चुनौती पनि सँगसँगै जोडिएर आउँछन्। विदेश जाँदैमा जीवन बन्छ भन्ने छैन। नेपाल बस्दैमा जीवन बिग्रन्छ भन्ने पनि छैन। महत्वपूर्ण प्रश्न त पढिसकेपछि त्यो शिक्षाको उपयोग कसरी गर्ने भन्ने हो। प्रतिभालाई अवसर चाहिन्छ भर्खरै १९ वर्षिय नेपाली युवा आदित्य सुवेदी फोर्ब्सको ‘३० अन्डर ३०’ सूचीमा परे। एआईको प्रयोगबाट कम्प्युटर चिप डिजाइन गर्ने प्रविधि विकासमा लागेका उनको कम्पनी आर्किटेक्ट ल्याब्सले २ करोड ४० लाख अमेरिकी डलर प्रारम्भिक लगानी जुटाएको छ। गुगलका पूर्व प्रमुख वैज्ञानिक जेफ डिन, ओपनएआई र एनभिडियाका केही उच्च अधिकारी तथा अन्य प्रतिष्ठित कम्पनीहरू उनका लगानीकर्ता छन्। उनी नेपाली नभएका भए सायद हामीमध्ये धेरैलाई उनको नामसमेत थाहा हुने थिएन। आज हामी उनको उपलब्धिमा गर्व गरिरहेका छौं। तर उनी नेपालमै बसिरहेका भए के उनले त्यही स्तरको अवसर, अनुसन्धानको वातावरण र लगानीकर्तासम्मको पहुँच पाउँथे होला? प्रतिभा भएर मात्रै पुग्दैन, प्रतिभा फस्टाउने वातावरण पनि चाहिन्छ। भोलि आदित्यको कम्पनी सफल भयो भने उनकै पहलमा नेपालमा डेटा सेन्टर, एआई अनुसन्धान केन्द्रलगायत सम्भावनायुक्त परियोजनामा अन्तर्राष्ट्रिय लगानी भित्र्याउन सकिन्छ। ती लगानीकर्तासम्म हामी सीधै पुग्न नसकौंला, तर आदित्यमार्फत पुग्न सक्छौं। यसरी नै सम्भावनाका नयाँ ढोका खुल्ने हुन्। तर ती ढोकाबाट प्रवेश गर्ने तयारी भने हामीसँग हुनु ",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-nat-5",
+   "segment": "economical",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "अर्थमन्त्री वाग्लेले गरे पोखरामा कर्मचारी सञ्चय कोष भवनको उद्घाटन",
+   "outlets": [
+    "Onlinekhabar"
+   ],
+   "published_npt": "2026-12-11T13:38:49+05:45",
+   "url": "https://www.onlinekhabar.com/2026/12/2075104/finance-minister-wagle-inaugurates-employees-provident-fund-building-in-pokhara",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-7330bae39b552586d20a54840dc274822b82f55f4cd8aa2f6f078df0b1b36c5f"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-7330bae39b552586d20a54840dc274822b82f55f4cd8aa2f6f078df0b1b36c5f"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "News Summary Generated by OK AI. Editorially reviewed. - अर्थमन्त्री डा. स्वर्णिम वाग्लेले पोखरास्थित कर्मचारी सञ्चय कोषको नवनिर्मित भवन उद्घाटन गरेका छन्। - पोखरा आएका वाग्ले निर्धारित समयभन्दा करिब तीन घण्टा ढिलो दिउँसो साढे १ बजे उद्घाटनस्थल पुगेका थिए। - भवन उद्घाटनपछि वाग्लेले पोखराका उद्योगी र व्यवसायीसँग औद्योगिक तथा व्यावसायिक क्षेत्रका समस्या र आर्थिक विकासबारे छलफल गर्ने कार्यक्रम छ। २५ मंसिर, पोखरा । अर्थमन्त्री डा. स्वर्णिम वाग्लेले पोखरास्थित कर्मचारी सञ्चय कोषको नवनिर्मित भवन उद्घाटन गरेका छन्। शुक्रबार बिहान पोखरा आइपुगेका अर्थमन्त्री वाग्ले निर्धारित समयभन्दा करिब तीन घण्टा ढिलो गरी दिउँसो साढे १ बजे उद्घाटनस्थल पुगेका थिए । उनको आगमनलाई लक्षित गरी बिहानैदेखि भवन उद्घाटनको तयारी गरिएको थियो। बिहीबार मात्रै पूर्वाधार लगानी सम्मेलन सम्पन्न भएपछि अर्थमन्त्री वाग्ले आज पोखरा आएका हुन् । भवन उद्घाटनपछि अर्थमन्त्री वाग्लेले पोखराका उद्योगी तथा व्यवसायीसँग अन्तरक्रिया गर्ने कार्यक्रमसमेत रहेको छ । उक्त अन्तर्क्रियामा पोखराको औद्योगिक तथा व्यावसायिक क्षेत्रका समस्या, चुनौती र आर्थिक विकासका विषयमा छलफल हुने कार्यसूची छ। प्रतिक्रिया 4",
+   "single_beat": false
+  },
+  {
+   "story_id": "fin-nat-5",
+   "segment": "financial",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "३० अर्बको ‘एनआरबी बन्ड’ जारी गर्दै राष्ट्र बैंक",
+   "outlets": [
+    "Onlinekhabar"
+   ],
+   "published_npt": "2026-12-11T13:42:24+05:45",
+   "url": "https://www.onlinekhabar.com/2026/12/2075113/nepal-rastra-bank-is-issuing-nrb-bond-worth-30-billion",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-558beebbcef49394c0ad631d4648766c7b87e7018758b4e8e1bb8056e17fe00c"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-558beebbcef49394c0ad631d4648766c7b87e7018758b4e8e1bb8056e17fe00c"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "News Summary Generated by OK AI. Editorially reviewed. - नेपाल राष्ट्र बैंकले वित्तीय प्रणालीको अधिक तरलता खिच्न शुक्रबार ३० अर्बको ‘नेपाल राष्ट्र बैंक ऋणपत्र २०८४ ‘ढ’’ जारी गरेको छ । - केन्द्रीय बैंकले बुधबार ४० अर्बको बन्ड जारी गरेपछि पनि तरलता व्यवस्थापन नभएर फेरि एक वर्षे अधिक बन्ड जारी गरेको हो । - यो ऋणपत्र २०८४ मंसिर २५ मा परिपक्व हुनेछ, ब्याज अर्धवार्षिक हुनेछ र ‘क’, ‘ख’ र ‘ग’ वर्गका बैंक तथा वित्तीय संस्थाले मात्र खरिद गर्न पाउनेछन् । २५ मंसिर, काठमाडौं । नेपाल राष्ट्र बैंकले शुक्रबार ३० अर्बको ‘नेपाल राष्ट्र बैंक ऋणपत्र २०८४ ‘ढ’ जारी गरेको छ । वित्तीय प्रणालीमा अधिक तरलता झनै बढेपछि खिच्नका लागि बन्ड जारी गरेको हो । केन्द्रीय बैंकले विगतमा पनि दीर्घकालीन अवधिका लागि तरलता खिच्न एनआरबी बन्डको प्रयोग गर्दै आएको छ । वित्तीय प्रणालीको तरलता खिच्न केन्द्रीय बैंकले बुधबार ४० अर्बको बन्ड जारी गरेको थियो । त्यसले पनि अधिक तरलता व्यवस्थापन नभएपछि शुक्रबार पुन: ३० अर्बको एक वर्षे अधिक बन्ड जारी गरेको हो । यसअघि विभिन्न समयमा केन्द्रीय बैंकले यस्तो ऋणपत्र मार्फत कुल ५ खर्ब ७० अर्ब रुपैयाँ खिचिसकेको छ । शुक्रबारको बन्डमा पनि ब्याजदर बोलकबोल मार्फत निर्धारण हुनेछ । उक्त ऋणपत्र २०८४ मंसिर २५ मा परिपक्व हुने र ब्याज भुक्तानी अर्धवार्षिक हुने केन्द्रीय बैंकले जनाएको छ । बोलकबोलमा राष्ट्र बैंकबाट इजाजतपत्र प्राप्त ‘क’, ‘ख’ र ‘ग’ वर्गका बैंक तथा वित्तीय संस्थाले मात्र यो ऋणपत्र खरिद गर्न पाउनेछन् । यो ऋणपत्रलाई राष्ट्र बैंक तथा अन्य बैंकमा धितोका रूपमा समेत प्रयोग गर्न सकिने व्यवस्था गरिएको छ । प्रतिक्रिया 4",
+   "single_beat": false
+  },
+  {
+   "story_id": "fin-int-1",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
+   "outlets": [
+    "Investing.com stock market news",
+    "Reuters"
+   ],
+   "published_npt": "2026-12-11T13:27:39+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-53cdafdbea6642f8c91e92049dbbb0ede4bcca632a5322a104fd25c6011a0d24"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-53cdafdbea6642f8c91e92049dbbb0ede4bcca632a5322a104fd25c6011a0d24"
+    ]
+   ],
+   "cue": "bed_neutral",
+   "related": [
+    "US lawmakers blast Nvidia despite new move to fight chip smuggling"
+   ],
+   "words_per_beat": 41,
+   "source": "By Alexandra Alper, Karen Freifeld, Courtney Rozen and David Shepardson WASHINGTON, Dec 10 (Reuters) - Nvidia CEO Jensen Huang on Thursday unveiled new measures aimed at preventing the company’s AI chips from being diverted to China, but lawmakers emerging from a classified hearing expressed outrage over what they described as security failures by Huang and the US government. Huang announced the company would retain ownership of its prized AI chips even after they were shipped to some of its foreign customers. But the move, aimed at reassuring lawmakers and cracking down on chip smuggling, did little to quell lawmaker anger over the scandal. \"From start to finish, this is a counterintelligence catastrophe,\" said Representative Jim Himes, the top Democrat on the House Intelligence Committee, after a nearly three-hour, closed-door hearing with Huang. \"This is a massive failure on the part of the government to protect one of our most sensitive equities.\" The criticism comes as US and Singaporean authorities are investigating Megaspeed, a key former Nvidia customer, for potentially smuggling Nvidia’s advanced chips to China, in violation of US export regulations. The Nvidia CEO has admitted to an affair with Alice Huang, a former executive at Megaspeed who is alleged to have ties to Chinese intelligence by some US officials. Beijing denies the allegations and Reuters has not been able to reach her for comment. \"My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security,\" Huang said in his prepared remarks. ’THE HORSE IS OUT OF THE BARN’ In his opening statement, Huang outlined the new plan for Nvidia to retain ownership of chips provided to some foreign cloud companies and to inspect them periodically. \"A cloud provider cannot resell systems it does not own,\" Huang said in prepared remarks, adding the goal was to give Nvidia \"visibility into where every system is and who is using it.\" That comes on top of moves to require some foreign customers to use Nvidia software that pinpoints the location of the chips, as well as the creation of new positions within the company to sharpen its focus on national security and compliance. Shanghai-based independent data center analyst Sheng Wang said the model could give Nvidia a stronger check on equipment after shipment, but public disclosures do not show whether it applies across all overseas cloud customers or to providers in China. It also shifts some financial risk back to Nvidia, Wang said, because it would keep the systems on its books and face the prospect of their value falling as newer technology emerges. Himes dismissed Thursday’s announcement as too little, too late. \"It is...closing the barn door when the horse has already been on its way,\" he said, while noting he was \"delighted\" by Huang’s \"ardent\" desire to secure US supply chains. The Nvidia scandal has emboldened both Republicans and Democrats in Congress to sharply question Huang, an ally of Republican President Donald Trump, as they seek to root out potential weaknesses in Nvidia’s export control compliance and glean how US national security might have been compromised. Republican Representative Pat Fallon, who also serves on the panel, blasted Huang in remarks to reporters following Thursday’s hearing. \"The naivete of Nvidia’s CEO is remarkable and stunning, and I don’t know if it’s criminal or not, but it’s nothing that gave me any comfort at all,\" Fallon said. LAWMAKERS’ CONCERNS ABOUT CHINA’S MILITARY His comments echoed remarks made by Republicans and Democrats following a closed-door hearing with House Foreign Affairs and China Select Committees leaders and a public Senate Banking Committee hearing last week. Democrat Gregory Meeks, ranking member of the House Foreign Affairs Committee, said then that Nvidia \"had no real person in charge\" of export controls. Republican Senator John Kennedy, who participated in the Senate banking hearing, mocked the CEO for not suspecting Alice Huang of having an ulterior motive for an affair. Huang has acknowledged mistakes, apologized for them and promised to do better. But in his appearances last week he continued to advocate for robust exports to China, which he views as keeping the country dependent on US technology. China hawks in Congress favor muscular export controls on the chips, fearing Beijing could use them to supercharge its military or erode the US technological edge. House Intelligence Committee Chair Rick Crawford",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-nat-3",
+   "segment": "sports",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "दसौँ राष्ट्रिय खेलकुद : एथलेटिक्समा पदक विजेता खेलाडीहरू (तस्बिरहरू)",
+   "outlets": [
+    "Ratopati"
+   ],
+   "published_npt": "2026-12-11T13:54:51+05:45",
+   "url": "https://www.ratopati.com/story/611060/10th-national-games-medal-winning-athletes-in-athletics-photos",
+   "official": false,
+   "single_source": true,
+   "velocity": 1,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-c935e7fe9bddb7fafdb060293ab487b67a4e4c91c391d95febf9384718790e10"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-c935e7fe9bddb7fafdb060293ab487b67a4e4c91c391d95febf9384718790e10"
+    ]
+   ],
+   "cue": "bed_sports",
+   "related": [],
+   "words_per_beat": 41,
+   "source": "दसौँ राष्ट्रिय खेलकुद : एथलेटिक्समा पदक विजेता खेलाडीहरू (तस्बिरहरू) सारांश - कर्णाली प्रदेशमा जारी दसौँ राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत एथलेटिक्सका विभिन्न स्पर्धामा शुक्रबार खेलाडीहरूले स्वर्ण पदक जितेका छन् । - पुरुष ५ हजार मिटर दौडमा नेपाल आर्मीका मुकेश बहादुर पालले स्वर्ण पदक जितेका छन्, जसले यसअघि पुरुष १५०० मिटर दौडमा पनि स्वर्ण जितेका थिए । - महिला २०० मिटर दौडमा लुम्बिनी प्रदेशकी निशा चौधरी र पुरुष ८०० मिटर दौडमा नेपाल आर्मीका सोमबहादुर कुमालले दोस्रो स्वर्ण जितेका छन् । सुर्खेत । कर्णाली प्रदेशमा जारी दसौँ राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत एथलेटिक्सका विभिन्न स्पर्धामा शुक्रबार खेलाडीहरूले स्वर्ण पदक जितेका छन् । शुक्रबार भएको पुरुष ५ हजार मिटर दौडमा नेपाल आर्मीका मुकेश बहादुर पालले स्वर्ण पदक जितेका छन् । उनले यसअघि पुरुष १५०० मिटर दौडमा पनि स्वर्ण जितेका थिए । ५ हजार मिटरको स्वर्णसँगै उनको व्यक्तिगत स्वर्ण पदक सङ्ख्या दुई पुगेको छ । त्यस्तै, महिला २०० मिटर दौडमा लुम्बिनी प्रदेशकी निशा चौधरीले स्वर्ण जितेकी छन् । उनले यसअघि महिला १०० मिटर दौडमा पनि स्वर्ण जितेकी थिइन् । योसँगै निशाले प्रतियोगितामा दोस्रो स्वर्ण हात पारेकी छन् । पुरुष ८०० मिटर दौडमा नेपाल आर्मीका सोमबहादुर कुमालले स्वर्ण जितेका छन् । उनले यसअघि ४०० मिटर दौडमा पनि स्वर्ण जितेका थिए । यो उनको व्यक्तिगत दोस्रो स्वर्ण हो । महिला ८०० मिटर दौडमा भने नेपाल पुलिसकी भगवती खड्काले स्वर्ण पदक जितेकी छन् । उक्त स्पर्धामा गण्डकी प्रदेशकी नारायणी भण्डारीले रजत र नेपाल आर्मीकी अनिषा विकले कांस्य पदक जितिन् । शुक्रबारको नतिजासँगै एथलेटिक्समा नेपाल आर्मी, नेपाल पुलिस र प्रदेशका खेलाडीहरूले आफ्नो बलियो उपस्थिति देखाएका छन् ।",
+   "single_beat": false
+  }
+ ],
+ "social": {
+  "political/national": [
+   {
+    "text": "कञ्चनपुरमा देखियो उज्यालो नेपाल पार्टीको आकर्षण, पार्टी प्रवेश गर्नेको लहर breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4d4hofj5k2u",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-10T20:29:02+05:45"
+   },
+   {
+    "text": "पूर्वाधार सम्मेलनमा किन गएनन् रास्वपा सभापति र सभामुख? breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4d2y5mro22u",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-10T20:02:27+05:45"
+   },
+   {
+    "text": "देउवा कांग्रेसको चुनाव सरेको सर्‍यै breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4cwlxw3hc2u",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-10T18:44:04+05:45"
+   },
+   {
+    "text": "देउवा कांग्रेसको सभापतिमा शशांक र उपसभापतिमा आरजु निर्विरोध breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4covzqiuc2u",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-10T16:26:31+05:45"
+   },
+   {
+    "text": "देउवा कांग्रेसको सभापतिमा शशांक र उपसभापतिमा आरजु निर्विरोध breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4codoil2s2u",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-10T16:16:15+05:45"
+   }
+  ],
+  "economical/national": [
+   {
+    "text": "पूर्वाधार सम्मेलनप्रति गोकुल बास्कोटाको व्यंग्य ‘रविले चिसोपानी खन्याएपछि हात लाग्ने भो खरानी’ breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4d5uinwp22u",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-10T20:54:06+05:45"
+   }
+  ]
+ }
+}

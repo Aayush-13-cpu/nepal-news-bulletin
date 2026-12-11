@@ -1,0 +1,1549 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-11T14:01:03.388488+05:45",
+  "window": {
+    "hours": 24.0,
+    "start_npt": "2026-12-10T14:01:03.388488+05:45",
+    "end_npt": "2026-12-11T14:01:03.388488+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 43,
+    "ok": 43,
+    "dead": [],
+    "entries": 1382,
+    "undated_dropped": 0,
+    "outside_window_dropped": 489,
+    "in_window": 893,
+    "unclassified_dropped": 244,
+    "not_news_dropped": 0,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "repeats_dropped": [
+    {
+      "headline": "Who am I? Plus today's other quizzes",
+      "covered_in": "daily-2026-12-08",
+      "covered_as": "Who am I? Plus today's other quizzes"
+    },
+    {
+      "headline": "Gold and Silver Prices Fall in Nepal’s Domestic Market",
+      "covered_in": "daily-2026-12-10",
+      "covered_as": "Gold and silver prices rise in domestic market"
+    },
+    {
+      "headline": "Gold and silver prices decline in domestic market",
+      "covered_in": "daily-2026-12-10",
+      "covered_as": "Gold and silver prices rise in domestic market"
+    },
+    {
+      "headline": "मङ्सिर २५ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+      "covered_in": "daily-2026-12-08-v2",
+      "covered_as": "मङ्सिर २२ गते रु.३० अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।"
+    },
+    {
+      "headline": "Oil settles higher as tanker attacks outweigh oversupply concerns",
+      "covered_in": "daily-2026-12-10",
+      "covered_as": "Oil little changed, growth in supply exerts downward pressure"
+    },
+    {
+      "headline": "Mbappe proves he is still 'king of Europe' with 'magic' display",
+      "covered_in": "daily-2026-12-10",
+      "covered_as": "'King of Europe' - Mbappe stars under 'classic Mourinho'"
+    },
+    {
+      "headline": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/04/083/84)",
+      "covered_in": "daily-2026-12-10",
+      "covered_as": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/WORKS/NCB/03/083/84)"
+    }
+  ],
+  "stale_dropped": [],
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "Swami Kamalnayanacharya unanimously elected national president of Sri Vaishnava Parishad Nepal",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89638",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-11T12:59:34+05:45",
+          "latest_update_npt": "2026-12-11T13:08:22+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Ratopati",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 11: Swami Kamalnayanacharya, the head of the Muktinath Peeth, widely known as Muktinath Baba, has been un...",
+          "related": [
+            {
+              "title": "Swami Kamalnayanacharya unanimously elected national president of Sri Vaishnava Parishad Nepal",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oLVpOa29Xa1ZEcExwZ2JiVFQ1M3lkeFlFWU14X0tVVjR3YkpXZUxkNTNpM1NmdVpDRElTdTE0c0k1akdTaHR3M3hsOTUzeEY1?oc=5",
+              "outlet": "The Rising Nepal",
+              "tier": 3,
+              "published_npt": "2026-12-11T13:08:22+05:45"
+            },
+            {
+              "title": "Muktinath Baba Muktinayanacharya Unanimously Elected National President of Shri Vaishnav Parishad Nepal",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHBod1JwSzV4T1U4Y0RaWXFHTUtNdU01eEZrQnFOZGZDc0Vpb3RwN29HTW91eHdYODcxSUFkaVdqMk5NNEx4LXhjdTlTWnN6RW82R0w5QWU4NTZleENfV0wyWG04YVNXenJvZzIwVy0zcnZaX0pldlZ2b01SVXUwZGVtcTlFeDFsd0xFVzVnajZGWC0zdkhEU2gtRGZ2UU9ieFpaR2dtTVlrQ3FfZk9NY0t3?oc=5",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-11T08:24:41+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 3761,
+          "text_excerpt": "Kathmandu, Dec 11: Swami Kamalnayanacharya, the head of the Muktinath Peeth, widely known as Muktinath Baba, has been unanimously elected as the national president of Sri Vaishnava Parishad Nepal.\nThe decision was made during the 14th National General Convention of Sri Vaishnava Parishad Nepal, held at Gajendramoksha Divya Dham in Triveni, Nawalpur.\nSwami Kamalnayanacharya was elected following a collective request from Sri Vaishnava spiritual leaders, Brahmacharis and Acharyas across Nepal, in recognition of his longstanding contributions to the promotion of the Sri Vaishnava tradition, Vedic Sanatan Dharma, religious values, culture and spiritual awareness in the country.\nFor many years, Swamiji has been actively involved in establishing and supporting religious and spiritual centres, Vedic learning institutions, ashrams and places of pilgrimage. His contributions include the Panchamahalakshmi Sri Peeth at the confluence of Kathmandu and Bhaktapur, Panchakot Sarvasiddhidham in Baglung, and facilities providing accommodation and services to saints, monks and pilgrims travelling to Muktinath. He has also supported cow protection initiatives, Sanskrit education and numerous Vedic learning institutions, alongside the establishment and development of Gajendramoksha Divya Dham in Triveni, Nawalpur.\nUnder Swami Kamalnayanacharya's spiritual vision and leadership, the Ashtachal Dhanadhanyanchal Birat Mahayagya has been underway at Gajendramoksha Divya Dham since November 17. The gr",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-a09a6d07a1cc249a2e9f5320038cb4ed1fd0e9d83c66c8e10cca84a1f69065a8"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "राप्रपाको राजनीतिक र विधान संशोधन प्रस्ताव पारित",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/11/1057022/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:06:27+05:45",
+          "latest_update_npt": "2026-12-11T13:06:27+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौं– राष्ट्रिय प्रजातन्त्र पार्टी (राप्रपा)को आठौँ महाधिवेशनमा पेश हुने राजनीतिक तथा विधान संशोधन प्रस्ताव पारित भएको छ । शुक्रबार पार्टी मुख्यालय धुम्बाराहीमा बसेको पार्टी केन्द्रिय कार्य सम्पादन समितिको बैठकले महाधिवेशनमा पेस गरिने राजनीतिक कार्यपत्र र मस्यौदा विधान माथि छलफल गरी केही सुझावसहित पारित गरिएको अध्यक्ष राजेन्द्र लिङ्देनले जानकारी दिए । अबको मुख्य ध्यान महाधिवेशनलाई सफलतापूर्वक […]",
+          "related": [
+            {
+              "title": "राप्रपाको राजनीतिक र विधान संशोधन प्रस्ताव पास",
+              "url": "https://www.onlinekhabar.com/2026/12/2075054/rpps-political-and-legislative-amendment-proposal-passed",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-11T13:02:59+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-2.txt",
+          "text_chars": 1339,
+          "text_excerpt": "काठमाडौं– राष्ट्रिय प्रजातन्त्र पार्टी (राप्रपा)को आठौँ महाधिवेशनमा पेश हुने राजनीतिक तथा विधान संशोधन प्रस्ताव पारित भएको छ ।\nशुक्रबार पार्टी मुख्यालय धुम्बाराहीमा बसेको पार्टी केन्द्रिय कार्य सम्पादन समितिको बैठकले महाधिवेशनमा पेस गरिने राजनीतिक कार्यपत्र र मस्यौदा विधान माथि छलफल गरी केही सुझावसहित पारित गरिएको अध्यक्ष राजेन्द्र लिङ्देनले जानकारी दिए ।\nअबको मुख्य ध्यान महाधिवेशनलाई सफलतापूर्वक सम्पन्न गर्ने र सबै त्यसैमा केन्द्रित हुने निष्कर्ष निकालिएको उनले बताए ।\nअध्यक्ष लिङ्देनले आफ्नो कार्यकालमा केही उपलब्धि र शिक्षा हासिल भएको तथा आगामी दिनलाई बलियो बनाउन आधार निर्माण भएको बताए । उनले महाधिवेशनले विगतको समीक्षा, भावी योजना र नयाँ नेतृत्व चयन गर्ने स्पष्ट पारे ।\nउनले विधानअनुसार उम्मेदवार बन्न र दाबी गर्न सबै महाधिवेशन प्रतिनिधिले पाउने भएकाले ज्ञानेन्द्र शाहीले अध्यक्षमा उठ्ने इच्छा राख्दा अन्यथा मान्नुपर्ने वा धेरै टिप्पणी गर्नुपर्ने विषय नरहेको तर्क गरे । धैर्यतापूर्वक अघि बढ्न शाहीलाई सुझाव दिइएको उनले बताए ।\nअध्यक्ष लिङ्देनले नेतृत्व सर्वसम्मत हुने वा मतदान प्रक्रियामा जाने भन्ने विषयमा छलफल बाँकी रहेको र प्रतिनिधिहरूको चाहना वा दबाबअनुसार सर्वसम्मतिको सम्भावना पनि नकार्न नसकिने उल्लेख गरे ।\nपार्टीको आन्तरिक विषयमा अध्यक्ष लिङ्देनले अदालतको प्रवेशले दलीय व्यवस्थामाथि प्रश्न उठाउने टिप्पणी गरे । राप्रपाको आठौँ केन्द्रीय महाधिवेशन मंसिर २६ गतेदेखि २८ गतेसम्म काठमाडौंको खुलामञ्चमा आयोजना हुँदैछ ।\nप्रतिक्रिया",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "Shahi announces bid for RPP chair, Lingden urges him to be patient",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/shahi-bid-rpp-chair-lingden.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:56:47+05:45",
+          "latest_update_npt": "2026-12-11T13:56:47+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Kathmandu, December 11 Rastriya Prajatantra Party (RPP) spokesperson and parliamentary party leader Gyanendra Shahi has announced his intention to contest for the party chairperson’s position at its upcoming general convention, prompting incumbent chair Rajendra Lingden to advise him to be patient. Shahi met Lingden and informed him of his plan to run for the top […] The post Shahi announces bid for RPP chair, Lingden urges him to be patient appeared first on OnlineKhabar English News .",
+          "related": [],
+          "text_file": "facts/articles/pol-nat-3.txt",
+          "text_chars": 2721,
+          "text_excerpt": "Kathmandu, December 11\nRastriya Prajatantra Party (RPP) spokesperson and parliamentary party leader Gyanendra Shahi has announced his intention to contest for the party chairperson’s position at its upcoming general convention, prompting incumbent chair Rajendra Lingden to advise him to be patient.\nShahi met Lingden and informed him of his plan to run for the top post. He also presented his candidacy during a meeting of the party’s Executive Committee on Friday, seeking support from Lingden and former party chairpersons.\nDuring the meeting, Shahi urged Lingden to take on a broader, guardian-like role by establishing a Supreme Council to provide overall leadership and guidance to the party.\nArguing that the RPP needs generational transition, organisational transformation and ideological revival, Shahi said the party should combine the experience of its existing leadership with the energy of the younger generation to give it new direction and momentum.\nLingden, however, advised Shahi to move forward patiently and without wavering. Responding to repeated questions from journalists about Shahi’s candidacy at a press conference, Lingden said he regarded Shahi in a guardian-like capacity.\n“I consider Gyanendra ji as someone under my care. My suggestion to him is that he should move forward patiently and steadily, without losing his resolve,” Lingden said.\nLingden also described Shahi as someone he had been grooming as a potential successor and urged him not to rush into the leaders",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-5fe9d734fd1954779b330a46b702e06d26343f8eb0650ef841bbe775187373c5"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "Prime Minister Shah consults with EC office-bearers",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/89646",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:55:20+05:45",
+          "latest_update_npt": "2026-12-11T13:55:20+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Kathmandu, Dec 11: Prime Minister Balendra Shah held discussion with office-bearers of the Election Commission about the...",
+          "related": [],
+          "text_file": "facts/articles/pol-nat-4.txt",
+          "text_chars": 721,
+          "text_excerpt": "Kathmandu, Dec 11: Prime Minister Balendra Shah held discussion with office-bearers of the Election Commission about the local-level election.\nPrime Minister Shah discussed with EC bearers at the Office of the Prime Minister and Council of Ministers in Singha Durbar today, said Dipa Dahal, press and research expert to Prime Minister Shah.\nOn the occasion, Prime Minister Shah shared that the government was committed to provide necessary resources to the EC in order to hold the local-level election on the slated time.\nHe mentioned that the government would announce the local-level election date soon.\nThe Prime Minister also enquired about activities carrying out by the EC to make election technology-friendly.(RSS)",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c4b8b9ff3cfa17d3bdd7896a050db36c4c67e84be883d991343cb4f6540d4658"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "गेटा विश्वविद्यालयमाथि राजनीतिक नगर्न सरकारसँग महरको आग्रह",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2075122/mahar-urges-government-not-to-politicize-geta-university",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:53:38+05:45",
+          "latest_update_npt": "2026-12-11T13:53:38+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "२५ मंसिर, काठमाडौं । नेपाली कांग्रेसका नेता नैनसिंह महरले कैलालीको गेटास्थित शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालयको अस्तित्व, संरचना, निर्धारित सिट र भविष्यमा प्रतिकूल असर पर्ने गरी कुनै पनि निर्णय नगर्न सरकारसँग माग गरेका छन् । दशकौँको संघर्ष, त्याग र बलिदानबाट स्थापित सुदूरपश्चिमको गौरवमाथि राजनीतिक स्वार्थ, अपारदर्शी सम्झौता र पर्दापछाडिको चलखेल स्वीकार्य नहुने उनले बताए । […]",
+          "related": [],
+          "text_file": "facts/articles/pol-nat-5.txt",
+          "text_chars": 1321,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- नेपाली कांग्रेसका नेता नैनसिंह महरले गेटास्थित शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालयको अस्तित्व, संरचना र सिटमा प्रतिकूल असर पर्ने निर्णय नगर्न सरकारसँग माग गरेका छन्।\n- उनले विश्वविद्यालयलाई अन्यत्र सार्ने, सिट खारेज गर्ने वा शैक्षिक कार्यक्रम अन्योलमा पार्ने गतिविधिविरुद्ध सशक्त प्रतिवाद गर्ने बताए।\n- महरले राजनीतिक स्वार्थ, अपारदर्शी सम्झौता र पर्दापछाडिको चलखेल स्वीकार्य नहुने भन्दै सरकारलाई चोरबाटोबाट हस्तक्षेप नगर्न सचेत गराए।\n२५ मंसिर, काठमाडौं । नेपाली कांग्रेसका नेता नैनसिंह महरले कैलालीको गेटास्थित शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालयको अस्तित्व, संरचना, निर्धारित सिट र भविष्यमा प्रतिकूल असर पर्ने गरी कुनै पनि निर्णय नगर्न सरकारसँग माग गरेका छन् ।\nदशकौँको संघर्ष, त्याग र बलिदानबाट स्थापित सुदूरपश्चिमको गौरवमाथि राजनीतिक स्वार्थ, अपारदर्शी सम्झौता र पर्दापछाडिको चलखेल स्वीकार्य नहुने उनले बताए ।\nनेता महरले समाजिक सञ्जालमा आफ्नो धारणा राख्दै विश्वविद्यालयलाई कमजोर बनाउने वा यसको उद्देश्यविपरीत सञ्चालन गर्ने कुनै पनि प्रयासको सशक्त प्रतिवाद गरिने बताए ।\nगेटा विश्वविद्यालयलाई अन्यत्र सार्ने, यसको निर्धारित सिट खारेज गर्ने वा शैक्षिक कार्यक्रमलाई अन्योलमा पार्ने गरी भइरहेका गतिविधि तथा सार्वजनिक भएका समाचारप्रति गम्भीर ध्यानाकर्षण भएको उल्लेख गर्दै उनले सरकारलाई कुनै पनि चोरबाटोबाट हस्तक्षेप नगर्न सचेत गराए ।\nप्रतिक्रिया 4",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-94ead798134f5a6b109a9fb5fdd516b07a4140804bb893cd6276877efe59909a"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "कञ्चनपुरमा देखियो उज्यालो नेपाल पार्टीको आकर्षण, पार्टी प्रवेश गर्नेको लहर breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4d4hofj5k2u",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-10T20:29:02+05:45"
+        },
+        {
+          "text": "पूर्वाधार सम्मेलनमा किन गएनन् रास्वपा सभापति र सभामुख? breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4d2y5mro22u",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-10T20:02:27+05:45"
+        },
+        {
+          "text": "देउवा कांग्रेसको चुनाव सरेको सर्‍यै breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4cwlxw3hc2u",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-10T18:44:04+05:45"
+        },
+        {
+          "text": "देउवा कांग्रेसको सभापतिमा शशांक र उपसभापतिमा आरजु निर्विरोध breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4covzqiuc2u",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-10T16:26:31+05:45"
+        },
+        {
+          "text": "देउवा कांग्रेसको सभापतिमा शशांक र उपसभापतिमा आरजु निर्विरोध breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4codoil2s2u",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-10T16:16:15+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-11T08:27:20+05:45",
+          "latest_update_npt": "2026-12-11T08:27:20+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+          "related": [
+            {
+              "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+              "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-11T08:27:20+05:45"
+            },
+            {
+              "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+              "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-11T08:27:20+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-1.txt",
+          "text_chars": 4678,
+          "text_excerpt": "- Published\nNvidia plans to overhaul how it supplies AI systems to overseas markets, retaining ownership and monitoring where its chips are used, chief executive Jensen Huang has told US lawmakers.\n\"We are making a significant change in how we do business, to stop diversion and better protect our national security,\" Huang told the House Intelligence Committee on Thursday in prepared remarks before the closed-door classified hearing.\nThe statement came just days after he admitted in a public hearing that the firm's AI chips were smuggled into China, fuelling concerns over national security.\nIn his prepared opening remarks, Huang also apologised for his affair with a woman suspected of being a Chinese spy, and for leaving his devices unmonitored with her in China.\nChina has denied allegations that the woman was a spy.\nHuang had stepped down from his job as CEO when his affairs came to light, but was reinstated to the top job just 11 days after leaving.\nAppearing for his third congressional grilling in little more than a week, Huang pledged to ensure Nvidia \"does not do business with bad actors\" and shared his plans to reduce Beijing's access to his company's chips.\n\"Under this model, Nvidia will supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it,\" Huang told members of the House Select Committee on Intelligence.\nHe answered questions from lawmakers for severa",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-78aed1dba5ecc1a8a944743b7e6e49ebab9d91285663e2052f8b538cba06ad9f"
+          ],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-11T12:39:53+05:45",
+          "latest_update_npt": "2026-12-11T12:39:53+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government Reuters",
+          "related": [
+            {
+              "title": "Israel’s Eisenkot ousts Netanyahu, takes power with fragile new government",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0xpMzF1NnBURFJvQTV1bXZ0T0Nid3lIdjJVTlJmYlhDaDhUQXlyWG1XVldlQ2pHSzFvcmNvTzlpMEhFRW5WeGZ1ZzlOZUN6dm5UT210M19acWlRbFAyR3RoREhBUXFTYXBLZzQtOGp6ZGRmeWJ3dVRpMDE2M3lNVkI5TUlxRHNReEwxdkU1QzBUeGZHWE5DWml3X1JZTlFDRXp4T0pFUWtLR1BjSmtlc2FFcGNSNm8?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-11T07:23:35+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "Who is Time Person of The Year Dario Amodei?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-11T10:29:15+05:45",
+          "latest_update_npt": "2026-12-11T10:29:15+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+          "related": [
+            {
+              "title": "Who is Time Person of The Year Dario Amodei?",
+              "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-11T10:29:15+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-3.txt",
+          "text_chars": 4676,
+          "text_excerpt": "- Published\nTime magazine has named Dario Amodei, the chief executive of artificial intelligence (AI) giant Anthropic, as its 2026 Person of the Year.\n\"More than anyone else, Amodei is the author of this dizzying moment,\" in the rapidly expanding capabilities of AI, the magazine said.\nIt comes as advances made by the technology are triggering increased concerns about cybersecurity and the impact on jobs and the environment.\nLast year, Time also heralded the technology as it named \"the architects of AI\" as its Person of the Year, rather than recognising one individual. Along with Amodei, that list included Nvidia boss Jensen Huang, Meta's Mark Zuckerberg, X owner Elon Musk and AI \"godmother\" Fei-Fei Li.\nThis year has seen concerns about AI rapidly escalate, with fears it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself.\nOn Thursday, Anthropic raised its assessment of catastrophic risks from automated AI research from \"low\" to \"uncertain\".\nThe firm also said the risk of catastrophic harm from AI systems acting against human intentions has increased sincea previous assessment in August, although it still classifies that risk as \"low.\"\nThis week, Microsoft called for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply as soon as 2027.\n\"I think if we stay on our current course, if we continue to ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-52d55149b8fdf71a19035e7779b5d098a6e97cdb270153223a0cc71b145338bd"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-11T10:02:38+05:45",
+          "latest_update_npt": "2026-12-11T10:02:38+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+          "related": [
+            {
+              "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+              "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-11T10:02:38+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-4.txt",
+          "text_chars": 1936,
+          "text_excerpt": "- Published\nA cyclone has hit the Maldives on Friday, as the tiny Indian Ocean nation known for luxury tourism declared a state of national disaster.\nCyclone Kaani made landfall south of the capital Male, carrying maximum sustained winds of 65-75mph (105-121km/h) with 80mph gusts, the state weather agency said.\nMaldivian President Mohamed Muizzu warned of \"significant risks\" to life and property as he placed the country under a state of national disaster on Thursday.\nPeople have been advised to stay indoors as 4,000 others have been moved to temporary shelters. The tourism ministry ordered hotels and tour operators to suspend water activities such as diving and snorkeling.\nJust days earlier, Kaani brought torrential rains to Sri Lanka, unleashing floods and landslides that forced hundreds to evacuate.\nIt is one of two cyclones currently swirling over the Indian Ocean, a rare occurence that has fascinated meteorologists and storm watchers.\nKaani and Cyclone Bertrand are located on opposite sides of the equator. No cyclone has ever been observed crossing the equator, but Kaani had come close to doing so.\nKaani is expected to weaken through Friday as it moves west through the Maldives, though authorities warn that strong winds and rains are expected to continue.\nThe Maldives, made up of around 1,200 low-lying coral islands, is popular among tourists and divers for its pristine beaches, clear waters and marine wildlife.\nEarlier this week, authorities said they would shut the only",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2564215c935bffa6d61a13a1ecb824c6c17407891b5144d01c4e69477170c767"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-11T05:28:05+05:45",
+          "latest_update_npt": "2026-12-11T05:28:05+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+          "related": [
+            {
+              "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+              "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-11T05:28:05+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-5.txt",
+          "text_chars": 6109,
+          "text_excerpt": "- Published\nThe brutal killing of a Chinese chef in New York City has prompted an outpouring of shock and support across the US. It has also struck a nerve in China, where many see themselves in the victim Liang Jie Cai, a hardworking immigrant chasing the American Dream.\nLiang, a 42-year-old chef in a Cantonese restaurant, was attacked by three young people while he was returning home from work on 25 November. He was beaten on the subway train as well as the platform, dying days later in hospital from brain injuries sustained during the assault.\nHis case has triggered a wave of activism among the Asian American community. Over the weekend, thousands marched in New York City demanding justice for Liang - who's also known as Jacky - and better protection for other Asian Americans and Chinese immigrants.\nMeanwhile in China, outcry over Liang's death has morphed into calls for celebrities to speak out against the act of violence - or face sanction from the lucrative Chinese market.\n\"To be honest, remaining silent will lead to a loss of influence; we don't need cowardly public figures,\" a Weibo user commented.\nEarlier this week, American-born rapper MC Jin, who's widely known in China for his performances in a rap competition show, posted a tribute to Liang in the form of a rap.\nIt struck a chord with many - and was lauded among Chinese social media users for its moving message. On Weibo, he was hailed as a \"true hip-hop hero\".\n\"No matter where we are, we are all Chinese, and we ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6c6ee8ce5949af24764db7312a922af520f886922691d01dc01da5dfd3167bbb"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "‘Danny Dangerous’ secures Rs 10 million investment from all 5 Sharks on Shark Tank Nepal",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/danny-dangerous-secures-rs-10-million-investment-from-all-5-sharks-on-shark-tank-nepal.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:10:15+05:45",
+          "latest_update_npt": "2026-12-11T13:10:15+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 11 For the first time in the history of the business reality show Shark Tank Nepal, a film project has secured investment on the programme. Danny Dangerous, an upcoming film to be produced by Black Horse Pictures Pvt Ltd, has secured a joint investment of Rs 10 million from all five sharks. In […] The post ‘Danny Dangerous’ secures Rs 10 million investment from all 5 Sharks on Shark Tank Nepal appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "‘Danny Dangerous’ secures Rs 10 million investment from all 5 Sharks on Shark Tank Nepal",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd3NzTWc4dkdraVo2azdPck5ORTFrV1BNZWhKN3ZvdENHM0RFMEx3d2tkYVZ6ZFBvd2xFVktCQVkwUXZzOGtuX0ZKbWxPY1prY1A2anRkTFdsUVJrRUY4dk0xNGRhMzdDWHNSa1ptclVNN2pFODVpNGxRMmZfTEhvX0JlcXJJa3VIME1aRjB4ZlFncjNfRkk3dUtsVkR4T3QxVkNBemtnVENlMGZtSXNuZUpLSkZmWmVvazVNVWpPRm55Zw?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-11T13:10:15+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 1692,
+          "text_excerpt": "Kathmandu, December 11\nFor the first time in the history of the business reality show Shark Tank Nepal, a film project has secured investment on the programme. Danny Dangerous, an upcoming film to be produced by Black Horse Pictures Pvt Ltd, has secured a joint investment of Rs 10 million from all five sharks.\nIn the second season of the show, successful Nepali film director Nischal Basnet and actress Swastima Khadka pitched their upcoming film, Danny Dangerous, to the investors.\nDuring the presentation, they valued the film project at Rs 50 million and sought an investment of Rs 5 million in exchange for a 10 per cent equity stake.\nHowever, all five sharks were impressed by Basnet’s track record, the film’s commercial potential and its creative concept. They subsequently offered twice the amount requested, proposing a joint investment of Rs 10 million.\nThe five sharks — Hemraj Dhakal, Cabinet Shrestha, Saurabh Jyoti, Ritu Singh Vaidya and Anand Bagaria — agreed to invest Rs 10 million collectively in exchange for a 10 per cent stake in the project.\nWith the agreement, the film’s valuation has reached Rs 100 million.\nThis is the first time a film project has been pitched and secured investment on Shark Tank Nepal. Given that the average production budget of Nepali films generally ranges from Rs 20 million to Rs 50 million, Danny Dangerous, with its Rs 100 million valuation, is expected to be among the most heavily invested Nepali film projects to date.\nThe second season of Sh",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-bee45e21b38bc0ed49efd55bd8c029616d1830e4d6ac312eef32e4be67340ea1"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "Budhi Aama Organic Agro secures Rs 6 million investment from Shark Tank Nepal",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/budhi-aama-organic-agro-secures-rs-6-million-investment-from-shark-tank-nepal.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-11T12:58:30+05:45",
+          "latest_update_npt": "2026-12-11T12:58:30+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 11 Budhi Aama Organic Agro, Tourism and Research Pvt Ltd, an organic agricultural producer, has secured Rs 6 million in investment from the second season of Shark Tank Nepal. During Thursday’s episode, the company’s founders, brothers Ramesh Adhikari and Hariram Adhikari, presented their business proposal to the investors, known as sharks. They initially […] The post Budhi Aama Organic Agro secures Rs 6 million investment from Shark Tank Nepal appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Budhi Aama Organic Agro secures Rs 6 million investment from Shark Tank Nepal",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHprX093c1c0bHpkU2QxbC1VSjZoR3lwTHV0TFk5cS1MeWhhMmFFWlh1dHQ5Vkw0aTBEWVlmU0NuRjE2bm0tbTlsNjUyMVQ4UHZoNnNXa3ZCNVRKSGRqbF9HbGd0bTZRVGVaN3RwSjRDRTZQVnFNNG1vUkswenhIc1VPNGtvZWFuYWRMZTVZZll0VkoyQlJ4by1ZY2tUOXZ2UnE4YWhXcDlIQ2ExUzlrTHVOd1FHdw?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-11T12:58:30+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 1695,
+          "text_excerpt": "Kathmandu, December 11\nBudhi Aama Organic Agro, Tourism and Research Pvt Ltd, an organic agricultural producer, has secured Rs 6 million in investment from the second season of Shark Tank Nepal.\nDuring Thursday’s episode, the company’s founders, brothers Ramesh Adhikari and Hariram Adhikari, presented their business proposal to the investors, known as sharks.\nThey initially sought an investment of Rs 5 million in exchange for a 10 per cent stake, valuing the company at Rs 50 million.\nSharks Cabinet Shrestha and Hemraj Dhakal expressed interest in the company’s business model and brand potential. They offered Rs 6 million for the same 10 per cent equity stake, Rs 1 million more than the founders had requested. The founders accepted the offer, valuing the company at Rs 60 million.\nThe brothers established the company in 2024 in their grandmother’s name. They produce organic agricultural products, including avocados, oranges, sweet oranges, bananas and coffee, alongside dairy farming.\nOperating on 150 ropanis of ancestral land, the company generated Rs 3.6 million in revenue in fiscal year 2023/24 and Rs 7 million in 2024/25. It has invested Rs 60 million so far and currently operates stores in Kathmandu’s Raniban and Sitapaila.\nThe founders plan to use the new investment for marketing, packaging and expanding their retail network to 10 stores.\nShark Tank Nepal Season 2 airs every Wednesday and Thursday at 8 pm on Himalaya Television HD and is also available on the show’s offici",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-a6c57766b9975999d12f8a4bfd0fb24c737828571ca8079ca2514e66b9d616cc"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "प्रविधिमैत्री शिक्षा विस्तारमा पूर्वाधार लगानी र तीनै तहको नीतिमा एकरूपता आवश्यक छ : प्राध्यापक लुइँटेल",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/611061/infrastructure-investment-and-consistency-in-policies-at-all-three-levels-are-necessary-to-expand-technology-friendly-education-professor-luintel",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:57:15+05:45",
+          "latest_update_npt": "2026-12-11T13:57:15+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौँ । काठमाडौँ विश्वविद्यालयका प्राध्यापक डा. बालचन्द्र लुइँटेलले शिक्षा क्षेत्रमा प्रविधिको विस्तारका लागि पूर्वाधारमा लगानीसँगै तीनै तहका सरकारबिच शिक्षा नीतिमा एकरूपता आवश्यक रहेको बताएका छन् । शुक्रबार शिक्षा पत्रकार समूहले काठमाडौँमा आयोजना गरेको ‘प्रविधिमैत्री शिक्षा र समावेशिता’",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 3231,
+          "text_excerpt": "प्रविधिमैत्री शिक्षा विस्तारमा पूर्वाधार लगानी र तीनै तहको नीतिमा एकरूपता आवश्यक छ : प्राध्यापक लुइँटेल\nसारांश\n- काठमाडौँ विश्वविद्यालयका प्राध्यापक डा. बालचन्द्र लुइँटेलले शिक्षा क्षेत्रमा प्रविधिको विस्तारका लागि पूर्वाधारमा लगानी र तीनै तहका सरकारबिच शिक्षा नीतिमा एकरूपता आवश्यक रहेको बताएका छन् ।\n- उनले नेपालको भौगोलिक जटिलता, पूर्वाधारको अभाव र तीनै तहका सरकारका फरक–फरक नीतिका कारण शिक्षा क्षेत्रमा चुनौती थपिएको बताए ।\n- उनले प्रविधिमैत्री शिक्षाको विस्तारका लागि पूर्वाधारमा लगानी गर्नुपर्ने, नीति नियम स्पष्ट र एकरूपी बनाउनुपर्ने र अपांगता भएका विद्यार्थीका लागि स्थानीय सामग्रीको उपयोग गरी शिक्षण विधि अपनाउनुपर्नेमा जोड दिए ।\nकाठमाडौँ । काठमाडौँ विश्वविद्यालयका प्राध्यापक डा. बालचन्द्र लुइँटेलले शिक्षा क्षेत्रमा प्रविधिको विस्तारका लागि पूर्वाधारमा लगानीसँगै तीनै तहका सरकारबिच शिक्षा नीतिमा एकरूपता आवश्यक रहेको बताएका छन् ।\nशुक्रबार शिक्षा पत्रकार समूहले काठमाडौँमा आयोजना गरेको ‘प्रविधिमैत्री शिक्षा र समावेशिता’ विषयक अन्तरक्रियामा बोल्दै उनले यस्तो बताएका हुन् ।\nनेपालको भौगोलिक जटिलता, पूर्वाधारको अभाव र तीनै तहका सरकारका फरक–फरक नीतिका कारण शिक्षा क्षेत्रमा चुनौती थपिएको उनले बताए । प्रविधिमैत्री शिक्षाको विस्तारका लागि संघीयताको विरोध गर्नुभन्दा शिक्षा क्षेत्रका नीति तथा नियम स्पष्ट र एकरूप बनाउनुपर्नेमा उनको जोड छ ।\nपाठ्यक्रमको प्रभावकारी अनुगमन हुन नसक्दा नेपालको शिक्षा क्षेत्र गुणस्तरीय हुन नसकेको पनि उनले बताए । प्रविधिमैत्री शिक्षामा समावेशितालाई पनि उत्तिकै प्राथमिकता दिनुपर्ने उल्लेख गर्दै उनले विभिन्न प्रकारका अपांगता भएका विद्यार्थीलाई एउटै प्रविधिबाट अध्यापन",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-0f0fa5f9b8bcb25034716d9d1a2d7cda10fd0c6bf5f782eb790022efd760bcca"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "नेपाललाई अब चाहिन्छ बौद्धिक रेमिट्यान्स",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2075035/nepal-now-needs-intellectual-remittances",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:43:34+05:45",
+          "latest_update_npt": "2026-12-11T13:43:34+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "विदेशमा सफल भएका नेपालीलाई देशको मायाले मात्रै फर्किन आग्रह नगरौं। यहाँ पनि सफल हुन सकिन्छ भन्ने विश्वास दिलाऔं।",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-4.txt",
+          "text_chars": 8586,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- लेखमा विदेशमा पढ्न र काम गर्न जाने नेपालीले कमाएको धनसँगै ज्ञान, सीप र कार्यसंस्कृति नेपालमा भित्र्याउनुपर्ने बौद्धिक रेमिट्यान्सको आवश्यकता औँल्याइएको छ।\n- लेखले नेपालमै वा विदेशमा पढ्ने निर्णय गर्दा खर्च, अवसर, अनुसन्धान र अनुभवलाई आधार बनाउनुपर्ने र विदेश जाँदैमा जीवन बन्ने वा नेपाल बस्दैमा बिग्रिने नहुने बताएको छ।\n- लेखमा १९ वर्षीय नेपाली युवा आदित्य सुवेदी फोर्ब्सको ‘३० अन्डर ३०’ सूचीमा परेको र उनको कम्पनी आर्किटेक्ट ल्याब्सले २ करोड ४० लाख अमेरिकी डलर लगानी जुटाएको उल्लेख छ।\nछोरा–छोरीले बाह्र कक्षा सकेपछि के पढाउनेभन्दा पनि कहाँ पढाउने भन्ने विषयले आजभोलि नेपाली परिवारमा बढी चर्चा पाउन थालेको छ।\nनेपालमै पढाउने कि विदेश पठाउने, विदेश पठाउने हो भने कुन देश पठाउने? कतिपय अभिभावक त छोराछोरीले के पढ्ने भन्ने टुङ्गो नलगाउँदै कुन देश पठाउने भन्ने टुङ्गोमा पुगिसकेका हुन्छन्।\nस्नातक तह पूरा गरेकाहरू स्नातकोत्तर अध्ययनका लागि विदेश जाने सोचमा हुन्छन्। स्नातकोत्तर सकेकाहरू पनि थप अध्ययन, अनुसन्धान वा विद्यावारिधि(पीएचडी) का लागि विदेशमा अवसर खोजिरहेका हुन्छन्।\nअन्तर्राष्ट्रिय शिक्षाको क्षेत्रमा लामो समयदेखि काम गर्दै गर्दा विभिन्न तहको अध्ययनका लागि विदेश जान चाहने थुप्रै विद्यार्थी तथा अभिभावकसँग भेट भएको छ।\nउनीहरूका आकांक्षा र योजनाहरू सुन्दै गर्दा कहिलेकाहीँ आफैंलाई प्रश्न गर्न मन लाग्छ – आखिर हामी शिक्षा केका लागि हासिल गर्दैछौं ? शिक्षाको गुणस्तर र आर्जित ज्ञानको उपयोगितासँग हाम्रो सरोकार बढी छ कि शिक्षा हासिल गर्ने मुलुकसँग ?\nविदेशको सपना कसले देखायो ?\nहाम्रा राजनीतिक नेताहरूले नेपाललाई कहिले सिंगापुरजस्तो बनाउने सपना ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-0ee55dca7bf34b0dac30c5552295b2b15d4b438709a1c31add380f5184f67487"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "अर्थमन्त्री वाग्लेले गरे पोखरामा कर्मचारी सञ्चय कोष भवनको उद्घाटन",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2075104/finance-minister-wagle-inaugurates-employees-provident-fund-building-in-pokhara",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:38:49+05:45",
+          "latest_update_npt": "2026-12-11T13:38:49+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "२५ मंसिर, पोखरा । अर्थमन्त्री डा. स्वर्णिम वाग्लेले पोखरास्थित कर्मचारी सञ्चय कोषको नवनिर्मित भवन उद्घाटन गरेका छन्। शुक्रबार बिहान पोखरा आइपुगेका अर्थमन्त्री वाग्ले निर्धारित समयभन्दा करिब तीन घण्टा ढिलो गरी दिउँसो साढे १ बजे उद्घाटनस्थल पुगेका थिए । उनको आगमनलाई लक्षित गरी बिहानैदेखि भवन उद्घाटनको तयारी गरिएको थियो। बिहीबार मात्रै पूर्वाधार लगानी सम्मेलन सम्पन्न भएपछि […]",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-5.txt",
+          "text_chars": 1057,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- अर्थमन्त्री डा. स्वर्णिम वाग्लेले पोखरास्थित कर्मचारी सञ्चय कोषको नवनिर्मित भवन उद्घाटन गरेका छन्।\n- पोखरा आएका वाग्ले निर्धारित समयभन्दा करिब तीन घण्टा ढिलो दिउँसो साढे १ बजे उद्घाटनस्थल पुगेका थिए।\n- भवन उद्घाटनपछि वाग्लेले पोखराका उद्योगी र व्यवसायीसँग औद्योगिक तथा व्यावसायिक क्षेत्रका समस्या र आर्थिक विकासबारे छलफल गर्ने कार्यक्रम छ।\n२५ मंसिर, पोखरा । अर्थमन्त्री डा. स्वर्णिम वाग्लेले पोखरास्थित कर्मचारी सञ्चय कोषको नवनिर्मित भवन उद्घाटन गरेका छन्।\nशुक्रबार बिहान पोखरा आइपुगेका अर्थमन्त्री वाग्ले निर्धारित समयभन्दा करिब तीन घण्टा ढिलो गरी दिउँसो साढे १ बजे उद्घाटनस्थल पुगेका थिए ।\nउनको आगमनलाई लक्षित गरी बिहानैदेखि भवन उद्घाटनको तयारी गरिएको थियो।\nबिहीबार मात्रै पूर्वाधार लगानी सम्मेलन सम्पन्न भएपछि अर्थमन्त्री वाग्ले आज पोखरा आएका हुन् ।\nभवन उद्घाटनपछि अर्थमन्त्री वाग्लेले पोखराका उद्योगी तथा व्यवसायीसँग अन्तरक्रिया गर्ने कार्यक्रमसमेत रहेको छ ।\nउक्त अन्तर्क्रियामा पोखराको औद्योगिक तथा व्यावसायिक क्षेत्रका समस्या, चुनौती र आर्थिक विकासका विषयमा छलफल हुने कार्यसूची छ।\nप्रतिक्रिया 4",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-7330bae39b552586d20a54840dc274822b82f55f4cd8aa2f6f078df0b1b36c5f"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "पूर्वाधार सम्मेलनप्रति गोकुल बास्कोटाको व्यंग्य ‘रविले चिसोपानी खन्याएपछि हात लाग्ने भो खरानी’ breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n4d5uinwp22u",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-10T20:54:06+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "UK economy stalls in October but overall growth robust",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Business",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:57:50+05:45",
+          "latest_update_npt": "2026-12-11T13:57:50+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "BBC Business"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-1.txt",
+          "text_chars": 2770,
+          "text_excerpt": "- Published\nThe UK economy grew \"robustly\" in the three months to October despite stagnating at the end of the period, according to the latest official figures.\nThe economy saw zero growth in October when a rise in output in the production and construction sectors was offset by a decline in the dominant services sector, the Office for National Statistics said, external.\nIn the three months to October, which is seen as a less volatile figure, the economy grew by 0.6% compared with the previous three months.\nLiz McKeown, ONS director of economic statistics, said the economy had been given a boost by AI, \"with computer programming and consultancy among the biggest contributors to overall growth\".\n\"The economy grew robustly in the latest three months, although the pace eased slightly,\" she added.\nOctober's figure was weaker than expected - with most analysts expecting 0.1% growth - and followed an expansion of 0.2% in September.\nChancellor John Healey said that the figures confirmed \"the pressures on the UK economy from continued global uncertainties\", and that families and businesses were feeling squeezed too.\nHowever, he added that \"despite global economic shocks, Britain's economy has shown real resilience this year\".\nSanjay Raja, Deutsche Bank's chief UK economist, said the economy \"took a breather\" in October, but added that the latest figures did not represent \"the start of a stalling economy\".\nHe said recent economic surveys suggested the UK economy \"goes into the new year",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8a552f352916c95e7c78ade9b975379bab40b847fcbf1a49078bdef3183edd33"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "हिन्द महासागरलाई टकराबको होइन, सहकार्यको महासागर बनाऔँ",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/611034/lets-make-the-indian-ocean-an-ocean-of-cooperation-not-confrontation",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-11T12:33:30+05:45",
+          "latest_update_npt": "2026-12-11T12:33:30+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "एक्काइसौँ शताब्दीलाई कतिपयले एसियाली शताब्दी वा सामुद्रिक शताब्दीका रूपमा व्याख्या गर्ने गरेका छन् । यस शताब्दीमा विश्व अर्थतन्त्रको जीवनरेखाका रूपमा हिन्द महासागरको भू–रणनीतिक र भू–आर्थिक महत्त्व बढ्दै गएकोमा कुनै द्विविधा छैन । यसको बढ्दो महत्त्वले विश्व",
+          "related": [],
+          "text_file": "facts/articles/eco-int-2.txt",
+          "text_chars": 6078,
+          "text_excerpt": "हिन्द महासागरलाई टकराबको होइन, सहकार्यको महासागर बनाऔँ\nसारांश\n- हिन्द महासागरको बढ्दो भू-रणनीतिक र भू-आर्थिक महत्त्वले विश्व अर्थतन्त्रको केन्द्र एसियातर्फ सर्दै गएको छ ।\n- लालसागर र फारसको खाडीमा पछिल्लो घटनाक्रमले अन्तर्राष्ट्रिय कानुनले सुनिश्चित गरेको स्वतन्त्र सामुन्द्रिक पारवहनको अधिकार जोखिममा परेको देखाएको छ ।\n- हिन्द महासागरमा साझा समझदारीका आधारमा व्यापक, सहकार्यमा आधारित र दिगो सुरक्षा व्यवस्था निर्माण गरी यसलाई टकराबको सट्टा सहकार्यको महासागर बनाउनुपर्छ ।\nएक्काइसौँ शताब्दीलाई कतिपयले एसियाली शताब्दी वा सामुद्रिक शताब्दीका रूपमा व्याख्या गर्ने गरेका छन् । यस शताब्दीमा विश्व अर्थतन्त्रको जीवनरेखाका रूपमा हिन्द महासागरको भू–रणनीतिक र भू–आर्थिक महत्त्व बढ्दै गएकोमा कुनै द्विविधा छैन ।\nयसको बढ्दो महत्त्वले विश्व अर्थतन्त्रको केन्द्र क्रमशः एसियातर्फ सर्दै गएको तथ्य उजागर गर्छ । र, यस प्रक्रियामा चीनको आर्थिक उदय, भारतको तीव्र आर्थिक वृद्धि तथा विश्वव्यापी व्यापार र उत्पादन सञ्जालमा एसियाली अर्थतन्त्रहरू थप एकीकृत हुँदै जानुले पनि महत्त्वपूर्ण भूमिका खेलेका छन् ।\nऐतिहासिक रूपमा हिन्द महासागरले एसिया, अफ्रिका र मध्यपूर्वका सभ्यता, संस्कृति तथा अर्थतन्त्रलाई जोड्ने पुलको काम गर्दै आएको छ । यसका साथै हिन्द महासागर हुँदै सञ्चालन हुने सुरक्षित र भरपर्दो समुद्री सञ्चार मार्ग चीन, भारत, जापान र दक्षिण कोरियाका साथै दक्षिण तथा दक्षिणपूर्वी एसियाका धेरै देशको ऊर्जा सुरक्षाका लागि अत्यावश्यक छन् । यी समुद्री मार्गले ऊर्जा उत्पादक र उपभोक्तालाई जोड्नुका साथै विशेषगरी पूर्वी तथा दक्षिणपूर्वी एसियाका उत्पादन सञ्जाललाई समेत टेवा पुर्‍याउँछन् ।\nभौगोलिक रूपमा साँघुरा समुद्री मार्गहरूमा",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-80814f1be9fea1c15861d6c56b47fdeacbef466f7de0a5330c527566a845088c"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "Municipality establishes crusher industry with Rs 55.7 million investment in Makwanpur",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/11/578840/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-11T10:10:47+05:45",
+          "latest_update_npt": "2026-12-11T10:10:47+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "HETAUDA: Bagmati Rural Municipality in Makwanpur has established and brought into operation its own crusher industry using funds from its internal resources. Named the Bagmati Crusher Industry, the facility has been constructed in Koiraladmar, Bagmati Rural Municipality-5, at an estimated cost of Rs 55.7 million. Rural Municipality Chairman Sarkesh Ghalan claimed that the initiative was […]",
+          "related": [],
+          "text_file": "facts/articles/eco-int-3.txt",
+          "text_chars": 1120,
+          "text_excerpt": "HETAUDA: Bagmati Rural Municipality in Makwanpur has established and brought into operation its own crusher industry using funds from its internal resources.\nNamed the Bagmati Crusher Industry, the facility has been constructed in Koiraladmar, Bagmati Rural Municipality-5, at an estimated cost of Rs 55.7 million.\nRural Municipality Chairman Sarkesh Ghalan claimed that the initiative was the first of its kind in Nepal, with a local government investing its own resources to establish and operate a crusher industry.\nAccording to Ghalan, the rural municipality will independently oversee the industry’s operation, business activities and management. The initiative aims to strengthen the municipality’s internal revenue base, ensure a reliable supply of construction materials for local infrastructure projects and provide gravel and sand to residents at reasonable prices.\nThe rural municipality has projected that the industry will generate annual revenue of approximately Rs 88.5 million. Former Prime Minister Pushpa Kamal Dahal ‘Prachanda’ inaugurated the newly established crusher industry on December 6.\nComment",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-4",
+          "rank": 4,
+          "headline": "Germany approves renewable energy reform package",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclpiQngzbE5VZzBRY2t4TXpLcmFYZnBGc2JGLVVNLWt1cGlhaE1fYVN0T1ptYksta19rQ3EwQWw4T21mV3J1X2t3R3E2VUM4MUZiekNlSUJ3X1JmMTk0QzdyS1RkSS1fMFQ0M2pRQ1ZqM2dXa3NLSWo0ZWIyVzFGLVRBR3JTSjRfU3NfOFF2UEkzZWMzVmtUcjF4Y1laNGQ5Rmc?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-11T04:18:16+05:45",
+          "latest_update_npt": "2026-12-11T04:18:16+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Germany approves renewable energy reform package Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Germany approves renewable energy reform package Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-5",
+          "rank": 5,
+          "headline": "US inflation remains high, but lower gasoline prices offer some relief",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-11T02:15:45+05:45",
+          "latest_update_npt": "2026-12-11T02:15:45+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "US inflation remains high, but lower gasoline prices offer some relief Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "US inflation remains high, but lower gasoline prices offer some relief Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -2,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "Invitation for Sealed Quotation-Boundary Wall Painting Works at Kohalpur Guard House Premises.",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/federal-offices/nep/invitation-for-sealed-quotation-boundary-wall-painting-works-at-kohalpur-guard-house-premises/?utm_source=rss&utm_medium=rss&utm_campaign=invitation-for-sealed-quotation-boundary-wall-painting-works-at-kohalpur-guard-house-premises",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-11T05:00:30+05:45",
+          "latest_update_npt": "2026-12-11T05:00:30+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post Invitation for Sealed Quotation-Boundary Wall Painting Works at Kohalpur Guard House Premises. appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post Invitation for Sealed Quotation-Boundary Wall Painting Works at Kohalpur Guard House Premises. appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 4,
+          "doc_ids": [
+            "doc-33867d4b795ba388519650d4bda9fd324fba517492a522f78bc16f550e345342"
+          ]
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "Invitation for Bids for Supply and Delivery of Sport Utility Vehicle (SUV) – 5 Units (NRB/SAWARI/GOODS/NCB/02/083/84)",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/gsd/invitation-for-bids-for-supply-and-delivery-of-sport-utility-vehicle-suv-5-units-nrb-sawari-goods-ncb-02-083-84/?utm_source=rss&utm_medium=rss&utm_campaign=invitation-for-bids-for-supply-and-delivery-of-sport-utility-vehicle-suv-5-units-nrb-sawari-goods-ncb-02-083-84",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-11T00:01:34+05:45",
+          "latest_update_npt": "2026-12-11T00:01:34+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post Invitation for Bids for Supply and Delivery of Sport Utility Vehicle (SUV) – 5 Units (NRB/SAWARI/GOODS/NCB/02/083/84) appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post Invitation for Bids for Supply and Delivery of Sport Utility Vehicle (SUV) – 5 Units (NRB/SAWARI/GOODS/NCB/02/083/84) appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 4,
+          "doc_ids": [
+            "doc-f7c0e0036357512ab86ac7e1bacb9fb145f08c782867cdd6a93a8593ade29db5"
+          ]
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "Industrial and Commercial Bank of China Limited (1398.HK) stock price, news, quote and history",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MM0tRakdRR29VVkpnb2JmNVhSUWh2LUFGTGNYUVo3S3VUNFlDdDJhVWE3QmRtQW54NENmclVOeVJWRlo5eWp0YmJrZ1Q3LXIyWWJVSWFB?oc=5",
+          "outlet": "Yahoo Finance Singapore",
+          "tier": 3,
+          "published_npt": "2026-12-11T00:39:45+05:45",
+          "latest_update_npt": "2026-12-11T00:39:45+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Yahoo Finance Australia",
+            "Yahoo Finance Singapore"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Industrial and Commercial Bank of China Limited (1398.HK) stock price, news, quote and history Yahoo Finance Singapore",
+          "related": [
+            {
+              "title": "Industrial and Commercial Bank of China Limited (1398.HK) stock price, news, quote and history",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zOUxVM0w1RnlYOW1YMEpWS2NZMGEzYUl2R2Y0UGowYkEwdGZuTXBicHZlb0RyYVYxNV8xRl9ZSnZERXE5ZlBCTEdvRWNjaHl5SEJaUXJ3?oc=5",
+              "outlet": "Yahoo Finance Australia",
+              "tier": 3,
+              "published_npt": "2026-12-11T00:14:37+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Industrial and Commercial Bank of China Limited (1398.HK) stock price, news, quote and history Yahoo Finance Singapore",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "Bank Makramah shareholders to get 49% additional shares under scheme",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYWM1Q1pUNUo1YlNmLUNCblZ0ZzZxT0pDOVl3aU1TbEFPTmpkOGhCaHZnWGRTZ2pYaU4zb0xobTQzMXpDa0V4WjY0Y3lrYzQ3RGtUTmVtVUZZTlRoZFZldC0wOGZkUUQxYzY1VTNfbE1IZTYwX1RPbDJBZ2lWQzB6cDNSc1NjeENNenZYb01NUWJnNlhmY2ljTVBMWTNuUTl2X21qVjVqZXNpUmh5OEpN?oc=5",
+          "outlet": "Investify",
+          "tier": 3,
+          "published_npt": "2026-12-10T15:28:42+05:45",
+          "latest_update_npt": "2026-12-10T15:28:42+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Business Recorder",
+            "Investify"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Bank Makramah shareholders to get 49% additional shares under scheme Investify",
+          "related": [
+            {
+              "title": "Bank Makramah shareholders to get 49% additional shares under scheme",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5faUN0ZWJHTUJvWUZoQ2F2MzVsZGZuaFFQbFFtcDF2SmhSaW5yZTJ1dko5THc2VjlxbFBKQTNpeEtqUll5ZXQ2V0kxc1ZkRG1H0gFWQVVfeXFMUHk3RFJrUlRkZG04cXYyY3dxVEV6YlZSUDkzNFZ2VThwR25KclpJM3VDc2R2RmF4Nk04Wkl3aDdlbGNla1N1YmdrLTZTZkRvZDV3UTcwdnc?oc=5",
+              "outlet": "Business Recorder",
+              "tier": 3,
+              "published_npt": "2026-12-10T15:28:42+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Bank Makramah shareholders to get 49% additional shares under scheme Investify",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "३० अर्बको ‘एनआरबी बन्ड’ जारी गर्दै राष्ट्र बैंक",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2075113/nepal-rastra-bank-is-issuing-nrb-bond-worth-30-billion",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:42:24+05:45",
+          "latest_update_npt": "2026-12-11T13:42:24+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "वित्तीय प्रणालीमा अधिक तरलता झनै बढेपछि केन्द्रीय बैंकले खिच्नका लागि बन्ड जारी गरेको हो ।",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-5.txt",
+          "text_chars": 1423,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- नेपाल राष्ट्र बैंकले वित्तीय प्रणालीको अधिक तरलता खिच्न शुक्रबार ३० अर्बको ‘नेपाल राष्ट्र बैंक ऋणपत्र २०८४ ‘ढ’’ जारी गरेको छ ।\n- केन्द्रीय बैंकले बुधबार ४० अर्बको बन्ड जारी गरेपछि पनि तरलता व्यवस्थापन नभएर फेरि एक वर्षे अधिक बन्ड जारी गरेको हो ।\n- यो ऋणपत्र २०८४ मंसिर २५ मा परिपक्व हुनेछ, ब्याज अर्धवार्षिक हुनेछ र ‘क’, ‘ख’ र ‘ग’ वर्गका बैंक तथा वित्तीय संस्थाले मात्र खरिद गर्न पाउनेछन् ।\n२५ मंसिर, काठमाडौं । नेपाल राष्ट्र बैंकले शुक्रबार ३० अर्बको ‘नेपाल राष्ट्र बैंक ऋणपत्र २०८४ ‘ढ’ जारी गरेको छ ।\nवित्तीय प्रणालीमा अधिक तरलता झनै बढेपछि खिच्नका लागि बन्ड जारी गरेको हो ।\nकेन्द्रीय बैंकले विगतमा पनि दीर्घकालीन अवधिका लागि तरलता खिच्न एनआरबी बन्डको प्रयोग गर्दै आएको छ । वित्तीय प्रणालीको तरलता खिच्न केन्द्रीय बैंकले बुधबार ४० अर्बको बन्ड जारी गरेको थियो । त्यसले पनि अधिक तरलता व्यवस्थापन नभएपछि शुक्रबार पुन: ३० अर्बको एक वर्षे अधिक बन्ड जारी गरेको हो ।\nयसअघि विभिन्न समयमा केन्द्रीय बैंकले यस्तो ऋणपत्र मार्फत कुल ५ खर्ब ७० अर्ब रुपैयाँ खिचिसकेको छ । शुक्रबारको बन्डमा पनि ब्याजदर बोलकबोल मार्फत निर्धारण हुनेछ ।\nउक्त ऋणपत्र २०८४ मंसिर २५ मा परिपक्व हुने र ब्याज भुक्तानी अर्धवार्षिक हुने केन्द्रीय बैंकले जनाएको छ ।\nबोलकबोलमा राष्ट्र बैंकबाट इजाजतपत्र प्राप्त ‘क’, ‘ख’ र ‘ग’ वर्गका बैंक तथा वित्तीय संस्थाले मात्र यो ऋणपत्र खरिद गर्न पाउनेछन् । यो ऋणपत्रलाई राष्ट्र बैंक तथा अन्य बैंकमा धितोका रूपमा समेत प्रयोग गर्न सकिने व्यवस्था गरिएको छ ।\nप्रतिक्रिया 4",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-558beebbcef49394c0ad631d4648766c7b87e7018758b4e8e1bb8056e17fe00c"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:27:39+05:45",
+          "latest_update_npt": "2026-12-11T13:27:39+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-11T08:19:38+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 5358,
+          "text_excerpt": "By Alexandra Alper, Karen Freifeld, Courtney Rozen and David Shepardson\nWASHINGTON, Dec 10 (Reuters) - Nvidia CEO Jensen Huang on Thursday unveiled new measures aimed at preventing the company’s AI chips from being diverted to China, but lawmakers emerging from a classified hearing expressed outrage over what they described as security failures by Huang and the US government.\nHuang announced the company would retain ownership of its prized AI chips even after they were shipped to some of its foreign customers.\nBut the move, aimed at reassuring lawmakers and cracking down on chip smuggling, did little to quell lawmaker anger over the scandal.\n\"From start to finish, this is a counterintelligence catastrophe,\" said Representative Jim Himes, the top Democrat on the House Intelligence Committee, after a nearly three-hour, closed-door hearing with Huang. \"This is a massive failure on the part of the government to protect one of our most sensitive equities.\"\nThe criticism comes as US and Singaporean authorities are investigating Megaspeed, a key former Nvidia customer, for potentially smuggling Nvidia’s advanced chips to China, in violation of US export regulations.\nThe Nvidia CEO has admitted to an affair with Alice Huang, a former executive at Megaspeed who is alleged to have ties to Chinese intelligence by some US officials. Beijing denies the allegations and Reuters has not been able to reach her for comment.\n\"My affair with Alice Huang was a serious personal mistake. It also re",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-53cdafdbea6642f8c91e92049dbbb0ede4bcca632a5322a104fd25c6011a0d24"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "European shares slide to 2-week lows as AI financing rout hammers tech",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/european-shares-slide-to-2week-lows-as-ai-financing-rout-hammers-tech-5081126",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:58:19+05:45",
+          "latest_update_npt": "2026-12-11T13:58:19+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 3902,
+          "text_excerpt": "Investing.com - European equities tumbled on Friday, sliding to their lowest level in nearly two weeks as deepening financing cracks across the artificial intelligence infrastructure boom unleashed a fierce selloff in technology and semiconductor stocks, leaving the region on course for a weekly decline.\nThe pan-European STOXX 600 index fell 1.6% in morning dealing, extending a 1.3% plunge logged on Thursday. Friday’s retreat leaves Europe’s flagship equity gauge tracking for a 1.35% weekly drop - erasing early-December momentum just as investors brace for a decisive round of regional central bank meetings next week.\nGermany’s DAX fell 2.1%, while France’s CAC 40, Spain’s IBEX 35 and London’s FTSE 100 all saw losses north of 1.3% each.\nThe heaviest selling centered squarely on European technology and semiconductor heavyweights, catching the full force of a global risk-off wave that swept from New York through Asia’s chip hubs overnight.\nWall Street suffered a broad rout on Thursday, with the Dow Jones Industrial Average sinking 3.13%, the S&P 500 dropping 2.91%, and the tech-heavy Nasdaq Composite falling 3.03%.\nSentiment unraveled after Nvidia-backed British cloud provider Nscale paused construction on a flagship West Virginia data center slated to supply computing capacity to Anthropic due to financing delays - a stark red flag that dragged its Norwegian backer Aker ASA down 7.5% on Thursday and exposed broader cash crunches across debt-fueled \"neocloud\" operators.\nBellweth",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-4f2717f5e51d061367a60c6b90811926bf2346d3def5413e87e47c267b591a14"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "Stocks slide on AI financing worries, boosting US bonds",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:50:12+05:45",
+          "latest_update_npt": "2026-12-11T13:50:12+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Stocks slide on AI financing worries, boosting US bonds Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Stocks slide on AI financing worries, boosting US bonds Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-4",
+          "rank": 4,
+          "headline": "No Santa rally yet: Barclays flags more equity downside, defence bright spot",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/no-santa-rally-yet-barclays-flags-more-equity-downside-defence-bright-spot-5081244",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:44:24+05:45",
+          "latest_update_npt": "2026-12-11T13:44:24+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-4.txt",
+          "text_chars": 2943,
+          "text_excerpt": "Investing.com -- A hawkish Federal Reserve has dampened hopes of a year-end Santa rally, Barclays strategists say, with a historical analogy still pointing to downside risk for equities. The bank sees the defence sector as a potential beneficiary.\nFed delivered a widely expected quarter-point hike this week, with a dot plot pointing to another 50 basis points of tightening in 2027. Equities, strategists led by Emmanuel Cau said, have had to price the prospect of a Fed put further out of reach.\nThey said the December 2018 episode, when a hawkish Fed amid slowing growth contributed to a roughly 20% equity drawdown, is back in vogue. With the U.S. economy running hot, it is \"difficult to see what might entice investors to catch a falling knife,\" they wrote.\nS\nStill, there is a silver lining, the strategists noted, as the latest repricing has likely brought markets closer to \"peak hawkishness.\" Barclays economists forecast two more hikes in the first quarter, in line with market pricing, before a hold for the rest of 2027.\nThe team pointed to tentative signs of easing inflation, including slightly softer November U.S. consumer prices and falling oil. Markets have swung from pricing two cuts at the start of the year to four hikes, triggering a sharp de-rating and defensive rotation.\nThe Fed also appears to have regained some credibility, they said, citing the dollar’s rally and lower market-based inflation expectations. The balance of risks heading into 2027 may be less one-sided ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6fcde32f165491a6a0b8bb890da907344c769e4e21f8e3eaaedbc85b73db0d87"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "Goldman Sachs outlines five key themes shaping European oil majors in 2027",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/goldman-sachs-outlines-five-key-themes-shaping-european-oil-majors-in-2027-5081238",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:37:34+05:45",
+          "latest_update_npt": "2026-12-11T13:37:34+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-5.txt",
+          "text_chars": 2838,
+          "text_excerpt": "Investing.com -- Goldman Sachs outlined five themes it expects to shape European oil majors in 2027, led by higher shareholder payouts and the importance of balance sheet strength.\nAnalysts led by Michele Della Vigna said they expect \"a broad increase in buybacks across EU Big Oils.\" Repsol and Galp are seen delivering the best shareholder returns in 2027, at 11.8% and 10.1%, versus a 9.0% sector average.\nBP shows the largest improvement, the analysts said, as they expect it to resume buybacks from mid-2027 once it reaches its deleveraging target. They forecast Shell’s buybacks rising to $16 billion from $14.5 billion, TotalEnergies’ to $8.5 billion from $7 billion, and Equinor’s to $4 billion from $3 billion.\nEni, meanwhile, is expected to declare no special dividends and reduce buybacks to €3.6 billion from €3.8 billion as EU gas prices moderate.\n\"As we expect volatility in 2027, balance sheet strength will be a vital asset,\" the analysts wrote. Repsol, Equinor and Shell stand out, with Repsol seen in an effectively net cash position by the end of 2027.\nBP’s gearing, which stood at 35.4% in 2025, is expected to fall to about the sector average of 8%.\nValuation-wise, analysts said European oil companies, in aggregate, are pricing long-term Brent at $76 a barrel, implying an 8% free cash flow yield. That compares with $81 and $83 currently priced for 2027 on LSEG consensus and forwards. Repsol, BP and Galp offer the least demanding valuations and implied oil prices, they said",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-73a554ec0e68cff9156b827097eaf366b03a69bfcc52ae3850beb44db0bc89a6"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "आर्मी र पुलिस पुरुष भलिबलको फाइनलमा",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175746",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:21:19+05:45",
+          "latest_update_npt": "2026-12-11T13:21:19+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Bizmandu",
+            "HamroKhelkud"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "पुरुष भलिबलको फाइनलमा आर्मी र नेपाल पुलिस भिड्ने, बाहिरिए कोशी र गण्डकी",
+              "url": "https://bizmandu.com/content/20261211125311.html",
+              "outlet": "Bizmandu",
+              "tier": 3,
+              "published_npt": "2026-12-11T12:53:11+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-nat-1.txt",
+          "text_chars": 1017,
+          "text_excerpt": "आर्मी र पुलिस पुरुष भलिबलको फाइनलमा\nसुर्खेत (हाम्रो खेलकुद) - दुई विभागीय टोली त्रिभुवन आर्मी क्लब र नेपाल पुलिस क्लब दसौं राष्ट्रिय खेलकुदको पुरूष भलिबलको उपाधिका लागि भिड्ने भएका छन्।\nकर्णाली रङ्गशाला परिसरमा रहेको कभर्ड हलमा भएको सेमिफाइनलमा आर्मीले कोशी प्रदेशलाई सोझो सेटमा हरायो।\nपहिलो सेट सहजै २५-१४ ले जितेको आर्मीलाई दोस्रो सेटमा कोशीले केहि चुनौती दियो। तर २६-२४ ले दोस्रो सेट जितेर आर्मीले २-० को अग्रता बनायो। कोशी तेस्रो सेटमा पनि खेलमा फर्कन सकेन। यसपछि तेस्रो सेट पनि २५-२२ ले जित्दै आर्मीले फाइनलमा स्थान सुरक्षित गर्यो।\nअर्को सेमिफाइनल भने निकै प्रतिस्पर्धात्मक बन्यो। जहाँ पुलिसले गण्डकी प्रदेशलाई ३-२ ले माथ दिंदै अन्तिम दुईको यात्रा तय गर्यो। पुलिसले सुरूवात उत्कृष्ट गर्यो। पहिलो सेट २५-२० र दोस्रो सेट २५-१८ ले जित्दै पुलिसले २-० को अग्रता बनायो।\nत्यसपछि गण्डकीले कमब्याक गर्यो। तेस्रो सेट २५-१७ र चौथो सेट २५-१८ ले जित्दै खेललाई २-२ को बराबरीमा पुर्यायो खेलको निर्णय पाँचौं सेटबाट भयो। पाँचौं सेट पुलिसले १५-११ ले जित्दै कठिन जित निकाल्यो।\nपुलिस र आर्मीबीचको फाइनल खेल कर्णाली रङ्गशालामा हुनेछ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-be6ad6256b49f208584db8ef8e07a98b3a83ec1a747c64d4c4fab786469264e5"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "आईपीएल २०२७ अक्सन : कुन टोलीको अवस्था कस्तो, कसलाई के चाहिन्छ ?",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/611059/ipl-2027-auction-what-is-the-situation-of-each-team-who-needs-what",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-11T14:00:00+05:45",
+          "latest_update_npt": "2026-12-11T14:00:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "इन्डियन प्रिमियर लिग (आईपीएल) २०२७ का लागि खेलाडी अक्सन डिसेम्बर १६ मा गोवामा आयोजना हुँदैछ। लगातार तेस्रो उपाधि जित्ने दाउमा रहेको साविक विजेता रोयल च्यालेन्जर्स बेंगलुरु को टोली सन्तुलित देखिए पनि कोलकाता नाइट राइडर्स र चेन्नई",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-2.txt",
+          "text_chars": 10936,
+          "text_excerpt": "आईपीएल २०२७ अक्सन : कुन टोलीको अवस्था कस्तो, कसलाई के चाहिन्छ ?\nसारांश\n- आईपीएल २०२७ को खेलाडी अक्सन डिसेम्बर १६ मा गोवामा आयोजना हुँदैछ।\n- चेन्नई सुपर किंग्सलाई विदेशी तीव्र गतिका बलर र थप भारतीय पेस विकल्पको खाँचो छ।\n- दिल्ली क्यापिटल्सले केएल राहुलसँग इनिङ्स सुरुआत गर्न सक्ने ओपनिङ ब्याटर र तीव्र गतिका बलर खोज्दैछ।\nइन्डियन प्रिमियर लिग (आईपीएल) २०२७ का लागि खेलाडी अक्सन डिसेम्बर १६ मा गोवामा आयोजना हुँदैछ।\nलगातार तेस्रो उपाधि जित्ने दाउमा रहेको साविक विजेता रोयल च्यालेन्जर्स बेंगलुरु को टोली सन्तुलित देखिए पनि कोलकाता नाइट राइडर्स र चेन्नई सुपर किंग्सजस्ता टोलीहरूले भने टोली मिलाउन धेरै मिहिनेत गर्नुपर्ने अवस्था छ।\nअक्सनअगाडि सबै १० टोलीको वर्तमान अवस्था र उनीहरूको आवश्यकताको विश्लेषण यस प्रकार छ :\n१. चेन्नई सुपर किंग्स (सीएसके)\nटोलीको खाँचो : नाथन एलिसलाई ट्रेडमार्फत पठाएको तथा स्पेन्सर जोनसन र म्याट हेनरीलाई रिलिज गरेकाले सीएसके कम्तीमा एक विदेशी तीव्र गतिका बलरको खोजीमा बजारमा उत्रिनेछ। ट्रेडमा बाहिरिएका खलील अहमदको विकल्पका रूपमा मुकेश चौधरी र गुर्जपनीत सिंह टोलीमा रहे पनि उनीहरूलाई थप भारतीय पेस विकल्प आवश्यक छ।\nसीएसकेले प्रशान्त वीरलाई कम मूल्यमा फिर्ता ल्याउने प्रयास गर्न सक्छ वा औँलाले स्पिन गर्ने अर्को अलराउन्डरतर्फ नजर लगाउन सक्छ। टोलीमा शिवम दुबेबाहेक अन्य भरपर्दा बायाँहाते ब्याटरको समेत अभाव खट्किएको छ।\n- लक्ष्यमामा पर्न सक्ने खेलाडी : माहली बियर्डम्यान, सोनी बेकर, प्रशान्त वीर, नेहाल वधेरा, तुषार देशपाण्डे\n- बाँकी रकम (पर्स) : भारु २८.०५ करोड\n- बाँकी स्थान (स्लट) : ६ (२ विदेशी)\n- हालको टोली : रुतुराज गायकवाड, सञ्जु सामसन, आयुष म्हात्रे, उर्भिल पटेल, डेवाल्ड ब्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-7985000ae07479a36afda18dacef38672f456eada97bd8de34a5b64b1e5e7cce"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "दसौँ राष्ट्रिय खेलकुद : एथलेटिक्समा पदक विजेता खेलाडीहरू (तस्बिरहरू)",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/611060/10th-national-games-medal-winning-athletes-in-athletics-photos",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:54:51+05:45",
+          "latest_update_npt": "2026-12-11T13:54:51+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "सुर्खेत । कर्णाली प्रदेशमा जारी दसौँ राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत एथलेटिक्सका विभिन्न स्पर्धामा शुक्रबार खेलाडीहरूले स्वर्ण पदक जितेका छन् । शुक्रबार भएको पुरुष ५ हजार मिटर दौडमा नेपाल आर्मीका मुकेश बहादुर पालले स्वर्ण पदक जितेका छन्",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-3.txt",
+          "text_chars": 1516,
+          "text_excerpt": "दसौँ राष्ट्रिय खेलकुद : एथलेटिक्समा पदक विजेता खेलाडीहरू (तस्बिरहरू)\nसारांश\n- कर्णाली प्रदेशमा जारी दसौँ राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत एथलेटिक्सका विभिन्न स्पर्धामा शुक्रबार खेलाडीहरूले स्वर्ण पदक जितेका छन् ।\n- पुरुष ५ हजार मिटर दौडमा नेपाल आर्मीका मुकेश बहादुर पालले स्वर्ण पदक जितेका छन्, जसले यसअघि पुरुष १५०० मिटर दौडमा पनि स्वर्ण जितेका थिए ।\n- महिला २०० मिटर दौडमा लुम्बिनी प्रदेशकी निशा चौधरी र पुरुष ८०० मिटर दौडमा नेपाल आर्मीका सोमबहादुर कुमालले दोस्रो स्वर्ण जितेका छन् ।\nसुर्खेत । कर्णाली प्रदेशमा जारी दसौँ राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत एथलेटिक्सका विभिन्न स्पर्धामा शुक्रबार खेलाडीहरूले स्वर्ण पदक जितेका छन् । शुक्रबार भएको पुरुष ५ हजार मिटर दौडमा नेपाल आर्मीका मुकेश बहादुर पालले स्वर्ण पदक जितेका छन् ।\nउनले यसअघि पुरुष १५०० मिटर दौडमा पनि स्वर्ण जितेका थिए । ५ हजार मिटरको स्वर्णसँगै उनको व्यक्तिगत स्वर्ण पदक सङ्ख्या दुई पुगेको छ । त्यस्तै, महिला २०० मिटर दौडमा लुम्बिनी प्रदेशकी निशा चौधरीले स्वर्ण जितेकी छन् । उनले यसअघि महिला १०० मिटर दौडमा पनि स्वर्ण जितेकी थिइन् । योसँगै निशाले प्रतियोगितामा दोस्रो स्वर्ण हात पारेकी छन् ।\nपुरुष ८०० मिटर दौडमा नेपाल आर्मीका सोमबहादुर कुमालले स्वर्ण जितेका छन् । उनले यसअघि ४०० मिटर दौडमा पनि स्वर्ण जितेका थिए । यो उनको व्यक्तिगत दोस्रो स्वर्ण हो ।\nमहिला ८०० मिटर दौडमा भने नेपाल पुलिसकी भगवती खड्काले स्वर्ण पदक जितेकी छन् । उक्त स्पर्धामा गण्डकी प्रदेशकी नारायणी भण्डारीले रजत र नेपाल आर्मीकी अनिषा विकले कांस्य पदक जितिन् ।\nशुक्रबारको नतिजासँगै एथलेटिक्समा नेपाल आर्मी, नेपाल पुलिस र प्रदेशका खेलाडीहरूले आफ्नो बलियो उपस्थि",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c935e7fe9bddb7fafdb060293ab487b67a4e4c91c391d95febf9384718790e10"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "दशौँ राष्ट्रिय खेलकुद : गण्डकीलाई हराउँदै नेपाल पुलिस फाइनलमा",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/11/1057044/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:51:00+05:45",
+          "latest_update_npt": "2026-12-11T13:51:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "कर्णाली– दशौँ राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत पुरुष भलिबलको सेमिफाइनलमा गण्डकी प्रदेशलाई हराउँदै नेपाल पुलिस क्लब फाइनलमा प्रवेश गरेको छ । कर्णाली प्रदेश रङ्गशालाको कभर्डहलमा आज सम्पन्न खेलमा नेपाल पुलिसले गण्डकीलाई तीन–दुई सेटले पराजित गरेको हो । पुलिसले पहिलो सेट २५–२० र दोस्रो सेट २५–१८ ले जितेको हो । त्यसपछिका दुई सेट गण्डकीले क्रमशः २५–१७ र २५–१८ […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-4.txt",
+          "text_chars": 812,
+          "text_excerpt": "कर्णाली– दशौँ राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत पुरुष भलिबलको सेमिफाइनलमा गण्डकी प्रदेशलाई हराउँदै नेपाल पुलिस क्लब फाइनलमा प्रवेश गरेको छ ।\nकर्णाली प्रदेश रङ्गशालाको कभर्डहलमा आज सम्पन्न खेलमा नेपाल पुलिसले गण्डकीलाई तीन–दुई सेटले पराजित गरेको हो ।\nपुलिसले पहिलो सेट २५–२० र दोस्रो सेट २५–१८ ले जितेको हो । त्यसपछिका दुई सेट गण्डकीले क्रमशः २५–१७ र २५–१८ ले आफ्नो पक्षमा पार्दै खेललाई बराबरीमा पुर्‍याएको थियो । निर्णायक पाँचौँ सेटमा पुलिसले १५–११ को जित निकाल्दै फाइनलमा स्थान सुरक्षित गर्‍यो ।\nअब उपाधिका लागि नेपाल पुलिस क्लबले नेपाल आर्मी क्लबसँग प्रतिस्पर्धा गर्नेछ । आर्मीले पहिलो सेमिफाइनलमा कोशी प्रदेशलाई सोझो तीन–शून्य सेटले पराजित गर्दै फाइनलमा स्थान बनाएको थियो ।\nभोलि हुने फाइनलमा दुई विभागीय टोलीबीच प्रतिस्पर्धा हुनेछ भने तेस्रो स्थानका लागि गण्डकी प्रदेश र कोशी प्रदेश भिड्नेछन् ।\nप्रतिक्रिया",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "गेलेफु सिरिजको इलिमिनेटरमा अभिषेक तिवारीको अलराउन्ड प्रदर्शन : चार विकेट, नटआउट ३७ रन",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/11/1057034/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:48:15+05:45",
+          "latest_update_npt": "2026-12-11T13:48:15+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौँ – अभिषेक तिवारीको विस्फोटक ब्याटिङ र धारिलो बलिङको मद्दतमा नेपाल ‘ए’ ले भुटानमा जारी गेलेफु पुरुष ट्वान्टी–२० सिरिजको इलिमिनेटर खेलमा माल्दिभ्समाथि १०३ रनको रवाफिलो जित निकालेको छ । शुक्रबार सम्पन्न खेलमा अभिषेकले ब्याटबाट अविजित ३७ रन बनाउनुका साथै बलबाट ४ विकेट लिएपछि नेपाल ‘ए’ ले एकतर्फी नतिजा हात पारेको हो । जितसँगै नेपाल ‘ए’ […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-5.txt",
+          "text_chars": 1713,
+          "text_excerpt": "काठमाडौँ – अभिषेक तिवारीको विस्फोटक ब्याटिङ र धारिलो बलिङको मद्दतमा नेपाल ‘ए’ ले भुटानमा जारी गेलेफु पुरुष ट्वान्टी–२० सिरिजको इलिमिनेटर खेलमा माल्दिभ्समाथि १०३ रनको रवाफिलो जित निकालेको छ ।\nशुक्रबार सम्पन्न खेलमा अभिषेकले ब्याटबाट अविजित ३७ रन बनाउनुका साथै बलबाट ४ विकेट लिएपछि नेपाल ‘ए’ ले एकतर्फी नतिजा हात पारेको हो ।\nजितसँगै नेपाल ‘ए’ ले प्रतियोगितामा आफ्नो उपाधि दाबेदारीलाई बलियो बनाएको छ भने माल्दिभ्सको यात्रा टुङ्गिएको छ ।\nपहिले ब्याटिङ गरेको नेपाल ‘ए’ ले १६.५ ओभरमा १३४ रन बनाउँदा ६ विकेट गुमाइसकेको अवस्थामा क्रिजमा आएका अभिषेकले इनिङ्सको अन्त्यतिर आक्रामक रूप देखाए । उनले मात्र १३ बलको सामना गर्दै ५ चौका र १ छक्काको मद्दतले २८४.६२ को स्ट्राइक रेटमा अविजित ३७ रन जोडे । सातौँ विकेटका लागि युवराज खत्रीसँग मिलेर उनले ५२ रनको अविजित साझेदारी गरेपछि नेपालले निर्धारित २० ओभरमा १८६ रनको विशाल योगफल खडा गर्‍यो ।\nत्यसअघि नेपालका लागि ओपनर तथा विकेटकिपर अर्जुन घर्तीमगरले ३४ बलमा २ चौका र ५ छक्कासहित ५२ रनको अर्धशतकीय इनिङ्स खेलेका थिए । यस्तै, दीपक डुम्रेले १७ बलमा २८ र विवेक यादवले १६ रन बनाए ।\nब्याटिङमा जमेका अभिषेकले बलिङमा पनि उत्तिकै घातक प्रदर्शन गर्दै माल्दिभ्सको शीर्ष र मध्यक्रम ध्वस्त पारे । १८७ रनको लक्ष्य पछ्याएको माल्दिभ्सलाई १४.१ ओभरमा ८३ रनमै समेट्ने क्रममा अभिषेकले ४ ओभरमा २३ रन खर्चेर सर्वाधिक ४ विकेट लिए ।\nउनले आक्रामक ब्याटिङ गरिरहेका ओपनर इस्माइल अली, सम्पथ दिनेश, शेराज इकबाल र माल्दिभ्सका कप्तान आदम नसिफ उमरलाई पेभेलियनको बाटो देखाए । उनलाई कप्तान सन्तोष यादवले उत्कृष्ट साथ दिँदै ४ ओभरमा २ मेडनसहित मात्र ८ रन दिएर ३ विकेट झारे । युवराज खत्री र विशाल सुस्लिङले",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "Have Newcastle made a mistake letting Woltemade go?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:30:43+05:45",
+          "latest_update_npt": "2026-12-11T13:30:43+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.",
+          "related": [
+            {
+              "title": "Have Newcastle made a mistake letting Woltemade go?",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-11T13:30:43+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 7612,
+          "text_excerpt": "- Published\nWhen Alessandro del Piero speaks, Juventus fans listen.\n\"He is a very special player,\" the six-time Serie A winner with the Old Lady says about Nick Woltemade.\n\"I think people are beginning to understand what Juventus saw in him.\"\nNewcastle United were coming to terms with another painful Tyne-Wear derby defeat by Sunderland just as Woltemade scored to help the club he joined on loan in September beat Udinese 4-0.\nThe 6ft 6in German's first-time curling shot from the edge of the box, which made it 2-0, was his sixth goal in 17 Serie A and Europa League appearances since swapping the black and white of Newcastle for the black and white of Juve.\nNewcastle have repeatedly struggled to convert promising chances into wins under Matthias Jaissle, with the Magpies registering 20 attempts against Sunderland without scoring.\n\"Look at his performance,\" adds Italy 2006 World Cup winner Del Piero about Woltemade's contribution at the weekend.\n\"He scored a goal, but beyond the goal, look at how he understands the game – his movement, his intelligence, his first touch and the way he brings other players into the game.\"\nIn a season where they have struggled for goals, have the Magpies made a mistake allowing Woltemade to join Juventus?\n\"The problem is when supporters see that he is scoring goals in Italy, they automatically go 'we should never have let him go',\" says former Newcastle United defender John Anderson.\nFormer striker Chris Sutton, a Premier League winner with Blackbu",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c97cf0a93873b3f176a804967996211c16f500230503ad388d887bb4c17bfa3c"
+          ],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "Too late to sign Fernandes? FPL gameweek 15 dilemmas",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-11T13:29:16+05:45",
+          "latest_update_npt": "2026-12-11T13:29:16+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Bring in Bruno Fernandes? Stick with the Arsenal defence? The dilemmas facing Fantasy Premier League managers for gameweek 15.",
+          "related": [
+            {
+              "title": "Too late to sign Fernandes? FPL gameweek 15 dilemmas",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-11T13:29:16+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 5136,
+          "text_excerpt": "- Published\nAfter Arsenal were held to a draw by Tottenham last weekend, their title rivals might see this weekend as an opportunity to gain ground.\nThe top three are all at home, with the Gunners hosting Bournemouth on Sunday, while both Manchester City and Liverpool play on Saturday - hosting Chelsea and Leeds respectively.\nManchester United finally ended their long wait for a Premier League win at the weekend as they beat Coventry with Bruno Fernandes returning 16 fantasy points - so should Fantasy Premier League managers turn to him?\nBBC Sport FPL expert Prasun Singhal looks at some of the biggest dilemmas facing FPL managers heading into gameweek 15.\nWhat to do with Cole Palmer and Morgan Rogers?\nThis one is case dependent. If you hold both, I would offload one of them: given how poor Chelsea's underlying data has been, you do not want to overexpose yourself to it.\nThey looked very good beating Liverpool 3-0 last week, but Liverpool finished with 10 men.\nOf the two, Palmer is the one I would sell. He has returned just 13 points in his last five gameweeks, and at £9.5m he releases £1.5m more than Rogers at £8.0m - money to upgrade elsewhere in the team.\nKeeping the cheaper one is perfectly viable - Rogers has five goals and slightly better underlying numbers.\nIs Bruno Fernandes a buy?\nManchester United looked very good last week and Fernandes was the standout, with 16 points against Coventry. But that was the best fixture of this run, and it is now out of the way.\nWhat fo",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d1541e75676f818e54e95d357a9a34cac4adbb0a36acfa62c23cba0428e7db85"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "'Today might be the last day' - the bond between Bronze & Putellas",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-11T12:42:16+05:45",
+          "latest_update_npt": "2026-12-11T12:42:16+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Lucy Bronze and Alexia Putellas are two of the best players from this generation and have been firm friends for many years.",
+          "related": [
+            {
+              "title": "'Today might be the last day' - the bond between Bronze & Putellas",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-11T12:42:16+05:45"
+            },
+            {
+              "title": "'Today might be the last day' - the bond between Bronze & Putellas",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cv62pnej4jr7o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-11T12:42:16+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 6281,
+          "text_excerpt": "- Published\nIf compiling the greatest players of the past decade, Alexia Putellas and Lucy Bronze would surely be in the top 10.\nBetween them, they have nine Champions League trophies, 19 league titles, a plethora of domestic cups, not to mention two Euros and one World Cup.\nThey have shared a pitch for the biggest games in world football - as team-mates and as opponents - but on Saturday, the duo will lock horns for the first time in the Women's Super League when Chelsea host London City Lionesses, live on BBC One (coverage starts on BBC One at 12:15 GMT).\nAnd it turns out their insatiable appetites for success derive from the same motivation.\n\"Tomorrow, someone could kick my knee and it's finished,\" says Bronze. \"So I've played my whole career thinking today is the last. Today might be the last day.\"\n\"I think it's an ACL [anterior cruciate ligament injury] thing,\" agrees Putellas. \"When I tore my ACL, it was like, leave everything as the last. You never know.\"\nHow two titans became firm friends\nEn route to the summit of world football, Bronze and Putellas embarked on a similar path.\nBoth made major tournament debuts at Euro 2013. Both became leaders for club and country. Both played their football for one of the best sides in the world.\nIn 2019, Bronze's Lyon outclassed Putellas' Barcelona 4-1 in the Women's Champions League final in Hungary for their fourth of five consecutive titles.\n\"I remember her [Bronze] in the Budapest final,\" says Putellas. \"Like, I've never seen a ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-1c817c5435d5c791f3743c138f1e295b1946a90a24a7fb48e497d01d1a66d36d"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "Professional footballers face 'double the risk' of motor neurone disease",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-11T06:03:04+05:45",
+          "latest_update_npt": "2026-12-11T06:03:04+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
+          "related": [
+            {
+              "title": "Professional footballers face 'double the risk' of motor neurone disease",
+              "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-11T06:03:04+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 4818,
+          "text_excerpt": "- Published\nProfessional footballers face double the risk of developing motor neurone disease (MND) over their lifetime as the average person, according to new research.\nIn the study, MND risk for professional footballers was around one in 150, compared to one in 300 for the general public.\nThe authors of the work, which looked at the health records of over 26,000 male players from 1946 to 2015, warn their research does not show that the sport itself is the cause of the progressive disease that causes worsening muscle weakness.\nMost athletes never develop the condition, but a theory is that people capable of playing at a professional level - elite athletes - could be more susceptible to the condition.\nDiagnosis was a bolt from the blue\nMarcus Stewart was a Premier League striker for clubs including Ipswich Town and Sunderland.\nIn the season 2000-2001, he was the league's second highest scorer.\nHe retired in 2011 after a hugely successful career, and moved into coaching.\nBut just over 10 years after he stopped playing, at the age of 49, Marcus was diagnosed with MND.\n\"It was a bit of a bolt from the blue. I had problems with my left hand for a number of months, which got weaker and weaker.\n\"We got together all the information, took it to the neurologist one day in January, four or five years ago, and she diagnosed me with MND.\n\"And that was it. My wife wasn't shocked, but I was a little bit, for a week or so.\"\nMarcus has now lost the use of his arms, but his voice is still str",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f768acd78f73f671eb573026a3ec716db63867d5b773d4e3c69e9415b37324c8"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-11T05:40:41+05:45",
+          "latest_update_npt": "2026-12-11T05:40:41+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
+          "related": [
+            {
+              "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-11T05:40:41+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 4904,
+          "text_excerpt": "- Published\nSunderland fans flew into Milan from Australia. One even travelled all the way from China just so they could say: \"I was there when we played at the San Siro.\"\nYet one of the most glamorous fixtures in the club's 147-year history threatened to turn ugly in front of their huge travelling army of fans as the Black Cats quickly fell 3-0 behind to AC Milan after Noah Sadiki joined an expanding injury list.\nThey dug in after half-time and kept a clean sheet in the second half.\nBut they were unable to give their supporters a Europa League result to remember and after all the excitement of facing the seven-time champions of Europe in their iconic home, Sunderland are heading home - and straight back into a relegation battle.\n\"It's part of our learning process,\" said Sunderland boss Regis le Bris after his side were taught a lesson by AC Milan.\n\"Even though it's painful tonight, this team is still growing.\"\nSunderland are 18th in the Premier League table and host Nottingham Forest on Sunday (14:00 GMT) in a game of huge significance in the relegation fight.\n\"We want to reset quickly and get ready for next fixture,\" Le Bris added. \"We enjoy the Premier League at the Stadium of Light with our fans, and I'm sure we'll be well connected on Sunday.\"\nWill they learn lessons and quickly move on from their bruising San Siro experience - or will there be a hangover?\n'Mistakes cost us'\nSunderland were not helped by the fact two of the goals they conceded were self-inflicted.\nThe th",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-81fd55c9b7998351cdadb9b1ddca70440bc70f5e222a8031b2f033aade422b30"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "documents": [
+    {
+      "doc_id": "doc-33867d4b795ba388519650d4bda9fd324fba517492a522f78bc16f550e345342",
+      "filename": "33867d4b795ba388519650d4bda9fd324fba517492a522f78bc16f550e345342.pdf",
+      "source_url": "https://nrb.org.np/federal-offices/nep/invitation-for-sealed-quotation-boundary-wall-painting-works-at-kohalpur-guard-house-premises",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-11T08:34:43.662692+00:00",
+      "sha256": "33867d4b795ba388519650d4bda9fd324fba517492a522f78bc16f550e345342",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "unicode",
+      "extracted_text_file": "33867d4b795ba388519650d4bda9fd324fba517492a522f78bc16f550e345342.pdf.unicode.txt"
+    },
+    {
+      "doc_id": "doc-f7c0e0036357512ab86ac7e1bacb9fb145f08c782867cdd6a93a8593ade29db5",
+      "filename": "f7c0e0036357512ab86ac7e1bacb9fb145f08c782867cdd6a93a8593ade29db5.pdf",
+      "source_url": "https://nrb.org.np/gsd/invitation-for-bids-for-supply-and-delivery-of-sport-utility-vehicle-suv-5-units-nrb-sawari-goods-ncb-02-083-84",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-11T08:34:53.138226+00:00",
+      "sha256": "f7c0e0036357512ab86ac7e1bacb9fb145f08c782867cdd6a93a8593ade29db5",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "unicode",
+      "extracted_text_file": "f7c0e0036357512ab86ac7e1bacb9fb145f08c782867cdd6a93a8593ade29db5.pdf.unicode.txt"
+    }
+  ]
+}

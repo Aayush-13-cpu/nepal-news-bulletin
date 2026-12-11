@@ -1,0 +1,34 @@
+US lawmakers blast Nvidia despite new move to fight chip smuggling
+https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785
+
+By Alexandra Alper, Karen Freifeld, Courtney Rozen and David Shepardson
+WASHINGTON, Dec 10 (Reuters) - Nvidia CEO Jensen Huang on Thursday unveiled new measures aimed at preventing the company’s AI chips from being diverted to China, but lawmakers emerging from a classified hearing expressed outrage over what they described as security failures by Huang and the US government.
+Huang announced the company would retain ownership of its prized AI chips even after they were shipped to some of its foreign customers.
+But the move, aimed at reassuring lawmakers and cracking down on chip smuggling, did little to quell lawmaker anger over the scandal.
+"From start to finish, this is a counterintelligence catastrophe," said Representative Jim Himes, the top Democrat on the House Intelligence Committee, after a nearly three-hour, closed-door hearing with Huang. "This is a massive failure on the part of the government to protect one of our most sensitive equities."
+The criticism comes as US and Singaporean authorities are investigating Megaspeed, a key former Nvidia customer, for potentially smuggling Nvidia’s advanced chips to China, in violation of US export regulations.
+The Nvidia CEO has admitted to an affair with Alice Huang, a former executive at Megaspeed who is alleged to have ties to Chinese intelligence by some US officials. Beijing denies the allegations and Reuters has not been able to reach her for comment.
+"My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security," Huang said in his prepared remarks.
+’THE HORSE IS OUT OF THE BARN’
+In his opening statement, Huang outlined the new plan for Nvidia to retain ownership of chips provided to some foreign cloud companies and to inspect them periodically.
+"A cloud provider cannot resell systems it does not own," Huang said in prepared remarks, adding the goal was to give Nvidia "visibility into where every system is and who is using it."
+That comes on top of moves to require some foreign customers to use Nvidia software that pinpoints the location of the chips, as well as the creation of new positions within the company to sharpen its focus on national security and compliance.
+Shanghai-based independent data center analyst Sheng Wang said the model could give Nvidia a stronger check on equipment after shipment, but public disclosures do not show whether it applies across all overseas cloud customers or to providers in China.
+It also shifts some financial risk back to Nvidia, Wang said, because it would keep the systems on its books and face the prospect of their value falling as newer technology emerges.
+Himes dismissed Thursday’s announcement as too little, too late.
+"It is...closing the barn door when the horse has already been on its way," he said, while noting he was "delighted" by Huang’s "ardent" desire to secure US supply chains.
+The Nvidia scandal has emboldened both Republicans and Democrats in Congress to sharply question Huang, an ally of Republican President Donald Trump, as they seek to root out potential weaknesses in Nvidia’s export control compliance and glean how US national security might have been compromised.
+Republican Representative Pat Fallon, who also serves on the panel, blasted Huang in remarks to reporters following Thursday’s hearing. "The naivete of Nvidia’s CEO is remarkable and stunning, and I don’t know if it’s criminal or not, but it’s nothing that gave me any comfort at all," Fallon said.
+LAWMAKERS’ CONCERNS ABOUT CHINA’S MILITARY
+His comments echoed remarks made by Republicans and Democrats following a closed-door hearing with House Foreign Affairs and China Select Committees leaders and a public Senate Banking Committee hearing last week.
+Democrat Gregory Meeks, ranking member of the House Foreign Affairs Committee, said then that Nvidia "had no real person in charge" of export controls.
+Republican Senator John Kennedy, who participated in the Senate banking hearing, mocked the CEO for not suspecting Alice Huang of having an ulterior motive for an affair.
+Huang has acknowledged mistakes, apologized for them and promised to do better. But in his appearances last week he continued to advocate for robust exports to China, which he views as keeping the country dependent on US technology.
+China hawks in Congress favor muscular export controls on the chips, fearing Beijing could use them to supercharge its military or erode the US technological edge.
+House Intelligence Committee Chair Rick Crawford, a Republican, said on Thursday he was disappointed that Huang was unable to answer some questions and stressed the importance of export controls.
+"It was made abundantly clear to Mr. Huang the significant expectations this committee has of him and his company to safeguard the US advanced technology that makes the US a leader in this space," Crawford said.
+Is NVDA a bargain right now?
+The fastest way to find out is looking at our Fair Value estimate. It runs 17 proven valuation models on NVDA and gives you one number, plus the upside or downside against today’s price. 
+Do the same for thousands of other stocks and you stop guessing which ones are already priced for perfection. 
+370,000+ investors rely on powerful InvestingPro tools from Investing.com to validate their trading ideas. 
+Full access now 55% off during our extended Cyber Monday sale.
