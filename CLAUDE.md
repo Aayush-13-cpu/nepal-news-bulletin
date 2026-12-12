@@ -1,5 +1,7 @@
 @AGENTS.md
 
+Read `README.md` before changing the pipeline: stages, file map, data contracts, where to change each thing, troubleshooting.
+
 # Claude Code specifics
 
 - Downloads: use `python3 scripts/media_harvester.py` (see AGENTS.md). Never `curl`, `wget`, or ad-hoc scripts.

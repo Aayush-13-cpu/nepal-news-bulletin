@@ -1,11 +1,22 @@
-# Project venv: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-# System tools also needed: ffmpeg, poppler-utils (pdftotext), tesseract-ocr (+ Nepali data), fonts-noto (Devanagari);
-# browsers for the JS/stealth fetch tiers: .venv/bin/crawl4ai-setup and .venv/bin/scrapling install.
-# Pinned to the versions the daily pipeline ran on (2026-12-08).
+# Everything needed to run and change the pipeline on your own computer (README.md, section 7).
+# To only MAKE videos you need none of this: git + gh are enough, GitHub's runners install the rest.
+#
+# 1. System tools (Ubuntu / Debian / WSL):
+#      sudo apt-get install -y ffmpeg poppler-utils tesseract-ocr tesseract-ocr-nep fonts-noto-core python3-venv
+# 2. Python 3.13 packages (this file):
+#      python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# 3. Browsers for the JavaScript and stealth fetchers:
+#      .venv/bin/crawl4ai-setup && .venv/bin/scrapling install
+# 4. Check:
+#      .venv/bin/python -m unittest discover -s tests && .venv/bin/python -m unittest discover -s news_24h/tests
+#
+# Left out on purpose: llama-cpp-python (only for writing scripts locally; also needs a 13.6 GB model).
+# Versions are pinned to the ones the daily pipeline runs on.
 feedparser==6.0.14
 trafilatura==2.4.0
 RapidFuzz==3.14.6
 newspaper4k==0.9.6.1
+edge-tts==7.4.2              # Nepali voice; keep the same version in .github/workflows/daily-bulletin.yml
 numpy==2.5.5
 pillow==13.0.0
 nepali-datetime==1.0.8.5
