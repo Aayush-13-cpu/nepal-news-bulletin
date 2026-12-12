@@ -27,6 +27,15 @@ finish() {
   exit "$status"
 }
 trap finish EXIT
+push_dossier() {   # main may have moved while the bulletin was building (2026-12-11-pm was lost to a rejected push)
+  local branch; branch=$(git -C "$PROJECT_DIR" rev-parse --abbrev-ref HEAD)
+  for _ in 1 2 3; do
+    git -C "$PROJECT_DIR" pull -q --rebase --autostash origin "$branch" && git -C "$PROJECT_DIR" push -q origin HEAD && return 0
+    git -C "$PROJECT_DIR" rebase --abort 2>/dev/null || true
+    sleep 5
+  done
+  return 1
+}
 
 CURRENT_STAGE=news_24h
 python3 "$ROOT_DIR/scripts/news_24h.py" "$DOSSIER_DIR" --hours "$HOURS"   # re-execs into the project .venv
@@ -61,7 +70,7 @@ git -C "$PROJECT_DIR" add -- "news_24h/dossiers/daily-$DATE"
 git -C "$PROJECT_DIR" commit -q -m "Bulletin dossier $DATE" -- "news_24h/dossiers/daily-$DATE"
 if [[ ${RENDER:-kaggle} == github ]]; then
   CURRENT_STAGE=backup
-  git -C "$PROJECT_DIR" push -q origin HEAD
+  push_dossier
   echo "Dossier pushed: daily-$DATE (voice and render run in the next workflow jobs)"
   exit 0
 fi
@@ -81,5 +90,5 @@ git -C "$PROJECT_DIR" add -- "news_24h/dossiers/daily-$DATE"
 git -C "$PROJECT_DIR" commit -q -m "YouTube package $DATE" -- "news_24h/dossiers/daily-$DATE" || true   # nothing new: not an error
 
 CURRENT_STAGE=backup   # private GitHub repo, history only (MP4s and Kaggle work dirs are gitignored)
-git -C "$PROJECT_DIR" push -q origin HEAD
+push_dossier
 echo "Daily bulletin rendered: $(ls "$DOSSIER_DIR"/production/khullamunch_daily_*.mp4)"

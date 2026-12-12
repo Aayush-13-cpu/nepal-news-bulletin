@@ -38,8 +38,15 @@ WIPE_IN, WIPE_OUT, XFADE = 0.45, 0.35, 0.4
 FONT_DIRS = [Path(p) for p in os.environ.get("NEWS_FONT_DIR", "").split(":") if p] + \
             [Path("/usr/share/fonts/truetype/noto"), Path("/usr/share/fonts/opentype/noto")]
 SCHEMA = Path(__file__).resolve().parent.parent / "sources/segments_schema.json"
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+from verify_dossier import VICTIMS  # noqa: E402
 BGM = sorted((Path(__file__).resolve().parents[2] / "bgm").glob("*.mp3"))   # the channel's news music; none -> synthesized beds
-BGM_RMS, BGM_FADE_IN, BGM_FADE_OUT, BGM_XFADE = 0.05, 1.2, 1.5, 2.0   # -26 dBFS before ducking; the sidechain takes ~10 dB more under speech
+# The track is a whole news package at 150 BPM; these are its bar lines in seconds (measured 2026-12-12).
+# shortcut: they fit this recording only; another file (other length) falls back to the synthesized beds until re-measured
+BGM_SECONDS, BGM_HIT, BGM_FINAL_HIT = 104.28, 1.65, 99.25
+BGM_BEDS = {"bed_neutral": ((25.65, 38.45), (64.05, 76.85)), "bed_urgent": ((12.85, 25.65), (25.65, 38.45)), "bed_sports": ((38.45, 64.05),)}
+# music RMS (under speech, in the clear): ~19 dB under the voice and steady, so it neither masks words nor pumps in pauses
+BED_LEVEL, THEME_LEVEL, GRAVE = (0.022, 0.05), (0.03, 0.16), 0.5
 BRAND = ("KHULLA", "MANCH")
 TAGLINE_NE = "विगत {} घण्टाका प्रमुख समाचार"   # १२ for the -am/-pm editions, २४ otherwise (window())
 
@@ -327,10 +334,11 @@ def sentences(text):
     return [s.strip() for s in SENTENCE.split(text) if s.strip()]
 
 
-def wav_float(path):
-    out = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+def wav_float(path, channels=1):
+    out = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-f", "f32le", "-ac", str(channels), "-ar", str(SR), "-"],
                          capture_output=True, check=True).stdout
-    return np.frombuffer(out, np.float32)
+    audio = np.frombuffer(out, np.float32)
+    return audio if channels == 1 else audio.reshape(-1, channels)
 
 
 def sentence_bounds(audio, parts, sidecar=None):
@@ -585,55 +593,128 @@ def bed_loop(cue):
     return out / (np.abs(out).max() or 1) * 0.5
 
 
-def bgm_track(n):
-    """n samples of the news music at one level, looped with a crossfade so the seam is not heard."""
-    music = wav_float(BGM[0])
-    voiced = music[np.abs(music) > 0.05 * (np.abs(music).max() or 1)]
-    music = music * (BGM_RMS / (float(np.sqrt(np.mean(voiced ** 2))) or 1))
-    xf = int(BGM_XFADE * SR)
-    out = music
-    while len(out) < n:
-        ramp = np.linspace(0, 1, xf, dtype=np.float32)
-        out = np.concatenate([out[:-xf], out[-xf:] * ramp[::-1] + music[:xf] * ramp, music[xf:]])
-    return out[:n].astype(np.float32)
+def bgm():
+    """The channel's news music in stereo, or None (no file, or not the recording the bar lines were measured on)."""
+    if not BGM:
+        return None
+    music = wav_float(BGM[0], 2)
+    if abs(len(music) / SR - BGM_SECONDS) > 0.5:
+        print(f"WARNING: {BGM[0].name} is not the measured track; using the synthesized beds", flush=True)
+        return None
+    return music
+
+
+def at_level(audio):
+    return audio / (float(np.sqrt(np.mean(audio ** 2))) or 1)
+
+
+def bed(music, cue, n):
+    """n samples of the cue's quiet sections, looped on the bar line (20 ms overlap: no click, no lost beat)."""
+    x = int(0.02 * SR)
+    ramp = np.linspace(0, 1, x, dtype=np.float32)[:, None]
+    parts = []
+    for a, b in BGM_BEDS[cue]:
+        part = at_level(music[int(a * SR) - x:int(b * SR)])
+        part[:x] *= ramp
+        part[-x:] *= ramp[::-1]
+        parts.append(part)
+    out, at, k = np.zeros((n + len(parts[0]) * 2, 2), np.float32), 0, 0
+    while at < n:
+        part = parts[k % len(parts)]
+        end = min(len(out), at + len(part))
+        out[at:end] += part[:end - at]
+        at, k = at + len(part) - x, k + 1
+    return out[:n]
+
+
+def fade(audio, fade_in, fade_out):
+    for seconds, side in ((fade_in, slice(None)), (fade_out, slice(None, None, -1))):
+        n = min(len(audio) // 2, int(seconds * SR))
+        audio[side][:n] *= np.linspace(0, 1, n, dtype=np.float32)[:, None] ** 2
+    return audio
+
+
+def talk_curve(plans, voices, n):
+    """1 while the anchor speaks, 0 in the clear: down 0.35 s before the first word, back up over 0.5 s. Gaps under
+    1.2 s stay down, so the music holds still through a story instead of jumping at every pause."""
+    spans = []
+    for p, voice in zip(plans, voices):
+        a = p["start"] + p["lead"]
+        b = a + len(voice) / SR
+        if spans and a - spans[-1][1] < 1.2:
+            spans[-1][1] = b
+        else:
+            spans.append([a, b])
+    points = [(0.0, 0.0)]
+    for a, b in spans:
+        points += [(max(a - 0.35, points[-1][0]), 0.0), (a, 1.0), (b, 1.0), (b + 0.5, 0.0)]
+    return np.interp(np.arange(n) / SR, *zip(*points)).astype(np.float32)[:, None]
 
 
 def soundtrack(board, plans, voices, total):
-    """-> (voice, music & effects) programme tracks at SR."""
+    """-> (voice, stereo music & effects) programme tracks at SR. Music: the theme opens the programme and each segment, a
+    quiet section fitting the story runs under it, and the track's own ending closes the programme on its last hit."""
     n = int(total * SR) + SR
-    voice, mfx = np.zeros(n, np.float32), np.zeros(n, np.float32)
-    swoosh, loops = whoosh(), {}
-    run_start, music, cursor = None, bgm_track(n) if BGM else None, 0
+    voice, mfx = np.zeros(n, np.float32), np.zeros((n, 2), np.float32)
+    swoosh, loops, music = whoosh()[:, None], {}, bgm()
+    level = None
+    if music is not None:
+        talk = talk_curve(plans, voices, n)
+        level = lambda a, b, pair: pair[1] * (pair[0] / pair[1]) ** talk[a:b]
+    grave = {b["story_id"] for b in board if b.get("story_id") and VICTIMS.search(b["narration_text_ne"])}
+    kind = lambda b: (b["audio_cue"], b.get("story_id") in grave)
+    ending = next((i for i, b in enumerate(board) if b["segment"] == "close"), len(board))
+
+    def play(audio, start, pair, fade_in, fade_out):
+        a = max(0, int(start * SR))
+        b = min(n, a + len(audio))
+        mfx[a:b] += fade(audio[:b - a].copy(), fade_in, fade_out) * level(a, b, pair)
+
+    run_start = None
     for i, (beat, p) in enumerate(zip(board, plans)):
         mix_at(voice, voices[i], p["start"] + p["lead"])
-        cue = beat["audio_cue"]
-        if cue in STINGS:
-            mix_at(mfx, sting(cue) * 0.9, p["start"])       # impact lands as the title item finishes sliding in
+        cue, length = beat["audio_cue"], p["frames"] / FPS
+        if music is None and cue in STINGS:
+            mix_at(mfx, sting(cue)[:, None] * 0.9, p["start"])       # impact lands as the title item finishes sliding in
         elif p["wipe_in"]:
-            mix_at(mfx, swoosh, p["start"] - 0.5)
-        nxt = board[i + 1]["audio_cue"] if i + 1 < len(board) else None
+            same_story = beat.get("story_id") and board[i - 1].get("story_id") == beat["story_id"]
+            mix_at(mfx, swoosh * (0.35 if same_story else 0.7), p["start"] - 0.5)   # a new picture is softer than a new story
+        if music is not None and cue == "intro_sting":     # riser, then the theme's hit as the logo lands; ducked under the headlines
+            play(at_level(music[int((BGM_HIT - 1.2) * SR):int((BGM_HIT - 1.2 + length + 0.4) * SR)]), p["start"], THEME_LEVEL, 0.05, 1.2)
+        elif music is not None and i == ending:            # recap and close: ends on the track's final hit, just after the last word
+            src = BGM_FINAL_HIT - (total - 2.5 - p["start"])
+            play(at_level(music[max(0, int(src * SR)):]), p["start"] + max(0.0, -src), THEME_LEVEL, 1.0, 0.3)
+        elif music is not None and cue in STINGS and i < ending:
+            play(at_level(music[int((BGM_HIT - 0.35) * SR):int((BGM_HIT + 0.4 + length) * SR)]), p["start"], THEME_LEVEL, 0.05, 1.2)
         if cue in BEDS:
             run_start = p["start"] if run_start is None else run_start
-            if (nxt not in BEDS) if music is not None else (nxt != cue):   # end of a bed run: music over it with fades
-                a, b = int(run_start * SR), int((p["start"] + p["frames"] / FPS) * SR)
-                if music is not None:             # one track under every story; it continues where the last run stopped
-                    seg, cursor = music[cursor:cursor + b - a].copy(), cursor + b - a
-                    seg = np.pad(seg, (0, b - a - len(seg)))
-                    fade_in, fade_out = int(BGM_FADE_IN * SR), int(BGM_FADE_OUT * SR)
+            if i + 1 == len(board) or kind(board[i + 1]) != kind(beat):   # end of a run of one kind of bed
+                end = p["start"] + length
+                if music is not None:             # 0.4 s over each edge: neighbouring beds crossfade
+                    start = max(0.0, run_start - 0.4)
+                    sombre = kind(beat)[1]
+                    pair = tuple(x * (GRAVE if sombre else 1) for x in BED_LEVEL)
+                    play(bed(music, "bed_neutral" if sombre else cue, int((end + 0.4 - start) * SR)), start, pair, 0.8, 0.8)
                 else:
-                    seg = np.resize(loops.setdefault(cue, bed_loop(cue)), b - a) * 0.5
-                    fade_in = fade_out = int(0.8 * SR)
-                fade_in, fade_out = min(len(seg) // 2, fade_in), min(len(seg) // 2, fade_out)
-                seg[:fade_in] *= np.linspace(0, 1, fade_in)
-                seg[len(seg) - fade_out:] *= np.linspace(1, 0, fade_out)
-                mfx[a:b] += seg
+                    a, b = int(run_start * SR), int(end * SR)
+                    mfx[a:b] += fade(np.resize(loops.setdefault(cue, bed_loop(cue)), b - a)[:, None] * np.full(2, 0.5, np.float32), 0.8, 0.8)
                 run_start = None
     return voice, mfx
 
 
+def mix_filter(voice, mfx, arranged):
+    """ffmpeg graph -> [a]. Arranged music is already levelled around the speech (talk_curve) and only makes room for
+    consonants; the synthesized beds need the compressor's duck."""
+    duck = (f"[sc]anullsink;[{mfx}:a]equalizer=f=2200:t=o:w=2:g=-4[duck];" if arranged
+            else f"[{mfx}:a][sc]sidechaincompress=threshold=0.02:ratio=7:attack=20:release=450[duck];")
+    return (f"[{voice}:a]highpass=f=75,afftdn=nr=6:nf=-42,equalizer=f=220:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1:g=2.5,"
+            f"acompressor=threshold=-20dB:ratio=3:attack=6:release=120:makeup=2,pan=stereo|c0=c0|c1=c0,asplit=2[vo][sc];{duck}"
+            f"[vo][duck]amix=inputs=2:normalize=0,loudnorm=I={TARGET_LUFS}:TP={TRUE_PEAK_DBTP}:LRA=11,aresample=48000[a]")
+
+
 def write_wav(path, audio):
     with wave.open(str(path), "wb") as f:
-        f.setnchannels(1)
+        f.setnchannels(1 if audio.ndim == 1 else audio.shape[1])
         f.setsampwidth(2)
         f.setframerate(SR)
         f.writeframes((np.clip(audio, -1, 1) * 32767).astype("<i2").tobytes())
@@ -789,12 +870,8 @@ def render(dossier):
         voice, mfx = soundtrack(board, plans, voices, total)
         write_wav(work / "voice.wav", voice)
         write_wav(work / "mfx.wav", mfx)
-        mix = ("[1:a]highpass=f=75,afftdn=nr=6:nf=-42,equalizer=f=220:t=q:w=1.2:g=-2,equalizer=f=3200:t=q:w=1:g=2.5,"
-               "acompressor=threshold=-20dB:ratio=3:attack=6:release=120:makeup=2,asplit=2[vo][sc];"
-               "[2:a][sc]sidechaincompress=threshold=0.02:ratio=7:attack=20:release=450[duck];"
-               f"[vo][duck]amix=inputs=2:normalize=0,loudnorm=I={TARGET_LUFS}:TP={TRUE_PEAK_DBTP}:LRA=11,aresample=48000[a]")
         run(["ffmpeg", "-y", "-v", "error", "-i", str(joined), "-i", str(work / "voice.wav"), "-i", str(work / "mfx.wav"),
-             "-filter_complex", mix, "-map", "0:v", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "copy",
+             "-filter_complex", mix_filter(1, 2, bgm() is not None), "-map", "0:v", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "copy",
              "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-movflags", "+faststart", str(out)])
     print(f"Bulletin: {out} ({total / 60:.1f} min, {len(board)} beats)")
     return out, total

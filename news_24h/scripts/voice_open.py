@@ -36,6 +36,8 @@ ATTEMPTS = 3
 BATCH = 6
 HERE = Path(__file__).resolve().parent.parent
 LEXICON = json.loads((HERE / "sources/lexicon_ne.json").read_text(encoding="utf-8"))
+sys.path.insert(0, str(HERE.parent / "scripts"))
+from verify_dossier import VICTIMS  # noqa: E402
 
 
 # Nepali 0-99 are irregular words, so a table; TTS reads raw numerals (२०८३, ८.७, ५%) unreliably, the words it reads as spoken Nepali.
@@ -54,9 +56,14 @@ NUMBER = re.compile(r"[0-9०-९]+(?:,[0-9०-९]+)*(?:\.[0-9०-९]+)?")
 LETTER = r"[\w\u0900-\u097f]"   # \w misses Devanagari vowel signs, so a match could start inside a word (शुरु. -> रु.)
 
 
+AMOUNT = rf"{NUMBER.pattern}(?:\s+(?:खर्ब|अर्ब|करोड|लाख|हजार|सय|बिलियन|मिलियन|{NUMBER.pattern})(?!{LETTER}))*"
+CURRENCY = ((r"(?:रु|रू|Rs)\.?", "रुपैयाँ"), ("₹", "भारतीय रुपैयाँ"), (r"A\$", "अस्ट्रेलियाली डलर"), (r"(?:US)?\$", "डलर"))
+
+
 def say_text(text):
     """Spoken form of written shorthand, for the TTS only (captions keep the written text); whole words only."""
-    text = re.sub(r"\$\s*([0-9०-९][0-9०-९,.]*)", r"\1 डलर", text)                      # $5 -> 5 डलर; say_numbers then reads the number
+    for sign, name in CURRENCY:      # the unit is said after the whole amount: रु १ लाख २०० -> १ लाख २०० रुपैयाँ
+        text = re.sub(rf"(?<!{LETTER}){sign}\s*({AMOUNT})(?:\s*{name})?", rf"\1 {name}", text)
     text = re.sub(r"(?<=[0-9०-९])\s*[/–-]\s*(?=[0-9०-९])", " ", text)                    # २०८१/८२, ४–२: anchors read both numbers
     text = re.sub(rf"(?<={LETTER})/(?={LETTER})", " प्रति ", text)                           # किमी/घण्टा -> किमी प्रति घण्टा
     for written, spoken in LEXICON.items():
@@ -77,8 +84,20 @@ def nepali_number(n):
     return " ".join(parts + ([UNITS[n]] if n else []))
 
 
+ORDINALS = {1: "पहिलो", 2: "दोस्रो", 3: "तेस्रो", 4: "चौथो", 6: "छैटौँ", 9: "नवौँ"}
+
+
+def ordinal(match):
+    n = int(match.group(1).translate(ASCII_DIGITS))
+    word = nepali_number(n)
+    return ORDINALS.get(n) or word + ("औँ" if "\u093e" <= word[-1] <= "\u094c" else "ौँ")   # एघारौँ, but बयासीऔँ after a vowel
+
+
 def say_numbers(text):
     """Spoken form for the TTS only (captions keep the digits): numbers -> words, decimals digit by digit, % -> प्रतिशत."""
+    text = re.sub(rf"(?<![0-9०-९.,])([0-9०-९]{{1,4}})\s*औ[ँं](?!{LETTER})", ordinal, text)
+    # a case ending written apart ("०.५% ले", "२०२६ मा") is one spoken word with its number
+    text = re.sub(rf"([0-9०-९%]|रुपैयाँ|डलर)\s+(ले|मा|को|का|की|लाई|बाट|देखि|सम्म)(?!{LETTER})", r"\1\2", text)
     def spoken(match):
         raw = match.group(0).translate(ASCII_DIGITS).replace(",", "")
         whole, _, frac = raw.partition(".")
@@ -87,6 +106,27 @@ def say_numbers(text):
         said = nepali_number(int(whole))
         return f"{said} दशमलव {' '.join(UNITS[int(d)] for d in frac)}" if frac else said
     return NUMBER.sub(spoken, re.sub(r"\s*%", " प्रतिशत", text))
+
+
+CLAUSE_END = re.compile(r"(?:भन्दै|गर्दै|उँदै|इँदै|पछि|अनुसार|उद्देश्यले|आधारमा|क्रममा|कारण|भने|गरी|हुँदा|गर्दा|बढ्दा|घट्दा|लागि|बमोजिम|मार्फत)$")
+AUXILIARY = re.compile(r"^(?:आ|ग|छ|र|थि|हुनु|हुने|ल्या|लगे|जा|पनि$|नै$|मात्र)")     # "गर्दै आएको", "पछि रहेको": the verb goes on, no breath there
+BREATH_WORDS = 5
+
+
+def breaths(text):
+    """A comma after a clause that runs on without one: the voice then phrases and breathes (0.2 s) as an anchor does."""
+    out = []
+    for sentence in sentences(text):
+        words, since = sentence.split(), 0
+        for i, word in enumerate(words):
+            since += 1
+            ahead = next((n for n, w in enumerate(words[i + 1:], 1) if w[-1] in ",;:।?!"), len(words) - i - 1)
+            if word[-1] in ",;:":
+                since = 0
+            elif since >= BREATH_WORDS and ahead >= BREATH_WORDS and CLAUSE_END.search(word) and not AUXILIARY.match(words[i + 1]):
+                words[i], since = word + ",", 0
+        out.append(" ".join(words))
+    return " ".join(out)
 
 
 def chunks(text):
@@ -169,26 +209,28 @@ class EdgeVoice:
     """Reads a whole beat in one request: the neural voice keeps its own intonation across sentences (fluent, not
     stitched), and its SentenceBoundary events give the sentence timings the renderer cuts pictures on."""
     sr = 24000
-    RATE, PITCH = "+5%", "+3Hz"     # a little brighter and livelier than the neutral default (2026-12-11, user: more emotion)
+    # delivery per kind of beat, as an anchor shifts tone: (rate, pitch)
+    TONES = {"headlines": ("+5%", "+5Hz"), "grave": ("-4%", "-5Hz"), "sports": ("+7%", "+6Hz"), "close": ("+0%", "+2Hz"), "news": ("+3%", "+2Hz")}
 
     def __init__(self, name=os.environ.get("NEWS_EDGE_VOICE", "ne-NP-HemkalaNeural")):
         import edge_tts
         self.edge_tts, self.name = edge_tts, name
 
-    async def _stream(self, text):
+    async def _stream(self, text, tone):
         data, bounds = b"", []
-        async for chunk in self.edge_tts.Communicate(text, self.name, rate=self.RATE, pitch=self.PITCH).stream():
+        rate, pitch = self.TONES[tone]
+        async for chunk in self.edge_tts.Communicate(text, self.name, rate=rate, pitch=pitch).stream():
             if chunk["type"] == "audio":
                 data += chunk["data"]
             elif chunk["type"] == "SentenceBoundary":
                 bounds.append((chunk["offset"] / 1e7, (chunk["offset"] + chunk["duration"]) / 1e7, chunk["text"]))
         return data, bounds
 
-    def beat(self, text):
+    def beat(self, text, tone="news"):
         """-> (audio, [[start, end] per sentence] or [] when they cannot be matched; the renderer then finds the pauses)."""
         for attempt in range(5):                       # the service drops a request now and then
             try:
-                mp3, bounds = asyncio.run(self._stream(text))
+                mp3, bounds = asyncio.run(self._stream(text, tone))
                 if mp3:
                     break
             except Exception as error:
@@ -198,8 +240,52 @@ class EdgeVoice:
             raise SystemExit(f"edge-tts failed 5 times for: {text[:60]}")
         pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-ac", "1", "-ar", str(self.sr), "-f", "f32le", "pipe:1"],
                              input=mp3, capture_output=True, check=True).stdout
-        audio = level(np.frombuffer(pcm, np.float32).copy(), self.sr)
-        return (audio / (np.abs(audio).max() or 1.0) * 0.89).astype(np.float32), match_sentences(sentences(text), bounds)
+        ours = sentences(text)
+        audio, spans = pace(np.frombuffer(pcm, np.float32), self.sr, ours, match_sentences(ours, bounds), 0.6 if tone == "headlines" else 0.4)
+        audio = level(audio, self.sr)
+        return (audio / (np.abs(audio).max() or 1.0) * 0.89).astype(np.float32), spans
+
+
+def tone(beat, grave):
+    """grave: story ids that report deaths or injuries; every beat of such a story keeps the sombre tone."""
+    if beat.get("segment") == "open" or beat.get("role") == "recap":
+        return "headlines"
+    if beat.get("story_id") in grave:
+        return "grave"
+    return {"close": "close", "sports": "sports"}.get(beat.get("segment"), "news")
+
+
+def pace(audio, sr, ours, spans, gap):
+    """The voice leaves the same ~0.85 s after every sentence and ~0.8 s of dead air at the end. Re-time: after a sentence
+    gap + up to 0.2 s more the longer it was, a short stop anywhere else, little silence at the ends."""
+    hop = sr // 100
+    quiet = np.sqrt(np.mean(audio[:len(audio) // hop * hop].reshape(-1, hop) ** 2, axis=1)) < 0.02 * 0.5 * (np.abs(audio).max() or 1)
+    edges = np.flatnonzero(np.diff(np.r_[0, quiet.astype(int), 0])) * hop
+    runs = list(zip(edges[::2], edges[1::2]))
+    ends = [round(x[1] * sr) for x in spans[:-1]]
+    out, marks, at = [], {}, 0
+    for a, b in runs:
+        near = next((i for i, e in enumerate(ends) if a - 0.3 * sr <= e <= b + 0.3 * sr), None)
+        if a == 0:
+            keep = 0.06
+        elif b >= len(quiet) * hop:
+            keep, b = 0.12, len(audio)
+        elif b - a < 0.5 * sr:
+            continue                                    # a breath inside the sentence: the voice's own timing
+        else:
+            keep = 0.15 if near is None and spans else gap + min(0.2, 0.01 * len(ours[near or 0].split()))
+        cut = max(0, (b - a) - round(keep * sr))        # take it from the middle of the silence: no clipped word, no click
+        mid = a + (b - a - cut) // 2 if 0 < a and b < len(audio) else (0 if a == 0 else b - cut)
+        out.append(audio[at:mid])
+        start = sum(map(len, out)) - (mid - a)
+        if near is not None:
+            marks[near] = (start / sr, (start + b - a - cut) / sr)
+        at = mid + cut
+    out = np.concatenate([*out, audio[at:]])
+    if not ours or len(marks) != len(ours) - 1:
+        return out, []                                  # the renderer then finds the pauses itself
+    times = [0.0, *(t for i in range(len(ours) - 1) for t in marks[i]), len(out) / sr]
+    return out, [[round(float(x), 3), round(float(y), 3)] for x, y in zip(times[::2], times[1::2])]
 
 
 def sentences(text):
@@ -249,10 +335,10 @@ def _generate(voice, pieces, indexes, seed):
     return results
 
 
-def synth_beat(voice, text, transcriber=None, return_qc=False):
+def synth_beat(voice, text, transcriber=None, return_qc=False, tone="news"):
     """-> (audio, [[start, end] seconds per sentence]); the renderer cuts pictures on those sentence times."""
     if hasattr(voice, "beat"):                     # edge: the whole beat at once
-        audio, spans = voice.beat(say_numbers(say_text(text)))
+        audio, spans = voice.beat(breaths(say_numbers(say_text(text))), tone)
         return (audio, spans, []) if return_qc else (audio, spans)
     pieces = chunks(say_numbers(say_text(text)))   # same । ? ! sentence breaks as captions, so renderer cuts still line up
     results = _generate(voice, pieces, range(len(pieces)), 1000)
@@ -341,11 +427,12 @@ def main():
         raise SystemExit("NEWS_VOICE_QC=1 requires a GPU")
     transcriber = faster_whisper_transcriber() if os.environ.get("NEWS_VOICE_QC") == "1" else None
     voice, qc_rows = (EdgeVoice() if args.engine == "edge" else Voice(device)), []
+    grave = {b["story_id"] for b in board if b.get("story_id") and VICTIMS.search(b["narration_text_ne"])}
     for beat in board[index::total]:
         path = out / f"{beat['beat_id']}.wav"
         if path.is_file() and not transcriber:
             continue                                   # resumable: a retried kernel keeps finished beats
-        audio, spans, sentences = synth_beat(voice, beat["narration_text_ne"], transcriber, return_qc=True)
+        audio, spans, sentences = synth_beat(voice, beat["narration_text_ne"], transcriber, return_qc=True, tone=tone(beat, grave))
         path.with_suffix(".json").write_text(json.dumps(spans))   # before the wav: a wav on disk means the beat is done
         write_wav(path, audio, voice.sr)
         if transcriber:

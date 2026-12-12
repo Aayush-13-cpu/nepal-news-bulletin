@@ -20,7 +20,8 @@ done
 echo "Building on GitHub: $(gh run view "$RUN" --json url --jq .url)  (about 1.5-2.5 h)"
 gh run watch "$RUN" --exit-status --interval 120 >/dev/null || { gh run view "$RUN" --log-failed | tail -40; exit 1; }
 git pull -q --rebase --autostash
-TAG=$(gh release list --limit 1 --json tagName --jq '.[0].tagName')
+TAG=${REDO:+bulletin-$REDO}         # a redo replaces the MP4 on its own, maybe older, release
+TAG=${TAG:-$(gh release list --limit 1 --json tagName --jq '.[0].tagName')}
 DIR="news_24h/dossiers/daily-${TAG#bulletin-}/production"
 mkdir -p "$DIR"
 gh release download "$TAG" --pattern '*.mp4' --dir "$DIR" --clobber

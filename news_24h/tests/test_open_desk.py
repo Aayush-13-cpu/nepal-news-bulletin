@@ -106,6 +106,20 @@ class Guards(unittest.TestCase):
         errors = v.programme_checks(board, {s["story_id"]: s for s in stories})
         self.assertEqual([e for e in errors if "estimated length" not in e], [])        # five fake stories are too short, nothing else
 
+    def test_value_line_is_dropped_only_when_the_story_already_said_it(self):
+        said = "युक्रेनले अमेरिकी राष्ट्रपतिले प्रस्ताव गरेको युद्धविरामलाई समर्थन गरेको राष्ट्रपति जेलेन्स्कीले बताएका छन्।"
+        again = "अमेरिकी राष्ट्रपतिले प्रस्ताव गरेको युद्धविरामलाई युक्रेनले समर्थन गरेको राष्ट्रपति जेलेन्स्कीले बताएका छन्।"
+        gold = "हिजो प्रतितोला सुन दुई लाख ५५ हजार ३०० रुपैयाँमा कारोबार भएको थियो।"
+        silver = "हिजो प्रतितोला चाँदी तीन हजार ३२५ रुपैयाँमा कारोबार भएको थियो।"
+        self.assertTrue(d.already_said(again, said))
+        self.assertFalse(d.already_said(silver, gold))                                      # same words, new figures
+        tasks = d.build_tasks(data((("political", "national"), [story("p1", value=9)])))
+        told = lambda value: d.running_order({"tasks": tasks, "generated_at_npt": "2026-12-01T05:00:00+05:45"}, {"p1": {**GOOD, "beat1": said, "beat2": gold, "value_ne": value}},
+                                             SCHEMA, tasks, tasks[0], tasks)[0][1:3]
+        self.assertEqual([b.get("value_kind") for b in told(again)], ["data", None])        # the mark moves to the beat that says it
+        self.assertNotIn(again, " ".join(b["narration_text_ne"] for b in told(again)))
+        self.assertTrue(told(silver)[1]["narration_text_ne"].endswith(d.spoken(silver)))
+
     def test_photos_capped_second_beats_first(self):
         row = lambda v, s: {"visual_type": v, "asset_ref": "img-x" if v == "IMAGE_PAN" else None, "estimated_duration_sec": s}
         board = [row("SEGMENT_BUMPER", 10), row("IMAGE_PAN", 20), row("IMAGE_PAN", 20), row("IMAGE_PAN", 20), row("IMAGE_PAN", 20)]
@@ -129,6 +143,30 @@ class Voice(unittest.TestCase):
         self.assertEqual(v.match_sentences(ours, events), [[0.1, 2.0], [2.1, 3.0], [3.1, 4.0]])   # the abbreviation split folds back
         self.assertEqual(v.match_sentences(ours, events[:2]), [])                                 # unmatched: renderer finds the pauses
 
+    def test_spoken_money_ordinals_endings_and_breaths(self):
+        import voice_open as v
+        say = lambda t: v.say_numbers(v.say_text(t))
+        self.assertEqual(say("टीकारामलाई रु १ लाख २०० र रामलाई रु. ५०० जरिवाना"), "टीकारामलाई एक लाख दुई सय रुपैयाँ र रामलाई पाँच सय रुपैयाँ जरिवाना")
+        self.assertEqual(say("मूल्य ₹१५३.९ मा, $५ अर्ब"), "मूल्य एक सय त्रिपन्न दशमलव नौ भारतीय रुपैयाँमा, पाँच अर्ब डलर")
+        self.assertEqual(say("A$३ अर्ब र US$5"), "तीन अर्ब अस्ट्रेलियाली डलर र पाँच डलर")
+        self.assertEqual(v.breaths("कम्पनीले विदेशी ग्राहकलाई धेरै चिप पठाएपछि पनि त्यसको स्वामित्व आफैँ राख्नेछ।"), "कम्पनीले विदेशी ग्राहकलाई धेरै चिप पठाएपछि पनि त्यसको स्वामित्व आफैँ राख्नेछ।")
+        self.assertEqual(say("११ औं र ८२औँ, ४ औँ; ०.५% ले, २०२६ मा"), "एघारौँ र बयासीऔँ, चौथो; शून्य दशमलव पाँच प्रतिशतले, दुई हजार छब्बीसमा")
+        self.assertEqual(v.breaths("बैठकले आज पेस गरिने विधान माथि छलफल गरी केही सुझावसहित पारित गरेको बताए।"),
+                         "बैठकले आज पेस गरिने विधान माथि छलफल गरी, केही सुझावसहित पारित गरेको बताए।")
+        self.assertEqual(v.breaths("उनले सानो गाउँमा धेरै वर्षदेखि काम गर्दै आएको कुरा सबैलाई बताए।"), "उनले सानो गाउँमा धेरै वर्षदेखि काम गर्दै आएको कुरा सबैलाई बताए।")
+
+    def test_pace_retimes_sentence_gaps_and_keeps_every_word(self):
+        import voice_open as v
+        sr, q = 1000, lambda s: np.zeros(int(s * 1000), np.float32)
+        word = lambda s: np.full(int(s * 1000), 0.5, np.float32)
+        audio = np.concatenate([q(.2), word(1), q(.9), word(1), q(.2), word(1), q(.8)])
+        out, spans = v.pace(audio, sr, ["क ख।", "ग घ।"], [[.2, 1.6], [2.1, 4.3]], 0.4)
+        self.assertEqual(int((out > 0).sum()), 3000)                       # only silence was cut
+        self.assertAlmostEqual(len(out) / sr, .06 + 1 + .42 + 1 + .2 + 1 + .12, places=2)
+        self.assertAlmostEqual(spans[0][1], 1.06, places=2)
+        self.assertAlmostEqual(spans[1][0], 1.48, places=2)
+        self.assertEqual(v.pace(audio, sr, ["क ख।", "ग घ।"], [], 0.4)[1], [])
+
     def test_level_evens_loudness_and_fades_edges(self):
         import voice_open as v
         sr = 1000
@@ -140,7 +178,7 @@ class Voice(unittest.TestCase):
     def test_numbers_are_spoken_as_nepali_words(self):
         import voice_open as v
         self.assertEqual(v.say_numbers("आज २०८३ साल मंसिर २१ गते।"), "आज दुई हजार त्रियासी साल मंसिर एक्काइस गते।")
-        self.assertEqual(v.say_numbers("सेयर ८.७% ले घट्यो"), "सेयर आठ दशमलव सात प्रतिशत ले घट्यो")
+        self.assertEqual(v.say_numbers("सेयर ८.७% ले घट्यो"), "सेयर आठ दशमलव सात प्रतिशतले घट्यो")
         self.assertEqual(v.say_numbers("१,२५,००० रुपैयाँ"), "एक लाख पच्चीस हजार रुपैयाँ")
         self.assertEqual(v.say_numbers("2.40 डलर"), "दुई दशमलव चार शून्य डलर")
         self.assertEqual(v.nepali_number(3_45_67_89_012), "तीन अर्ब पैँतालीस करोड सतसट्ठी लाख उनान्नब्बे हजार बाह्र")
@@ -193,6 +231,28 @@ class Voice(unittest.TestCase):
 
 
 class Render(unittest.TestCase):
+    def test_music_holds_under_speech_and_ends_on_its_last_hit(self):
+        import render_bulletin as r
+        from unittest import mock
+        beat = lambda seg, cue, sid, text="क": {"segment": seg, "audio_cue": cue, "story_id": sid, "narration_text_ne": text, "visual_type": "DATA_CARD"}
+        board = [beat("open", "intro_sting", None), beat("political", "bed_neutral", "a"), beat("political", "bed_neutral", "b", "दुई जनाको मृत्यु भएको छ।"),
+                 beat("sports", "bed_sports", "c"), beat("close", "segment_sting", None), beat("close", "outro_sting", None)]
+        voices = [np.full(6 * r.SR, 0.2, np.float32) for _ in board]
+        plans = r.plan(board, [6.0] * len(board))
+        total = sum(p["frames"] for p in plans) / r.FPS
+        _, mfx = r.soundtrack(board, plans, voices, total)
+        rms = lambda a, b: float(np.sqrt(np.mean(mfx[int(a * r.SR):int(b * r.SR)] ** 2)))
+        mid = lambda i: rms(plans[i]["start"] + plans[i]["lead"] + 2, plans[i]["start"] + plans[i]["lead"] + 5)
+        self.assertEqual(mfx.shape[1], 2)
+        self.assertLess(max(mid(i) for i in range(len(board))), 0.05)                 # never close to the voice (0.2)
+        self.assertGreater(mid(1), 0.01)                                              # and never gone
+        self.assertLess(mid(2), 0.7 * mid(1))                                         # a story with deaths: quieter
+        self.assertGreater(rms(total - 2.5, total - 2), 3 * mid(5))                   # the closing hit, in the clear
+        self.assertFalse(np.isnan(mfx).any())
+        with mock.patch.object(r, "BGM_SECONDS", 60):                                 # another recording: synthesized beds, no crash
+            self.assertIsNone(r.bgm())
+            self.assertGreater(np.abs(r.soundtrack(board, plans, voices, total)[1]).max(), 0)
+
     def test_loudness_target_and_true_peak(self):
         import render_bulletin as r
         self.assertEqual((r.TARGET_LUFS, r.TRUE_PEAK_DBTP), (-14, -1))

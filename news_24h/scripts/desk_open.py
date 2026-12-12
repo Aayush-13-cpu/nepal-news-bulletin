@@ -231,6 +231,14 @@ def one_sentence(text):
     return re.sub(r"[।?!]", "", text).strip() + "।"
 
 
+def already_said(line, text):
+    """The line adds nothing to the text: one sentence there holds 60% of its words (first 5 letters, so case endings do not
+    count) and the text has all its numbers. On 3 real editions every repeat was a value line, at 0.62-1.00."""
+    words = lambda s: {w[:5] for w in re.findall(r"[\u0900-\u097f]+", s) if len(w) > 3}
+    new = words(line)
+    return bool(new) and numbers(line) <= numbers(text) and any(len(new & words(s)) >= 0.6 * len(new) for s in re.split(r"[।?!]", text))
+
+
 def core_problems(out, task):
     issues = []
     beats = ("beat1",) if task.get("single_beat") else ("beat1", "beat2")
@@ -392,12 +400,14 @@ def running_order(plan_data, written, schema, keep, lead, top):
         rows = [(i, text) for i, text in enumerate(texts) if text.strip()]
         role = "lead" if t is lead else "focus" if len(rows) == 3 else None
         victims = VICTIMS.search(" ".join([w["headline_ne"], *texts]))
+        line = one_sentence(w["value_ne"]) if w.get("value_kind") and w.get("value_ne") else ""
+        told = next((n for n, (_, text) in enumerate(rows) if already_said(line, text)), None)   # the beat that already says it
         for n, (i, text) in enumerate(rows):
-            value = n == len(rows) - 1 and w.get("value_kind") and w.get("value_ne")
+            value = line and n == (len(rows) - 1 if told is None else told)
             visual = ("DATA_CARD", None) if victims else tuple(t["visuals"][min(i, len(t["visuals"]) - 1)])
             title = ("विश्लेषण: " if role == "focus" else "") + w["headline_ne"]
             add(f"story{i + 1}", t["segment"], t["scope"], sid,
-                f"{lead_in if n == 0 else ''} {text} {one_sentence(w['value_ne']) if value else ''}",
+                f"{lead_in if n == 0 else ''} {text} {line if value and told is None else ''}",
                 visual, title, f"स्रोत: {w['source_ne']}", t["cue"], role=role, value_kind=w["value_kind"] if value else None)
 
     date = bs_date(plan_data.get("broadcast_date", plan_data["generated_at_npt"]))
