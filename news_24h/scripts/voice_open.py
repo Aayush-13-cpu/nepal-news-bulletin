@@ -30,6 +30,7 @@ VOICE = ("Amrita speaks fluently and expressively like a television news anchor,
          "intonation and precise pronunciation. The recording is very clear and close-up, with no background noise.")
 MAX_WORDS = 30                  # whole sentences flow better; past ~30 Parler rushes or loops (plausible() retries those)
 TARGET_RMS, EDGE_FADE = 0.08, 0.012   # every chunk at one speaking level, 12 ms fades: no volume jumps or clicks at joins
+BEAT_RMS = 0.21                 # -13.5 dBFS: what the renderer's compressor is tuned for, with room for the peaks
 SENTENCE_PAUSE, CLAUSE_PAUSE = 0.32, 0.14
 WORDS_PER_SEC = 2.3
 ATTEMPTS = 3
@@ -173,6 +174,11 @@ def level(audio, sr):
     return out.astype(np.float32)
 
 
+def one_loudness(audio):
+    """The same speaking level for every beat; scaling each to its peak made short titles up to 3 dB louder than stories."""
+    return (audio * min(BEAT_RMS / TARGET_RMS, 0.89 / (np.abs(audio).max(initial=0) or 1.0))).astype(np.float32)
+
+
 def plausible(audio, sr, text):
     """Reject rambling (way too long) or truncated (way too short) generations."""
     seconds, expected = len(audio) / sr, max(0.8, len(text.split()) / WORDS_PER_SEC)
@@ -210,7 +216,7 @@ class EdgeVoice:
     stitched), and its SentenceBoundary events give the sentence timings the renderer cuts pictures on."""
     sr = 24000
     # delivery per kind of beat, as an anchor shifts tone: (rate, pitch)
-    TONES = {"headlines": ("+5%", "+5Hz"), "grave": ("-4%", "-5Hz"), "sports": ("+7%", "+6Hz"), "close": ("+0%", "+2Hz"), "news": ("+3%", "+2Hz")}
+    TONES = {"headlines": ("+8%", "+5Hz"), "grave": ("-4%", "-5Hz"), "sports": ("+9%", "+6Hz"), "close": ("+0%", "+2Hz"), "news": ("+6%", "+2Hz")}
 
     def __init__(self, name=os.environ.get("NEWS_EDGE_VOICE", "ne-NP-HemkalaNeural")):
         import edge_tts
@@ -242,8 +248,7 @@ class EdgeVoice:
                              input=mp3, capture_output=True, check=True).stdout
         ours = sentences(text)
         audio, spans = pace(np.frombuffer(pcm, np.float32), self.sr, ours, match_sentences(ours, bounds), 0.6 if tone == "headlines" else 0.4)
-        audio = level(audio, self.sr)
-        return (audio / (np.abs(audio).max() or 1.0) * 0.89).astype(np.float32), spans
+        return one_loudness(level(audio, self.sr)), spans
 
 
 def tone(beat, grave):
@@ -338,7 +343,8 @@ def _generate(voice, pieces, indexes, seed):
 def synth_beat(voice, text, transcriber=None, return_qc=False, tone="news"):
     """-> (audio, [[start, end] seconds per sentence]); the renderer cuts pictures on those sentence times."""
     if hasattr(voice, "beat"):                     # edge: the whole beat at once
-        audio, spans = voice.beat(breaths(say_numbers(say_text(text))), tone)
+        # the voice runs straight over about half of all commas but always takes 0.14-0.22 s at a semicolon (measured 2026-12-28)
+        audio, spans = voice.beat(breaths(say_numbers(say_text(text))).replace(",", ";"), tone)
         return (audio, spans, []) if return_qc else (audio, spans)
     pieces = chunks(say_numbers(say_text(text)))   # same । ? ! sentence breaks as captions, so renderer cuts still line up
     results = _generate(voice, pieces, range(len(pieces)), 1000)

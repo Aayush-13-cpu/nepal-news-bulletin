@@ -175,6 +175,21 @@ class Voice(unittest.TestCase):
         self.assertAlmostEqual(float(np.sqrt(np.mean(a[50:-50] ** 2))), float(np.sqrt(np.mean(b[50:-50] ** 2))), places=3)
         self.assertEqual((a[0], a[-1]), (0.0, 0.0))
 
+    def test_edge_beats_breathe_at_commas_and_share_one_loudness(self):
+        import voice_open as v
+        class Fake:
+            def beat(self, text, tone):
+                self.text = text
+                return np.zeros(1), []
+        fake = Fake()
+        v.synth_beat(fake, "चोरी, लुटपाट रोकियो। १,५०० जना आए।")
+        self.assertEqual(fake.text, "चोरी; लुटपाट रोकियो। एक हजार पाँच सय जना आए।")
+        soft, spiky = np.full(1000, 0.08, np.float32), np.full(1000, 0.08, np.float32)
+        spiky[5] = 0.3
+        a, b = v.one_loudness(soft), v.one_loudness(spiky)
+        self.assertAlmostEqual(float(a[100]), float(b[100]), places=5)
+        self.assertLessEqual(float(v.one_loudness(np.array([0.08, 0.9], np.float32)).max()), 0.8901)
+
     def test_numbers_are_spoken_as_nepali_words(self):
         import voice_open as v
         self.assertEqual(v.say_numbers("आज २०८३ साल मंसिर २१ गते।"), "आज दुई हजार त्रियासी साल मंसिर एक्काइस गते।")
