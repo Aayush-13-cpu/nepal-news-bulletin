@@ -1,0 +1,200 @@
+[
+  {
+    "story_id": "pol-int-1",
+    "clip_id": null,
+    "source_url": "https://x.com/CarlosFdeCossio/status/2137465847211827531",
+    "outlet": "CNBC",
+    "tier": "A",
+    "published_utc": "2026-12-28T16:37:09+05:45",
+    "fuzz": null,
+    "shared_names": [],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download"
+  },
+  {
+    "story_id": "pol-int-1",
+    "clip_id": null,
+    "source_url": "https://x.com/araghchi/status/2137493726226231499",
+    "outlet": "CNBC",
+    "tier": "A",
+    "published_utc": "2026-12-28T16:37:09+05:45",
+    "fuzz": null,
+    "shared_names": [],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download"
+  },
+  {
+    "story_id": "pol-int-1",
+    "clip_id": "clip-6efe54002b999767ab5ad8043d6012772e84edd0c0f40603019b9bc86ddcfda3",
+    "source_url": "https://www.youtube.com/watch?v=Umk3-1-QZ1g",
+    "outlet": "Sky News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T08:57:59+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cuba",
+      "cuban",
+      "donald",
+      "florida",
+      "mar",
+      "trump"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:desk_review",
+    "weight": 15.3
+  },
+  {
+    "story_id": "pol-int-1",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=E1v4D7oC468",
+    "outlet": "BBC News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T07:48:42+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cuba",
+      "donald",
+      "havana",
+      "port",
+      "states",
+      "trump",
+      "united"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 15.1
+  },
+  {
+    "story_id": "pol-int-1",
+    "clip_id": "clip-f656cf88743825d5f533c4792276bc3379a0bfd1e720e57719f9b374b11368a0",
+    "source_url": "https://www.youtube.com/watch?v=TwHZr3bc2qM",
+    "outlet": "Sky News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T10:49:32+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "affairs",
+      "cuba",
+      "cuban",
+      "donald",
+      "foreign",
+      "trump"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:desk_review",
+    "weight": 14.2
+  },
+  {
+    "story_id": "pol-int-4",
+    "clip_id": null,
+    "source_url": "https://x.com/XavierBecerra/status/2137390003055743308",
+    "outlet": "The Guardian",
+    "tier": "A",
+    "published_utc": "2026-12-28T14:09:49+05:45",
+    "fuzz": null,
+    "shared_names": [],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download"
+  },
+  {
+    "story_id": "eco-int-4",
+    "clip_id": "clip-75af04137d10fcd0fd191d5bf61d2b2f0dcdbf501fb14103e97eb552978480b9",
+    "source_url": "https://www.youtube.com/shorts/K3a3b_bE19A",
+    "outlet": "Al Jazeera English (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T09:30:11+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cuba",
+      "cuban",
+      "diaz",
+      "donald",
+      "havana",
+      "miguel",
+      "president",
+      "trump"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:desk_review",
+    "weight": 19.1
+  },
+  {
+    "story_id": "eco-int-4",
+    "clip_id": "clip-40bea850df5f49fdf47039b78de84b4d61fbc2ebce303b996d74b43a9d346ac0",
+    "source_url": "https://www.youtube.com/watch?v=E0frjPPEzS8",
+    "outlet": "BBC News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T08:26:01+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cbs",
+      "cuba",
+      "donald",
+      "havana",
+      "monday",
+      "president",
+      "trump"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:desk_review",
+    "weight": 15.2
+  },
+  {
+    "story_id": "pol-int-1",
+    "clip_id": "clip-75af04137d10fcd0fd191d5bf61d2b2f0dcdbf501fb14103e97eb552978480b9",
+    "source_url": "https://www.youtube.com/shorts/K3a3b_bE19A",
+    "outlet": "Al Jazeera English (YouTube)",
+    "tier": "C",
+    "decision": "accepted",
+    "reviewed_by": "desk",
+    "window": "5:35"
+  },
+  {
+    "story_id": "pol-int-1",
+    "clip_id": "clip-6efe54002b999767ab5ad8043d6012772e84edd0c0f40603019b9bc86ddcfda3",
+    "source_url": "https://www.youtube.com/watch?v=Umk3-1-QZ1g",
+    "outlet": "Sky News (YouTube)",
+    "tier": "C",
+    "decision": "accepted",
+    "reviewed_by": "desk",
+    "window": "5:35"
+  },
+  {
+    "story_id": "pol-int-8",
+    "clip_id": "clip-f9072689bdcca68c60e6e5b7a46d06dd5f7605cb16d58b6ddcaf3a8efd992128",
+    "source_url": "https://www.tiktok.com/@bbcnews/video/7724305741351423234",
+    "outlet": "BBC News (TikTok)",
+    "tier": "C",
+    "decision": "accepted",
+    "reviewed_by": "desk",
+    "window": "1:26"
+  },
+  {
+    "story_id": "pol-int-8",
+    "clip_id": "clip-453cf2e883017aa790191865db93a0fef68ad2dfa3ec20de68d1cfffed6b14da",
+    "source_url": "https://www.youtube.com/shorts/JCBTC6_p2Rk",
+    "outlet": "Al Jazeera English (YouTube)",
+    "tier": "C",
+    "decision": "accepted",
+    "reviewed_by": "desk",
+    "window": "1:26"
+  },
+  {
+    "story_id": "eco-int-5",
+    "clip_id": "clip-daff054cf5f2e54be58a00df8ab09bfef4729b4b3799b98058f4104b515ca6f9",
+    "source_url": "https://www.tiktok.com/@dwnews/video/7724246870549073191",
+    "outlet": "DW News (TikTok)",
+    "tier": "C",
+    "decision": "accepted",
+    "reviewed_by": "desk",
+    "window": "1:16"
+  }
+]

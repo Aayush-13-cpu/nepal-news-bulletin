@@ -1,0 +1,25 @@
+Singapore prosecutors charge Megaspeed in case linked to Nvidia chips
+https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264
+
+By Jun Yuan Yong and Eduardo Baptista
+SINGAPORE/BEIJING, Dec 28 (Reuters) - Singapore-based Megaspeed was charged in court on Monday for its role in the illegal transfer of more than $160 million of servers containing Nvidia chips, the first criminal charges against the cloud computing company over suspected chip smuggling to China.
+The case has drawn scrutiny in Washington, where Nvidia CEO Jensen Huang has faced questions over Megaspeed’s links to the chipmaker amid concerns that advanced US chips are reaching China in violation of export restrictions.
+Megaspeed faces two charges under Singapore’s laws governing the handling of criminal proceeds, according to court documents seen by Reuters.
+Prosecutors allege that Megaspeed conspired with Aperia International between January and May 2024 to transfer servers obtained through criminal conduct.
+The company is accused of involvement in transferring 512 Dell servers containing Nvidia H800 chips, valued at $142.8 million, and 64 Asustek Computer servers, valued at $19.04 million, to Superphi.
+Superphi has separately been accused by Singapore authorities of receiving illegally acquired servers from Aperia International.
+Singapore police said five individuals and seven companies, including Megaspeed, were charged over the alleged illegal transfer of 576 servers containing Nvidia chips.
+The H800 was developed by Nvidia for China after Washington restricted exports of its more powerful H100 and A100 chips in late 2022. The United States tightened restrictions a year later, bringing the H800 under export controls.
+Chinese companies including DeepSeek have used these chips to train AI models. While China has developed domestic alternatives to Nvidia chips, many Chinese AI model developers are still reliant on these restricted Nvidia chips to develop cutting-edge offerings.
+Aperia International has previously been charged in Singapore with acquiring servers through fraud by false representation. Singapore’s home affairs minister has said the servers may have contained Nvidia AI chips.
+Megaspeed’s lawyer, senior counsel Sreenivasan Narayanan, declined to comment. Aperia, Superphi, Dell and Asustek did not immediately respond to requests for comment.
+The case was adjourned until February 22.
+Companies convicted of either offence face a maximum fine of S$1 million ($770,000) or twice the value of the criminal proceeds, whichever is higher.
+INTERNATIONAL SCRUTINY
+The US forbids exports of Nvidia’s high-end chips to China because of their central role in powering an artificial-intelligence revolution and their potential intelligence and military uses.
+Megaspeed was thrust into the international spotlight this year following revelations that Nvidia’s Huang had an affair with former Megaspeed executive Alice Huang. US officials have accused her of having links to Chinese intelligence, which China denies.
+Singaporean authorities have been investigating Megaspeed and several other companies since February 2025 over suspected false declarations involving server purchases, the city-state’s finance ministry said last week.
+US authorities have separately been investigating Megaspeed since 2024 over potential violations of export controls aimed at restricting China’s access to advanced AI chips.
+Megaspeed said in November it takes its compliance obligations under U.S. export control laws "extremely seriously" and that compliance is a "fundamental priority".
+The investigations have highlighted the challenges facing Washington in policing the movement of advanced semiconductors through third countries as it seeks to curb China’s AI capabilities amid security concerns.
+The US Congress passed a bill last week with no opposition aimed at tightening curbs on China’s access to advanced chips. The legislation requires companies to track chips to prevent smuggling.

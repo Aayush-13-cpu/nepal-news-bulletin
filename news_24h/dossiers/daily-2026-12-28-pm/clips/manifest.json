@@ -1,0 +1,150 @@
+{
+  "clips": [
+    {
+      "clip_id": "clip-75af04137d10fcd0fd191d5bf61d2b2f0dcdbf501fb14103e97eb552978480b9",
+      "filename": "75af04137d10fcd0fd191d5bf61d2b2f0dcdbf501fb14103e97eb552978480b9.mp4",
+      "sha256": "75af04137d10fcd0fd191d5bf61d2b2f0dcdbf501fb14103e97eb552978480b9",
+      "downloaded_at_utc": "2026-12-28T11:46:22.971779+00:00",
+      "source_url": "https://www.youtube.com/shorts/K3a3b_bE19A",
+      "start": "5",
+      "end": "35",
+      "start_s": 5.0,
+      "end_s": 35.0,
+      "duration_s": 30.0,
+      "duration_sec": 30.0,
+      "subtitle_files": []
+    },
+    {
+      "clip_id": "clip-6efe54002b999767ab5ad8043d6012772e84edd0c0f40603019b9bc86ddcfda3",
+      "filename": "6efe54002b999767ab5ad8043d6012772e84edd0c0f40603019b9bc86ddcfda3.mp4",
+      "sha256": "6efe54002b999767ab5ad8043d6012772e84edd0c0f40603019b9bc86ddcfda3",
+      "downloaded_at_utc": "2026-12-28T11:47:08.888005+00:00",
+      "source_url": "https://www.youtube.com/watch?v=Umk3-1-QZ1g",
+      "start": "5",
+      "end": "35",
+      "start_s": 5.0,
+      "end_s": 35.0,
+      "duration_s": 30.0,
+      "duration_sec": 30.0,
+      "subtitle_files": [
+        "6efe54002b999767ab5ad8043d6012772e84edd0c0f40603019b9bc86ddcfda3.en.vtt"
+      ]
+    },
+    {
+      "clip_id": "clip-40bea850df5f49fdf47039b78de84b4d61fbc2ebce303b996d74b43a9d346ac0",
+      "filename": "40bea850df5f49fdf47039b78de84b4d61fbc2ebce303b996d74b43a9d346ac0.mp4",
+      "sha256": "40bea850df5f49fdf47039b78de84b4d61fbc2ebce303b996d74b43a9d346ac0",
+      "downloaded_at_utc": "2026-12-28T11:47:19.376037+00:00",
+      "source_url": "https://www.youtube.com/watch?v=E0frjPPEzS8",
+      "start": "5",
+      "end": "35",
+      "start_s": 5.0,
+      "end_s": 35.0,
+      "duration_s": 30.0,
+      "duration_sec": 30.0,
+      "subtitle_files": [
+        "40bea850df5f49fdf47039b78de84b4d61fbc2ebce303b996d74b43a9d346ac0.en.vtt"
+      ]
+    },
+    {
+      "clip_id": "clip-f656cf88743825d5f533c4792276bc3379a0bfd1e720e57719f9b374b11368a0",
+      "filename": "f656cf88743825d5f533c4792276bc3379a0bfd1e720e57719f9b374b11368a0.mp4",
+      "sha256": "f656cf88743825d5f533c4792276bc3379a0bfd1e720e57719f9b374b11368a0",
+      "downloaded_at_utc": "2026-12-28T11:49:53.711064+00:00",
+      "source_url": "https://www.youtube.com/watch?v=TwHZr3bc2qM",
+      "start": "5",
+      "end": "35",
+      "start_s": 5.0,
+      "end_s": 35.0,
+      "duration_s": 30.0,
+      "duration_sec": 30.0,
+      "subtitle_files": [
+        "f656cf88743825d5f533c4792276bc3379a0bfd1e720e57719f9b374b11368a0.en.vtt"
+      ]
+    },
+    {
+      "clip_id": "clip-ec5dead18c30d7d803de87f1da77e97e8225fc4051776f535d49295a997c78e3",
+      "filename": "ec5dead18c30d7d803de87f1da77e97e8225fc4051776f535d49295a997c78e3.mp4",
+      "sha256": "ec5dead18c30d7d803de87f1da77e97e8225fc4051776f535d49295a997c78e3",
+      "downloaded_at_utc": "2026-12-28T11:52:20.685204+00:00",
+      "source_url": "https://www.tiktok.com/@aljazeeraenglish/video/7724271508171853087",
+      "start": "1",
+      "end": "26",
+      "start_s": 1.0,
+      "end_s": 26.0,
+      "duration_s": 25.0,
+      "duration_sec": 25.0,
+      "subtitle_files": []
+    },
+    {
+      "clip_id": "clip-453cf2e883017aa790191865db93a0fef68ad2dfa3ec20de68d1cfffed6b14da",
+      "filename": "453cf2e883017aa790191865db93a0fef68ad2dfa3ec20de68d1cfffed6b14da.mp4",
+      "sha256": "453cf2e883017aa790191865db93a0fef68ad2dfa3ec20de68d1cfffed6b14da",
+      "downloaded_at_utc": "2026-12-28T11:52:27.302064+00:00",
+      "source_url": "https://www.youtube.com/shorts/JCBTC6_p2Rk",
+      "start": "1",
+      "end": "26",
+      "start_s": 1.0,
+      "end_s": 26.0,
+      "duration_s": 19.0,
+      "duration_sec": 19.0,
+      "subtitle_files": []
+    },
+    {
+      "clip_id": "clip-44fd32746043531b21ab3c044a764b2f983210faa2ba02212f811aad06edfdd2",
+      "filename": "44fd32746043531b21ab3c044a764b2f983210faa2ba02212f811aad06edfdd2.mp4",
+      "sha256": "44fd32746043531b21ab3c044a764b2f983210faa2ba02212f811aad06edfdd2",
+      "downloaded_at_utc": "2026-12-28T11:53:27.735279+00:00",
+      "source_url": "https://www.tiktok.com/@dwnews/video/7724246870549073191",
+      "start": "1",
+      "end": "26",
+      "start_s": 1.0,
+      "end_s": 26.0,
+      "duration_s": 25.0,
+      "duration_sec": 25.0,
+      "subtitle_files": []
+    },
+    {
+      "clip_id": "clip-7beced58f74b6e40c5579eb5860004134d4e7d811d09da113f68ff1baa1fe5fc",
+      "filename": "7beced58f74b6e40c5579eb5860004134d4e7d811d09da113f68ff1baa1fe5fc.mp4",
+      "sha256": "7beced58f74b6e40c5579eb5860004134d4e7d811d09da113f68ff1baa1fe5fc",
+      "downloaded_at_utc": "2026-12-28T11:54:21.674220+00:00",
+      "source_url": "https://www.youtube.com/watch?v=sqOF8i5mHNU",
+      "start": "5",
+      "end": "30",
+      "start_s": 5.0,
+      "end_s": 30.0,
+      "duration_s": 25.025,
+      "duration_sec": 25.025,
+      "subtitle_files": []
+    },
+    {
+      "clip_id": "clip-f9072689bdcca68c60e6e5b7a46d06dd5f7605cb16d58b6ddcaf3a8efd992128",
+      "filename": "f9072689bdcca68c60e6e5b7a46d06dd5f7605cb16d58b6ddcaf3a8efd992128.mp4",
+      "sha256": "f9072689bdcca68c60e6e5b7a46d06dd5f7605cb16d58b6ddcaf3a8efd992128",
+      "downloaded_at_utc": "2026-12-28T11:54:44.585908+00:00",
+      "source_url": "https://www.tiktok.com/@bbcnews/video/7724305741351423234",
+      "start": "1",
+      "end": "26",
+      "start_s": 1.0,
+      "end_s": 26.0,
+      "duration_s": 9.0,
+      "duration_sec": 9.0,
+      "subtitle_files": []
+    },
+    {
+      "clip_id": "clip-daff054cf5f2e54be58a00df8ab09bfef4729b4b3799b98058f4104b515ca6f9",
+      "filename": "daff054cf5f2e54be58a00df8ab09bfef4729b4b3799b98058f4104b515ca6f9.mp4",
+      "sha256": "daff054cf5f2e54be58a00df8ab09bfef4729b4b3799b98058f4104b515ca6f9",
+      "downloaded_at_utc": "2026-12-28T12:01:35.479344+00:00",
+      "source_url": "https://www.tiktok.com/@dwnews/video/7724246870549073191",
+      "start": "1",
+      "end": "16",
+      "start_s": 1.0,
+      "end_s": 16.0,
+      "duration_s": 15.0,
+      "duration_sec": 15.0,
+      "subtitle_files": []
+    }
+  ]
+}

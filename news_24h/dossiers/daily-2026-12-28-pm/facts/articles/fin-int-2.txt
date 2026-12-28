@@ -1,0 +1,19 @@
+South Korea mounts ’all-out efforts’ to fix errors in homegrown AI service
+https://www.investing.com/news/stock-market-news/south-korea-mounts-allout-efforts-to-fix-errors-in-homegrown-ai-service-5104319
+
+SEOUL, Dec 28 (Reuters) - South Korea has launched "all-out efforts" to fix errors reported by users of a free, government-backed artificial intelligence service called "AI for All," a senior official in the presidential office said on Monday.
+The homegrown service, released this month, aims to make AI agent services broadly available to the public.
+Consortia grouping three South Korean telecom companies — Kakao Corp, SK Telecom and KT Corp — are developing the model using domestic technology.
+"We are responding to the errors with all-out efforts," Lee Haimin, senior presidential secretary for AI and future planning, told a news briefing.
+A group of volunteers is testing the model and set to provide feedback through Wednesday to help improve it, Lee added.
+The model, similar to chatbots offered by global AI companies, gave incorrect answers to simple questions, such as whether 9.11 or 9.9 was higher, South Korea’s science ministry said on Sunday.
+It also attempted to verify phone numbers shared with the service before placing calls through voice commands, the ministry said.
+The telecom-led consortia aim to resolve the errors by training the AI on sets of questions and answers, it added.
+Lee said the government-backed service was not intended to compete with global providers, including U.S. companies, or to discriminate against foreign services.
+"It is not in conflict with private-sector-led services," she said. "The government aims to offer public services that are available to everyone."
+South Korea also seeks to export AI technology to countries interested in developing their own AI ecosystems, Lee said.
+"When we hold summits with other countries, they say they want their own AI, but they do not know how to do it and want to cooperate with Korea," she said.
+Saudi Arabia and the United Arab Emirates are among the countries being targeted for potential exports, she said.
+User activity on AI for All over the past two weeks "wasn’t that bad," Lee said, but gave no figures.
+South Korea is also open to cooperating with foreign companies to develop the homegrown AI model, Lee said.
+It will also begin to develop "frontier AI" technologies, or the most advanced generation of AI models, as early as next year’s first half, she said, aiming to match Chinese open-weight models by the end of that year.

@@ -1,0 +1,38 @@
+Explainer-As AI raises cyber risks for financial firms, what does it mean for consumers?
+https://www.investing.com/news/stock-market-news/explaineras-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-consumers-5104356
+
+By Manya Saini
+Dec 28 (Reuters) - As AI makes it easier for hackers to identify vulnerabilities and carry out attacks, financial firms are facing mounting pressure to protect their customers in what industry insiders describe as a near-continuous battle.
+For US consumers, the stakes include sensitive personal data, access to digital financial services and, potentially, their money, although multiple layers of safeguards protect their funds.
+WHY IS THERE A SURGE IN CYBERATTACKS?
+The rapid development of artificial intelligence has given hackers tools to identify and exploit weaknesses in software and computer systems. Older systems, particularly those that have not been updated in years, can be especially vulnerable.
+Data from insurance broker Aon shows that US cyber claims rose 51% year-over-year in the second quarter and 50% in the third quarter.
+In December alone, insurers Allstate, MetLife and Athene were among the financial firms that reported cybersecurity incidents. Principal Financial, one of the largest 401(k) providers, suffered an outage lasting nearly two weeks that disrupted access to retirement accounts for customers of companies including American Express and McCormick.
+"The recent events are certainly concerning because your personal financial information is a serious matter, almost as important as your physical security in some instances," said Adam Rust, director of financial services at the Consumer Federation of America.
+The CEOs of Allstate and Principal Financial have separately said AI helped malicious actors carry out attacks that forced the companies to take some services offline.
+AI also poses longer-term threats to the encryption financial institutions use to secure sensitive customer data and assets, raising concerns that hackers could eventually break it.
+According to Google Trends, searches for "securing bank account" in the US have surged by more than 5,000% over the past three months compared with the previous year and the preceding three-month period.
+HOW CAN AN ATTACK ON A FINANCIAL FIRM AFFECT CONSUMERS?
+Depending on the financial institution targeted, hackers could steal personal and financial information, including customers’ names, addresses, identification details such as Social Security numbers, and account information.
+"All 50 states have laws that require companies to notify you if the information they hold about you was exposed in a data breach," said Caroline Kraczon Orkun, counsel at the Electronic Privacy Information Center.
+Customers could also face disruptions if a company takes systems offline following an attack.
+For a bank, this could affect customers’ ability to transfer money, make payments and carry out routine tasks such as checking account balances and cashing checks.
+Analysts at BofA Global Research said in a December 11 note that banks are "relatively well positioned" due to decades of cybersecurity investment, mature recovery capabilities and arguably the strongest industry-wide coordination in the country.
+"However, the speed and scale of attacks are forcing the industry to rethink their defenses and associated costs," it added.
+WHAT CAN CONSUMERS DO TO PROTECT THEMSELVES?
+Consumers can take steps to reduce their exposure to cyberattacks and financial fraud, even as financial institutions strengthen their own defences.
+Experts recommend using multifactor authentication, which requires an additional verification step, such as a passkey, when accessing accounts. Consumers should also be wary of unsolicited communications and monitor their accounts regularly through transaction alerts.
+ARE CUSTOMER DEPOSITS PROTECTED EVEN IF A BANK SUFFERS A CYBERATTACK?
+US banks have invested billions of dollars in cybersecurity, with multiple layers of defences against threats, including fraud detection systems and protections against phishing and social engineering attacks.
+Where the financial system can benefit "is by pooling resources, particularly among the smallest banks, to try to make the changes that are needed," said Evan LeFlore, director of AI, innovation and economic opportunity at Better Markets.
+The Electronic Fund Transfer Act is a federal law that protects consumers when they transfer money electronically, including through debit cards, ATMs and automatic withdrawals from bank accounts.
+The law allows consumers to dispute errors and limits their liability for unauthorized transfers and lost or stolen cards, provided they report them within specified timeframes.
+Americans’ money is safe despite surging cyber risks posed by sophisticated AI models, US financial regulators told Congress this month.
+A cyberattack does not typically threaten a bank’s solvency or automatically put customers’ insured deposits at risk.
+If hackers make unauthorized electronic transfers from customers’ accounts, banks have regulations to follow governing how they investigate claims and reimburse customers.
+If an FDIC-insured bank fails, for whatever reason, the agency protects deposits of up to $250,000 per depositor for each account ownership category.
+CAN CONSUMERS BE HELD RESPONSIBLE FOR LOSSES CAUSED BY AI AGENTS?
+As consumers increasingly use AI agents to manage their finances, questions are emerging over who is responsible if the technology makes mistakes or carries out unintended transactions.
+California’s consumer protection bureau is looking into whether the largest US banks are unfairly seeking to hold customers responsible for missing funds and other losses tied to AI agents connected by users, the head of the agency said earlier this month.
+"Giving an AI tool access to your financial data is risky because AI companies are not subject to the same financial privacy laws as traditional financial institutions like banks," Orkun said.
+Reuters has also reported that large US lenders were tightening controls on internal AI agents amid concerns they could circumvent safeguards, access sensitive information or perform actions beyond their intended scope.

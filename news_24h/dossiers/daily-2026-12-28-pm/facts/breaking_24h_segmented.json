@@ -1,0 +1,2315 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-28T16:59:44.180650+05:45",
+  "window": {
+    "hours": 12.0,
+    "start_npt": "2026-12-28T04:59:44.180650+05:45",
+    "end_npt": "2026-12-28T16:59:44.180650+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 65,
+    "ok": 64,
+    "dead": [
+      {
+        "id": "bizmandu",
+        "error": "FetchError: all fetch tiers failed: tier1: Timeout: Failed to perform, curl: (28) Operation timed out after 45237 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+      }
+    ],
+    "entries": 2007,
+    "undated_dropped": 0,
+    "outside_window_dropped": 1131,
+    "in_window": 876,
+    "unclassified_dropped": 200,
+    "not_news_dropped": 0,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "repeats_dropped": [],
+  "stale_dropped": [
+    {
+      "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "article_published_npt": "2026-12-28T03:40:02.113000+05:45"
+    }
+  ],
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "इन्टरपोलको सहयोगमा यूएईबाट चार फरार प्रतिवादी पक्राउ, नेपाल ल्याइयो",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/28/1062778/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:40:48+05:45",
+          "latest_update_npt": "2026-12-28T16:40:48+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौँ – नेपालमा विभिन्न अपराधमा संलग्न भई फरार रहेका चार जना प्रतिवादीलाई इन्टरपोलको सहयोगमा संयुक्त अरब इमिरेट्स (यूएई) बाट पक्राउ गरी नेपाल ल्याइएको छ । नेपाल प्रहरीको राष्ट्रिय केन्द्रीय ब्युरो (एनसीबी) काठमाडौं र यूएईको अबुधाबीस्थित एनसीबीको संयुक्त पहलमा उनीहरूलाई पक्राउ गरी नेपाल ल्याइएको हो । उनीहरूविरुद्ध इन्टरपोलमार्फत रेड नोटिस जारी भएको थियो । पक्राउ पर्नेमा कर्तव्य […]",
+          "related": [
+            {
+              "title": "इन्टरपोलको सहयोगमा यूएईबाट विभिन्न मुद्दाका चार फरार प्रतिवादी पक्राउ",
+              "url": "https://www.onlinekhabar.com/2026/12/2086196/four-fugitive-defendants-in-various-cases-arrested-from-uae-with-the-help-of-interpol",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-28T15:48:03+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 1190,
+          "text_excerpt": "काठमाडौँ – नेपालमा विभिन्न अपराधमा संलग्न भई फरार रहेका चार जना प्रतिवादीलाई इन्टरपोलको सहयोगमा संयुक्त अरब इमिरेट्स (यूएई) बाट पक्राउ गरी नेपाल ल्याइएको छ ।\nनेपाल प्रहरीको राष्ट्रिय केन्द्रीय ब्युरो (एनसीबी) काठमाडौं र यूएईको अबुधाबीस्थित एनसीबीको संयुक्त पहलमा उनीहरूलाई पक्राउ गरी नेपाल ल्याइएको हो । उनीहरूविरुद्ध इन्टरपोलमार्फत रेड नोटिस जारी भएको थियो ।\nपक्राउ पर्नेमा कर्तव्य ज्यान मुद्दामा फरार पर्वतको साविक बेउलीबास गाविस–३ का दिल प्रताप सेन रहेका छन् । पर्वत जिल्ला अदालतको २०६९ माघ १५ गतेको फैसलाले उनलाई २० वर्ष कैद सजाय सुनाएको थियो ।\nत्यस्तै, आत्महत्या गर्न बाध्य पारेको कसुरमा फरार दाङको राप्ती गाउँपालिका–४, मौरीघाटका देविराम आचार्य पक्राउ परेका छन् ।\nयसैगरी, वैदेशिक रोजगार ठगी मुद्दामा फरार सर्लाहीको हरिपुर नगरपालिका–७ का शेखरकुमार रौनियार र गुल्मीको रेसुङ्गा नगरपालिका–६ की आकृति मरासिनी पनि पक्राउ परेका छन् ।\nप्रहरीका अनुसार रौनियारमाथि ३० लाख रुपैयाँ र मरासिनीमाथि चार करोड ४३ लाख ७९ हजार ५७९ रुपैयाँ ठगी गरेको अभियोग छ ।\nउनीहरूलाई नेपाल एयरलाइन्सको आरए २३० नम्बरको उडानमार्फत पुस १२ गते नेपाल ल्याइएको हो ।\nनेपाल ल्याइएका चारै जनालाई सम्बन्धित कसुरमा थप अनुसन्धान तथा आवश्यक कानुनी कारबाहीका लागि सम्बन्धित प्रहरी कार्यालयमा बुझाइएको प्रहरीले जनाएको छ ।\nप्रतिक्रिया",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "Oli questions impartiality of Nepal’s judiciary while defending appointment of Top Bahadur Rayamajhi",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/oli-defend-top-bahadur-rayamajhi.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:09:56+05:45",
+          "latest_update_npt": "2026-12-28T16:09:56+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 28 CPN-UML chair KP Sharma Oli has questioned the impartiality and credibility of Nepal’s judicial system while defending his party’s decision to nominate former minister Top Bahadur Rayamajhi to its Standing Committee. Speaking at a press conference in Hetauda on Monday, Oli was asked about the decision to appoint Rayamajhi, who was released […] The post Oli questions impartiality of Nepal’s judiciary while defending appointment of Top Bahadur Rayamajhi appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Oli questions impartiality of Nepal's judiciary while defending appointment of Top Bahadur Rayamajhi",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQWWNDR3gxZW56M0pnRm9YWlBVaWIzS2UwTHhSdVdaT0c1WkdkUVhGLWlzaEpvbjhWb0xoUDFmaWRpWEFzejZQWmNMcnBIeTZ1Ylh2NGZUUUZ4Si1WRmltcGVzY2EtYkZBQ21OY0Myb2hIZ0dEbUd5R0R3?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-28T16:09:56+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-2.txt",
+          "text_chars": 3886,
+          "text_excerpt": "Kathmandu, December 28\nCPN-UML chair KP Sharma Oli has questioned the impartiality and credibility of Nepal’s judicial system while defending his party’s decision to nominate former minister Top Bahadur Rayamajhi to its Standing Committee.\nSpeaking at a press conference in Hetauda on Monday, Oli was asked about the decision to appoint Rayamajhi, who was released after serving a prison sentence in the Bhutanese refugee scam case.\nOli responded by questioning the judiciary’s ability to deliver justice, alleging that court decisions sometimes result in the guilty being treated as innocent and the innocent being punished.\n“The capacity of Nepal’s courts to deliver justice is such that the innocent become guilty and the guilty become innocent. Even after someone is convicted, they are released midway,” Oli said.\nDefending Rayamajhi’s nomination, he referred to cases in which he himself had faced serious charges, including murder and offences against the state, and said the allegations against him had been political in nature.\n“Does joining a particular party mean that even if someone is guilty, their punishment is waived? And does joining another party mean they have to face prosecution?” he asked.\nOli also questioned why some people were arrested while others were not, regardless of the allegations against them.\n“Someone can cheat people repeatedly and still not be arrested. A person who has received money is declared innocent, while someone with no connection to the matter is co",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-0aa318dc1117dc4ba980f490540b9f88d8d8f5f597a5dcaeff3bb7d18dd86777"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "UML leader Thapa urges to make special session of parliament meaningful",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/90339",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-28T15:24:43+05:45",
+          "latest_update_npt": "2026-12-28T15:34:02+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Nepalnews.com",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 28: CPN (UML) parliamentary party leader, Ram Bahadur Thapa, has urged all parliamentarians to make the s...",
+          "related": [
+            {
+              "title": "Thapa urges to make special session of parliament meaningful",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTVRxV1ZzS2N6RHNyMUdVTUxPTGo2MGVqV05NdklNTWtXanM3Wk1HeUZtcGhFZmpLaElJUjhKS3B5YUI0TWY4VHN5VEdpZS15WHJUWWRWc0RBRmVlTE5hcVhVbTVzRGhKT2VKNDJuNVF0N3A4TEl1SUwtZFpxNGFlNXh0N3d6b2ZwOG1pOEo4Q3BkeXF3eUhCUGJRcHVaUW96QnBvcg?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-28T15:34:02+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-3.txt",
+          "text_chars": 1057,
+          "text_excerpt": "Kathmandu, Dec 28: CPN (UML) parliamentary party leader, Ram Bahadur Thapa, has urged all parliamentarians to make the special session of the House of Representatives (HoR) meaningful.\nLeader Thapa made the call at a special session of the HoR today.\nAddressing the session, Thapa described the session as a constitutional means of resolving the country's problems and thus called for constructive dialogue to reach meaningful conclusions.\nDrawing on historical experiences from around the world, he cautioned against any actions that could undermine democracy, national identity and the economy.\nHe also demanded to introduce necessary legislation through parliamentary procedures.\nThapa stressed the need to revitalize national economy and address inflation, corruption, black marketeering and unemployment.\nThe leader further highlighted the importance of a dialogue to resolve issues along disputed border areas.\nHe underscored that the ongoing parliamentary session should play a constructive role in addressing these challenges through consensus.(RSS)",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-198ea65f58682eb65c4c869ef2eeefe0be40655ff7d46832350b0f5e053008c8"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "Special session is constitutional right of one-fourth members: Leader Angdembey",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/90335",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-28T13:51:18+05:45",
+          "latest_update_npt": "2026-12-28T13:53:19+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Nepalnews.com",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 28: Nepali Congress (NC) parliamentary party leader, Vishmaraj Angdembey, has said the special session of...",
+          "related": [
+            {
+              "title": "Special session is constitutional right of one-fourth members: Leader Angdembe",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS2NPLXcxU29FT1VxcXJhM1UyRDJZTllVV2tWWC1aUWRHMHdJd19SQ0w2c1V3RS1LdmtPTnFTTnl3YmJIZ3ViVW5uU3NYS2ZYS3RaV25FSmxpclN2UEkxQlVkR1BSdi1KQzQ3MnJ3ejJOV1VLdVB3YkRQdmMtM2ZTc0J5UHBEX1JFZDlfZnFIQTZYYWhSVnhRVWVxV3otUHNuZU9IWnpydS1xTXI5RXVwdk5GWkRTaEtxLXRZ?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-28T13:53:19+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-4.txt",
+          "text_chars": 2667,
+          "text_excerpt": "Kathmandu, Dec 28: Nepali Congress (NC) parliamentary party leader, Vishmaraj Angdembey, has said the special session of the House of Representatives (HoR) was demanded to maintain the prestige of Parliament.\nTaking part in a meeting of the House of Representatives (HoR) today, he said it was the constitutional responsibility to ensure the summoning of the special session upon a request in writing by the one- fourth of the HoR members in accordance with Article 93 (3) of the Constitution.\nIt is noted that the Constitution guarantees that in case, during the prorogation or recess of the session of the House of Representatives, one-fourth of the total number of its members make a submission in writing calling for a session or meeting, the President shall specify the date and time for such session or meeting. The House of Representatives shall meet or commence its session at the date and time so specified.\nThe leader said, \"We are not here to topple or weaken the government.\" He urged the government to serve a full five-year term in accordance with the people's mandate, while adhering to the Constitution, rules, and procedures.\nStating that the NC is ready to play the role of a constructive opposition, he stressed there should be a common understanding among all political forces for advancing the government operation based on constitutional norms and institutional processes.\nThe major opposition leader expressed his concern over the 'lack' of effective rescue, relief and rehabil",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-df22ff50d1b11a9b8bf26276cbc3d05a9f1964bf2e34f442304e79b398d11d27"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "Nepal police name former chief justice as ‘shadow operator’ in court-fixing network",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZDl4UzFXeHVrSFFzZ0FrNjZVb0lZbmlId2xnZEpyR0NMUl9VdDhFVy1rT1RfQWpsLUNLRXJHOFZPaVUzcHhRZ3dFTFo2SHRTcG9UU2dIbmpraEpzNGNGZnZRNXBYamhnNjR4RWtBMHo3QTgxOUhHelJKcWxPc2s2Mk1NeFhmQXBWSkRadW5mamd1TFNQV1VfWW01ZjJIbmxHUUx6RVpYOG5EQTF2T3dEVlNMVlZ5Mk1JUlAwUzJZbUhTZy0tclk5cEE4di1XTlFtSEE2ckdsTlZNVGNn?oc=5",
+          "outlet": "The Star",
+          "tier": 3,
+          "published_npt": "2026-12-28T12:22:00+05:45",
+          "latest_update_npt": "2026-12-28T12:22:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "The Kathmandu Post",
+            "The Star"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Nepal police name former chief justice as ‘shadow operator’ in court-fixing network The Star",
+          "related": [
+            {
+              "title": "Inam Sapkota probe: Police name former chief justice Rana as ‘shadow operator’ in court-fixing network",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORDBsMGtQMmVZTVNtNUJyaEZ0bFJMQmpXLWZEd01keE9nX2J1dWd6V0RFcFBpMmEteTlDOWNwQzdmN1FVdjY4NHBFdFpnU2gwbDVxQlJ4VnlOaWctMHp5RC1iaGU4NkdqVTFZQXVqU2ZoTzNIN1ZUYjNod055ZERKVF9abkRJU2VYWTVxamZuMG1pTDBOeUdWcnBTUFE1b3cwY0V6VmtGajIzbEd3WTVfcGFJcjFReHU4VElWUkRBa2tLajJLNHo4V3JKNmpvdFU?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-28T06:39:25+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nepal police name former chief justice as ‘shadow operator’ in court-fixing network The Star",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-6",
+          "rank": 6,
+          "headline": "मेरिटोक्रेसी र सुशासनलाई बेवास्ता गर्दै पोखरा विश्वविद्यालयमा मनपरी नियुक्ति",
+          "lang": "ne",
+          "url": "https://www.setopati.com/politics/405869",
+          "outlet": "Setopati",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:59:33+05:45",
+          "latest_update_npt": "2026-12-28T16:59:33+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Setopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "‘यसअघि केशरजंग बराललाई उपकुलपति नियुक्त गर्दा पारदर्शी प्रक्रिया अपनाइएको थियो। पहिलो नम्बरमा रहेका व्यक्ति नियुक्त भएका थिए,’ ती प्राध्यापकले भने, ‘अहिलेको सरकारले त्यस्तो प्रक्रिया पनि अपनाएन। सुशासनका नाममा आफूखुसी नियुक्ति गर्‍यो।’",
+          "related": [],
+          "text_file": "facts/articles/pol-nat-6.txt",
+          "text_chars": 8223,
+          "text_excerpt": "पोखरा विश्वविद्यालयमा उपकुलपति, रजिष्ट्रार, डिन र स्कुल निर्देशक नियुक्त गर्ने प्रक्रियालाई लिएर विवाद चर्किएको छ।\nविश्वविद्यालयका प्राध्यापकहरूले नियुक्तिमा योग्यताक्रम, प्रतिस्पर्धा र पारदर्शितालाई बेवास्ता गरिएको आरोप लगाएका छन्।\nउनीहरूले विश्वविद्यालयको शैक्षिक नेतृत्व र प्रशासनिक निर्णयमा विषयगत दक्षतालाई समेत प्राथमिकता नदिइएको बताएका छन्।\nनवनियुक्त उपकुलपति प्राध्यापक डा. देवेन्द्र अधिकारी भौतिक शास्त्रका प्राध्यापक हुन् भने रजिष्ट्रार प्राध्यापक डा. निर्मला जमरकट्टेल रसायन शास्त्रकी प्राध्यापक हुन्।\nपोखरा विश्वविद्यालयमा यी दुवै विषयको अध्यापन हुँदैन। विश्वविद्यालयमा मुख्यतः इन्जिनियरिङ, स्वास्थ्य विज्ञान र व्यवस्थापनका कार्यक्रम सञ्चालन हुँदै आएका छन्।\nप्राविधिक विषयमा केन्द्रित विश्वविद्यालयको नेतृत्वमा सम्बन्धित क्षेत्रको पर्याप्त ज्ञान र अनुभव नभएका व्यक्तिलाई नियुक्त गर्दा शैक्षिक नीति निर्माण र दैनिक प्रशासनिक काम प्रभावित भएको प्राध्यापकहरूको गुनासो छ।\n‘पोखरा विश्वविद्यालयजस्तो टेक्निकल युनिभर्सिटीमा भिसी र रजिष्ट्रार ननटेक्निकल प्रोफेसर नियुक्त हुँदा काम गर्न गाह्रो भएको छ,’ विश्वविद्यालयका एक प्राध्यापकले भने, ‘विश्वविद्यालय बेहाल हुँदै गएको छ। बोल्न सक्ने अवस्था पनि छैन।’\nअधिकारी यसअघि विराटनगरस्थित महेन्द्र मोरङ आदर्श बहुमुखी क्याम्पसमा प्राध्यापनरत थिए। जमरकट्टेल भने पोखरा विश्वविद्यालयकै प्राध्यापक थिइन्।\nविश्वविद्यालयका प्राध्यापकहरूले उपकुलपति नियुक्तिमा योग्यताक्रम र पारदर्शिताको पालना नभएको आरोप लगाएका छन्।\nउपकुलपतिका लागि प्राध्यापक डा. दीपक भण्डारी, प्राध्यापक डा. ज्ञानेश्वर शर्मा, प्राध्यापक डा. दीपक पौडेल र प्राध्यापक डा. निर्मला जमरकट्टेल लगायतले",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-73dee7263bcce2f7e5c741d4a45955bafb3d9f6c4650abb77c86630661e19ee9"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-7",
+          "rank": 7,
+          "headline": "Rs 5 million allocated to complete BP Memorial Park in Sindhuli",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/rs-5-million-allocated-to-complete-bp-memorial-park-in-sindhuli.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:58:00+05:45",
+          "latest_update_npt": "2026-12-28T16:58:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Kathmandu, December 28 The federal government has allocated Rs 5 million to complete the unfinished construction of the BP Memorial Park in Dumja, located in Sunkoshi Rural Municipality of Sindhuli district. Ashish Gajurel, a member of the House of Representatives from Sindhuli-2, said the Department of Tourism under the Ministry of Culture, Tourism and Civil […] The post Rs 5 million allocated to complete BP Memorial Park in Sindhuli appeared first on OnlineKhabar English News .",
+          "related": [],
+          "text_file": "facts/articles/pol-nat-7.txt",
+          "text_chars": 1417,
+          "text_excerpt": "Kathmandu, December 28\nThe federal government has allocated Rs 5 million to complete the unfinished construction of the BP Memorial Park in Dumja, located in Sunkoshi Rural Municipality of Sindhuli district.\nAshish Gajurel, a member of the House of Representatives from Sindhuli-2, said the Department of Tourism under the Ministry of Culture, Tourism and Civil Aviation had secured the budget to complete the park. The park, being built at Dharin Danda in Dumja, had remained unfinished due to a lack of funds.\nDumja is the birthplace of Krishna Prasad Koirala, father of BP Koirala. Three of Krishna Prasad’s sons — Matrika Prasad Koirala, BP Koirala and Girija Prasad Koirala — played significant roles in the movement that ended Rana rule in 2007 BS. All three later served as prime ministers of Nepal.\nThe BP Memorial Park is being constructed at the site of the Koirala family’s ancestral home in Dumja.\nGajurel said the allocated budget would enable the completion of the park and contribute significantly to developing Dumja into an attractive historical and tourist destination.\nHe said his goal was to establish Sindhuli district as a major tourist destination. He added that he had been focusing on protecting and promoting important heritage sites and tourist attractions, including the BP Memorial Park, historic Sindhuli Gadhi, Hariharpur Gadhi and Kala Ghar, to boost economic activity in the district.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-00b210c26c6c9ce8c14c464178ff9f0a5a77e6e5f229a69fe09949922f450ec5"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-8",
+          "rank": 8,
+          "headline": "महँगी र सुकुम्बासीसम्बन्धी सार्वजनिक महत्वका प्रस्तावमा रास्वपाले लिएन भाग",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/614756/rashtriya-swayamsevak-sangh-rss-did-not-participate-in-the-proposals-of-public-importance-related-to-inflation-and-landless-squatters",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:57:41+05:45",
+          "latest_update_npt": "2026-12-28T16:57:41+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौँ । प्रतिनिधिसभाको सोमबारको विशेष अधिवेशन बैठकमा विपक्षी दलहरूले प्रस्तुत गरेका महँगी, जनजीविका तथा सुकुम्बासीसम्बन्धी दुईवटा जरुरी सार्वजनिक महत्वका प्रस्तावमाथिको छलफलमा सत्तारुढ दल राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सांसदहरूले भाग लिएनन् । बैठकमा राष्ट्रिय प्रजातन्त्र पार्टी",
+          "related": [],
+          "text_file": "facts/articles/pol-nat-8.txt",
+          "text_chars": 2325,
+          "text_excerpt": "महँगी र सुकुम्बासीसम्बन्धी सार्वजनिक महत्वका प्रस्तावमा रास्वपाले लिएन भाग\nसारांश\n- प्रतिनिधिसभाको बैठकमा महँगी, जनजीविका र सुकुम्बासीसम्बन्धी जरुरी सार्वजनिक महत्वका प्रस्तावमाथि छलफल हुँदा सत्तारुढ दल राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सांसदहरूले भाग लिएनन् ।\n- राप्रपाकी प्रमुख सचेतक खुस्बु ओलीले महँगी नियन्त्रण र जनजीविकाका सवालमा सरकारलाई उत्तरदायी बनाउनुपर्ने प्रस्ताव प्रस्तुत गरेकी थिइन् ।\n- श्रम संस्कृति पार्टीका प्रमुख सचेतक आरेन राईले सुकुम्बासी तथा अव्यवस्थित बसोबासीको समस्या र पुनर्व्यवस्थापन सम्बन्धमा अर्को प्रस्ताव प्रस्तुत गरेका थिए ।\nकाठमाडौँ । प्रतिनिधिसभाको सोमबारको विशेष अधिवेशन बैठकमा विपक्षी दलहरूले प्रस्तुत गरेका महँगी, जनजीविका तथा सुकुम्बासीसम्बन्धी दुईवटा जरुरी सार्वजनिक महत्वका प्रस्तावमाथिको छलफलमा सत्तारुढ दल राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सांसदहरूले भाग लिएनन् ।\nबैठकमा राष्ट्रिय प्रजातन्त्र पार्टी (राप्रपा) की प्रमुख सचेतक खुस्बु ओलीले नागरिकका अधिकार सुनिश्चित गर्न, महँगी नियन्त्रण तथा जनजीविकाका बहुआयामिक सवाल एवं प्रत्यक्ष जनसरोकारका विषयमा सरकारलाई उत्तरदायी बनाउनुपर्नेसम्बन्धी जरुरी सार्वजनिक महत्वको प्रस्ताव प्रस्तुत गरेकी थिइन् । प्रस्तावमाथि सांसदहरू ताहिर अली भाट, भरत गिरी, सरस्वती लामा, ध्रुवराज राई, सन्दीप राना र निता घतानीले समर्थन जनाएका थिए ।\nत्यसैगरी, श्रम संस्कृति पार्टीका प्रमुख सचेतक आरेन राईले ‘सुकुम्बासी तथा अव्यवस्थित बसोबासीको समस्या र पुनर्व्यवस्थापन सम्बन्धमा’ जरुरी सार्वजनिक महत्वको अर्को प्रस्ताव प्रस्तुत गरे । प्रस्तावमाथिको छलफलमा सांसदहरू राधिका रम्तेल, लक्ष्मीप्रसाद पोखरेल, गणेशबहादुर विश्वकर्मा र रेखाकुम",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-01c2733fbb0b21d3601265445f984a1ca97f7ca50ea0a01bc1d5c77ffb35a87e"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+          "outlet": "CNBC",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:37:09+05:45",
+          "latest_update_npt": "2026-12-28T16:37:09+05:45",
+          "velocity_score": 4,
+          "outlet_count": 4,
+          "corroborating_outlets": [
+            "Al Jazeera",
+            "CNBC",
+            "NPR",
+            "The Guardian"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+          "related": [
+            {
+              "title": "US launches ‘precision strike’ against Cuba, Trump says",
+              "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+              "outlet": "The Guardian",
+              "tier": 3,
+              "published_npt": "2026-12-28T16:34:45+05:45"
+            },
+            {
+              "title": "Trump says U.S. launched 'precision strike' against Cuba",
+              "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+              "outlet": "NPR",
+              "tier": 3,
+              "published_npt": "2026-12-28T14:05:42+05:45"
+            },
+            {
+              "title": "US launches strike against Cuba, Trump says",
+              "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+              "outlet": "Al Jazeera",
+              "tier": 3,
+              "published_npt": "2026-12-28T12:59:26+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-1.txt",
+          "text_chars": 7582,
+          "text_excerpt": "The U.S. has launched a \"precision strike\" against Cuba targeting its drone and missile program, President Donald Trump said on Monday, dramatically escalating the White House's push for change in the communist country.\nThe attack by United States Southern Command used U.S. F-35 fighter jets to destroy air and sea attack drones, U.S. officials said. The strike also destroyed a military facility and naval shipyard in the Port of Havana. CNBC has contacted Cuba's Ministry of Foreign Affairs for comment.\n\"Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed. If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them,\" Trump said in a post on Truth Social.\n\"The U.S. will not tolerate such weapons in reach of our shores and homeland,\" U.S. Defense Secretary Pete Hegseth said on X. \"The Cuban military knows that any retaliation will be met with overwhelming force.\"\nTrump told the Wall Street Journal that additional strikes on Cuba weren't expected.\n\"Well, we are not looking for that,\" Trump told the newspaper during an interview early Monday morning when asked if additional strikes were imminent.\nThe president, who was speaking from his Mar-a-Lago resort in Florida, cautioned that the U.S. posture could change if Cuba attempted to retaliate, the Journal reported. \"If there is a response, which there shouldn't be,\" Trump was quoted as saying.\n\"We ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-b7f036391909d71c7e2c61a2650e5e415e9045a16b9efdaedf8229e99f50abb0"
+          ],
+          "news_value": 5,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-28T09:22:58+05:45",
+          "latest_update_npt": "2026-12-28T09:22:58+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "BBC Business",
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "related": [
+            {
+              "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-28T09:22:58+05:45"
+            },
+            {
+              "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Business",
+              "tier": 3,
+              "published_npt": "2026-12-28T09:22:58+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-2.txt",
+          "text_chars": 3601,
+          "text_excerpt": "- Published\nSingapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.\nMegaspeed was a little-known firm based in Singapore until October, when it emerged that Nvidia's chief executive Jensen Huang had an affair with a former Megaspeed executive, a suspected Chinese government spy.\nOn Monday, Megaspeed was handed two charges related to the movement of Nvidia chips under an anti-corruption law - making it the first country in the world to bring charges against the company.\nThe US is currently also investigating Megaspeed, suspecting it of violating US export controls by helping to ship Nvidia's chips to China.\nMegaspeed has been under investigation in Singapore since early 2025 over allegations that they had falsely declared purchases of computing servers and other related offences.\nMonday's charges relate to laws regarding the movement of criminal proceeds from Singapore's jurisdiction.\nMegaspeed and a firm called Aperia International allegedly conspired in 2024 to transfer computer servers that had been attained through criminal conduct, according to court documents.\nAperia, a technology company headquartered in Singapore, is accused by the US government of diverting chips to China.\nThe alleged conspiracy involves the illegal transfer of 576 servers containing Nvidia chips worth around $162m (£126m) to another Singapore-registered firm called Superphi, which had been charged in November, Singapore police said in",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-280e4d426d368156f543ed137b07dee1b1531e5238497f15063f3efeb6d55c35"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "Trump says US hit military targets in Cuba",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-28T15:33:06+05:45",
+          "latest_update_npt": "2026-12-28T15:33:06+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Trump says US hit military targets in Cuba Reuters",
+          "related": [
+            {
+              "title": "Trump says US hit military targets in Cuba",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-28T15:33:06+05:45"
+            },
+            {
+              "title": "US hit military targets in Cuba, says Trump",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3p0Qmt4b3dvZ1dDNVdjWEVqVXdjbDVmZmJpcm9ub1VncjEzUmRINU1kb0xBamtzWE9rY21oQVZiVk1aWG1FaWtZUDFRMmxrQi03Uk16U1hERGhOLVdvU01yLTFyLXdxY0tPcHFFN01oZzUta3NReUQzRDlnWmJ2eEVxVWNCYUVvaWZPOXVB?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-28T13:33:14+05:45"
+            },
+            {
+              "title": "Trump says US struck military targets in Cuba, destroyed weapons",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUlYV21tZ0x2RDN1emFjVVpmVWsxMFFEdkVrcDFVSTBPMF9VOUpYRERFTlhnaGdKcTVMRlBzbkFHOW5rNmdOMzNpZ1NEbDFSUTBkM3NNMzQxTDJ5bnNWUXpYV19tTVIzN0JPQXpVbjR2QWlZLVJHNnh6anFsbWVnQi16cEFPb1ZtWGJjTDcxM1g1eTc1SklkajV4S0hjTW1PaDBlZmJ6WFo?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-28T14:59:31+05:45"
+            },
+            {
+              "title": "Trump says US struck military targets in Cuba, destroyed weapons",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUlYV21tZ0x2RDN1emFjVVpmVWsxMFFEdkVrcDFVSTBPMF9VOUpYRERFTlhnaGdKcTVMRlBzbkFHOW5rNmdOMzNpZ1NEbDFSUTBkM3NNMzQxTDJ5bnNWUXpYV19tTVIzN0JPQXpVbjR2QWlZLVJHNnh6anFsbWVnQi16cEFPb1ZtWGJjTDcxM1g1eTc1SklkajV4S0hjTW1PaDBlZmJ6WFo?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-28T14:59:31+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Trump says US hit military targets in Cuba Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "Sikh temple shooting in northern California injures at least six",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+          "outlet": "The Guardian",
+          "tier": 3,
+          "published_npt": "2026-12-28T14:09:49+05:45",
+          "latest_update_npt": "2026-12-28T15:18:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "AP News",
+            "The Guardian"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in northern California has left six people in hospital, authorities said. The shooting was reported at the temple in French Camp shortly after 5pm on Sunday, the San Joaquin county sheriff’s office said. Guardian staff contributed reporting Continue reading...",
+          "related": [
+            {
+              "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5",
+              "outlet": "AP News",
+              "tier": 3,
+              "published_npt": "2026-12-28T15:18:00+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-4.txt",
+          "text_chars": 1346,
+          "text_excerpt": "A shooting at a Sikh temple in northern California has left six people in hospital, authorities said.\nThe shooting was reported at the temple in French Camp shortly after 5pm on Sunday, the San Joaquin county sheriff’s office said.\nSix people were taken to an area hospital, according to police, but details of their injuries were not immediately available.\nOne suspect had been arrested and police were trying to determine what role they played in the attack, said Heather Brent, a public information officer for the sheriff’s office.\nHundreds of people were at the temple at the time of the shooting, which investigators believed was a targeted incident, Brent said.\nThe incoming California governor, Xavier Becerra, expressed his sympathy for the victims, their families and the Sikh community in a social media post on Sunday, adding that no one “should ever fear for their safety in a place of worship”.\nAs of Sunday, there had been 443 mass shootings in the US this year, according to the Gun Violence Archive, a nonpartisan reference resource. The archive defines a mass shooting as a case in which four or more victims are wounded or killed.\nThe US has high numbers of mass shootings, prompting calls from many for more substantial federal gun control, but Congress has not passed such restrictions.\n- Guardian staff contributed reporting",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-08c1cc47cbc794a7184cb07dd69b33b9336803326f6453a8113473d091770467"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "Trump will not sign China AI chip bill but will let it become law",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-28T14:21:47+05:45",
+          "latest_update_npt": "2026-12-28T14:21:47+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Trump will not sign China AI chip bill but will let it become law Reuters",
+          "related": [
+            {
+              "title": "Trump will not sign China AI chip bill but will let it become law",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-28T14:21:47+05:45"
+            },
+            {
+              "title": "Trump will not sign China AI chip bill but will let it become law",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGQ5dDFBMjZ3bkp0eFhaUDV6eFJhRGxmNm9qY3NXaUxjRzdmZ0RFTGdnSFJ0RnV2YzUtYTAtbjhaSG45N0ZEanVCX21DX3FyVU1LX2tzTzFGdWJJVFQ3QlByMjdSVWg2WVkxNkwxTnQzajk4RjJ5VnBEVWZwc251cFF0OGczbkdoUUVjM1ZSMlBzXzNyZ253VkVJZ2FhcERfSkNBSTQ0U1hwRGZu?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-28T07:19:44+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Trump will not sign China AI chip bill but will let it become law Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-7",
+          "rank": 7,
+          "headline": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+          "outlet": "The Guardian",
+          "tier": 3,
+          "published_npt": "2026-12-28T14:09:07+05:45",
+          "latest_update_npt": "2026-12-28T14:09:07+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "France 24",
+            "The Guardian"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s deposed prime minister Sheikh Hasina has been denied entry into the country as she attempted to return from exile in India . Hasina made her first public appearance since 2024, at the border with India ⁠on Monday as violence flared across Bangladesh, leaving at least one person dead and 20 injured. Continue reading...",
+          "related": [
+            {
+              "title": "Ousted PM Hasina says she was denied entry into Bangladesh",
+              "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
+              "outlet": "France 24",
+              "tier": 3,
+              "published_npt": "2026-12-28T11:55:21+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-7.txt",
+          "text_chars": 3962,
+          "text_excerpt": "Bangladesh’s deposed prime minister Sheikh Hasina has been denied entry into the country as she attempted to return from exile in India.\nHasina made her first public appearance since 2024, at the border with India on Monday as violence flared across Bangladesh, leaving at least one person dead and 20 injured.\nThe 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her Awami League government, tried to return via the Benapole land port despite facing a death sentence.\nSpeaking to reporters on the Indian side of the border, Hasina said she was determined to return to Bangladesh.\n“I want to return to my country, and I will try to do so today. Whatever fate awaits me, I want to return to my country. Whatever punishment they impose, I want to return. I am prepared to go back even with a death sentence hanging over me.”\nHasina called for the lifting of the ban on the political activities of her Awami League party, the release of prisoners and the withdrawal of what she described as false legal cases.\n“The Awami League is a political party and must be allowed to operate freely,” she said. “The Awami League has committed no crime that would justify banning it.”\nHasina also criticised Dhaka’s repeated requests to Delhi for her extradition, saying she had made her own decision to return.\nShe drew parallels with her previous exile in India after the assassination of her father, Bangladesh’s founding leader, Sheikh Mujibur Rahman, in 1975. She spent ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-716422ebe05eb23621c01be1a31ec0a05da1192e71f9fc212fdcc1a6ceb5c56a"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-8",
+          "rank": 8,
+          "headline": "अमेरिकाद्वारा क्यूबामा 'सैन्य हमला', हवाना के भन्छ",
+          "lang": "ne",
+          "url": "https://www.bbc.com/nepali/articles/c95yy7em3k8yo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Nepali",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:44:02+05:45",
+          "latest_update_npt": "2026-12-28T16:44:02+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "BBC Nepali"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "अमेरिकी राष्ट्रपति डोनल्ड ट्रम्पले आफ्नो देशले क्यूबामा 'अफेन्सिभ ड्रोन तथा मिसाइल कार्यक्रम' नष्ट गर्न आक्रमण गरेको बताएका छन्।",
+          "related": [],
+          "text_file": "facts/articles/pol-int-8.txt",
+          "text_chars": 4112,
+          "text_excerpt": "अमेरिकाद्वारा क्यूबामा 'सैन्य हमला', हवाना के भन्छ\nसंयुक्त राज्य अमेरिकाले आक्रमणमा गरेपछि क्यूबाका अधिकारीहरूले त्यसको निन्दा गरेका छन्।\nत्यहाँको सञ्चार मन्त्रालयले सामाजिक सञ्जालमार्फत् \"क्यूबाली सार्वभौमिकताको सम्मान\" हुनु पर्ने माग गरेको छ। अमेरिकी हमलाले अन्तर्राष्ट्रिय कानुनको उल्लङ्घन गरेको उसको भनाइ छ।\nक्युबाका उपविदेशमन्त्री कार्लोस फर्नान्डेस डे कोसिओले सामाजिक सञ्जाल 'एक्स'मा लेखेका छन्, \"मातृभूमि वा मृत्यु, हामी जित्ने छौँ।\" जुन उक्त देशको राष्ट्रिय नारा पनि हो।\nसंयुक्त राष्ट्रसङ्घका लागि क्यूबाका स्थायी प्रतिनिधि अर्नेस्टो सोबेरोनले पनि हमला \"क्यूबाको स्वतन्त्रतामाथिको अस्वीकार्य आक्रमण\" भएको बताएका छन्।\nआफ्नो देशले अमेरिका वा अन्य कुनै देशलाई कुनै चुनौती नदिएको बताउँदै उनले भनेका छन्, \"एउटा शान्तिपूर्ण तथा सार्वभौम राष्ट्रका विरुद्ध गरिएको आक्रमणको कुनै हिसाबले पनि औचित्य पुष्टि हुन सक्दैन।\"\nअमेरिकी अधिकारीहरूले बीबीसीको अमेरिकी साझेदार सीबीएस न्यूजलाई बताएअनुसार सोमवार बिहान २ बजे ईएसटीको समयमा आक्रमण सुरु भएको थियो।\nउनीहरूका अनुसार क्यूबाको हवाई सीमाभन्दा बाहिरबाट क्यूबाली सेनाका पानीभित्र रहेका तथा हवाई ड्रोनहरूमाथि आक्रमण गरिएको थियो।\nसीबीएससँग कुरा गरेका दुई अधिकारीहरूका अनुसार यो कारबाही \"सीमित\" थियो र थप आक्रमणको योजना छैन।\nआक्रमणपछि ट्रम्पले के भने\nअमेरिकी राष्ट्रपति डोनल्ड ट्रम्पले अमेरिकाले क्यूबामा आक्रामक \"ड्रोन तथा मिसाइल कार्यक्रम\" नष्ट गर्न \"निसानालक्षित हमला\" गरेको बताएका छन्।\n\"हवाना बन्दरगाहको सैन्य संरचना र जलसेनाको शिपयार्ड हामीले नष्ट गरेका छौँ,\" ट्रम्पले भनेका छन्।\nट्रम्पले आक्रमण पूर्णतः सफल भएको दाबी गरेका छन्।\nआक्रमणपछि आफ्नो सामाजिक सञ्ज",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-1c2c6550a2d879c03b17845157bdf477efba953146f9933989e67782c1b87c5d"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-75af04137d10fcd0fd191d5bf61d2b2f0dcdbf501fb14103e97eb552978480b9",
+          "source_url": "https://www.youtube.com/shorts/K3a3b_bE19A",
+          "outlet": "Al Jazeera English (YouTube)",
+          "video_title": "",
+          "matched_story_id": "pol-int-1",
+          "match": "desk_review"
+        },
+        {
+          "clip_id": "clip-6efe54002b999767ab5ad8043d6012772e84edd0c0f40603019b9bc86ddcfda3",
+          "source_url": "https://www.youtube.com/watch?v=Umk3-1-QZ1g",
+          "outlet": "Sky News (YouTube)",
+          "video_title": "",
+          "matched_story_id": "pol-int-1",
+          "match": "desk_review"
+        },
+        {
+          "clip_id": "clip-f9072689bdcca68c60e6e5b7a46d06dd5f7605cb16d58b6ddcaf3a8efd992128",
+          "source_url": "https://www.tiktok.com/@bbcnews/video/7724305741351423234",
+          "outlet": "BBC News (TikTok)",
+          "video_title": "",
+          "matched_story_id": "pol-int-8",
+          "match": "desk_review"
+        },
+        {
+          "clip_id": "clip-453cf2e883017aa790191865db93a0fef68ad2dfa3ec20de68d1cfffed6b14da",
+          "source_url": "https://www.youtube.com/shorts/JCBTC6_p2Rk",
+          "outlet": "Al Jazeera English (YouTube)",
+          "video_title": "",
+          "matched_story_id": "pol-int-8",
+          "match": "desk_review"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "वनभोज खुवाएर सकियो २०औँ हात्ती तथा पर्यटन महोत्सव",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/28/1062781/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:32:53+05:45",
+          "latest_update_npt": "2026-12-28T16:32:53+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "नारायणगढ– चितवनको सौराहामा आयोजित २०औँ चितवन हात्ती तथा पर्यटन महोत्सव हात्तीलाई वनभोज खुवाएर आज सम्पन्न भएको छ । तीन दिनसम्म सञ्चालन भएको महोत्सवको अन्तिम दिन हात्तीलाई विभिन्न परिकार खुवाएर वनभोज गराइएको हो । सधैँ पर्यटकलाई जङ्गल सफारी गराउन व्यस्त रहने हात्तीलाई एक दिन भए पनि आफूलाई मन पर्ने खानेकुरा खुवाएर रमाइलो गराउने उद्देश्यले वनभोज आयोजना गरिएको […]",
+          "related": [
+            {
+              "title": "वनभोज खुवाएर सकियो २०औँ हात्ती तथा पर्यटन महोत्सव",
+              "url": "https://www.onlinekhabar.com/2026/12/2086223/20th-elephant-and-tourism-festival-concludes-with-a-feast",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-28T16:27:18+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 2971,
+          "text_excerpt": "नारायणगढ– चितवनको सौराहामा आयोजित २०औँ चितवन हात्ती तथा पर्यटन महोत्सव हात्तीलाई वनभोज खुवाएर आज सम्पन्न भएको छ । तीन दिनसम्म सञ्चालन भएको महोत्सवको अन्तिम दिन हात्तीलाई विभिन्न परिकार खुवाएर वनभोज गराइएको हो ।\nसधैँ पर्यटकलाई जङ्गल सफारी गराउन व्यस्त रहने हात्तीलाई एक दिन भए पनि आफूलाई मन पर्ने खानेकुरा खुवाएर रमाइलो गराउने उद्देश्यले वनभोज आयोजना गरिएको हो । वनभोजमा हात्तीलाई उखु, केरा, ड्रागन फ्रुट, स्याउ, खरबुजा, भुइँकटहर, हरियो मकै, फर्सी, घाँस, पाउरोटी, सुन्तला, सखर तथा पकाएको चामललगायतका परिकार खुवाइएको थियो ।\nमहोत्सवका मुख्य सहआयोजक युनाइटेड हात्ती सञ्चालन सहकारी संस्थाका अध्यक्ष दीपेन्द्र खतिवडाका अनुसार वनभोजका लागि १८ प्रकारका खानेकुरा तयार गरिएको थियो । निजी क्षेत्र, प्रजनन केन्द्र र चितवन राष्ट्रिय निकुञ्जअन्तर्गतका गरी करिब ६० वटा हात्ती वनभोजमा सहभागी भएका थिए । प्रत्येक हात्तीका लागि छुट्टाछुट्टै टेबलको व्यवस्था गरिएको थियो ।\n‘हात्तीले पनि वर्षमा कम्तीमा एक दिन आफूलाई मनपर्ने मिठा खानेकुरा खान पाऊन् भन्ने उद्देश्यले वनभोज आयोजना गरिएको हो । मानिसले चाडपर्वमा विशेष परिकार खाने र वनभोजमा रमाउने परम्परालाई हात्तीका लागि पनि निरन्तरता दिन खोजेका हौँ ।’, उनले भने।\nवनभोजपछि सम्भव भएसम्म सबै हात्तीलाई एक दिन बिदा दिने व्यवस्था मिलाइएको उनले बताए। बाध्यतावश कुनै हात्तीले काम गर्नुपरेमा त्यसलाई भोलिपल्ट बिहान बिदा दिने व्यवस्था गरिएको उनको भनाइ छ ।\nवनभोजमा हात्तीले विभिन्न परिकार खाइरहेको दृश्य हेर्न तथा हात्ती नजिकै पुगेर तस्बिर र सेल्फी खिच्न सर्वसाधारण तथा पर्यटकको भीड लागेको थियो । कलात्मक रूपमा सजाइएका हात्तीलाई महोत्सवस्थल बागमारा चारमौ एकै ठाउँमा लस्करै राखेर वनभ",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "Finance Committee concerned over gap between approved projects and their implementation",
+          "lang": "en",
+          "url": "https://risingnepaldaily.com/news/90334",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-28T13:48:13+05:45",
+          "latest_update_npt": "2026-12-28T13:48:13+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "ShareSansar",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, Dec 28: The Investment Board Nepal has briefed the Finance Committee under the House of Representatives on it...",
+          "related": [
+            {
+              "title": "Finance Committee concerned over gap between approved projects and their implementation",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRkVINEVIMG5JSi1aZEItMS0zaVM2bzlQVm1aRUZGbWJYekYxWFZWZUF5cUdOYjcxT2Nsd0ZRMVhhWGVLSEZYZEtFREo2ZFBTS2JPcTgtTVJJZmIybDhLMEZwSEhmWWNpOFJDMVlXQ2dHel81ZzEzakFvS1FwNXo3SElXX3VIMHlUdFZyLUttd0Q1UFhrWHFEV1BHczNoN1pLcjNsRmtPUkV6YVJWM0ZhN083TG4zUXpCWTVQTm5zdFllRk1ydFA1LTEzUVNWVHlnOTVJ?oc=5",
+              "outlet": "ShareSansar",
+              "tier": 3,
+              "published_npt": "2026-12-28T13:29:33+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 1520,
+          "text_excerpt": "Kathmandu, Dec 28: The Investment Board Nepal has briefed the Finance Committee under the House of Representatives on its activities to date, investment opportunities, challenges, priorities and overall performance.\nAt the Committee's meeting today, Committee members expressed concern over the gap between projects approved by the Board and those actually implemented.\nThe Committee directed the Board to submit a review report outlining measures to improve investment facilitation among other issues.\nEarlier, Committee Chairperson Dr Krishna Hari Budhathoki raised questions over the fact that only two of the 55 projects approved by the Investment Board had inched towards the implementation phase.\n''The wide gap between approval and implementation calls for a review of the approved projects,'' he stressed.\nHe insisted that the Board should formulate a clear strategic plan and prepare an action plan identifying tasks, priorities and expected outcomes for the next one to five years.\nHe also pointed out the need to take draconian measures against projects that could not be implemented or had lost their relevance, suggesting that such stalled or erring projects should be scrapped through due process.\nFurthermore, he also highlighted the need to maintain regular communication and coordination with investors and make investment facilitation more effective.\nChairperson Budhathoki shared that he instructed the Board to submit a comprehensive review report incorporating all these issues w",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6500bdbe3d1a1df55f6ed4faf0422df730d740c14afac17bc5b3f00a3054d73b"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "सदनमा उद्योगमन्त्रीले भने- महँगी नियन्त्रणदेखि रोजगारीलाई प्राथमिकतामा राखेका छौँ",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/28/1062766/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:33:29+05:45",
+          "latest_update_npt": "2026-12-28T16:33:29+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौं– उद्योग, वाणिज्य तथा आपूर्तिमन्त्री दिपककुमार साहले सरकार नागरिकका सबै समस्या समाधान गर्न तयार रहेको बताएका छन् । सोमबार प्रतिनिधि सभा बैठकमा नागरिकका अधिकार सुनिश्चित गर्न तथा जनजीविकाका बहु आयामिक सवाल एवम् प्रत्यक्ष जनसरोकारलगायतका विषयमा सरकारलाई उत्तरदायी बनाउन पेश गरिएको जरुरी सार्वजनिक महत्वको प्रस्तावमा उठाइएका जिज्ञासाहरूको जवाफ दिने क्रममा उनले उक्त प्रतिबद्धता व्यक्त गरेका हुन् […]",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 1301,
+          "text_excerpt": "काठमाडौं– उद्योग, वाणिज्य तथा आपूर्तिमन्त्री दिपककुमार साहले सरकार नागरिकका सबै समस्या समाधान गर्न तयार रहेको बताएका छन् ।\nसोमबार प्रतिनिधि सभा बैठकमा नागरिकका अधिकार सुनिश्चित गर्न तथा जनजीविकाका बहु आयामिक सवाल एवम् प्रत्यक्ष जनसरोकारलगायतका विषयमा सरकारलाई उत्तरदायी बनाउन पेश गरिएको जरुरी सार्वजनिक महत्वको प्रस्तावमा उठाइएका जिज्ञासाहरूको जवाफ दिने क्रममा उनले उक्त प्रतिबद्धता व्यक्त गरेका हुन् ।\nमन्त्री साहले सांसदहरूले दिएका सुझावहरूलाई आत्मासाथ गरेर सरकारले नागरिकलाई राहत दिने कामलाई अघि बढाउने आश्वासन समेत दिए ।\nसरकार नागरिकको पीडाप्रति उदासीन नरहेको उनको जिकिर थियो । मन्त्री साहले सरकारले मूल्यवृद्धि नियन्त्रणको प्रयासलाई सार्थक र परिणाममुखी बनाउन लागि परेको दाबी समेत गरे । उनले बजार प्रणालीमा दिगो सुधारका लागि अध्ययन, छलफल र अन्तरनिकाय समन्वयपछि परिमार्जन तथा स्वीकृतिपश्चात् कार्यान्वयन गरिने जानकारी दिए ।\nमूल्यवृद्धि अध्ययन समितिका सुझाव प्राथमिकतामा लागू गर्ने, अत्यावश्यक वस्तु/मज्दुदाको नियमित समीक्षा गर्ने र गुनासो सुनुवाइलाई संसदीय समितिमा प्रतिवेदनसहित प्रभावकारी बनाउने उनले बताए ।\nउनले महँगी, उत्पादन मूल्य, श्रमिकको सम्मान, युवा रोजगारी, ज्येष्ठ नागरिक सुरक्षा र न्यून आय भएका परिवारको जीवनयापन गम्भीर प्राथमिकतामा रहेको जनाए ।\nअन्तर्राष्ट्रिय संकटको असर न्यूनीकरण तथा प्राकृतिक विपद्बाट हुने आपूर्ति अवरोध र नागरिक कठिनाइ घटाउन पूर्वतयारी गर्ने उनले बताए ।\nप्रतिक्रिया",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "Finance Committee seeks explanation from Investment Board over delayed projects",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/finance-committee-seeks-explanation-from-investment-board-over-delayed-projects.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:15:40+05:45",
+          "latest_update_npt": "2026-12-28T16:15:40+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Kathmandu, December 28 The House of Representatives’ Finance Committee has sought an explanation from the Investment Board Nepal over the trend of approving investment projects but failing to move them into the implementation phase. The committee raised concerns over post-approval investment management, coordination with investors and the board’s effectiveness after it emerged that only two […] The post Finance Committee seeks explanation from Investment Board over delayed projects appeared first on OnlineKhabar English News .",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-4.txt",
+          "text_chars": 1416,
+          "text_excerpt": "Kathmandu, December 28\nThe House of Representatives’ Finance Committee has sought an explanation from the Investment Board Nepal over the trend of approving investment projects but failing to move them into the implementation phase.\nThe committee raised concerns over post-approval investment management, coordination with investors and the board’s effectiveness after it emerged that only two of the 55 approved projects had moved into implementation.\nCommittee Chairperson Dr Krishna Hari Budhathoki said approving investment projects alone could not be considered an achievement unless they were translated into actual construction and production. He said the committee wanted to know why most approved projects had failed to move forward and stressed the need for concrete measures to prevent such a situation from recurring.\nThe committee has directed the board to submit a detailed report within 10 days, incorporating the issues raised during the meeting and questions from lawmakers.\nIt has also sought details of the board’s communication, coordination and discussions with investors who have secured approval but have yet to begin work.\nThe committee has questioned whether projects that remain unimplemented for years should continue on the approved list or be scrapped.\nIt has also sought clarity on the board’s strategic plans, including targets for the next two to three years, five years and a decade.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-0351cbaf9ededef6c61c4b4df2cf80811ca9f5ca3a048769e05d9dc3bb0ea9f8"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "पेट्रोलियमको मूल्यवृद्धि रोक्न २३ अर्ब परिचालन, कुखुराको दानादेखि मासुसम्मको लागत अध्ययन गरिने",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/614746/23-billion-mobilised-to-stop-petroleum-price-hike-costs-from-chicken-feed-to-meat-to-be-studied",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:15:24+05:45",
+          "latest_update_npt": "2026-12-28T16:15:24+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौँ । उद्योग, वाणिज्य तथा आपूर्तिमन्त्री दीपककुमार साहले अन्तर्राष्ट्रिय बजारमा भएको पेट्रोलियम पदार्थको मूल्यवृद्धिको मार नेपाली उपभोक्तामा पर्न नदिन मूल्य स्थिरीकरण कोषबाट करिब २३ अर्ब रुपैयाँ परिचालन गरिएको बताएका छन्। प्रतिनिधिसभाको सोमबारको बैठकमा जरुरी सार्वजनिक महत्त्वको",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-5.txt",
+          "text_chars": 4772,
+          "text_excerpt": "पेट्रोलियमको मूल्यवृद्धि रोक्न २३ अर्ब परिचालन, कुखुराको दानादेखि मासुसम्मको लागत अध्ययन गरिने\nसारांश\n- सरकारले अन्तर्राष्ट्रिय बजारमा पेट्रोलियम पदार्थको मूल्यवृद्धि रोक्न मूल्य स्थिरीकरण कोषबाट २३ अर्ब रुपैयाँ परिचालन गरेको छ।\n- चालु आर्थिक वर्षको साउनदेखि पुससम्म नेपाल आयल निगमले ११ अर्ब रुपैयाँ नोक्सानी व्यहोरेको छ।\n- सरकारले कुखुराको दाना र मासुको मूल्यवृद्धिको वैज्ञानिक अध्ययन सुरु गर्ने भएको छ।\nकाठमाडौँ । उद्योग, वाणिज्य तथा आपूर्तिमन्त्री दीपककुमार साहले अन्तर्राष्ट्रिय बजारमा भएको पेट्रोलियम पदार्थको मूल्यवृद्धिको मार नेपाली उपभोक्तामा पर्न नदिन मूल्य स्थिरीकरण कोषबाट करिब २३ अर्ब रुपैयाँ परिचालन गरिएको बताएका छन्।\nप्रतिनिधिसभाको सोमबारको बैठकमा जरुरी सार्वजनिक महत्त्वको प्रस्तावमाथि सांसदहरूले उठाएका प्रश्नको जवाफ दिँदै मन्त्री साहले विश्व बजारको मूल्यवृद्धिको सम्पूर्ण भार उपभोक्तामाथि पर्न नदिन सरकारले अधिकतम प्रयास गरेको स्पष्ट पारे।\nचालु आर्थिक वर्षको साउनदेखि पुससम्मको अवधिमा नेपाल आयल निगमले करिब ११ अर्ब रुपैयाँ नोक्सानी व्यहोरिसकेको उनले जानकारी दिए । यस्तो विषम परिस्थितिमा समेत उपभोक्तालाई राहत दिन सरकारले पेट्रोल, डिजेल र मट्टितेलको भन्सार महसुलमा ५० प्रतिशत सहुलियत दिएको उनले बताए।\nपछिल्लो समय मूल्यवृद्धिको दबाब पुनः बढेको औँल्याउँदै मन्त्री साहले मुद्रास्फीतिको दर घट्नु र बजारमा वस्तु सस्तो हुनु फरक विषय भएको उल्लेख गरे। सरकारको कामको मापन केवल मुद्रास्फीतिको तथ्याङ्कमा सीमित नरहेर नागरिकको क्रयशक्ति र जीवनस्तरमा आउने सुधारका आधारमा गरिने उनको भनाइ थियो।\nमन्त्रालयको विवरण अनुसार आर्थिक वर्ष २०७९/८० मा औसत उपभोक्ता मुद्रास्फीति ७.७७ प्रतिशत रहेकोमा २०८०/८१ ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-46c0678448d56d30f046dbd9ca4bf0b15e077f4be42e249354fb30609932a288"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-6",
+          "rank": 6,
+          "headline": "कञ्चनपुर पर्यटन महोत्सवमा बाघको डमरु र थारू गाउँ मुख्य आकर्षण",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/28/1062764/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:00:19+05:45",
+          "latest_update_npt": "2026-12-28T16:00:19+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "महेन्द्रनगर– कञ्चनपुरको महेन्द्रनगरमा जारी सुदूरपश्चिम औद्योगिक व्यापार, कृषि तथा कञ्चनपुर पर्यटन महोत्सवमा पाटे बाघको डमरु र थारु गाउँ दर्शकको मुख्य आकर्षण बनेका छन् । महोत्सवमा शुक्लाफाँटा राष्ट्रिय निकुञ्जबाट ल्याइएको मृत बाघको डमरु हेर्न दर्शकको भीड लाग्ने गरेको छ । एक वर्षअघि दोधारा चाँदनीमा मृत अवस्थामा फेला परेको उक्त डमरुलाई निकुञ्ज प्रशासनले सुरक्षित राखेको थियो । […]",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-6.txt",
+          "text_chars": 2431,
+          "text_excerpt": "महेन्द्रनगर– कञ्चनपुरको महेन्द्रनगरमा जारी सुदूरपश्चिम औद्योगिक व्यापार, कृषि तथा कञ्चनपुर पर्यटन महोत्सवमा पाटे बाघको डमरु र थारु गाउँ दर्शकको मुख्य आकर्षण बनेका छन् ।\nमहोत्सवमा शुक्लाफाँटा राष्ट्रिय निकुञ्जबाट ल्याइएको मृत बाघको डमरु हेर्न दर्शकको भीड लाग्ने गरेको छ । एक वर्षअघि दोधारा चाँदनीमा मृत अवस्थामा फेला परेको उक्त डमरुलाई निकुञ्ज प्रशासनले सुरक्षित राखेको थियो । पहिलो पटक प्रदर्शनीमा राखिएको डमरु हेर्न दैनिक दुईदेखि तीन सय जनासम्म आउने गरेको निकुञ्जका कर्मचारी अर्जुनदत्त जोशीले बताए ।\n‘आहा शुक्लाफाँटा’ अभियानअन्तर्गत महोत्सवमा डमरुसहित निकुञ्जका प्रचार सामग्रीसमेत राखिएको उनले जानकारी दिए । सामाजिक सञ्जालमार्फत डमरु प्रदर्शनीबारे जानकारी सार्वजनिक भएपछि अवलोकनकर्ताको आकर्षण बढेको उनको भनाइ छ ।\nशुक्लाफाँटा राष्ट्रिय निकुञ्जमा पाटे बाघको सङ्ख्या ५० रहेको छ । विश्वमै बाह्रसिङ्गाको ठूलो बथान पाइने निकुञ्जको पर्यटन प्रवर्द्धनका लागि महोत्सवमा प्रचार सामग्री राखिएको हो । महोत्सवमा सहभागी राष्ट्रिय कलाकारसमेत निकुञ्जको अवलोकन गर्न पुग्ने गरेका छन् ।\nमहोत्सवको अर्को आकर्षण थारु गाउँ बनेको छ । परम्परागत पहिरनमा सजिएर प्रस्तुत गरिने थारु नृत्य, मौलिक परिकार र थारु समुदायको सङ्ग्रहालय अवलोकन गर्न दर्शकको भीड लाग्ने गरेको छ ।\nथारु गाउँमा होटल सञ्चालन गर्दै आउनुभएका कैलालीको लम्कीका प्रेमलाल चौधरीले दैनिक १० देखि २० हजार रुपैयाँसम्मको कारोबार भइरहेको बताए । उहाँका अनुसार थारु गाउँमा विभिन्न परिकार उपलब्ध छन् । तीमध्ये घोँगी र गङ्गटा अवलोकनकर्ताको रोजाइमा पर्ने गरेका छन् ।\nकञ्चनपुर, कैलाली, बर्दिया, बाँकेदेखि दाङसम्मका मेला तथा महोत्सवमा थारु गाउँ राख्ने गरिएको उहाँले बताउनुभयो ",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-7",
+          "rank": 7,
+          "headline": "स्वीकृत भएका आयोजना कार्यान्वयन नहुने प्रवृत्तिबारे संसदीय समितिले माग्यो बोर्डसँग जवाफ",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2086188/parliamentary-committee-seeks-answers-from-board-on-trend-of-non-implementation-of-approved-projects",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-28T15:42:12+05:45",
+          "latest_update_npt": "2026-12-28T15:42:12+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "१३ पुस, काठमाडौं । लगानी स्वीकृत गर्ने तर आयोजना कार्यान्वयनमा लैजान नसक्ने प्रवृत्तिमाथि प्रतिनिधिसभाको अर्थ समितिले लगानी बोर्डसँग जवाफ मागेको छ । स्वीकृत भएका ५५ आयोजनामध्ये दुईवटा मात्रै कार्यान्वयनमा रहेको तथ्य सार्वजनिक भएपछि समितिले स्वीकृतिपछिको लगानी व्यवस्थापन, लगानीकर्तासँगको समन्वय र बोर्डको कार्यक्षमतामाथि चासो देखाएको हो । समितिका सभापति डा.कृष्णहरि बुढाथोकीले लगानी स्वीकृत गर्नु मात्रै उपलब्धि […]",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-7.txt",
+          "text_chars": 2691,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- प्रतिनिधिसभाको अर्थ समितिले स्वीकृत ५५ लगानी आयोजनामध्ये दुईवटा मात्रै कार्यान्वयनमा रहेको भन्दै लगानी बोर्डसँग जवाफ मागेको छ।\n- समितिले स्वीकृतिपछिको लगानी व्यवस्थापन, लगानीकर्तासँगको समन्वय र बोर्डको कार्यक्षमताबारे १० दिनभित्र विस्तृत प्रतिवेदन दिन निर्देशन गरेको छ।\n- समितिले वर्षौँसम्म कार्यान्वयनमा नजाने आयोजना खारेज गर्ने प्रक्रिया र बोर्डको आगामी २ देखि १० वर्षको रणनीतिक योजनाबारे स्पष्टता मागेको छ।\n१३ पुस, काठमाडौं । लगानी स्वीकृत गर्ने तर आयोजना कार्यान्वयनमा लैजान नसक्ने प्रवृत्तिमाथि प्रतिनिधिसभाको अर्थ समितिले लगानी बोर्डसँग जवाफ मागेको छ ।\nस्वीकृत भएका ५५ आयोजनामध्ये दुईवटा मात्रै कार्यान्वयनमा रहेको तथ्य सार्वजनिक भएपछि समितिले स्वीकृतिपछिको लगानी व्यवस्थापन, लगानीकर्तासँगको समन्वय र बोर्डको कार्यक्षमतामाथि चासो देखाएको हो ।\nसमितिका सभापति डा.कृष्णहरि बुढाथोकीले लगानी स्वीकृत गर्नु मात्रै उपलब्धि नभएको भन्दै त्यसलाई वास्तविक निर्माण र उत्पादनमा रूपान्तरण गर्न नसक्नुको कारण खोजिएको बताए ।\nस्वीकृत आयोजनामध्ये अधिकांश कार्यान्वयनमा जान नसकेको अवस्थालाई गम्भीर समीक्षाको विषय बनाउँदै आगामी दिनमा यस्तो अवस्था दोहोरिन नदिन ठोस कदम चाल्नुपर्ने बताए ।\n‘पाँच वर्षमा हामी कहाँ पुग्ने र १० वर्षमा कहाँ पुग्ने भन्ने विषयमा पनि स्पष्ट रणनीतिक योजना हुनुपर्छ । यी विषयलाई ध्यानमा राख्दै आज यहाँहरूले प्रस्तुत गर्नुभएका विषय, माननीय सदस्यहरूले उठाउनुभएका जिज्ञासा तथा समग्र कामकारबाहीलाई समेटेर लगानी बोर्डले १० दिनभित्र अर्थ समितिलाई विस्तृत प्रतिवेदन उपलब्ध गराउन हामी निर्देशन गर्दछौं,’ उनले भने ।\nसमितिले लगानी बोर्डको भूमिका",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-0351cbaf9ededef6c61c4b4df2cf80811ca9f5ca3a048769e05d9dc3bb0ea9f8"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-8",
+          "rank": 8,
+          "headline": "ठूला पूर्वाधार आयोजनामा लगानी सहजीकरण गर्न डाइरेक्ट एग्रिमेन्ट : सीईओ उक्याब",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2086182/for-the-first-time-the-direct-agreement-format-has-been-approved-to-facilitate-investment-in-hydropower-ceo-ukyab",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-28T15:35:58+05:45",
+          "latest_update_npt": "2026-12-28T15:35:58+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "१३ पुस, काठमाडौं । लगानी बोर्ड नेपालका प्रमुख कार्यकारी अधिकृत (सीईओ) याङकी उक्याबले ठूला पूर्वाधार तथा जलविद्युत् आयोजनामा लगानी सहजीकरण गर्न नेपालमै पहिलोपटक ‘डाइरेक्ट एग्रिमेन्ट’को ढाँचा तयार गरी मन्त्रिपरिषद्बाट स्वीकृत गराएको बताएकी छिन् । संघीय संसद प्रतिनिधि सभाअन्तर्गत अर्थ समितिको बैठकमा लगानी बोर्डको कार्यालयबाट हालसम्म सम्पादन भएका कामकारबाही तथा नेपालमा लगानी परिचालनको अवस्था, समस्या र […]",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-8.txt",
+          "text_chars": 3087,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- लगानी बोर्डकी सीईओ याङकी उक्याबले ठूला पूर्वाधार र जलविद्युत् आयोजनामा लगानी सहजीकरण गर्न नेपालमै पहिलोपटक डाइरेक्ट एग्रिमेन्टको ढाँचा मन्त्रिपरिषद्बाट स्वीकृत गराएको बताइन् ।\n- उनले पछिल्लो तीन महिनामा कानूनी, प्राविधिक र वित्तीय सरोकारवालासँग छलफल गरी अरुण तेस्रोका लागि त्रिपक्षीय सम्झौताको खाका तयार गरिएको बताइन् ।\n- नयाँ व्यवस्थाले सरकार, आयोजना विकासकर्ता र ऋणदाता बैंकबीच सम्झौता गराई तल्लो अरुणसहित १० देखि १५ वटा जलविद्युत् आयोजनाको वित्तीय व्यवस्थापन सहज हुने उनले बताइन् ।\n१३ पुस, काठमाडौं । लगानी बोर्ड नेपालका प्रमुख कार्यकारी अधिकृत (सीईओ) याङकी उक्याबले ठूला पूर्वाधार तथा जलविद्युत् आयोजनामा लगानी सहजीकरण गर्न नेपालमै पहिलोपटक ‘डाइरेक्ट एग्रिमेन्ट’को ढाँचा तयार गरी मन्त्रिपरिषद्बाट स्वीकृत गराएको बताएकी छिन् ।\nसंघीय संसद प्रतिनिधि सभाअन्तर्गत अर्थ समितिको बैठकमा लगानी बोर्डको कार्यालयबाट हालसम्म सम्पादन भएका कामकारबाही तथा नेपालमा लगानी परिचालनको अवस्था, समस्या र चुनौतीबारे जानकारी गराउँदै उनले यस्तो बताएकी हुन् ।\nउनका अनुसार पछिल्लो तीन महिनामा कानूनी, प्राविधिक र वित्तीय क्षेत्रका सरोकारवालासँगको छलफलपछि डाइरेक्ट एग्रिमेन्टको खाका तयार गरी मन्त्रिपरिषद्बाट स्वीकृत गराइएको हो ।\nअरुण तेस्रो आयोजनाका लागि गरिएको उक्त व्यवस्थाले आगामी पुस्ताका ठूला पूर्वाधार आयोजनामा लगानी सहजीकरण गर्ने आधार तयार गरेको उनले बताइन् ।\n‘पछिल्लो तीन महिनामा हामीले कानूनी, प्राविधिक तथा वित्तीय क्षेत्रका सम्बन्धित सबै सरोकारवालालाई सहभागी गराएर नेपालको पहिलो डाइरेक्ट एग्रिमेन्टको खाका तयार गर्‍यौँ र मन्त्रिपरिषद्बाट स्वीकृत गरायौं,’ ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-a615b6de77273a291dc1f4b84184c5478d082cf43b1cd554c2dd08a3f69dd416"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "सौराहाको सडकमा देखिए १ हजारको नोटमा अंकित जुम्ल्याहा हात्ती राम–लक्ष्मण breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n5pvh63m6k24",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-28T15:53:17+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+          "outlet": "CNBC",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:45:01+05:45",
+          "latest_update_npt": "2026-12-28T16:45:01+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "CNBC"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-1.txt",
+          "text_chars": 6254,
+          "text_excerpt": "Virginia reported a devastating milestone in November. A young child who tested positive for measles had died. The death marked the state's first measles-associated death since 1978. Indiana reported the deaths of two infants and an adult in December, marking the state's first measles-related deaths in decades. And now, Ohio has reported the death of an unvaccinated 17-year-old in Wayne County — the state's first measles-associated death in at least 44 years.\nThe Pan American Health Organization also announced that the U.S. lost its measles elimination status, a distinction our nation earned more than a quarter century ago.\nThese events should alarm every American and serve as a warning to policymakers and business leaders. The resurgence of preventable illnesses, like measles, threatens not only American lives, but American jobs. Economic growth and global competitiveness are also on the line.\nWe know how to prevent measles. U.S. scientists developed the tools decades ago. The country's drug manufacturers produced and distributed vaccines that transformed public health around the world.\nYet today, we are confronting the return of a disease that our country had been deemed to have successfully eliminated. The human consequences are heartbreaking. The economic consequences are substantial, and growing outbreaks risk making them worse.\nAccording to the National Association of Manufacturers' June vaccine report, declining vaccination rates against measles, mumps and rubella cost",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-5f99bafeae62ffe76764aed80a09fa6aa08a3fe41bf945cb21b7ad17730d71ca"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "भेनेजुएलापछि अमेरिकी निशानामा क्युबा, ‘बे अफ पिग्स’ यताकै प्रत्यक्ष अमेरिकी हमला",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2086240/after-venezuela-cuba-is-the-us-target-the-first-direct-us-attack-since-the-bay-of-pigs",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:39:09+05:45",
+          "latest_update_npt": "2026-12-28T16:39:09+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "ट्रम्पले क्युबालाई तेल आपूर्ति गर्ने देशका सामानमा अतिरिक्त भन्सार शुल्क लगाउने कार्यकारी आदेश जारी गरेपछि क्युबामा चरम इन्धन अभाव र विद्युत् कटौती सुरु भयो । आइतबार मात्र हवानाका सडकमा सवारीसाधनको साटो टाँगा अर्थात् घोडागाडा चलिरहेको दृश्य सार्वजनिक भएको थियो ।",
+          "related": [],
+          "text_file": "facts/articles/eco-int-2.txt",
+          "text_chars": 2814,
+          "text_excerpt": "१३ पुस, काठमाडौं । क्युबाको हवाना बन्दरगाहमा सोमबार अमेरिकाले गरेको हवाई आक्रमण सन् १९६१ को असफल ‘बे अफ पिग्स’ आक्रमणयताकै सबैभन्दा प्रत्यक्ष अमेरिकी सैन्य हमला हो ।\nसन् १९५९ को क्रान्तिमार्फत फिडेल क्यास्ट्रोले क्युबामा कम्युनिस्ट शासन स्थापना गरेपछि सन् १९६१ मा सीआईएद्वारा प्रशिक्षित करिब १ हजार ४०० निर्वासित क्युबाली लडाकुले सत्ता पल्टाउन आक्रमण गरेका थिए, जसलाई क्यास्ट्रोको सेनाले तीन दिनमै परास्त गरेको थियो ।\nत्यसयता सन् १९८३ मा क्यारेबियन टापु ग्रेनाडामा अमेरिकी र क्युबाली सैनिकबिच प्रत्यक्ष भिडन्त भएको थियो ।\nइन्धन नाकाबन्दी\nसोमबारको हमलाको जरो करिब एक वर्षअघि भेनेजुएलामा भएको अमेरिकी सैन्य कारबाहीसँग जोडिएको छ । सन् २०२६ को जनवरीमा अमेरिकी विशेष फौजले भेनेजुएलाको राजधानी काराकासमा बमबारी गरी तत्कालीन राष्ट्रपति निकोलस मदुरोलाई नियन्त्रणमा लिएर न्युयोर्क पुर्‍याएको थियो ।\nत्यसपछि वासिङ्टनले उपराष्ट्रपति डेल्सी रोड्रिगेजलाई समर्थन गर्दै भेनेजुएलाको तेल निर्यात आफ्नो नियन्त्रणमा लियो ।\nमदुरोको बहिर्गमनसँगै दशकौँदेखि भेनेजुएलाको सस्तो तेल र आर्थिक सहयोगमा टिकेको क्युबालाई गलाउन ट्रम्प प्रशासनले कडा नाकाबन्दी लगायो ।\nट्रम्पले क्युबालाई तेल आपूर्ति गर्ने देशका सामानमा अतिरिक्त भन्सार शुल्क लगाउने कार्यकारी आदेश जारी गरेपछि क्युबामा चरम इन्धन अभाव र विद्युत् कटौती सुरु भयो । आइतबार मात्र हवानाका सडकमा सवारीसाधनको साटो टाँगा अर्थात् घोडागाडा चलिरहेको दृश्य सार्वजनिक भएको थियो ।\nगत मे महिनामा सीआईए निर्देशक जोन र्‍याटक्लिफ स्वयं हवाना पुगेर क्युबाली नेतृत्वलाई चेतावनी दिएका थिए, ‘मदुरोलाई जे भयो, तिमीहरूलाई त्यस्तो हुन नदेऊ ।’\nगत साता मात्र अमेरिकी सेनाले क्युबाको पूर्वी छेउमा",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-aaaacbe50183e1cb60a14ec14040b1083473752cf7b405b997789c384b84259b"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "सरकारले भन्यो : महँगी नियन्त्रण गर्न २३ अर्ब परिचालन गरिएको छ",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2086204/government-says-23-billion-has-been-mobilized-to-control-inflation",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:05:48+05:45",
+          "latest_update_npt": "2026-12-28T16:05:48+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "अन्तर्राष्ट्रिय बजारमा पेट्रोलियम पदार्थको मूल्य बढ्दा पनि त्यसको सम्पूर्ण भार तत्काल उपभोक्तालाई नपर्ने गरी सरकारले सहुलियत र अन्य उपाय अपनाएको उनको भनाइ छ ।",
+          "related": [],
+          "text_file": "facts/articles/eco-int-3.txt",
+          "text_chars": 5624,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- मन्त्री दीपककुमार साहले पेट्रोलियम मूल्यवृद्धिको भार उपभोक्तामा नपरोस् भनेर मूल्य स्थिरीकरण कोषबाट करिब २३ अर्ब रुपैयाँ परिचालन गरिएको बताए।\n- उनले चालु आर्थिक वर्षको साउनदेखि पुससम्म नेपाल आयल निगमले करिब ११ अर्ब रुपैयाँ नोक्सानी व्यहोरेको र पेट्रोल, डिजेल तथा मट्टितेलमा भन्सार शुल्कमा ५० प्रतिशत सहुलियत दिइएको जानकारी दिए।\n- मन्त्री साहले बजारमा महँगी बढेको स्वीकार गर्दै २ हजार १२ पटक बजार अनुगमन गरी अनियमितता गर्ने व्यवसायीलाई ६८ लाख २८ हजार रुपैयाँ जरिवाना गरिएको बताए।\n१३ पुस, काठमाडौं । उद्योग, वाणिज्य तथा आपूर्तिमन्त्री दीपककुमार साहले पेट्रोलियम पदार्थको मूल्यवृद्धिको भार उपभोक्तामाथि पर्न नदिन मूल्य स्थिरीकरण कोषबाट करिब २३ अर्ब रुपैयाँ परिचालन गरिएको बताएका छन्। अन्तर्राष्ट्रिय बजारमा पेट्रोलियम पदार्थको मूल्य बढ्दा पनि त्यसको सम्पूर्ण भार तत्काल उपभोक्तालाई नपर्ने गरी सरकारले सहुलियत र अन्य उपाय अपनाएको उनको भनाइ छ ।\nसोमबार प्रतिनिधिसभाको बैठकमा जरुरी सार्वजनिक महत्वको प्रस्तावमाथि उठेका प्रश्नको जवाफ दिँदै मन्त्री साहले चालु आर्थिक वर्षको साउनदेखि पुससम्म नेपाल आयल निगमले करिब ११ अर्ब रुपैयाँ नोक्सानी व्यहोरेको जानकारी दिए । सरकारले पेट्रोल, डिजेल र मट्टितेलमा लाग्ने भन्सार शुल्कमा समेत ५० प्रतिशत सहुलियत दिएको उनले बताए ।\nमन्त्री साहले पछिल्लो समय महँगीको दबाब पुनः बढ्दै गएको स्वीकार गर्दै मुद्रास्फीति घट्नु र बजारमा वस्तुको मूल्य सस्तो हुनु फरक विषय भएको स्पष्ट पारे। उनले सरकारको सफलता मुद्रास्फीतिको तथ्याङ्कले मात्रै नभई नागरिकको क्रयशक्ति र दैनिक जीवनयापनमा आएको सुधारले मापन हुनुपर्ने बताए।\nमन्त्रालयको वि",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6b13489799e22c519c3a6283205bafdc440dfb761e0ce465ef08f81fad65a662"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-4",
+          "rank": 4,
+          "headline": "US strikes Cuba: The Caribbean island explained in maps and charts",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+          "outlet": "Al Jazeera",
+          "tier": 3,
+          "published_npt": "2026-12-28T15:35:18+05:45",
+          "latest_update_npt": "2026-12-28T15:35:18+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Al Jazeera"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-4.txt",
+          "text_chars": 5492,
+          "text_excerpt": "The United States has launched air strikes on Cuba, hitting targets in the capital, Havana, after weeks of military buildup around the Caribbean island.\nUS President Donald Trump said on Monday that a military facility and a naval shipyard had been destroyed in Havana’s port. He claimed Cuba was using the site to build and test attack drones that could threaten the US. Trump said the goal of the strike was “to eliminate its offensive drone and missile program”.\nThe attack began at 2am in Havana (06:00 GMT) and hit four warehouse units holding the Cuban military’s underwater and aerial drones, US officials told CBS News. It was launched from outside Cuban airspace, they said.\nIn the days before the strikes, at least 22 US refuelling aircraft were moved to Florida, and cruise ship passengers filmed a US warship 12km (7.5 miles) off Cuba’s coast on December 24.\nCuba‘s Foreign Ministry called the attack “an unjustified act of aggression” and a flagrant violation of international law and the United Nations Charter. On Sunday, before the strikes, President Miguel Diaz-Canel wrote on X: “We do not want war, but we do not fear it.”\nDemocrats and Republicans in Congress have warned Trump against an attack, and the Caribbean bloc CARICOM had offered to mediate.\nThe strikes follow a months-long US oil blockade and new sanctions announced on December 18. Havana expects the economy to shrink by 12 percent this year.\nHere is a look at the country of 9.4 million people.\nCuba at a glance\nCub",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-20c93b8f09d41389b715fe79e19300dde86f0a937cfb689e4fc9b254047dc494"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-5",
+          "rank": 5,
+          "headline": "रुस र युक्रेनद्वारा एकअर्काका सैन्य संरचनामा आक्रमण",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/614736/russia-and-ukraine-attack-each-others-military-installations",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-28T15:31:45+05:45",
+          "latest_update_npt": "2026-12-28T15:31:45+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडाैँ । रुस र युक्रेनले एकअर्काका सैन्य संरचनालाई लक्षित गरी आक्रमण गरेका छन् । रुसी रक्षा मन्त्रालयले युक्रेनका सैन्य हवाई अड्डा, गोलाबारुद भण्डार, सैन्य प्रयोजनका यातायात पूर्वाधार तथा ड्रोन उत्पादनमा संलग्न कारखानालाई निशाना बनाएको जनाएको",
+          "related": [],
+          "text_file": "facts/articles/eco-int-5.txt",
+          "text_chars": 1492,
+          "text_excerpt": "रुस र युक्रेनद्वारा एकअर्काका सैन्य संरचनामा आक्रमण\nकाठमाडाैँ । रुस र युक्रेनले एकअर्काका सैन्य संरचनालाई लक्षित गरी आक्रमण गरेका छन् । रुसी रक्षा मन्त्रालयले युक्रेनका सैन्य हवाई अड्डा, गोलाबारुद भण्डार, सैन्य प्रयोजनका यातायात पूर्वाधार तथा ड्रोन उत्पादनमा संलग्न कारखानालाई निशाना बनाएको जनाएको छ ।\nयुक्रेनमा जारी सैन्य कारबाहीबारे दैनिक जानकारी दिँदै मन्त्रालयले डोनेट्स्क क्षेत्रमा पर्ने लाइमन सहर र स्वियातोहोरिभ्का बस्ती तथा जापोरिजिया क्षेत्रमा पर्ने नोभोकासियानोभ्का बस्ती आफ्नो नियन्त्रणमा आएको दाबी गरेको छ ।\nमन्त्रालयका अनुसार रुसी आक्रमणमा ९९५ युक्रेनी सैनिक मारिएका छन् । रुसी सेनाले युक्रेनका छ वटा क्षेप्यास्त्र र ४७९ वटा ड्रोन खसालेको पनि मन्त्रालयले जनाएको छ।\nयसैबिच युक्रेनी राष्ट्रपति भोलोदिमर जेलेन्स्कीले युक्रेनी सेनाले आफ्नै देशमा विकसित क्षेप्यास्त्र प्रविधि प्रयोग गरी रुसको क्षेप्यास्त्रका लागि आवश्यक सामग्री उत्पादन गर्ने कारखानामा आक्रमण गरेको बताए।\nउनका अनुसार रुसको ब्रायन्स्क क्षेत्रमा रहेको इलेक्ट्रोडाल कारखानालाई आक्रमणको निशाना बनाइएको थियो। उक्त कारखानाले इस्कान्डर र किन्झाल क्षेप्यास्त्र निर्माणमा प्रयोग हुने विद्युतीय सामग्री उत्पादन गर्दै आएको छ।\nसामाजिक सञ्जाल एक्समा लेख्दै जेलेन्स्कीले युक्रेनी सेनाले पूर्ण रूपमा आफ्नै विकसित क्षमताको प्रयोग गरी रुसी भूभागभित्रको लक्ष्यमा पहिलोपटक ब्यालिस्टिक क्षेप्यास्त्रबाट आक्रमण गरेको बताए।\nरुस र युक्रेनबिच सैन्य तनाव जारी रहेका बेला पछिल्लो आक्रमण भएको हो। युद्ध अन्त्यका लागि भइरहेका कूटनीतिक प्रयास अघि बढ्न नसकिरहेका बेला ऊर्जा केन्द्र तथा महत्त्वपूर्ण पूर्वाधारमाथिका आक्रमणसमेत तीव्र हुँदै गएका छन्।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-5a8663bd81319415e5d45b0019fa693227dee6d58fcbaf5d96bab9880f777c46"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-6",
+          "rank": 6,
+          "headline": "A history of US-Cuba tensions from revolution to Trump’s energy blockade",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHR0V1Bual9Td2FQTDJ5REJrU05uZjhSRUgzejdDNEZUVzVweHdDaEtWZVJsUVhPbTVjOFp6WGdLZjNBSWpuWFdtRFpON3ZBVkktUTFMalgxaU5IMUtkc2IxNk5qaFQ5dzdFRFBUaXZoM2lZeG9EcHJrYmd6MFAwTEF0ckc3eHpuZ0J3SWtsTnVaaWZRN05CX1pSX1Y?oc=5",
+          "outlet": "AP News",
+          "tier": 3,
+          "published_npt": "2026-12-28T14:14:00+05:45",
+          "latest_update_npt": "2026-12-28T14:14:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "AP News"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "A history of US-Cuba tensions from revolution to Trump’s energy blockade AP News",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "A history of US-Cuba tensions from revolution to Trump’s energy blockade AP News",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-7",
+          "rank": 7,
+          "headline": "Excavator operator killed, another injured after boulder falls at construction site in Kaski",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/28/581261/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-28T12:19:07+05:45",
+          "latest_update_npt": "2026-12-28T12:19:07+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "KASKI: An excavator operator was killed and another injured after a large boulder fell onto an excavator during road construction work in Landruk, Annapurna Rural Municipality-7, Kaski district. The incident occurred on Sunday evening while workers were constructing an access road to the under-construction Landruk-Modi Hydropower Project. According to Prakash Shreemal, information officer at the […]",
+          "related": [],
+          "text_file": "facts/articles/eco-int-7.txt",
+          "text_chars": 1183,
+          "text_excerpt": "KASKI: An excavator operator was killed and another injured after a large boulder fell onto an excavator during road construction work in Landruk, Annapurna Rural Municipality-7, Kaski district.\nThe incident occurred on Sunday evening while workers were constructing an access road to the under-construction Landruk-Modi Hydropower Project.\nAccording to Prakash Shreemal, information officer at the District Police Office, Kaski, the boulder struck the excavator, injuring its two operators. They have been identified as Krishna Shrestha, 26, of Ramechhap district, and Sanu Hira Shrestha, 38, of Galchhi Rural Municipality-1, Dhading district.\nBoth injured men were rescued with the help of local residents and police personnel and rushed to Western Regional Hospital in Pokhara for treatment.\nHowever, doctors pronounced Krishna Shrestha dead at around 11 p.m. on Sunday, police said. The excavator was registered under vehicle registration number Province 3-01-003 Ka 4538.\nThe other injured operator, Sanu Hira Shrestha, is receiving treatment at Metrocity Hospital. His condition is reported to be normal. Police said further investigation into the incident is underway.\nComment",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-38ae9740cb07e5b7e103286d329d013c0fbc88f088cb2480af9e4065fdeeacbb"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-8",
+          "rank": 8,
+          "headline": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+          "outlet": "Al Jazeera",
+          "tier": 3,
+          "published_npt": "2026-12-28T07:49:35+05:45",
+          "latest_update_npt": "2026-12-28T07:49:35+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Al Jazeera"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-8.txt",
+          "text_chars": 8114,
+          "text_excerpt": "Beijing, China – For food kiosk operator Yang, making ends meet seems to get harder every year.\nYang, who hawks fried tofu and steamed buns to office workers and commuters in the heart of the Chinese capital’s central business district, sees fewer customers than when she set up shop about six years ago.\nThese days, she takes home about 8,000 yuan ($1,193) a month, down from 20,000 yuan ($2,982) before.\nOnce rent and other running costs are paid, Yang, who is in her 40s, finds there is often little left over at the end of the month.\n“Money wasn’t as difficult to earn as it is now,” Yang, who asked to be identified by her surname only, told Al Jazeera.\n“Everyone’s spending power has gone down. It seems like everyone feels they have less.”\nStories like Yang’s reflect the difficult conditions facing many Chinese as the world’s second-largest economy heads into 2027.\nAfter decades of rapid growth, China’s economy is slowing down, casting uncertainty over its bid to enter the ranks of the world’s richest nations.\nChina’s gross domestic product (GDP) is expected to grow by 4.5 percent in 2026, according to projections by the World Bank and the International Monetary Fund.\nSuch an expansion, albeit within Beijing’s official target, would be the slowest since 1990, excluding the outlier years of the COVID-19 pandemic.\nWhile China became known as the world’s factory with its massive industrial capacity, its citizens’ reluctance to spend has become a drag on growth as its export-driven ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8614d1ca5ad7c03980e2e53dd62fc4fb660ff480e1a3c6759cebd9d8ba5a8fee"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-daff054cf5f2e54be58a00df8ab09bfef4729b4b3799b98058f4104b515ca6f9",
+          "source_url": "https://www.tiktok.com/@dwnews/video/7724246870549073191",
+          "outlet": "DW News (TikTok)",
+          "video_title": "",
+          "matched_story_id": "eco-int-5",
+          "match": "desk_review"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "Yes Bank Shares Jump 8% as Japan’s SMFG Eyes More Stake",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTFo5ODlHdmY4UzgtM2xTWWV1VUUzMGd3VXNfWTkxYmhqT0JkSV9NSzAzWDNQaVZ1a29tcFQ3eXZsMDRIMGxLUkxsVnBKV0xZUEY5S0ZkSlh2TXNXN2RrRFdFMjdfNVhZZnZ6M1c5ZHpRMzgyOEhZaVhReFhTRjdnTVhMM2UtMGk1dEpV?oc=5",
+          "outlet": "Equitypandit",
+          "tier": 3,
+          "published_npt": "2026-12-28T12:46:25+05:45",
+          "latest_update_npt": "2026-12-28T12:46:25+05:45",
+          "velocity_score": 5,
+          "outlet_count": 5,
+          "corroborating_outlets": [
+            "Deccan Herald",
+            "Equitypandit",
+            "HDFC Sky",
+            "The Times of India",
+            "Times Now"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Yes Bank Shares Jump 8% as Japan’s SMFG Eyes More Stake Equitypandit",
+          "related": [
+            {
+              "title": "Yes Bank shares jump 4.6% as Japan's SMFG eyes larger stake",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2ZQNnBocUF4MVY5WXJNWkw2dnVOQ0dVaXZWS25FUVFLcnR3eWd2eW05VjA2QzNuX3ZadTFRVDNzbUhJSzBZeS1rZUhrbnRHSm9GdE1DMXNrenpKWk1pU1hUdmJfR2xRUDc3WTNyMHIzYTE5WkJib3lxLVpFVGx5QVlJUjFoNFhnaTNIeEtsSXY3N0xUdHIzbmRSWFJ2QzRXdmZjQw?oc=5",
+              "outlet": "Deccan Herald",
+              "tier": 3,
+              "published_npt": "2026-12-28T11:42:58+05:45"
+            },
+            {
+              "title": "Yes Bank Shares Jump 4.6% As Japan's SMFG Confirms Plans To Raise Stake",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLUlFWXBJNFFnbV9vSnF0UVNXVks0QnBWZnJlZ0pYNVk0eWFWcENhQmFxc1g1dUhMaTZ1Uzk2MEtKWDJkbmtPREpqTmhvUVB1a2xBbWVRazladXgwcXpaUjF4M0l4Q3hMYklrRnNNMDB5ZWN1S3NzRVlKMEdoLXlVNEFKQUcxcVBTeDBuRy03NkRIUm96YlJIOHhWZ1hET2JjLUhr?oc=5",
+              "outlet": "HDFC Sky",
+              "tier": 3,
+              "published_npt": "2026-12-28T11:23:36+05:45"
+            },
+            {
+              "title": "Yes Bank Shares Jump Over 3% As Japan's SMFG Plans To Raise Stake Above 51%",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTmpuRnBEX0FMYjNQNmtyR3hxVFRHaDVPVTdQY2VlY3c5U2dxSXJYNjIzM3NIcGVkNTVJYmxEbEc4Wk9CUHM3RzJIQ2h0MlZXSDBRbVF3VVd1VWVWeVlXMFhQd3JfdGd6RmlmcU1yRHdOWmkyRnNLUzg3c19PeDBVS2ZNb0hwZVlKdXlXRV91WEVFc29Qall3RVVOTWZWSmJyRV8yWG9MRUZXSEtBaDdHbDhVRWo2YTdZbkNhdW9mRG51cE1tQlVnVWNFQV9fc3FteVgxQ0xlOUhBd0s40gHiAUFVX3lxTFBmX1RqREg5TG9sdkM5TXdseENFVDdEdlh0RlVWMlpldThJV2d0NWlwV2tvdEQ0eTNxcjB3Y29mNjNjODJ4ZEp2dklCQ3ZiSDkxT3hBMnVKVmZnWnFudGxhZ0ljYW8zaEZvbC1fMmpYTVVJOTRTdTFOQTBud0ZQWXNaVm9tNmF5WWM5OTRCQU14WGhISU53WGdOMUlwXzkyY1JZa3IxS1dRSGxqMWhoeUwwb25uc0JnR0dXekRPZXF2dUhvU3gyYlAzYXNORjJudzZRbTJwd0RGTXBnZTJYb0VKSUE?oc=5",
+              "outlet": "Times Now",
+              "tier": 3,
+              "published_npt": "2026-12-28T10:44:36+05:45"
+            },
+            {
+              "title": "Yes Bank shares jump over 4% as Japan's SMFG plans open offer to raise stake to 51%",
+              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQUdzYWp4ZUhiMWMwVXNTTDZwMDBJT1R4ZG95djRDWTdPLUZOQ1JoZHlGc2hvYXR3TmUyWGVoS1NfUlVZbzZPV3lSR0U0MnNuZ2JDeUpfMzY4WEg2Sk1sS0JjY2RBWEZjaHNDejQ5OWh3MHZ5dnA4bGtpZDBkNVcwM20zd3poUTlaTlJ5dHY4TEJJZHZkR1RzR1JFaTEzUzNDU1BTT1JiV1VXeGhGYnBMdzB3Z25DLVlwa1ZvdUZHOGFuWXVOQXBZSWpEQmJvWnRmNC1mQkVyMnplWUE4UVFpdDMyaFAzN3hMNmJsNlRFUDM3VVdhVTFUdTFR0gH_AUFVX3lxTFBTcU9DdXo1S3d3RDZMME45ZmI3Vmd1OTJoRFdjdG1sM19adjhja2lLV1hKblFGbG5ZT3JQTFdSenpQYkw4YUk5QTMtZ3ZBTThCeXBwQ2RZeHJPamN2TlJzTTA4UzVsbFd2WEdpTm55UnpCcWZfMlhmYnZORGtMbTdpYnREUUptMVc3LWdjWDFJbmc0SE9WWUdVVVpQX0VIVE9oaHpobk80NkVSQkFHZWViMDhqSmZfRmEyZXhndjRrdWdGS1FRWHpUYzI2UktCdnotZFB4dEtWSUpWRm56alViYlJZOEt2eGVicUg5SmlkdTVKYmduN29OeVJscTZYaw?oc=5",
+              "outlet": "The Times of India",
+              "tier": 3,
+              "published_npt": "2026-12-28T09:57:00+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Yes Bank Shares Jump 8% as Japan’s SMFG Eyes More Stake Equitypandit",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "परिपत्र नं. ६ (घ) ८३।८४: नेपाल राष्ट्र बैंकबाट घ वर्गका लघुवित्त वित्तीय संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप ।",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/bfr/%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%a8%e0%a4%82-%e0%a5%ac-%e0%a4%98-%e0%a5%ae%e0%a5%a9%e0%a5%a4%e0%a5%ae%e0%a5%aa-%e0%a4%a8%e0%a5%87%e0%a4%aa%e0%a4%be%e0%a4%b2/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25aa%25e0%25a4%25b0%25e0%25a4%25bf%25e0%25a4%25aa%25e0%25a4%25a4%25e0%25a5%258d%25e0%25a4%25b0-%25e0%25a4%25a8%25e0%25a4%2582-%25e0%25a5%25ac-%25e0%25a4%2598-%25e0%25a5%25ae%25e0%25a5%25a9%25e0%25a5%25a4%25e0%25a5%25ae%25e0%25a5%25aa-%25e0%25a4%25a8%25e0%25a5%2587%25e0%25a4%25aa%25e0%25a4%25be%25e0%25a4%25b2",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-28T16:42:51+05:45",
+          "latest_update_npt": "2026-12-28T16:42:51+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post परिपत्र नं. ६ (घ) ८३।८४: नेपाल राष्ट्र बैंकबाट घ वर्गका लघुवित्त वित्तीय संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप । appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post परिपत्र नं. ६ (घ) ८३।८४: नेपाल राष्ट्र बैंकबाट घ वर्गका लघुवित्त वित्तीय संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप । appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": [
+            "doc-0c748c647a479205eaf78cd3c8dc848026dcfeefb38eddb7931486a40ad1332a"
+          ]
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "परिपत्र नं. ८ (क, ख, ग) २०८३/८४: नेपाल राष्ट्र बैंकबाट “क”, “ख” र “ग” वर्गका इजाजतपत्रप्राप्त संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप ।",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/bfr/%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%a8%e0%a4%82-%e0%a5%ae-%e0%a4%95-%e0%a4%96-%e0%a4%97-%e0%a5%a8%e0%a5%a6%e0%a5%ae%e0%a5%a9-%e0%a5%ae%e0%a5%aa-%e0%a4%a8/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25aa%25e0%25a4%25b0%25e0%25a4%25bf%25e0%25a4%25aa%25e0%25a4%25a4%25e0%25a5%258d%25e0%25a4%25b0-%25e0%25a4%25a8%25e0%25a4%2582-%25e0%25a5%25ae-%25e0%25a4%2595-%25e0%25a4%2596-%25e0%25a4%2597-%25e0%25a5%25a8%25e0%25a5%25a6%25e0%25a5%25ae%25e0%25a5%25a9-%25e0%25a5%25ae%25e0%25a5%25aa-%25e0%25a4%25a8",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-28T16:40:24+05:45",
+          "latest_update_npt": "2026-12-28T16:40:24+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post परिपत्र नं. ८ (क, ख, ग) २०८३/८४: नेपाल राष्ट्र बैंकबाट “क”, “ख” र “ग” वर्गका इजाजतपत्रप्राप्त संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप । appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post परिपत्र नं. ८ (क, ख, ग) २०८३/८४: नेपाल राष्ट्र बैंकबाट “क”, “ख” र “ग” वर्गका इजाजतपत्रप्राप्त संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप । appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": [
+            "doc-c5a4b0c2d8b9bade1790872f68ef348dc0bc6bc965a3b29c4c14950a04ad94e2"
+          ]
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/03/083/84) – Laser Printer (106 Sets)",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/gsd/%e0%a4%ac%e0%a5%8b%e0%a4%b2%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0-%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a5%80%e0%a4%95%e0%a5%83%e0%a4%a4-%e0%a4%b9%e0%a5%81%e0%a4%a8%e0%a5%87-%e0%a4%86%e0%a4%b6%e0%a4%af-21/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25ac%25e0%25a5%258b%25e0%25a4%25b2%25e0%25a4%25aa%25e0%25a4%25a4%25e0%25a5%258d%25e0%25a4%25b0-%25e0%25a4%25b8%25e0%25a5%258d%25e0%25a4%25b5%25e0%25a5%2580%25e0%25a4%2595%25e0%25a5%2583%25e0%25a4%25a4-%25e0%25a4%25b9%25e0%25a5%2581%25e0%25a4%25a8%25e0%25a5%2587-%25e0%25a4%2586%25e0%25a4%25b6%25e0%25a4%25af-21",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-28T16:15:27+05:45",
+          "latest_update_npt": "2026-12-28T16:15:27+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/03/083/84) – Laser Printer (106 Sets) appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/03/083/84) – Laser Printer (106 Sets) appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": [
+            "doc-1056199f13e413cc3ffc532f70e62784ff024f41d0f30c8c8e97118424d8c4e5"
+          ]
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "पुस १३ गते रु.४० अर्बको ३ महिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना ।",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/pdm/%e0%a4%aa%e0%a5%81%e0%a4%b8-%e0%a5%a7%e0%a5%a9-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%aa%e0%a5%a6-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%a9-%e0%a4%ae%e0%a4%b9/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25aa%25e0%25a5%2581%25e0%25a4%25b8-%25e0%25a5%25a7%25e0%25a5%25a9-%25e0%25a4%2597%25e0%25a4%25a4%25e0%25a5%2587-%25e0%25a4%25b0%25e0%25a5%2581-%25e0%25a5%25aa%25e0%25a5%25a6-%25e0%25a4%2585%25e0%25a4%25b0%25e0%25a5%258d%25e0%25a4%25ac%25e0%25a4%2595%25e0%25a5%258b-%25e0%25a5%25a9-%25e0%25a4%25ae%25e0%25a4%25b9",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-28T09:32:20+05:45",
+          "latest_update_npt": "2026-12-28T09:32:20+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post पुस १३ गते रु.४० अर्बको ३ महिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना । appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post पुस १३ गते रु.४० अर्बको ३ महिने निक्षेप संकलन बोलकबोल सम्बन्धी सूचना । appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 2,
+          "doc_ids": [
+            "doc-1f4eb797266efd68e7b0d2e0311c46e9896acf7a70709381d3b8f679dedafd95"
+          ]
+        },
+        {
+          "story_id": "fin-nat-6",
+          "rank": 6,
+          "headline": "NEPSE rises by 2.71 points on Monday",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWnRGelVPb1BNQlB3N3dnR3Zxa0pXbXdpTkRUZmRqTHlub2V0TlRlaDg4MEZTVUZldUdwdFBIcHQ3WjhTT0tYWjlfVE9ZMlNuYU9ZRnd6bE9jaXJ4NUFOSXBHUS1uWnpkejZEZmxxbmV3OVd6ckVhcDd6Vi1MT0tzZFZXM0w?oc=5",
+          "outlet": "Nepalnews.com",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:58:22+05:45",
+          "latest_update_npt": "2026-12-28T16:58:22+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepalnews.com"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "NEPSE rises by 2.71 points on Monday Nepalnews.com",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "NEPSE rises by 2.71 points on Monday Nepalnews.com",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-7",
+          "rank": 7,
+          "headline": "DCB Bank Allots 25,680 Shares under ESOP Scheme",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFZvczcxSzZQNlhEMjlDMmdmR0NSbi14MTkzR3UxNEtfQUVoTnpCazlxQTZUNkVGUml0VEpWYkNqQS02RW5vSkUxajd1OFd5am1CdS14Q3liaXlSTjdjNmJzck9JQlBmWlF3M1VLdUYzbUlRSHBsRmQ0MmNqMWpnUFRVNUQ3NDVPOEhEaENoajA5Zw?oc=5",
+          "outlet": "PSU Connect",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:28:00+05:45",
+          "latest_update_npt": "2026-12-28T16:28:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "PSU Connect"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "DCB Bank Allots 25,680 Shares under ESOP Scheme PSU Connect",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "DCB Bank Allots 25,680 Shares under ESOP Scheme PSU Connect",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-8",
+          "rank": 8,
+          "headline": "श्रमिकको तलब सुविधा बैंकमार्फत नै भुक्तानी गर्न निर्देशन !",
+          "lang": "ne",
+          "url": "https://arthasarokar.com/2026/12/instructions-to-pay-workers-wages-directly-through-banks.html",
+          "outlet": "Artha Sarokar",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:15:44+05:45",
+          "latest_update_npt": "2026-12-28T16:15:44+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Artha Sarokar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौँ । श्रमिक आपूर्तिकर्तामार्फत खटिएका सुरक्षाकर्मीको तलब बैंक खातामार्फत भुक्तानी गर्न आग्रह गरिएको छ । एक विज्ञप्ति जारी गर्दै श्रम तथा व्यवसायजन्य सुरक्षा विभागले यस्तो आग्रह गरेको हो । आपूर्तिकर्तामार्फत विभिन्न कम्पनीमा कार्यरत सुरक्षा श्रमिकले तलब तथा अतिरिक्त समयको पारिश्रमिक नपाएको गुनासो आएपछि यस्तो आग्रह गरिएको विभागले जनाएको छ । विभागमा प्राप्त गुनासो अनुसार कम्पनीहरुले Continue reading \"श्रमिकको तलब सुविधा बैंकमार्फत नै भुक्तानी गर्न निर्देशन !\"",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-8.txt",
+          "text_chars": 773,
+          "text_excerpt": "काठमाडौँ । श्रमिक आपूर्तिकर्तामार्फत खटिएका सुरक्षाकर्मीको तलब बैंक खातामार्फत भुक्तानी गर्न आग्रह गरिएको छ । एक विज्ञप्ति जारी गर्दै श्रम तथा व्यवसायजन्य सुरक्षा विभागले यस्तो आग्रह गरेको हो ।\nआपूर्तिकर्तामार्फत विभिन्न कम्पनीमा कार्यरत सुरक्षा श्रमिकले तलब तथा अतिरिक्त समयको पारिश्रमिक नपाएको गुनासो आएपछि यस्तो आग्रह गरिएको विभागले जनाएको छ ।\nविभागमा प्राप्त गुनासो अनुसार कम्पनीहरुले आपूर्तिकर्तामार्फत कार्यरत सुरक्षा श्रमिकलाई सामाजिक सुरक्षा कोषमा आबद्ध नगरेको, योजना रकम जम्मा नगराएको तथा ‘श्रम ऐन, २०७४’ अनुसार पाउनुपर्ने बिदा र सुविधा समेत नदिएको खुलेको छ ।\nविज्ञप्तिमार्फत कानुन अनुसार श्रमिकको तलब सुविधा बैंकमार्फत नियमित भुक्तानी गर्न आग्रह गरेको छ । यसका बावजुत पनि गुनासो प्राप्त भए कानुन अनुसार कारवाही गरिने विभागले चेतावनी दिएको छ ।\nप्रतिक्रिया दिनुहोस्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2004677489305a0eaec74c457d41e840fa21108616b215e5a47f18311bba4be6"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:27:30+05:45",
+          "latest_update_npt": "2026-12-28T16:27:30+05:45",
+          "velocity_score": 3,
+          "outlet_count": 3,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters",
+            "The Guardian"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-28T12:02:10+05:45"
+            },
+            {
+              "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-28T12:02:10+05:45"
+            },
+            {
+              "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+              "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+              "outlet": "The Guardian",
+              "tier": 3,
+              "published_npt": "2026-12-28T11:45:34+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 3853,
+          "text_excerpt": "By Jun Yuan Yong and Eduardo Baptista\nSINGAPORE/BEIJING, Dec 28 (Reuters) - Singapore-based Megaspeed was charged in court on Monday for its role in the illegal transfer of more than $160 million of servers containing Nvidia chips, the first criminal charges against the cloud computing company over suspected chip smuggling to China.\nThe case has drawn scrutiny in Washington, where Nvidia CEO Jensen Huang has faced questions over Megaspeed’s links to the chipmaker amid concerns that advanced US chips are reaching China in violation of export restrictions.\nMegaspeed faces two charges under Singapore’s laws governing the handling of criminal proceeds, according to court documents seen by Reuters.\nProsecutors allege that Megaspeed conspired with Aperia International between January and May 2024 to transfer servers obtained through criminal conduct.\nThe company is accused of involvement in transferring 512 Dell servers containing Nvidia H800 chips, valued at $142.8 million, and 64 Asustek Computer servers, valued at $19.04 million, to Superphi.\nSuperphi has separately been accused by Singapore authorities of receiving illegally acquired servers from Aperia International.\nSingapore police said five individuals and seven companies, including Megaspeed, were charged over the alleged illegal transfer of 576 servers containing Nvidia chips.\nThe H800 was developed by Nvidia for China after Washington restricted exports of its more powerful H100 and A100 chips in late 2022. The United St",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 4,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "South Korea mounts ’all-out efforts’ to fix errors in homegrown AI service",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/south-korea-mounts-allout-efforts-to-fix-errors-in-homegrown-ai-service-5104319",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-28T15:57:30+05:45",
+          "latest_update_npt": "2026-12-28T15:57:30+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzBQazRzZzhCT1UyUkFfcWFTZ1lRU3ZicEx5b04zbGZwS0JGUERsODVtWF9pbUVWUjVkbVBkZ3YtV0pLX3Ixa3BYZWdSSVZvVndqd0pWdEFGeDF4N2xSakJNVFRjTHR6ZUJrSlNtajl4cjZWSXFrQjJZaGRRMmUzdHVtajFFWW9pdWx2UE5WS1N5N2FEcWVyNkRMdVowX1hoOURKc2k3UnJ2dER0bFdHZGxJQ1dkaUdaOHFUbEdJTEFiWlk?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-28T15:54:23+05:45"
+            },
+            {
+              "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzBQazRzZzhCT1UyUkFfcWFTZ1lRU3ZicEx5b04zbGZwS0JGUERsODVtWF9pbUVWUjVkbVBkZ3YtV0pLX3Ixa3BYZWdSSVZvVndqd0pWdEFGeDF4N2xSakJNVFRjTHR6ZUJrSlNtajl4cjZWSXFrQjJZaGRRMmUzdHVtajFFWW9pdWx2UE5WS1N5N2FEcWVyNkRMdVowX1hoOURKc2k3UnJ2dER0bFdHZGxJQ1dkaUdaOHFUbEdJTEFiWlk?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-28T15:54:23+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 2331,
+          "text_excerpt": "SEOUL, Dec 28 (Reuters) - South Korea has launched \"all-out efforts\" to fix errors reported by users of a free, government-backed artificial intelligence service called \"AI for All,\" a senior official in the presidential office said on Monday.\nThe homegrown service, released this month, aims to make AI agent services broadly available to the public.\nConsortia grouping three South Korean telecom companies — Kakao Corp, SK Telecom and KT Corp — are developing the model using domestic technology.\n\"We are responding to the errors with all-out efforts,\" Lee Haimin, senior presidential secretary for AI and future planning, told a news briefing.\nA group of volunteers is testing the model and set to provide feedback through Wednesday to help improve it, Lee added.\nThe model, similar to chatbots offered by global AI companies, gave incorrect answers to simple questions, such as whether 9.11 or 9.9 was higher, South Korea’s science ministry said on Sunday.\nIt also attempted to verify phone numbers shared with the service before placing calls through voice commands, the ministry said.\nThe telecom-led consortia aim to resolve the errors by training the AI on sets of questions and answers, it added.\nLee said the government-backed service was not intended to compete with global providers, including U.S. companies, or to discriminate against foreign services.\n\"It is not in conflict with private-sector-led services,\" she said. \"The government aims to offer public services that are available ",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "Dividend Declaration Status of Support Laghubitta Bittiya Sanstha Limited (SMB) – FY 2082/083 [SMB]",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX29SUHVhZHNVVHRIUWtXa09OS3kzZ2tFU1NUNS1NQUh0ZHQwM2ZtRkQtR25GU01lOW5VSVlqck5ob29EWm5iR0ViaWVpelNtZTNrUnNMaVdjcmJRTnpMLXNkOUU5Wl9CUEJPV0JKTmlGNHZQbDlpTENvTTd2WkdsOXljUDA5dC1uRnlXTjBEbDZzTVMybVE4ZmFiejFsU1U1LWZoVjIxVU04UEowYkdWazN6OEtPOTFHQlc4UGZOWkExMTVseEF5eWVpalktNTNiUTEydmdNNUt3c2s?oc=5",
+          "outlet": "ShareSansar",
+          "tier": 3,
+          "published_npt": "2026-12-28T11:48:01+05:45",
+          "latest_update_npt": "2026-12-28T11:48:01+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "ShareSansar",
+            "merolagani"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Dividend Declaration Status of Support Laghubitta Bittiya Sanstha Limited (SMB) – FY 2082/083 [SMB] ShareSansar",
+          "related": [
+            {
+              "title": "SMB (Support Laghubitta Bittiya Sanstha Limited)",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZMHRBTkV5Nk9BTFN2TXNqUHpZRmhOWmFicE12bTNjaWROMmhDNHVTb185d1F3NFRMVmFJMldwSFE0RFlTSWU0M3VHOW5nS2h0Y2pmcUEtSHNDM2NJcGdzLU9EQWJnUTZ0WXFQMzlYNkk?oc=5",
+              "outlet": "merolagani",
+              "tier": 3,
+              "published_npt": "2026-12-28T10:25:18+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Dividend Declaration Status of Support Laghubitta Bittiya Sanstha Limited (SMB) – FY 2082/083 [SMB] ShareSansar",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-4",
+          "rank": 4,
+          "headline": "Explainer-As AI raises cyber risks for financial firms, what does it mean for consumers?",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/explaineras-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-consumers-5104356",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:51:43+05:45",
+          "latest_update_npt": "2026-12-28T16:51:43+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-4.txt",
+          "text_chars": 5999,
+          "text_excerpt": "By Manya Saini\nDec 28 (Reuters) - As AI makes it easier for hackers to identify vulnerabilities and carry out attacks, financial firms are facing mounting pressure to protect their customers in what industry insiders describe as a near-continuous battle.\nFor US consumers, the stakes include sensitive personal data, access to digital financial services and, potentially, their money, although multiple layers of safeguards protect their funds.\nWHY IS THERE A SURGE IN CYBERATTACKS?\nThe rapid development of artificial intelligence has given hackers tools to identify and exploit weaknesses in software and computer systems. Older systems, particularly those that have not been updated in years, can be especially vulnerable.\nData from insurance broker Aon shows that US cyber claims rose 51% year-over-year in the second quarter and 50% in the third quarter.\nIn December alone, insurers Allstate, MetLife and Athene were among the financial firms that reported cybersecurity incidents. Principal Financial, one of the largest 401(k) providers, suffered an outage lasting nearly two weeks that disrupted access to retirement accounts for customers of companies including American Express and McCormick.\n\"The recent events are certainly concerning because your personal financial information is a serious matter, almost as important as your physical security in some instances,\" said Adam Rust, director of financial services at the Consumer Federation of America.\nThe CEOs of Allstate and Principal F",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "Global banks focusing tech resources on cyber defenses as AI fuels hacking threats",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/global-banks-focusing-tech-resources-oncyber-defenses-as-ai-fuels-hacking-threats-5104355",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:51:28+05:45",
+          "latest_update_npt": "2026-12-28T16:51:28+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-5.txt",
+          "text_chars": 7586,
+          "text_excerpt": "By Tatiana Bautzer, Jesús Aguado, Phoebe Seers and Saeed Azhar\nNEW YORK/LONDON/MADRID, Dec 28 (Reuters) - Banks are battling a surge in cyberattacks, pushing some executives to redirect their tech spending and resources to focus on protecting their firms.\nThat scramble is likely to intensify, as advanced AI tools make it easier for hackers to identify vulnerabilities in their systems and target businesses more effectively than ever before. That has sharpened the focus on the importance of banks’ chief information security officers and the budgets they need to shield their companies.\nThe escalating threat is creating a costly dilemma for banks, which are investing in AI to improve efficiency and profitability even as the technology forces them to spend more on cybersecurity. With some executives describing cyber defense budgets as virtually unlimited, investors have little visibility into how much protecting banks will ultimately cost.\n\"The toughest job probably in corporate America is to be a CISO of a global investment bank or a global money center bank,\" said Eddy Zervigon, CEO of Quantum XChange, which offers clients protection systems against attacks. \"You are the epicenter of exposure. One breach, a large-scale breach, is disastrous for any bank.\" Zervigon added that in terms of budget requests there would \"not ... be a CFO that’s going to fight that.\"\nBanks are exposed to cyber risks on multiple fronts. They hold vast amounts of customer data, which if compromised could",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-6",
+          "rank": 6,
+          "headline": "Lufthansa suspends Havana overflights after US strikes Cuba",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/lufthansa-suspends-havana-overflights-after-us-strikes-cuba-93CH-5104339",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:45:57+05:45",
+          "latest_update_npt": "2026-12-28T16:45:57+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-6.txt",
+          "text_chars": 1858,
+          "text_excerpt": "Risk Disclosure: Trading in financial instruments and/or cryptocurrencies involves high risks including the risk of losing some, or all, of your investment amount, and may not be suitable for all investors. Prices of cryptocurrencies are extremely volatile and may be affected by external factors such as financial, regulatory or political events. Trading on margin increases the financial risks.\nBefore deciding to trade in financial instrument or cryptocurrencies you should be fully informed of the risks and costs associated with trading the financial markets, carefully consider your investment objectives, level of experience, and risk appetite, and seek professional advice where needed.\nFusion Media would like to remind you that the data contained in this website is not necessarily real-time nor accurate. The data and prices on the website are not necessarily provided by any market or exchange, but may be provided by market makers, and so prices may not be accurate and may differ from the actual price at any given market, meaning prices are indicative and not appropriate for trading purposes. Fusion Media and any provider of the data contained in this website will not accept liability for any loss or damage as a result of your trading, or your reliance on the information contained within this website.\nIt is prohibited to use, store, reproduce, display, modify, transmit or distribute the data contained in this website without the explicit prior written permission of Fusion Medi",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-7",
+          "rank": 7,
+          "headline": "Why is USA Rare Earth stock surging today?",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5104336",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:39:54+05:45",
+          "latest_update_npt": "2026-12-28T16:39:54+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-7.txt",
+          "text_chars": 2563,
+          "text_excerpt": "Investing.com -- USA Rare Earth Inc stock surged nearly 10.0% in pre-open trading today after President Trump declared he would allow the Export Controls Modernization Act of 2026 to become law without his signature, escalating technology trade tensions with China. The announcement immediately revived fears that Beijing would respond by restricting or outright banning exports of rare-earth elements and permanent magnets — materials in which China holds an overwhelming share of global production capacity — sending investors rushing into domestic rare-earth names.\nThe move builds on a powerful thematic backdrop that has been building for weeks. New U.S. defense procurement rules set to take effect on January 1, 2027 will prohibit defense contractors from sourcing rare-earth magnets processed in China, creating a structural and time-sensitive demand catalyst for companies like USA Rare Earth. Peer stocks including MP Materials and Energy Fuels also climbed sharply in pre-market trading on the same catalyst, confirming the move is sector-wide rather than company-specific. On the company side, insider confidence has been visible, with both a director and the CFO filing notable stock purchases in mid-December 2026, while a $300 million equity offering completed that same month gave the company roughly $1.2 billion in liquidity to fund its 2027 capital plan.\nThe broader market environment today is decidedly unfavorable, with the NASDAQ falling more than 1.0%, the S&P 500 off 0.5%, a",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-8",
+          "rank": 8,
+          "headline": "U.S. futures slide as Trump announces strike on Cuba; China AI chip curbs",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:38:52+05:45",
+          "latest_update_npt": "2026-12-28T16:38:52+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-8.txt",
+          "text_chars": 4033,
+          "text_excerpt": "Investing.com -U.S. stock index futures fell on Monday after President Donald Trump announced that the U.S. military launched a precision strike against Cuba, compounding a technology-led selloff sparked by tighter American curbs on artificial intelligence chip exports to China and a report of slowing revenue growth at OpenAI.\nBy 05:50 ET, Nasdaq 100 futures had deepened their slide to 1.41%, S&P 500 futures were down 0.56%, and Dow futures traded 0.21% lower.\nGeopolitical tensions abruptly escalated into Wall Street’s holiday-shortened week after Trump posted on Truth Social that U.S. forces and Southern Command had launched a precision strike against Cuba, marking the most direct U.S. military action against the island since the 1961 Bay of Pigs invasion.\nTrump claimed the operation, delivered by F-35 fighter jets, destroyed a military facility and naval shipyard at the Port of Havana used to assemble and test offensive aerial and amphibious drones and missiles.\nDescribing the strike as \"completely successful\" and saying no immediate follow-up attacks were planned, Trump warned that Washington was \"locked and loaded\" to unleash a \"much more powerful and severe attack\" if Havana took any offensive action against the United States.\nWhile Cuba’s direct footprint in global trade and energy flows is limited, the surprise escalation handed risk-averse investors another shock to price in, nudging U.S. West Texas Intermediate crude above $81 a barrel as traders weighed whether Cari",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "Chepauk Stadium Latest News, Updates in Hindi | चेपॉक स्टेडियम के समाचार और अपडेट",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04bm1nWFIyNWNEUGIwdmlRZVZBbHFrXzZob05BcDlCWkpmaDcyMTVyQXdsMU9VSWVGX1FqNzVfUWhzaUVlTWdUd3lMejZONFFxSW1ILVFn?oc=5",
+          "outlet": "AajTak",
+          "tier": 3,
+          "published_npt": "2026-12-28T15:43:09+05:45",
+          "latest_update_npt": "2026-12-28T15:43:09+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "AajTak"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Chepauk Stadium Latest News, Updates in Hindi | चेपॉक स्टेडियम के समाचार और अपडेट AajTak",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Chepauk Stadium Latest News, Updates in Hindi | चेपॉक स्टेडियम के समाचार और अपडेट AajTak",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "त्रिवि स्ववियुले माग्यो उपकुलपति नियुक्तिमा ५ करोडको डिलको छानबिन",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2086127/tu-swu-demands-investigation-into-rs-50-million-deal-in-vice-chancellor-appointment",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-28T14:43:43+05:45",
+          "latest_update_npt": "2026-12-28T14:43:43+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "१३ पुस, काठमाडौं । त्रिवि, स्वतन्त्र विद्यार्थी युनियन (स्ववियु)ले उपकुलपति नियुक्तिमा ५ करोडको डिल भएको विषयको छानबिन गर्न माग गरेको छ । स्ववियु अध्यक्ष दिपकराज जोशीले एक विज्ञप्ति जारी गर्दै मन्त्री पोखरेलले नैतिक जिम्मेवारी लिनुपर्ने बताएका छन् । ‘शिक्षा तथा खेलकुद मन्त्री सस्मित पोखरेलज्यूलाई नैतिक जिम्मेवारी लिन र उपकुलपति नियुक्तिमा उठेका गम्भीर आरोपको सत्य तथ्य […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-2.txt",
+          "text_chars": 1032,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- त्रिवि स्ववियुले उपकुलपति नियुक्तिमा ५ करोडको डिल भएको विषयमा छानबिन गर्न माग गरेको छ।\n- स्ववियु अध्यक्ष दिपकराज जोशीले शिक्षा तथा खेलकुदमन्त्री सस्मित पोखरेललाई नैतिक जिम्मेवारी लिन र राजिनामा दिन आग्रह गरेका छन्।\n- उपकुलपति पदका प्रतिस्पर्धी प्रा. डा. नन्दबहादुर सिंहले आफूबाट ५ करोड मागिएको आरोप लगाएपछि स्ववियुले अनुसन्धानको माग गरेको हो।\n१३ पुस, काठमाडौं । त्रिवि, स्वतन्त्र विद्यार्थी युनियन (स्ववियु)ले उपकुलपति नियुक्तिमा ५ करोडको डिल भएको विषयको छानबिन गर्न माग गरेको छ ।\nस्ववियु अध्यक्ष दिपकराज जोशीले एक विज्ञप्ति जारी गर्दै मन्त्री पोखरेलले नैतिक जिम्मेवारी लिनुपर्ने बताएका छन् ।\n‘शिक्षा तथा खेलकुद मन्त्री सस्मित पोखरेलज्यूलाई नैतिक जिम्मेवारी लिन र उपकुलपति नियुक्तिमा उठेका गम्भीर आरोपको सत्य तथ्य सार्वजनिक गर्न र निष्पक्ष छानबिनका लागि राजिनामा गरि अनुसन्धानमा सहयोग गर्न माग गर्दछौं,’ स्ववियु अध्यक्ष जोशीले भनेका छन् ।\nउपकुलपति पदका प्रतिस्पर्धी प्रा. डा. नन्दबहादुर सिंहले आफूसँग ५ करोड मागेको आरोप लगाएपछि स्ववियुले छानबिनको माग गरेको हो ।\nप्रतिक्रिया 4",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-891071bff3ec0f47d24ac98128d7e0cdd3ca7664e744d23b8477fb56b8aa608e"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "Chamindu Wickramasinghe Latest News, Updates in Hindi | चमिंदु विक्रमासिंघे के समाचार और अपडेट",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95cEZwT3RBeFpQNG11QllTem8taUJ3ZWRDeVFqekJHYUdsOGtpaGxlUEFFMzY2cW5PUktBNzFsRVpPZ3dEVWd1TjJyNVVXOEQzeDlteG8xTVhac1doZzRSaA?oc=5",
+          "outlet": "AajTak",
+          "tier": 3,
+          "published_npt": "2026-12-28T12:15:02+05:45",
+          "latest_update_npt": "2026-12-28T12:15:02+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "AajTak"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Chamindu Wickramasinghe Latest News, Updates in Hindi | चमिंदु विक्रमासिंघे के समाचार और अपडेट AajTak",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Chamindu Wickramasinghe Latest News, Updates in Hindi | चमिंदु विक्रमासिंघे के समाचार और अपडेट AajTak",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "पेट्रापोल सीमामा पुगिन् शेख हसिना, भनिन्– जे भए पनि देश फर्कन्छु",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/28/802863/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-28T12:10:43+05:45",
+          "latest_update_npt": "2026-12-28T12:10:43+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "News of Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौँ। बंगलादेशकी पूर्वप्रधानमन्त्री तथा अवामी लिगकी नेतृ शेख हसिना सोमबार पेट्रापोल सीमा क्षेत्रमा पुगेकी छन्। उनले मृत्युदण्डको सजाय सुनाइए पनि आफू बंगलादेश फर्किने निर्णयबाट पछि नहट्ने बताएकी छन्। सीमा क्षेत्रमा सञ्चारकर्मीसँग कुरा गर्दै हसिनाले बंगलादेशमा मानिसहरूको हत्या भइरहेको आरोप लगाइन्। आफूविरुद्ध मृत्युदण्डको सजाय सुनाइएको जानकारी हुँदाहुँदै पनि स्वदेश फर्कने निर्णय गरेको उनको भनाइ थियो। ‘मलाई […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-4.txt",
+          "text_chars": 1110,
+          "text_excerpt": "काठमाडौँ।\nबंगलादेशकी पूर्वप्रधानमन्त्री तथा अवामी लिगकी नेतृ शेख हसिना सोमबार पेट्रापोल सीमा क्षेत्रमा पुगेकी छन्। उनले मृत्युदण्डको सजाय सुनाइए पनि आफू बंगलादेश फर्किने निर्णयबाट पछि नहट्ने बताएकी छन्।\nसीमा क्षेत्रमा सञ्चारकर्मीसँग कुरा गर्दै हसिनाले बंगलादेशमा मानिसहरूको हत्या भइरहेको आरोप लगाइन्। आफूविरुद्ध मृत्युदण्डको सजाय सुनाइएको जानकारी हुँदाहुँदै पनि स्वदेश फर्कने निर्णय गरेको उनको भनाइ थियो।\n‘मलाई थाहा छ, मेरो विरुद्ध मृत्युदण्डको सजाय सुनाइएको छ। तर, सजाय सुनाइए पनि मैले बंगलादेश जाने निर्णय गरेकी छु। म आफैँ जान चाहन्छु,’ उनले भनिन्।\nलामो समयपछि समर्थक तथा जनतामाझ उपस्थित हुन पाएको भन्दै उनले खुसी व्यक्त गरिन्। आफ्ना समर्थकहरूलाई धन्यवाद दिँदै हसिनाले आफ्नो परिवारले देशका लागि ठूलो त्याग गरेको बताइन्।\nउनले जमात–ए–इस्लामीका सदस्यहरू हतियारसहित सहरमा घुमिरहेको आरोपसमेत लगाइन्। बंगलादेशमा मानिसहरू मारिने क्रम जारी रहेको उनको दाबी थियो।\nआफ्नो परिवारमाथि भएको हिंसाको प्रसंग उल्लेख गर्दै उनले भनिन्, ‘मेरा बुबा मारिए, मेरा भाइ मारिए र मेरो परिवारमाथि आक्रमण गरियो।’\nहसिनाले आफ्नो परिवारले देशका लागि ठूलो बलिदान दिएको उल्लेख गर्दै आफू जनतामाझ फर्कन चाहेको बताएकी छन्।\nतपाईंको विचार लेख्नुहोस्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-1639930a3221e17f75959a2449407323e383a2a4a282b94fc81accc3463d5701"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "टेबल टेनिस प्रशिक्षक कपालीलाई लाइफटाइम अचिभमेन्ट अवार्ड",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175901",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-28T11:13:00+05:45",
+          "latest_update_npt": "2026-12-28T11:13:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "HamroKhelkud"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-5.txt",
+          "text_chars": 1066,
+          "text_excerpt": "टेबल टेनिस प्रशिक्षक कपालीलाई लाइफटाइम अचिभमेन्ट अवार्ड\nकाठमाडौं (हाम्रो खेलकुद)- टेबल टेनिसका वरिष्ठ प्रशिक्षक राजेन्द्र कपाली लाइफटाइम अचिभमेन्ट अवार्डबाट सम्मानित भएका छन्।\nआठौँ मेयर कप ललितपुर महानगरपालिका अन्तर वडा टेबल टेनिस प्रतियोगिता २०८३ को समापन समारोहमा उनलाई अवार्ड प्रदान गरिएको हो। ललितपुर महानगरपालिकाका मेयर चिरिबाबु महर्जनले उनलाई अवार्ड प्रदान गरे।\nललितपुर महानगरपालिका वडा नम्बर २१ को आयोजना तथा ललितपुर जिल्ला टेबल टेनिस संघको संयोजनमा सञ्चालित प्रतियोगिताको समापन अवसरमा कपालीलाई सम्मान गरिएको हो।\nनेपाली टेबल टेनिसको विकासमा खेलाडी, प्रशिक्षक तथा वरिष्ठ मुख्य प्रशिक्षकका रूपमा उनले पुर्‍याएको योगदानको कदर गर्दै सम्मान प्रदान गरिएको आयोजकले जनाएको छ।\nकपालीले टेबल टेनिसमा ३५ वर्ष लामो खेल जीवन बिताएका छन्। यस क्रममा उनले राष्ट्रिय तथा अन्तर्राष्ट्रिय स्तरमा नेपाली टेबल टेनिसको विकास र विस्तारमा योगदान दिएका छन्। सन् २०२४ मा फ्रान्सको पेरिसमा आयोजित ओलम्पिक खेलकुदमा समेत उनले प्रशिक्षकको भूमिका निर्वाह गरेका थिए।\nविभिन्न अन्तर्राष्ट्रिय प्रतियोगितामा नेपाली खेलाडीलाई पदक दिलाउन योगदान पुर्‍याएका कपाली ललितपुरको सुन्धाराका बासिन्दा हुन्।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-a56e983015f2ff24e4debde5518b8ffb5c64b492f786989d9c179773cd5e4cc9"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-6",
+          "rank": 6,
+          "headline": "क्रिकेट खेलकर घर लौट रहे थे, रास्ते में हुआ कुछ ऐसा भयानक कि हो गई 6 लोगों की मौत",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakZjeVpnOVZSbFdESzkxakFIMkF0aWRpdzNsQVNCVlJCdDVPOUE2QkF6V2pLVm55SEd2VnJCOXVTem1ib01DOUJzcFdDRVlpd3pOT1VSZk01eV93R29RNzgwbzVIcXJUd2REa2JHRGdoMUgxczdDT21faUFwUU1Jd0I0T3ROc1JJZkRPMkVVWFdzZU1sWlFMR3EzVUkxQ2tRTktDNHZWdGZnb1VMR1U3MXo3NFZranhTcV9CSWRnbnVfQlRYUHc2RzItXzR2QdIB0wFBVV95cUxQMTJFVDhmc1RRQ09kbFVuaUlFSG4xX1BQOURMbUZrcldYMFBoTWppNzZlSXVVU3JsVVViWllQWnVoRWVIMEE2MWhnc0lHOVI3eTlUWUFwNF9PaTJaUXA1dXlRMEtkc2t2c2NQajJ6MDl4RklpMldmRGpkWmdOSmFHa1phNWVZYXRQempZTkxPZWlDTWd3WjlxeFA0ZjRmcnNRamZCS0t4TjlHazNfQ2RHbmhPZFhCbVVzOFEzRDRyVTZhWXJlVVZ3Z2NwYWZSUGdydFlj?oc=5",
+          "outlet": "Asianet News Hindi",
+          "tier": 3,
+          "published_npt": "2026-12-28T10:29:15+05:45",
+          "latest_update_npt": "2026-12-28T10:29:15+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Asianet News Hindi"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "क्रिकेट खेलकर घर लौट रहे थे, रास्ते में हुआ कुछ ऐसा भयानक कि हो गई 6 लोगों की मौत Asianet News Hindi",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "क्रिकेट खेलकर घर लौट रहे थे, रास्ते में हुआ कुछ ऐसा भयानक कि हो गई 6 लोगों की मौत Asianet News Hindi",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-7",
+          "rank": 7,
+          "headline": "आर्सनललाई प्यालेसको धक्का",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175900",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-28T10:03:11+05:45",
+          "latest_update_npt": "2026-12-28T10:03:11+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "HamroKhelkud"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-7.txt",
+          "text_chars": 3195,
+          "text_excerpt": "आर्सनललाई प्यालेसको धक्का\nएजेन्सी - एक्सेल डिसासीले खेल सकिन १० मिनेट बाँकी रहँदा गोल गरेपछि क्रिस्टल प्यालेसले इंग्लिस प्रिमियर लिगको शीर्षस्थानको आर्सनललाई १-१ को बराबरीमा रोकेको छ।\nआइतबार सेलहर्स्ट पार्कमा भएको खेलमा एक गोलले पछि परेको प्यालेसले पुनरागमन गर्दै महत्वपूर्ण एक अंक जोडेको हो।\nखेलको ७१औं मिनेटमा काइ हाभर्ट्जले गोल गर्दै आर्सनललाई अग्रता दिलाए। मार्टिन ओडेगार्डको पासलाई सदुपयोग गर्दै हाभर्ट्जले गोल गरेका हुन्। । यो उनको प्रिमियर लिगमा ५०औं गोल थियो।\nतर, आर्सनलको अग्रता लामो समय टिकेन। खेलको ८०औं मिनेटमा डाइची कामाडाको फ्रिकिकमा डिसासीले हेडरमार्फत गोल गर्दै प्यालेसलाई बराबरीमा ल्याए। उनको यो प्यालेसका लागि पहिलो गोल हो।\nबराबरीसँगै प्यालेसले सबै प्रतियोगितामा अपराजित यात्रा ६ खेल पुर्‍याएको छ। साथै, तालिकाको पुछारबाट एक स्थान माथि उक्लँदै इप्सविच टाउनलाई अन्तिम स्थानमा धकेलेको छ।\nपछिल्ला ७ खेलमा पाँचौं पटक बराबरी खेलेको आर्सनलले शीर्षस्थानमा ४ अंकको अग्रता कायम राखेको छ। दोस्रो स्थानको म्यानचेस्टर सिटीभन्दा आर्सनल चार अंकले अघि छ।\nखेलमा आर्सनलले पहिलो हाफमा अग्रता लिने केही अवसर सिर्जना गरेको थियो। तर प्यालेसका गोलरक्षक डिन हेन्डरसनले बेन ह्वाइट र क्रिस्टोस जोलिसका प्रहार विफल पारेका थिए।\nदोस्रो हाफमा प्यालेसले आक्रामक प्रदर्शन गरेपछि आर्सनल दबाबमा परेको थियो। हाभर्ट्जले अग्रता दिलाएपछि दोस्रो गोल गर्ने अवसर पाए पनि हेन्डरसनलाई बिट गर्न सकेनन्।\nत्यसको फाइदा उठाउँदै प्यालेसले बराबरी गोल फर्काएको थियो।\nयस बराबरीपछि प्यालेस १७औं स्थानको म्यानचेस्टर युनाइटेडभन्दा एक अंकले पछाडि छ। युनाइटेडले आइतबार नै नटिङहम फरेस्टलाई हराउँदै रेलिगेसन क्षेत्र छाडेको थियो।\nम्यानचेस्टर",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-211fa6ed11ca031b2469ef1e90c080acc4b2a377723093ea39242690b96ce713"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-8",
+          "rank": 8,
+          "headline": "अस्ट्रेलियामा छन्त्याल र ढोरपाटनलाई जलजला कप भलिबल उपाधि",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175899",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-28T09:07:02+05:45",
+          "latest_update_npt": "2026-12-28T09:07:02+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "HamroKhelkud"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-8.txt",
+          "text_chars": 2815,
+          "text_excerpt": "अस्ट्रेलियामा छन्त्याल र ढोरपाटनलाई जलजला कप भलिबल उपाधि\nसिड्नी (हाम्रो खेलकुद) – अस्ट्रेलियामा १०औं जलजला कप रनिङ शिल्ड भलिबल कपको उपाधि पुरुषतर्फ छन्त्याल परिवार अस्ट्रेलिया (सिपिए) र महिलातर्फ ढोरपाटन क्लब अस्ट्रेलियाले जितेको छ।\nसिड्नीको लिडकमस्थित अबर्न बास्केटबल सेन्टरमा आइतबार भएको एक दिने प्रतियोगिताको पुरुषतर्फको फाइनलमा छन्त्यालले म्याग्दी काली युनाइटेडलाई ३–० को सोझो सेटमा पराजित गर्दै उपाधि जित्यो ।\nपछिल्लो समय नेपाली घरेलु भलिबलमा चर्चा कमाएपनि राष्ट्रिय टोलीमा स्थान बनाउन नसकेका सुरेन्द्र केसी र राष्ट्रिय टोलीकै मिडल ब्लकर सफल विश्वकर्मा र राष्ट्रिय टोलीकै पूर्व कप्तान तथा अनुभवी सेटर इम बहादुर रानासम्मिलित छन्त्यालले राष्ट्रिय टोलीकै सदस्य रहेका टेकराज अवस्थी र राष्ट्रिय टोलीकै उमेर समूहबाट खेलिसकेका सेटर बसन्त जोशीसम्मिलित म्याग्दी कालीलाई खेलभर नै दबाबमा राख्दै उपाधि जितेको हो।\nपहिलो सेटमा २५–१९ को सहज जित हात पार्दै उपाधि यात्रामा लम्किएको छन्त्याललाई म्याग्दी कालीले दोस्रो र तेस्रो सेटमा छन्त्याललाई चुनौती दिदै सेटमा अग्रता बनाएपनि त्यसलाई जोगाउन नसक्दा उपविजेतामा सीमित बन्न पुग्यो । छन्त्यालले दोस्रो र तेस्रो सेट समान २५–२२ र २५–२२ ले हात पार्यो ।\nयस्तै महिलातर्फ राष्ट्रिय टोलीका सदस्य साफिया पुन मगर सम्मिलित ढोरपाटनले राष्ट्रिय टोलीकै सदस्य पुनम चन्द सम्मिलित म्याग्दी प्रवासी नेपाली मञ्च (मोना) लाई पराजित गर्दै उपाधि जित्न सफल भयो ।\nउपाधिसँगै पुरुषतर्फको विजेताले ४ हजार ५ सय १० अस्ट्रेलियन डलरसँगै ट्रफी, रनिङ शिल्ड, मेडल र प्रमाणपत्र प्राप्त गरेको छ । उपविजेता म्याग्दी कालीले २ हजार ५ सय १० अस्ट्रेलियन डलरसँगै ट्रफी, मेडल र प्रमाणपत्र हात पारेको छ ।\nमहिला",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e70d57ed0b36ba71ee894b28634c5124a1cf448504379a158175caa663b86c78"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:33:42+05:45",
+          "latest_update_npt": "2026-12-28T16:33:42+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
+          "related": [
+            {
+              "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport",
+              "tier": 3,
+              "published_npt": "2026-12-28T16:33:42+05:45"
+            },
+            {
+              "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-28T16:33:42+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 17320,
+          "text_excerpt": "- Published\nAn A-Z of a single season in Scottish football is a big ask, but doing one on an entire year is only slightly less taxing than constructing a spacecraft and flying it to the moon.\nGoals, games, aggravation; quirk, characters, controversies; stories that surely can't be true but actually are. All human emotion, all of the time.\nThis is not an exhaustive summary but it's an attempt at recalling an extraordinary 12 months.\nAgainst all odds\nHeart of Midlothian's wait at the end of a bonkers European Conference night in Limassol was nerve-shredding.\nSwedish side Mjallby - 99% certain to advance before kick-off - collapsed against Atalanta. The stars aligned. Hearts got 24th place - and a place in the play-offs - on goals scored. Historic.\nA is also for attendances - Premiership crowds for 2025-26 hit an all-time high.\nAnd Askou, as in Jens Berthel. He got Motherwell purring like never before, lost one game in 20 and had people wondering, briefly, if they could get in the title shake-up. Sorely missed at Fir Park.\nBoston falls for the Tartan Army\nIn professional sport, has there even been a love affair like it? Surreal and magical, hilarious and unforgettable.\nGnarled Boston cops doing keepy-uppys in front of hundreds of Scots at the World Cup. Cranes lifting traffic cones onto city monuments. Fenway Park taken over by joyous tourists. Tartan Army charity donations to local causes. A city in thrall.\nCardiac ablation... and others\nTwo days before facing Haiti at the Worl",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-233175087c7ff4b3bee290d5deca0919fc1158750da2c722c8f08d15c23f7030"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "England call up spinner Leach for third Test",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-28T14:45:58+05:45",
+          "latest_update_npt": "2026-12-28T14:45:58+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Cricket"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
+          "related": [
+            {
+              "title": "England call up spinner Leach for third Test",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Cricket",
+              "tier": 3,
+              "published_npt": "2026-12-28T14:45:58+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 2482,
+          "text_excerpt": "- Published\nEngland have added Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.\nWith the pitch for the final Test in Cape Town expected to offer assistance to spinners, Leach has joined the uncapped Liam Patterson-White as a second left-arm option in the England squad.\nIt is the first time Leach has been in a Test squad since the tour of New Zealand in late 2024. The 35-year-old has not played a Test since the series in Pakistan in October of the same year.\nThe Somerset man has played 39 Tests, claiming 142 wickets. He famously made one not out in support of Ben Stokes during the all-rounder's match-winning innings in the 2019 Headingley Ashes Test.\nLeach's Test career looked over as recently as October, when he was overlooked for an expanded list of England central contracts.\nAt the time, selector Marcus North told the Wisden podcast that England were \"looking in a slightly different direction\".\nHowever, Leach came back into England's thinking when he was given a late call-up to the Lions for their two four-day games against South Africa A earlier this month.\nLeach played in the second of those matches, taking one wicket. When the Lions flew back to the UK last Tuesday, Leach was with them, landing on Wednesday morning.\nHe was told before Christmas that he would be required for the Cape Town Test, beginning on 3 January. A decision was taken for Leach to remain at home for Christmas a",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6988e0126ff607d4d1e639f4bd8b80ca92b601cd26898b7388186c6c45787b76"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "'Player farming' and loyalty bonuses - inside football's loan market",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-28T14:31:22+05:45",
+          "latest_update_npt": "2026-12-28T14:31:22+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Loans have become big business for clubs in the Premier League.",
+          "related": [
+            {
+              "title": "'Player farming' and loyalty bonuses - inside football's loan market",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-28T14:31:22+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 7345,
+          "text_excerpt": "- Published\nThomas Tuchel has a lot to thank the English loans system for.\nSeventeen players in England's latest squad have spent time out on loan, including Harry Kane, Anthony Gordon, Elliot Anderson and Morgan Rogers.\nThe four have commanded combined transfer fees of more than £400m.\nBut behind the success stories lie an increasingly complex loan market, where Premier League clubs must balance developing their young players with maximising their financial value.\nAston Villa have discovered with Harvey Elliott and Alejandro Garnacho that loans can go wrong. But with options and obligations to buy making loans financially enticing, they have become big business.\n'They are still developing as people'\nKane's loans at Leyton Orient, Millwall, Norwich and Leicester resulted in him scoring 16 goals in 60 appearances, while Anderson shone at Bristol Rovers.\nBut the transition from academy football to the senior game is not always straightforward.\n\"You have got to remember the lads were stars of the academy and have not faced not being first choice on the team sheet,\" one senior loans executive said.\n\"But you can't just look at minutes on whether it's a successful loan. It is the first time they may be cooking and shopping for themselves.\n\"Sometimes you ask kids to do it and expect them to take off. They are still developing as people.\"\nRogers enjoyed a successful spell at Lincoln but then struggled for game time at Bournemouth, making just one league start in the first half of 202",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-7bafa6370b044b09e9b64f3d78a94494dbd4fc709f3ddc7649a8c5a4f7be943d"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "Who am I? Plus today's other quizzes",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-28T12:23:24+05:45",
+          "latest_update_npt": "2026-12-28T12:23:24+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+          "related": [
+            {
+              "title": "Who am I? Plus today's other quizzes",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-28T12:23:24+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 482,
+          "text_excerpt": "- Published\nGuess the footballer in as few attempts as possible.\nAfter each wrong guess, you unlock a new clue. The fewer clues you need to get the right answer, the more points you score.\nOnce you're done keep scrolling to beat all three of BBC Sport's daily quizzes.\nEnjoyed that quiz? Take on Five in Five\nGive us five correct answers inside five minutes.\nWill you beat our Brainteaser?\nGuess this fiendishly difficult question. You have five lives before the answer is revealed.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-bca96c04d1ac63871920a42581639cdcf297933fc2b97520904fc9762ef68e88"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "Who has made Troy's Premier League team of the week?",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-28T05:41:04+05:45",
+          "latest_update_npt": "2026-12-28T05:41:04+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+          "related": [
+            {
+              "title": "Who has made Troy's Premier League team of the week?",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-28T05:41:04+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 4465,
+          "text_excerpt": "- Published\nAfter every round of Premier League matches this season, BBC football pundit Troy Deeney will give you his team and manager of the week.\nHere are this week's choices. Do you agree? Give us your thoughts using the comments form at the bottom of this page.\nKonstantinos Tzolakis (Hull City): Is it possible to keep saying this? How can you keep making a minimum of six saves a game? Saturday's game against Liverpool - which ended 1-1 - turned on its head for me when he made that save against Alexander Isak. Isak should have scored, but ultimately he has to save it as well.\nAxel Disasi (Crystal Palace): He obviously gets Palace's equaliser with his header in the 1-1 draw against Arsenal on Sunday, but he also made some big tackles. He seems calmer now that Thomas Frank's come in. We know he's got talent since his time at Chelsea, but he was once very rash in his approach.\nJohn Egan (Hull City): Another defender who scored, with his equaliser against Liverpool. I played against these Hull players in the Championship, and to see them still playing, still compete at the top level, you have to give them credit.\nJan Paul van Hecke (Tottenham): I'm going to give Van Hecke a bit of love as well. He's not been great at Spurs this season, but I actually thought this was his best game. Defensively he was solid, he got the job done as they beat Bournemouth 1-0. He gives you a lot playing the ball forward as well, which he obviously likes.\nNoah Sadiki (Sunderland): His was an unbel",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-5a6b973ab3f8a22bbd813ab5c0df5ffdd3ee04e36ea7572d0a0362720980b713"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-6",
+          "rank": 6,
+          "headline": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-28T05:06:56+05:45",
+          "latest_update_npt": "2026-12-28T05:06:56+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+          "related": [
+            {
+              "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+              "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-28T05:06:56+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-6.txt",
+          "text_chars": 4525,
+          "text_excerpt": "- Published\nArsenal are so synonymous with solid defences and clean sheets that their fans have sung \"1-0 to the Arsenal\" for decades.\nRight now, however, the solid backline that their supporters have come to expect has deserted the Gunners.\nThe Premier League champions may well be top of the table, but Mikel Arteta's side have conceded in each of their past nine matches in all competitions - and their leaky defence seems the only thing currently holding them back from running away with the title.\nAfter Sunday's 1-1 draw with Crystal Palace, having again squandered a lead, Arsenal are now four points ahead of Manchester City. The gap was six before this weekend's games.\nArsenal won the top flight last season conceding the fewest goals in the league (27). With no prolific goalscorer in their team, they have often relied on their solid defence.\nBut their issues at the back have increasingly seen wins turned into draws, with six of their past nine matches in all competitions ending all square. Four of those ended 1-1. In three of those, they had led 1-0.\nAnd as a team so accustomed to threatening from set-pieces in the opposition box, they are now giving up opportunities in their own. Arsenal have conceded three headed goals via set-pieces in the Premier League this season - already as many as they did across the whole of the last campaign.\nThey have also failed to keep a clean sheet in seven consecutive Premier League games for the first time since November 2024 and have conced",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f867c94e90916214036b85801cfd001127ebde6e7dc05a66c34ff79203b8433e"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-7",
+          "rank": 7,
+          "headline": "How Rashford gave Man Utd something different in number nine role",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-28T05:06:05+05:45",
+          "latest_update_npt": "2026-12-28T05:06:05+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+          "related": [
+            {
+              "title": "How Rashford gave Man Utd something different in number nine role",
+              "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-28T05:06:05+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-7.txt",
+          "text_chars": 362,
+          "text_excerpt": "How Rashford gave Man Utd something different in number nine role\nThis content is not available in your location.\nThere was an error\nDion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.\nMATCH REPORT: Premier League - Manchester United 2-0 Nottingham Forest\nAvailable to UK users only.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-1e436d690d4bbc49e289109bd579ee08ef1e57283e0f8d46ac79e8ce8a26ef22"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-8",
+          "rank": 8,
+          "headline": "South Africa v England: second men’s cricket Test, day three – live",
+          "lang": "en",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live",
+          "outlet": "The Guardian",
+          "tier": 3,
+          "published_npt": "2026-12-28T16:50:57+05:45",
+          "latest_update_npt": "2026-12-28T16:50:57+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "The Guardian"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Over-by-over updates from Centurion, 8am GMT start Email Tanya with your thoughts | Sign up for The Spin 25th over: South Africa 92-2 (Bavuma 14, Bedingham 47) Bedingham swishes four throught cover point, then Bavuma gets another nasty bouncer from Robinson that flies up to hit him on the right shoulder. If he stays in for long today it will be an attritional little number. Hello there Rajeev Ladva! “Being in Bangkok has meant I have had the best of both worlds, watching Australia and New Zealand duke it out before a light repast (I.e another 5 mince pies and three slices of leftover ham) and ",
+          "related": [],
+          "text_file": "facts/articles/spo-int-8.txt",
+          "text_chars": 18583,
+          "text_excerpt": "60th over: South Africa 239-4 (Rickleton 0, Bedingham 140) A steady maiden from Robinson enlivened by Bedingham hitting the ball into his thighs, and Cox coming round and encircling his legs eager for a sniff.\n“Australia are still good,” writes Eamoon Maloney.” They have just been broken down by a combination of application, discipline, skill and tactics that England, last year and this, just don’t have - if you had to pick who the best side in the world was on the evidence of these two series so far, Latham’s men have it.” They’ve got it up there (tap,tap), thats for sure. Tim de Lisle will have his own thoughts I’m sure, and he will guide you through to stumps. Thanks for your messages, happy Twixmas, bye!\n58th over: South Africa 239-4 (Rickleton 0, Bedingham 140) Baker continues, Bedingham, back in beast mode, drills four through the covers. Oooof, one keeps low, deftly covered by Bedingham who drops hands and knees. Sure England’s batters were delighted to see that one creep through. They are taking a slightly early drinks break.\n57th over: South Africa 234-3 (de Zorzi 9, Bedingham 135) There’s a wind ruffling the Pretoria sun umbrellas and a Barmy Army trumpet blasts Baker’s Street. Hop and skip, Baker skurries in. Bedingham goes up on his toes and dabs into short cover – the ball is airborne but lands just wide of a diving Duckett. He’s lost his concentration a little here.\n56th over: South Africa 232-3 (de Zorzi 8, Bedingham 134) A leg side delivery off Robinson’s last",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6446144a55f72119db9446e5b7308acf4956cf838d2f19ffea0d21c1534d6df9"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    }
+  ]
+}
