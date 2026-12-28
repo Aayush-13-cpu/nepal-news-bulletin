@@ -20,15 +20,15 @@ VISUALS = {"BROLL_CLIP": "clip", "IMAGE_PAN": "img", "DOCUMENT_HIGHLIGHT": "doc"
 AUDIO_CUES = ("intro_sting", "segment_sting", "bed_neutral", "bed_urgent", "bed_sports", "outro_sting")
 BEAT_KEYS = ("beat_id", "segment", "scope", "story_id", "narration_text_ne", "estimated_duration_sec", "visual_type", "asset_ref",
              "lower_third_title_ne", "lower_third_source_ne", "audio_cue")
-def devanagari(value): return isinstance(value, str) and re.search(r"[ऀ-ॿ]", value) is not None
+def worded(value): return isinstance(value, str) and re.search(r"[A-Za-zऀ-ॿ]", value) is not None   # English since 2026-12-28, Nepali before
 REPEAT_OVERLAP, REPEAT_CONTAINED, REPEAT_MIN_WORDS = 0.6, 0.9, 15   # 2026-12-01..07 bulletins: different stories reached 0.60 only on 1-sentence boilerplate beats
 # and 0.52 on templated earnings stories (Veeva / PagerDuty), whose shorter-beat containment reached 0.78 (so 0.9 catches a retelling with extra detail); shortcut: word overlap misses a retold story in other words, add entity/number matching if one slips through
 def repeated_stories(board):
     """The same story told twice in one bulletin: two non-adjacent story beats (a story's own beats sit next to each other)
-    that reuse a lower-third title or share at least REPEAT_OVERLAP of their Devanagari content words."""
+    that reuse a lower-third title or share at least REPEAT_OVERLAP of their content words."""
     beats = [(i, b) for i, b in enumerate(board) if isinstance(b, dict) and b.get("segment") not in ("open", "close")
              and b.get("visual_type") != "SEGMENT_BUMPER" and isinstance(b.get("narration_text_ne"), str)]
-    words = {i: {w for w in re.findall(r"[ऀ-ॿ]+", b["narration_text_ne"]) if len(w) > 3} for i, b in beats}
+    words = {i: {w for w in re.findall(r"[a-zऀ-ॿ]+", b["narration_text_ne"].lower()) if len(w) > 3} for i, b in beats}
     found = []
     for n, (i, a) in enumerate(beats):
         for j, b in beats[n + 1:]:
@@ -39,10 +39,12 @@ def repeated_stories(board):
                 found.append(f"repeated story in one bulletin: {a.get('beat_id')} and {b.get('beat_id')} ({a.get('lower_third_title_ne')!r} / {b.get('lower_third_title_ne')!r}, {overlap:.0%} shared words); tell it once")
     return found
 ROLES, VALUE_KINDS = ("lead", "focus", "recap"), ("why", "compare", "primary", "data", "context")
-MAX_STORIES, MAX_SPORTS, MAX_FOREIGN, MIN_VALUE_SHARE, SECONDS = 16, 4, 0.4, 0.8, (480, 900)
-VICTIMS = re.compile(r"मृत्यु भए|मृत्यु भयो|ज्यान गयो|घाइते|शव|हत्या|बलात्कार|मारिए|killed|injured|dead body")
-DISCLOSURE = "कृत्रिम बौद्धिकता (एआई) आवाज"
-def sentence_count(text): return len([s for s in re.split(r"(?<=[।?!])\s+", text.strip()) if s.strip()])
+MAX_STORIES, MAX_SPORTS, MAX_NATIONAL, MIN_VALUE_SHARE, SECONDS = 16, 4, 0.4, 0.8, (480, 900)
+VICTIMS = re.compile(r"मृत्यु भए|मृत्यु भयो|ज्यान गयो|घाइते|शव|हत्या|बलात्कार|मारिए|\bkill(?:s|ed|ing)\b|\binjur(?:e[sd]?|ing)\b|\bshootings?\b|\bwounded\b|\bdied\b|\bdead\b|\bdeaths?\b|\bbodies\b|\bmurder|\brap(?:e|ed|ist)\b", re.I)
+DISCLOSURE = "artificial intelligence (AI) voice"
+MAX_FOOTAGE, MAX_OUTLET_VISUALS = 0.40, 0.60   # share of airtime
+SENTENCE_END = re.compile(r"(?<=[।?!])\s+|(?<=[A-Za-z0-9%)\"'’”]\.)\s+|(?<=[.?!][\"”])\s+")   # one split for desk, voice, captions
+def sentence_count(text): return len([s for s in SENTENCE_END.split(text.strip()) if s.strip()])
 def programme_checks(board, stories):
     """The professional running order (SKILL.md, used once a storyboard marks roles): 4-headline open, lead story by
     news_value, caps, original value per story, recap, AI disclosure, length, no victim pictures."""
@@ -63,7 +65,7 @@ def programme_checks(board, stories):
     meta = lambda s: {"segment": by_story[s][0].get("segment"), "scope": by_story[s][0].get("scope"), **stories.get(s, {})}
     if len(by_story) > MAX_STORIES: errors.append(f"{len(by_story)} stories; at most {MAX_STORIES}")
     if sum(meta(s).get("segment") == "sports" for s in by_story) > MAX_SPORTS: errors.append(f"more than {MAX_SPORTS} sports stories")
-    if by_story and sum(meta(s).get("scope") == "international" for s in by_story) / len(by_story) > MAX_FOREIGN: errors.append(f"international stories exceed {MAX_FOREIGN:.0%}")
+    if by_story and sum(meta(s).get("scope") == "national" for s in by_story) / len(by_story) > MAX_NATIONAL: errors.append(f"Nepal stories exceed {MAX_NATIONAL:.0%}")
     valued = {s for s, bs in by_story.items() if any(b.get("value_kind") for b in bs)}
     for role in ("lead", "focus"):
         missing = {s for s, bs in by_story.items() if any(b.get("role") == role for b in bs)} - valued
@@ -118,8 +120,8 @@ def verify_daily(root, full):
             else: beat_ids.append(beat["beat_id"])
             if beat["segment"] not in segments: errors.append(f"{label} unknown segment {beat['segment']!r}")
             if beat["scope"] not in ("national", "international") and not (beat["scope"] is None and visual == "SEGMENT_BUMPER"): errors.append(f"{label} invalid scope {beat['scope']!r}")
-            if not devanagari(beat["narration_text_ne"]): errors.append(f"{label} narration_text_ne lacks Devanagari text")
-            if not devanagari(beat["lower_third_title_ne"]): errors.append(f"{label} lower_third_title_ne lacks Devanagari text")
+            if not worded(beat["narration_text_ne"]): errors.append(f"{label} narration_text_ne has no text")
+            if not worded(beat["lower_third_title_ne"]): errors.append(f"{label} lower_third_title_ne has no text")
             if not isinstance(beat["lower_third_source_ne"], str): errors.append(f"{label} lower_third_source_ne must be a string")
             if beat["audio_cue"] not in AUDIO_CUES: errors.append(f"{label} audio_cue must be one of {', '.join(AUDIO_CUES)}")
             if type(beat["estimated_duration_sec"]) not in (int, float) or beat["estimated_duration_sec"] <= 0: errors.append(f"{label} estimated_duration_sec must be a positive number")
@@ -136,8 +138,8 @@ def verify_daily(root, full):
             total = sum(b.get("estimated_duration_sec", 0) for b in board if isinstance(b, dict) and type(b.get("estimated_duration_sec")) in (int, float))
             footage = sum(b.get("estimated_duration_sec", 0) for b in board if isinstance(b, dict) and b.get("visual_type") == "BROLL_CLIP")
             outlet_visuals = sum(b.get("estimated_duration_sec", 0) for b in board if isinstance(b, dict) and b.get("visual_type") in ("BROLL_CLIP", "IMAGE_PAN"))
-            if total and footage / total > .25: errors.append("third-party footage exceeds 25% of estimated duration")
-            if total and outlet_visuals / total > .50: errors.append("footage plus outlet photos exceeds 50% of estimated duration")
+            if total and footage / total > MAX_FOOTAGE: errors.append(f"third-party footage exceeds {MAX_FOOTAGE:.0%} of estimated duration")
+            if total and outlet_visuals / total > MAX_OUTLET_VISUALS: errors.append(f"footage plus outlet photos exceeds {MAX_OUTLET_VISUALS:.0%} of estimated duration")
         if isinstance(board, list): errors += repeated_stories(board)
         if isinstance(board, list) and any(isinstance(b, dict) and "role" in b for b in board):   # the professional format; older boards keep the old contract
             facts = root / "facts/breaking_24h_segmented.json"
@@ -149,12 +151,12 @@ def verify_daily(root, full):
         except OSError as exc:
             errors.append(f"cannot read narration script: {exc}"); script = None
         if script is not None:
-            if not devanagari(script): errors.append("narration_script_ne.txt lacks Devanagari text")
+            if not worded(script): errors.append("narration_script_ne.txt has no text")
             if re.search(r"https?://|www\.", script): errors.append("narration_script_ne.txt contains a URL")
             markers = re.findall(r"\[(BEAT_\d{2,})\]", script)
             if sorted(markers) != sorted(beat_ids): errors.append(f"narration [BEAT_xx] markers do not match storyboard beat_ids ({len(markers)} vs {len(beat_ids)})")
         try:
-            if not devanagari((root / "DAILY_BRIEF_NE.md").read_text(encoding="utf-8")): errors.append("DAILY_BRIEF_NE.md lacks Devanagari text")
+            if not worded((root / "DAILY_BRIEF_NE.md").read_text(encoding="utf-8")): errors.append("DAILY_BRIEF_NE.md has no text")
         except OSError as exc: errors.append(f"cannot read DAILY_BRIEF_NE.md: {exc}")
     if errors:
         print(f"FAIL: daily dossier check found {len(errors)} issue(s):"); print(*[f"- {e}" for e in errors], sep="\n"); return 1

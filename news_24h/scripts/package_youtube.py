@@ -13,15 +13,17 @@ import json
 import re
 import sys
 import wave
+from datetime import date
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageOps
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import render_bulletin as rb   # noqa: E402
+from desk_open import edition   # noqa: E402
 
-CHANNEL = "खुल्ला मञ्च"
-DISCLOSURE = "यो बुलेटिनमा कृत्रिम बौद्धिकता (एआई) आवाज प्रयोग गरिएको छ।"
+CHANNEL = "Khulla Manch"
+DISCLOSURE = "This bulletin is read by an artificial intelligence (AI) voice."
 TITLE_MAX, MIN_CHAPTER = 100, 10        # YouTube's title limit; a chapter must last at least 10 s
 
 
@@ -36,9 +38,9 @@ def chapters(board, starts, labels):
     marks, last = [], None
     for beat, t in zip(board, starts):
         if beat["segment"] == "open":
-            key, title = "open", "मुख्य समाचार"
+            key, title = "open", "Headlines"
         elif beat.get("role") == "recap":
-            key, title = "recap", "समाचार सारांश"
+            key, title = "recap", "Recap"
         elif beat["segment"] == "close":
             continue
         elif beat["visual_type"] == "SEGMENT_BUMPER" or not by_story:
@@ -112,14 +114,10 @@ def package(dossier):
     facts = dossier / "facts/breaking_24h_segmented.json"
     data = json.loads(facts.read_text(encoding="utf-8")) if facts.is_file() else {"buckets": []}
     stories = {s["story_id"]: s for b in data["buckets"] for s in b["stories"]}
-    labels = {k: v["label_ne"] for k, v in json.loads(rb.SCHEMA.read_text(encoding="utf-8"))["segments"].items()}
+    labels = {k: v["label_en"] for k, v in json.loads(rb.SCHEMA.read_text(encoding="utf-8"))["segments"].items()}
     day = re.search(r"\d{4}-\d{2}-\d{2}", dossier.name).group(0)
-    try:
-        from desk_open import bs_date
-        from desk_open import edition
-        day_ne = bs_date(day) + (f" ({edition(dossier.name)[0]})" if edition(dossier.name)[0] else "")
-    except Exception:                                  # nepali_datetime missing: the AD date, in Devanagari digits
-        day_ne = day.translate(rb.DEVANAGARI_DIGITS)
+    name = edition(dossier.name)[0]
+    day_ne = f"{date.fromisoformat(day):%d %b %Y}" + (f" ({name})" if name else "")
     out = dossier / "production"
     lead = lead_beat(board)
 
@@ -131,20 +129,20 @@ def package(dossier):
     starts, exact = timings(dossier, board)
     marks = chapters(board, starts, labels)
     recap = next((b for b in board if b.get("role") == "recap"), None)
-    summary = re.split(r"(?<=[।?!])\s+", recap["narration_text_ne"].strip())[1:] if recap else []
+    summary = rb.SENTENCE.split(recap["narration_text_ne"].strip())[1:] if recap else []
     if not summary:
         summary = list(dict.fromkeys(b["lower_third_title_ne"] for b in board if b.get("story_id")))[:3]
-    lines = [f"{CHANNEL} — {rb.TAGLINE_NE.format(rb.window(dossier))}, {day_ne}।", "", *summary, "", "अध्यायहरू:",
+    lines = [f"{CHANNEL} — {rb.TAGLINE.format(rb.window(dossier))}, {day_ne}.", "", *summary, "", "Chapters:",
              *[f"{stamp(t)} {name}" for t, name in marks]]
     if not exact:
         lines.append("(chapter times estimated: narration audio not found; regenerate after the render)")
-    lines += ["", "स्रोतहरू:"]
+    lines += ["", "Sources:"]
     for sid in dict.fromkeys(b["story_id"] for b in board if b.get("story_id")):
         if sid in stories:
             s, beat = stories[sid], next(b for b in board if b.get("story_id") == sid)
             lines.append(f"• {beat['lower_third_title_ne']} — {', '.join(s.get('corroborating_outlets') or [s['outlet']])}: {s['url']}")
-    lines += ["", DISCLOSURE, "समाचार सम्बन्धित सञ्चारमाध्यमका रिपोर्टमा आधारित छन्; तस्बिर र भिडियो स्क्रिनमा उल्लेख गरिएका स्रोतका हुन्।",
-              "कुनै त्रुटि देखिए कमेन्टमा जानकारी दिनुहोस्; सच्याइ अर्को बुलेटिनमा सार्वजनिक गरिनेछ।"]
+    lines += ["", DISCLOSURE, "Stories are based on reports by the outlets listed; photos and videos belong to the sources credited on screen.",
+              "Spotted a mistake? Tell us in the comments; corrections are published in the next bulletin."]
     (out / "youtube_description.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     thumbnail(dossier, lead, day_ne, out / "thumbnail.png")

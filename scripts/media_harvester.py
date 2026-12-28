@@ -253,6 +253,18 @@ def clip(dossier, job):
         return row["clip_id"]
 
 
+def listing(url, limit=30):
+    """Newest videos of a social account, metadata only: [{url, title, timestamp}]."""
+    tool = shutil.which("yt-dlp", path=f"{ROOT / '.venv/bin'}:{os.environ.get('PATH', '')}")
+    if not tool:
+        raise ValueError("yt-dlp not installed")
+    run = subprocess.run([tool, "--flat-playlist", "-I", f"1:{limit}", "--dump-json", url], capture_output=True, text=True, timeout=90)
+    rows = [json.loads(line) for line in run.stdout.splitlines() if line.startswith("{")]
+    if not rows:
+        raise ValueError(f"yt-dlp listing failed: {run.stderr.strip()[-300:]}")
+    return [{"url": r.get("webpage_url") or r["url"], "title": r.get("title") or "", "timestamp": r.get("timestamp")} for r in rows]
+
+
 def subs(dossier, job):
     """Fetch auto subtitles only; these are derived matching evidence, never clip assets."""
     tool = shutil.which("yt-dlp", path=f"{ROOT / '.venv/bin'}:{os.environ.get('PATH', '')}")

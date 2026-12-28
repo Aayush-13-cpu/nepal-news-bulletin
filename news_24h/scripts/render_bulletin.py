@@ -31,7 +31,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H, FPS, SR = 1920, 1080, 25, 48000
-TICKER_LABEL, AI_NOTICE, AI_NOTICE_SECS = "मुख्य समाचार", "एआई आवाज", 10.0
+TICKER_LABEL, AI_NOTICE, AI_NOTICE_SECS = "TOP STORIES", "AI voice", 10.0
 TARGET_LUFS, TRUE_PEAK_DBTP = -14, -1
 SUPER = 2                            # camera moves are cropped at 2x and scaled down: half-pixel steps, no stutter
 WIPE_IN, WIPE_OUT, XFADE = 0.45, 0.35, 0.4
@@ -39,7 +39,7 @@ FONT_DIRS = [Path(p) for p in os.environ.get("NEWS_FONT_DIR", "").split(":") if 
             [Path("/usr/share/fonts/truetype/noto"), Path("/usr/share/fonts/opentype/noto")]
 SCHEMA = Path(__file__).resolve().parent.parent / "sources/segments_schema.json"
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
-from verify_dossier import VICTIMS  # noqa: E402
+from verify_dossier import SENTENCE_END, VICTIMS  # noqa: E402
 BGM = sorted((Path(__file__).resolve().parents[2] / "bgm").glob("*.mp3"))   # the channel's news music; none -> synthesized beds
 # The track is a whole news package at 150 BPM; these are its bar lines in seconds (measured 2026-12-12).
 # shortcut: they fit this recording only; another file (other length) falls back to the synthesized beds until re-measured
@@ -48,15 +48,14 @@ BGM_BEDS = {"bed_neutral": ((25.65, 38.45), (64.05, 76.85)), "bed_urgent": ((12.
 # music RMS (under speech, in the clear): ~19 dB under the voice and steady, so it neither masks words nor pumps in pauses
 BED_LEVEL, THEME_LEVEL, GRAVE = (0.022, 0.05), (0.03, 0.16), 0.5
 BRAND = ("KHULLA", "MANCH")
-TAGLINE_NE = "विगत {} घण्टाका प्रमुख समाचार"   # १२ for the -am/-pm editions, २४ otherwise (window())
+TAGLINE = "The last {} hours in world news"   # 12 for the -am/-pm editions, 24 otherwise (window())
 
 
 def window(dossier):
-    return "१२" if re.search(r"-(am|pm)$", dossier.name) else "२४"
+    return "12" if re.search(r"-(am|pm)$", dossier.name) else "24"
 # Khulla Manch theme, sampled from the channel logo: deep teal -> teal field, gold accents, cream text (names kept from the old palette)
 NAVY, BLUE, YELLOW, WHITE = (0, 50, 55), (1, 70, 74), (248, 173, 2), (252, 243, 223)
 LOGO = Path(__file__).resolve().parent.parent / "sources/brand/khulla_manch_logo.png"   # shipped to Kaggle with news_24h/sources
-DEVANAGARI_DIGITS = str.maketrans("0123456789", "०१२३४५६७८९")
 STINGS = ("intro_sting", "segment_sting", "outro_sting")
 BEDS = {   # bpm, chords (MIDI), kick on 1 and 3
     "bed_neutral": (100, [(50, 57, 62, 65), (46, 53, 58, 62), (53, 57, 60, 65), (48, 55, 60, 64)], False),
@@ -64,14 +63,14 @@ BEDS = {   # bpm, chords (MIDI), kick on 1 and 3
     "bed_sports": (126, [(50, 57, 62, 66), (55, 59, 62, 67), (47, 54, 59, 62), (45, 52, 57, 61)], True),
 }
 HOLD = f"loop=loop=-1:size=1,setpts=N/({FPS}*TB)"   # decode a still once and repeat it (-loop 1 re-reads the file every frame)
-SENTENCE = re.compile(r"(?<=[।?!])\s+")        # same split as voice_open.chunks, so its timings line up
+SENTENCE = SENTENCE_END        # same split as voice_open, so its timings line up
 
 
-def font(size, bold=False, latin=False):
-    name = f"NotoSans{'' if latin else 'Devanagari'}-{'Bold' if bold else 'Regular'}.ttf"
+def font(size, bold=False):
+    name = f"NotoSans-{'Bold' if bold else 'Regular'}.ttf"
     for folder in FONT_DIRS:
         if (folder / name).is_file():
-            return ImageFont.truetype(str(folder / name), size, layout_engine=ImageFont.Layout.RAQM)  # RAQM shapes Devanagari conjuncts
+            return ImageFont.truetype(str(folder / name), size, layout_engine=ImageFont.Layout.RAQM)
     raise SystemExit(f"font {name} not found in {FONT_DIRS}; install fonts-noto-core or pass --font-dir")
 
 
@@ -89,7 +88,7 @@ def wrap(text, fnt, width, max_lines):
         lines.append(line)
     if len(lines) > max_lines:
         lines = lines[:max_lines]
-        lines[-1] = lines[-1].rstrip("।,") + " …"
+        lines[-1] = lines[-1].rstrip(".।,") + " …"
     return lines
 
 
@@ -101,7 +100,7 @@ def gradient(size, top, bottom):
 
 def wordmark(size):
     """Channel bug, as in the logo: cream KHULLA MANCH on deep teal over a gold rule."""
-    f = font(size, True, latin=True)
+    f = font(size, True)
     text, pad, h = " ".join(BRAND), size // 3, int(size * 1.5)
     rule = max(2, size // 9)
     w = int(f.getlength(text)) + 2 * pad
@@ -229,8 +228,8 @@ def headline_banner(text, path):
         lines = wrap(text, f, W - 320, 3)
         bottom = H - 70
         top = bottom - 40 - 80 * len(lines)
-        d.rectangle([60, top - 64, 60 + int(tag.getlength("मुख्य समाचार")) + 50, top], fill=YELLOW)
-        d.text((85, top - 32), "मुख्य समाचार", font=tag, fill=NAVY, anchor="lm")
+        d.rectangle([60, top - 64, 60 + int(tag.getlength(TICKER_LABEL)) + 50, top], fill=YELLOW)
+        d.text((85, top - 32), TICKER_LABEL, font=tag, fill=NAVY, anchor="lm")
         d.rectangle([60, top, W - 60, bottom], fill=(*NAVY, 235))
         for i, line in enumerate(lines):
             draw_rich(d, (100, top + 22 + i * 80), line, f, WHITE)
@@ -267,7 +266,7 @@ def subtitle_card(text, path):
 
 
 def corner_tag(text, y, path):
-    """Small right-aligned tag under the channel chrome: media credit (तस्बिर/भिडियो: outlet) or the AI-voice notice."""
+    """Small right-aligned tag under the channel chrome: media credit (Photo/Video: outlet) or the AI-voice notice."""
     def paint(d):
         f = font(28)
         tw = int(f.getlength(text))
@@ -367,7 +366,7 @@ def sentence_bounds(audio, parts, sidecar=None):
 
 
 def tokens(text):
-    return {w.strip("।,:;\"'‘’“”()–-") for w in text.split() if len(w) > 2}
+    return {w.lower().strip(".।,:;\"'‘’“”()–-") for w in text.split() if len(w) > 3}
 
 
 def plan(board, voice_len):
@@ -427,7 +426,10 @@ def render_segment(shots, items, p, chrome_png, ticker, panel, n, out):
         length = c1 - c0 + (XFADE if k + 1 < len(shots) else 0)
         if isinstance(src, tuple):   # B-roll clip
             inputs += ["-stream_loop", "-1", "-i", str(src[1])]
-            vf = f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,format=yuv420p"
+            # the whole frame over its own blurred copy: phone video is portrait and a 16:9 crop would cut heads off
+            vf = (f"split[a{k}][b{k}];[a{k}]scale={W // 8}:{H // 8}:force_original_aspect_ratio=increase,crop={W // 8}:{H // 8},gblur=6,"
+                  f"scale={W}:{H},eq=brightness=-0.12[a{k}s];[b{k}]scale={W}:{H}:force_original_aspect_ratio=decrease[b{k}s];"
+                  f"[a{k}s][b{k}s]overlay=(W-w)/2:(H-h)/2,fps={FPS},setsar=1,format=yuv420p")
         else:
             inputs += ["-i", str(src)]
             span, off = (p["run"], p["run_offset"]) if len(shots) == 1 else (length, 0)
@@ -771,10 +773,10 @@ def render(dossier):
     missing = [b["beat_id"] for b in board if not (audio_dir / f"{b['beat_id']}.wav").is_file()]
     if missing:
         raise SystemExit(f"narration audio missing for {len(missing)} beat(s): {', '.join(missing[:8])}; run voice_open.py first")
-    labels = {k: v["label_ne"] for k, v in json.loads(SCHEMA.read_text(encoding="utf-8"))["segments"].items()}
+    labels = {k: v["label_en"] for k, v in json.loads(SCHEMA.read_text(encoding="utf-8"))["segments"].items()}
     match = re.search(r"\d{4}-\d{2}-\d{2}", dossier.name)
     day = match.group(0) if match else date.today().isoformat()
-    today_ne = day.translate(DEVANAGARI_DIGITS)
+    today_ne = f"{date.fromisoformat(day):%d %b %Y}"
     files = assets(dossier)
     out = dossier / f"production/khullamunch_daily_{dossier.name.removeprefix('daily-') if match else day}.mp4"   # -am/-pm editions stay apart
     voices = [wav_float(audio_dir / f"{b['beat_id']}.wav") for b in board]
@@ -809,17 +811,17 @@ def render(dossier):
                 show_ticker = False
                 first_end = cuts[1] - 0.1 if len(parts) > 1 else secs
                 if beat["segment"] == "open":
-                    items.append((png("mark"), title_card("", TAGLINE_NE.format(window(dossier)), png("mark"), mark=True), 0.95, first_end, "up"))
+                    items.append((png("mark"), title_card("", TAGLINE.format(window(dossier)), png("mark"), mark=True), 0.95, first_end, "up"))
                     items.append((png("ai"), corner_tag(AI_NOTICE, 40, png("ai")), 0.5, min(secs, AI_NOTICE_SECS), None))
                 else:
-                    items.append((png("mark"), title_card(beat.get("lower_third_title_ne") or "मुख्य समाचार", today_ne, png("mark")), 0.15, first_end, "up"))
+                    items.append((png("mark"), title_card(beat.get("lower_third_title_ne") or "Main stories", today_ne, png("mark")), 0.15, first_end, "up"))
                 for k, text in enumerate(parts[1:], 1):       # each headline over its own story's picture
                     words = tokens(text)
                     best = max(((len(words & tokens(b["narration_text_ne"])), pic) for b, pic in story_beats if pic and b is not beat),
                                key=lambda s: s[0], default=(0, None))
                     if best[0] < max(3, 0.35 * len(words)):   # shared filler words are not a match
                         best = (0, None)
-                    headline = re.sub(r"^(.*?मुख्य समाचार\s*[:：]\s*|र,\s*)", "", text)
+                    headline = text
                     if best[1]:
                         shots.append((cuts[k], best[1]))
                         items.append((png(f"h{k}"), headline_banner(headline, png(f"h{k}")), cuts[k] + 0.25, cuts[k + 1] - 0.1 if k + 1 < len(parts) else secs, "left"))
@@ -829,7 +831,7 @@ def render(dossier):
                         items.append((png(f"h{k}"), sentence_card(headline, png(f"h{k}")), cuts[k], cuts[k + 1] if k + 1 < len(parts) else secs, "up"))
             elif beat["segment"] == "close":
                 show_ticker = False
-                items.append((png("mark"), title_card("", TAGLINE_NE.format(window(dossier)), png("mark"), mark=True), 0.3, secs, "up"))
+                items.append((png("mark"), title_card("", TAGLINE.format(window(dossier)), png("mark"), mark=True), 0.3, secs, "up"))
             elif kind == "SEGMENT_BUMPER":
                 show_ticker = False
                 items.append((png("t"), title_card(label or beat.get("lower_third_title_ne", ""), today_ne, png("t")), 0.15, secs, "up"))
@@ -849,9 +851,9 @@ def render(dossier):
                 chrome(label, today_ne, chrome_png)
                 prev_title = board[n - 1].get("lower_third_title_ne") if n else None
                 fresh = p["wipe_in"] or prev_title != beat.get("lower_third_title_ne")
-                outlet = re.sub(r"^स्रोत:\s*", "", beat.get("lower_third_source_ne", "")).strip()
+                outlet = beat.get("asset_credit") or beat.get("lower_third_source_ne", "").removeprefix("Source:").strip()
                 if outlet and kind in ("IMAGE_PAN", "BROLL_CLIP"):   # third-party media is always credited on screen
-                    credit = f"{'भिडियो' if isinstance(still, tuple) else 'तस्बिर'}: {outlet}"
+                    credit = f"{'Video' if isinstance(still, tuple) else 'Photo'}: {outlet}"
                     items.append((png("cr"), corner_tag(credit, 110, png("cr")), 0.0, secs, None))
                 if beat.get("lower_third_title_ne"):
                     items.append((png("l3"), lower_third(beat["lower_third_title_ne"], beat.get("lower_third_source_ne", ""), png("l3")),

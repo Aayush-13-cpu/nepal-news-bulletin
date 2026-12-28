@@ -263,8 +263,8 @@ class ClipMatching(unittest.TestCase):
         from datetime import datetime
         when = datetime.fromisoformat(self.story["published_npt"])
         meta = {"url": "https://youtube.test/v", "title": "Pokhara bus crash Seti bridge three killed", "summary": "Pokhara Seti bridge bus crash",
-                "outlet": "TV", "published": when}
-        story = {**self.story, "headline": "Pokhara bus crash near Seti bridge kills three", "_videos": []}
+                "outlet": "TV", "published": when, "lang": "ne"}
+        story = {**self.story, "headline": "Pokhara bus crash near Seti bridge blocks road", "_videos": []}
         with tempfile.TemporaryDirectory() as tmp:
             vtt = Path(tmp) / "v.vtt"
             vtt.write_text("WEBVTT\n\n00:00:20.000 --> 00:00:22.000\nthe Seti bridge in Pokhara\n")
@@ -287,35 +287,48 @@ class ClipMatching(unittest.TestCase):
             self.assertFalse(clip.called)
             self.assertEqual(rows[0]["decision"], "rejected:transcript")
 
+    def test_social_videos_match_on_rare_names_and_casualty_stories_get_none(self):
+        stories = [{"story_id": "cuba", "headline": "Trump says US struck Cuba", "text_excerpt": "The base near Havana was hit, said President Trump. Officials in Cuba and Havana objected."},
+                   {"story_id": "hasina", "headline": "Hasina turned back", "text_excerpt": "Former leader Sheikh Hasina was stopped as Bangladesh closed the crossing near Petrapole."}]
+        video = lambda title: {"title": title, "summary": "", "url": title}
+        filler = [video(f"Trump speaks about topic number {i}") for i in range(200)]
+        rows = n.match_videos(stories, [video("Smoke over Havana as Cuba condemns Trump"), video("Sheikh Hasina at the Bangladesh border"), *filler])
+        self.assertEqual({k: len(r) for k, r in rows.items()}, {"cuba": 1, "hasina": 1})    # "Trump" alone proves nothing
+        self.assertEqual(n.SOCIAL_VIDEO.findall('<a href="https://twitter.com/AP/status/12?ref">x</a> https://x.com/AP'), ["https://twitter.com/AP/status/12"])
+        bucket = {"stories": [{**self.story, "headline": "Bus crash kills three", "_videos": ["https://x.com/AP/status/1"]}], "broll_clips": [], "_seconds": 0}
+        with mock.patch.object(n.mh, "clip") as clip, mock.patch.object(n, "log"):
+            self.assertEqual(n.harvest_clip(Path("."), bucket, [], "20261130"), [])
+        self.assertFalse(clip.called)
+
 class Programme(unittest.TestCase):
     """The professional running order (verify_dossier.programme_checks) and the news_value score behind the lead."""
-    OPEN = "नमस्कार, खुल्ला मञ्चमा स्वागत छ, आज मंसिर २३ गते। एक। दुई। तीन। चार।"
+    OPEN = "Hello and welcome to Khulla Manch. One. Two. Three. Four."
 
     def board(self):
-        beat = lambda i, sid, **kw: {"beat_id": f"BEAT_{i:02d}", "segment": "political", "scope": "national", "story_id": sid,
-                                     "narration_text_ne": "समाचार।", "estimated_duration_sec": 60, "visual_type": "DATA_CARD",
-                                     "lower_third_title_ne": f"शीर्षक {sid}", **kw}
+        beat = lambda i, sid, **kw: {"beat_id": f"BEAT_{i:02d}", "segment": "political", "scope": "international", "story_id": sid,
+                                     "narration_text_ne": "News.", "estimated_duration_sec": 60, "visual_type": "DATA_CARD",
+                                     "lower_third_title_ne": f"Title {sid}", **kw}
         return [beat(1, None, segment="open", scope=None, visual_type="SEGMENT_BUMPER", narration_text_ne=self.OPEN),
                 beat(2, "a", role="lead", value_kind="why"), beat(3, "a", role="lead"),
                 *[beat(4 + k, f"s{k}", value_kind="context") for k in range(6)],
                 beat(10, None, segment="close", scope=None, role="recap", visual_type="SEGMENT_BUMPER"),
                 beat(11, None, segment="close", scope=None, visual_type="SEGMENT_BUMPER",
-                     narration_text_ne="धन्यवाद। यो बुलेटिनमा कृत्रिम बौद्धिकता (एआई) आवाज प्रयोग गरिएको छ।")]
+                     narration_text_ne="Thank you. This bulletin is read by an artificial intelligence (AI) voice.")]
 
     def test_good_programme_passes(self):
-        stories = {"a": {"news_value": 9, "segment": "political", "scope": "national"}, **{f"s{k}": {"news_value": 3} for k in range(6)}}
+        stories = {"a": {"news_value": 9, "segment": "political", "scope": "international"}, **{f"s{k}": {"news_value": 3} for k in range(6)}}
         self.assertEqual(v.programme_checks(self.board(), stories), [])
 
     def test_each_rule_fails_on_its_own(self):
         cases = {
             "lead story a has news_value": lambda b, st: st["s0"].update(news_value=20),
-            "4 headline": lambda b, st: b[0].update(narration_text_ne="नमस्कार। एक।"),
+            "4 headline": lambda b, st: b[0].update(narration_text_ne="Hello. One."),
             "recap": lambda b, st: b[-2].pop("role"),
-            "AI-voice disclosure": lambda b, st: b[-1].update(narration_text_ne="धन्यवाद।"),
+            "AI-voice disclosure": lambda b, st: b[-1].update(narration_text_ne="Thank you."),
             "value_kind line": lambda b, st: [x.pop("value_kind", None) for x in b[3:6]],
-            "international stories": lambda b, st: [x.update(scope="international") for x in b[3:9]],
+            "Nepal stories": lambda b, st: [x.update(scope="national") for x in b[3:9]],
             "estimated length": lambda b, st: [x.update(estimated_duration_sec=200) for x in b[1:9]],
-            "use DATA_CARD": lambda b, st: b[3].update(narration_text_ne="दुर्घटनामा तीन जना घाइते भए।", visual_type="IMAGE_PAN"),
+            "use DATA_CARD": lambda b, st: b[3].update(narration_text_ne="Three people were injured in the crash.", visual_type="IMAGE_PAN"),
         }
         for message, breaks in cases.items():
             board, stories = self.board(), {"a": {"news_value": 9}, **{f"s{k}": {"news_value": 3} for k in range(6)}}
@@ -323,18 +336,15 @@ class Programme(unittest.TestCase):
             errors = v.programme_checks(board, stories)
             self.assertTrue(any(message in e for e in errors), (message, errors))
 
-    def test_news_value_puts_home_news_above_foreign_sport(self):
+    def test_news_value_ranks_coverage_and_written_stories_first(self):
         from datetime import datetime
         now = datetime.fromisoformat("2026-12-01T12:00:00+05:45")
         story = {"headline": "x", "velocity_score": 3, "single_source_tier3": False, "published_npt": "2026-12-01T10:00:00+05:45",
                  "text_file": "facts/articles/x.txt"}
-        home = n.news_value(story, "political", "national", ["नेपाल"], now)
-        foreign_sport = n.news_value(story, "sports", "international", ["नेपाल"], now)
-        nepal_angle = n.news_value({**story, "headline": "नेपाल टोली"}, "sports", "international", ["नेपाल"], now)
-        self.assertEqual((home, foreign_sport, nepal_angle), (6, 2, 3))
-        thin = n.news_value({**story, "text_file": None}, "political", "national", ["नेपाल"], now)
-        teaser = n.news_value({**story, "headline": "Can they do it again?"}, "political", "national", ["नेपाल"], now)
-        self.assertEqual((thin, teaser), (4, 4))   # headline-only and question headlines rank below a written story
+        self.assertEqual(n.news_value(story, now), 4)
+        self.assertEqual(n.news_value({**story, "velocity_score": 6}, now), 7)
+        self.assertEqual(n.news_value({**story, "text_file": None}, now), 2)                     # headline only
+        self.assertEqual(n.news_value({**story, "headline": "Can they do it again?"}, now), 2)   # teaser
 
     def test_classifier_backlog_cases(self):
         rules = n.compile_schema(json.loads(n.SCHEMA_PATH.read_text(encoding="utf-8")))

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Last-24h Nepali news scraper and asset harvester (Phase 1).
+"""Last-24h international and Nepal news scraper and asset harvester (Phase 1).
 
 news_24h.py <output_dossier_dir> [--hours 24] [--max-clips 8]
 
@@ -24,6 +24,7 @@ import calendar
 import html as htmllib
 import io
 import json
+import math
 import re
 import tempfile
 import time
@@ -38,6 +39,7 @@ import trafilatura
 from rapidfuzz import fuzz, process
 
 from audit_logger import log
+from verify_dossier import VICTIMS
 import fetch_engine
 import media_harvester as mh
 import source_harvester as sh
@@ -52,11 +54,16 @@ REPEAT_DAYS = 3                  # a story covered in any of the previous N dail
 MIN_TEXT_CHARS = 300
 IMG_TARGET_W, IMG_FLOOR_W = 600, 400
 CLIP_START, CLIP_END = "5", "35"   # fallback window when no subtitle cue names the story
-CLIP_STORIES_PER_BUCKET = 2   # clip attempts per bucket: its top stories
+CLIP_STORIES_PER_BUCKET = 8   # clip attempts per bucket: its top stories
+CLIPS_PER_STORY = 2           # one per story beat
+SOCIAL_START, SOCIAL_END = "1", "26"   # short social videos start on the action
+MIN_NAMES, MIN_NAME_WEIGHT = 2, 9.0    # names a video must share with its story, and how rare they must be today (sum of idf)
 COMMON_TITLES = 4             # a token in this many of the run's headlines is an ordinary word, not a name
 PDF_CATEGORY = "cat_3_money_corruption_and_corporate"   # registry category that approves nrb.org.np; *.gov.np is approved everywhere
 PUNCT = re.compile(r"[\"'‘’“”!?,.:;()\[\]{}|।॥–—\-/]+")
 YOUTUBE_ID = re.compile(r"(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=|shorts/)|youtu\.be/)([\w-]{11})")
+SOCIAL_VIDEO = re.compile(r"https?://(?:www\.)?(?:(?:twitter|x)\.com/\w+/status/\d+|tiktok\.com/@[\w.]+/video/\d+|instagram\.com/reel/[\w-]+"
+                          r"|facebook\.com/(?:reel/\d+|watch/?\?v=\d+|[\w.]+/videos/\d+)|bsky\.app/profile/[\w.:-]+/post/\w+)")
 PDF_HREF = re.compile(r"""href=["']([^"'#?]+\.pdf)(?:[?#][^"']*)?["']""", re.I)
 # Page titles that are never a reportable story (quote pages, AP photo slugs, live score centres, horoscopes); each one cost a bucket slot the desk had to write off
 # Anchored to the exact page-title shapes seen, so stories *about* stock prices, score centres or horoscopes still pass.
@@ -111,7 +118,17 @@ def bluesky_entries(body, actor):
     return entries
 
 
+def tiktok_entries(rows):
+    """yt-dlp account listing -> feedparser-shaped entries; the caption is the title."""
+    return [{"title": r["title"], "link": r["url"], "published_parsed": time.gmtime(r["timestamp"])} for r in rows if r["timestamp"]]
+
+
 def poll(feed, templates, dossier):
+    if feed["kind"] == "tiktok":
+        try:
+            return feed, tiktok_entries(mh.listing(feed["url"])), None
+        except Exception as exc:
+            return feed, [], f"{type(exc).__name__}: {exc}"
     if feed["kind"] == "bluesky":  # documented public AppView endpoint; search needs a login, author feeds do not
         url = f"https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor={feed['actor']}&limit=50&filter=posts_no_replies"
     else:
@@ -181,6 +198,32 @@ def common_tokens(titles):
     """Tokens in COMMON_TITLES or more of the run's headlines: ordinary words, not names."""
     counts = Counter(t for title in titles for t in named_tokens(title))
     return frozenset(t for t, n in counts.items() if n >= COMMON_TITLES)
+
+
+def proper_names(text):
+    """Words the running text always capitalises, also inside a sentence: names, not ordinary words."""
+    inside = set(re.findall(r"(?<=[a-z,;] )[A-Z][A-Za-z'’]{2,}", text))
+    lower = set(re.findall(r"\b[a-z]{3,}\b", text))
+    return {re.sub(r"['’]s?$", "", w).lower() for w in inside if w.lower() not in lower}
+
+
+def match_videos(stories, videos):
+    """-> {story_id: [(weight, video, shared names)]}, best first; each video goes only to the story it fits best."""
+    texts = {s["story_id"]: f"{s['headline']} {s['headline']}. {s.get('text_excerpt', '')}" for s in stories}
+    names = {sid: proper_names(t) for sid, t in texts.items()}
+    words = [set(normalize(f"{v['title']} {v['summary']}").split()) for v in videos]
+    seen = Counter(w for ws in words for w in ws)
+    out = {sid: [] for sid in texts}
+    for video, ws in zip(videos, words):
+        def fit(sid):
+            shared = names[sid] & ws
+            return sum(math.log((len(videos) + 1) / seen[w]) for w in shared), sorted(shared)
+        sid = max(names, key=lambda s: fit(s)[0], default=None)
+        if sid is not None:
+            weight, shared = fit(sid)
+            if len(shared) >= MIN_NAMES and weight >= MIN_NAME_WEIGHT:
+                out[sid].append((round(weight, 1), video, shared))
+    return {sid: sorted(rows, key=lambda r: -r[0]) for sid, rows in out.items()}
 
 
 def transcript_text(paths):
@@ -278,14 +321,11 @@ def primary(members):
     return min(members, key=lambda i: (i["kind"] == "google_news", i["tier"], -i["published"].timestamp()))
 
 
-def news_value(story, segment, scope, markers, now):
-    """Running-order score: coverage and official sources (velocity), Nepal relevance, freshness; foreign sport and
-    single-source wire copy rank lower. The desk leads with the highest score whatever its segment."""
-    text = f"{story['headline']} {story.get('summary', '')} {story.get('text_excerpt', '')}".lower()
-    nepal = 2 if scope == "national" else 1 if any(m in text for m in markers) else 0
+def news_value(story, now):
+    """Running-order score for an international audience: coverage and official sources (velocity) and freshness;
+    single-source wire copy ranks lower. The desk leads with the highest score whatever its segment."""
     age_h = (now - datetime.fromisoformat(story["published_npt"])).total_seconds() / 3600
-    return (story["velocity_score"] + nepal + (age_h < 6) - story["single_source_tier3"]
-            - 2 * (segment == "sports" and scope == "international")
+    return (story["velocity_score"] + (age_h < 6) - story["single_source_tier3"]
             - 2 * (not story.get("text_file"))                        # headline only: the desk cannot write it truthfully
             - 2 * story["headline"].rstrip().endswith("?"))           # question headlines are mostly teasers, not news
 
@@ -389,7 +429,7 @@ def enrich(dossier, story, members, cutoff=None):
         if not images:
             images = candidate_images
         pdfs += [u for u in (urljoin(url, h) for h in PDF_HREF.findall(html)) if is_official(u)]
-        videos += [f"https://www.youtube.com/watch?v={v}" for v in YOUTUBE_ID.findall(html)]
+        videos += [f"https://www.youtube.com/watch?v={v}" for v in YOUTUBE_ID.findall(html)] + SOCIAL_VIDEO.findall(html)
         if len(candidate) > len(text):
             text, via, read_url, read_published = candidate, candidate_via, url, page_published(html)
         if len(text) >= MIN_TEXT_CHARS:
@@ -437,6 +477,10 @@ def clip_proof(story, video, tier, paths=(), common=frozenset()):
     row = {"story_id": story["story_id"], "clip_id": None, "source_url": video["url"], "outlet": video.get("outlet", story["outlet"]),
            "tier": tier, "published_utc": video.get("published", story["published_npt"]).astimezone(timezone.utc).isoformat() if isinstance(video.get("published"), datetime) else story["published_npt"],
            "fuzz": score, "shared_names": shared, "transcript_hits": hits, "window": CLIP_START + ":" + CLIP_END, "decision": ""}
+    if tier == "C":
+        row.update(shared_names=video["names"], weight=video["weight"])
+        if video.get("kind") == "tiktok":
+            row["window"] = SOCIAL_START + ":" + SOCIAL_END
     if ARCHIVE.search(f"{title} {description} {transcript}"):
         row["decision"] = "rejected:archive"
     elif tier == "B" and score < 70:
@@ -454,15 +498,19 @@ def clip_proof(story, video, tier, paths=(), common=frozenset()):
     return row
 
 
-def harvest_clip(dossier, bucket, pool, dateafter, common=frozenset(), subs_cache=None):
+def harvest_clip(dossier, bucket, pool, dateafter, common=frozenset(), subs_cache=None, matched=None):
     """Strict, per-story matching. A missing clip is safer than a topical near miss."""
     started = time.monotonic()
     matches = []
     errors = []
     subs_cache = {} if subs_cache is None else subs_cache
     for story in bucket["stories"][:CLIP_STORIES_PER_BUCKET]:
-        candidates = [({"url": url, "outlet": story["outlet"]}, "A") for url in story["_videos"]]
-        candidates += [(v, "B") for v in pool if v.get("clip_ok", False) and abs((v["published"] - datetime.fromisoformat(story["published_npt"])).total_seconds()) <= 12 * 3600]
+        if VICTIMS.search(story["headline"]):
+            continue                                   # casualty stories never show footage (SKILL.md)
+        done = 0
+        candidates = [({"url": url, "outlet": story["outlet"]}, "A") for url in story["_videos"][:4]]
+        candidates += [({**v, "names": names, "weight": weight}, "C") for weight, v, names in (matched or {}).get(story["story_id"], [])[:4]]
+        candidates += [(v, "B") for v in pool if v.get("clip_ok", False) and v["lang"] == "ne" and abs((v["published"] - datetime.fromisoformat(story["published_npt"])).total_seconds()) <= 12 * 3600]
         accepted = False
         for video, tier in candidates:
             proof = clip_proof(story, video, tier, common=common)
@@ -480,8 +528,10 @@ def harvest_clip(dossier, bucket, pool, dateafter, common=frozenset(), subs_cach
                 clip_id = mh.clip(dossier, SimpleNamespace(url=video["url"], start=start, end=end, dateafter=dateafter))
                 proof["clip_id"] = clip_id
                 bucket["broll_clips"].append({"clip_id": clip_id, "source_url": video["url"], "video_title": video.get("title", ""),
-                                              "matched_story_id": story["story_id"], "match": "story_embed" if tier == "A" else "outlet_match"})
-                matches.append(proof); accepted = True; break
+                                              "matched_story_id": story["story_id"], "match": {"A": "story_embed", "B": "outlet_match", "C": "name_match"}[tier]})
+                matches.append(proof); accepted = True; done += 1
+                if done == CLIPS_PER_STORY:
+                    break
             except Exception as exc:
                 proof["decision"] = "rejected:download"; matches.append(proof); errors.append(f"{video['url']}: {str(exc)[-200:]}")
         if not accepted:
@@ -526,7 +576,7 @@ def run(dossier, hours, max_clips):
                 stats["outside_window_dropped"] += 1
             else:
                 stats["in_window"] += 1
-                target = {"youtube": videos, "bluesky": social}.get(feed["kind"], items)
+                target = {"youtube": videos, "tiktok": videos, "bluesky": social}.get(feed["kind"], items)
                 if target is items and NOT_NEWS.search(item["title"]):   # story candidates only; B-roll and social pools are untouched
                     stats["not_news_dropped"] += 1
                 else:
@@ -584,14 +634,15 @@ def run(dossier, hours, max_clips):
             buckets[key]["stories"].remove(story)
             stale.append({"headline": story["headline"], "url": story["url"], "article_published_npt": story["_stale"]})
             continue
-        story["news_value"] = news_value(story, *key, schema["national_markers"], now)
+        story["news_value"] = news_value(story, now)
         harvest_pdfs(dossier, story)   # sequential: documents/manifest.json is written by source_harvester without the manifest lock
 
     dateafter = (cutoff.astimezone(timezone.utc) - timedelta(days=1)).strftime("%Y%m%d")  # yt-dlp upload_date is a UTC day; RSS already enforced the exact window
     targets = [b for b in buckets.values() if b["stories"]][:max_clips]
     common, subs_cache = common_tokens(i["title"] for i in items), {}
+    matched = match_videos([s for b in buckets.values() for s in b["stories"]], [v for v in videos if v["clip_ok"] and v["lang"] == "en"])
     with ThreadPoolExecutor(4) as pool:
-        clip_matches = [m for rows in pool.map(lambda b: harvest_clip(dossier, b, pools[(b["segment"], b["scope"])], dateafter, common, subs_cache), targets)
+        clip_matches = [m for rows in pool.map(lambda b: harvest_clip(dossier, b, pools[(b["segment"], b["scope"])], dateafter, common, subs_cache, matched), targets)
                         for m in rows]
     sh.atomic_json(dossier / "facts/clip_matches.json", clip_matches)
 

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Open-source Nepali narration: storyboard beats -> production/audio/BEAT_xx.wav.
+"""Narration: storyboard beats -> production/audio/BEAT_xx.wav.
 
 voice_open.py <dossier> [--shard i/N] [--engine edge|parler]
 
-Default engine (2026-12-11): Microsoft's Nepali neural voice via edge-tts (ne-NP-HemkalaNeural; free, no key, needs
-internet, not open source) -- far more fluent Nepali than Parler. --engine parler (or NEWS_TTS_ENGINE=parler) keeps:
+Default engine: Microsoft's Ava Multilingual neural voice via edge-tts (free, no key, needs internet, not open source).
+A Nepali storyboard is still read well with NEWS_EDGE_VOICE=ne-NP-HemkalaNeural. --engine parler (or NEWS_TTS_ENGINE=parler) keeps:
 
 Model: AI4Bharat Indic Parler-TTS (Apache-2.0; Nepali is an officially supported language). One fixed speaker
 description keeps the anchor voice consistent. Text is spoken sentence by sentence (Parler drifts on long inputs),
@@ -38,7 +38,7 @@ BATCH = 6
 HERE = Path(__file__).resolve().parent.parent
 LEXICON = json.loads((HERE / "sources/lexicon_ne.json").read_text(encoding="utf-8"))
 sys.path.insert(0, str(HERE.parent / "scripts"))
-from verify_dossier import VICTIMS  # noqa: E402
+from verify_dossier import SENTENCE_END, VICTIMS  # noqa: E402
 
 
 # Nepali 0-99 are irregular words, so a table; TTS reads raw numerals (२०८३, ८.७, ५%) unreliably, the words it reads as spoken Nepali.
@@ -133,7 +133,7 @@ def breaths(text):
 def chunks(text):
     """Sentences on । ? !; overlong ones split at commas, then hard-split by words. -> [(chunk, pause_after)]."""
     out = []
-    for sentence in [s.strip() for s in re.split(r"(?<=[।?!])\s+", text) if s.strip()]:
+    for sentence in [s.strip() for s in SENTENCE_END.split(text) if s.strip()]:
         parts, buf = [], []
         for clause in re.split(r"(?<=,)\s+", sentence):
             words = clause.split()
@@ -218,7 +218,7 @@ class EdgeVoice:
     # delivery per kind of beat, as an anchor shifts tone: (rate, pitch)
     TONES = {"headlines": ("+8%", "+5Hz"), "grave": ("-4%", "-5Hz"), "sports": ("+9%", "+6Hz"), "close": ("+0%", "+2Hz"), "news": ("+6%", "+2Hz")}
 
-    def __init__(self, name=os.environ.get("NEWS_EDGE_VOICE", "ne-NP-HemkalaNeural")):
+    def __init__(self, name=os.environ.get("NEWS_EDGE_VOICE", "en-US-AvaMultilingualNeural")):
         import edge_tts
         self.edge_tts, self.name = edge_tts, name
 
@@ -276,7 +276,10 @@ def pace(audio, sr, ours, spans, gap):
         elif b >= len(quiet) * hop:
             keep, b = 0.12, len(audio)
         elif b - a < 0.5 * sr:
-            continue                                    # a breath inside the sentence: the voice's own timing
+            if near is not None and near not in marks and b - a >= 0.25 * sr:
+                keep = (b - a) / sr                     # a natural sentence pause (Ava): only note where it is
+            else:
+                continue                                # a breath inside the sentence: the voice's own timing
         else:
             keep = 0.15 if near is None and spans else gap + min(0.2, 0.01 * len(ours[near or 0].split()))
         cut = max(0, (b - a) - round(keep * sr))        # take it from the middle of the silence: no clipped word, no click
@@ -294,7 +297,7 @@ def pace(audio, sr, ours, spans, gap):
 
 
 def sentences(text):
-    return [x for x in re.split(r"(?<=[।?!])\s+", text.strip()) if x.strip()]    # the renderer's split (render_bulletin.SENTENCE)
+    return [x for x in SENTENCE_END.split(text.strip()) if x.strip()]    # the renderer's split
 
 
 def match_sentences(ours, bounds):
@@ -344,7 +347,9 @@ def synth_beat(voice, text, transcriber=None, return_qc=False, tone="news"):
     """-> (audio, [[start, end] seconds per sentence]); the renderer cuts pictures on those sentence times."""
     if hasattr(voice, "beat"):                     # edge: the whole beat at once
         # the voice runs straight over about half of all commas but always takes 0.14-0.22 s at a semicolon (measured 2026-12-28)
-        audio, spans = voice.beat(breaths(say_numbers(say_text(text))).replace(",", ";"), tone)
+        if re.search("[\u0900-\u097f]", text):          # Nepali only; the English voice reads digits and commas well itself
+            text = breaths(say_numbers(say_text(text))).replace(",", ";")
+        audio, spans = voice.beat(text, tone)
         return (audio, spans, []) if return_qc else (audio, spans)
     pieces = chunks(say_numbers(say_text(text)))   # same । ? ! sentence breaks as captions, so renderer cuts still line up
     results = _generate(voice, pieces, range(len(pieces)), 1000)

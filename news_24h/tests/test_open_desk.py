@@ -39,23 +39,23 @@ def task(words=20, single=False):
             "single_beat": single, "single_source": False, "official": False, "published_npt": "x"}
 
 
-GOOD = {"headline_ne": "संसदमा बजेट प्रस्तुत", "source_ne": "सेतोपाटी", "brief": "प्रधानमन्त्रीले बजेट ल्याउनुभयो।",
-        "beat1": "प्रधानमन्त्रीले आज संसदमा बजेट प्रस्तुत गर्नुभयो। " * 3, "beat2": "उहाँले १२०० अर्ब रुपैयाँको योजना ल्याउनुभयो। " * 3,
-        "beat3": "विपक्षीले बजेटको आलोचना गरे र सत्ता पक्षले बचाउ गर्‍यो। " * 3,
-        "tease_ne": "संसदमा नयाँ बजेट, के छ योजनामा", "recap_ne": "प्रधानमन्त्रीले संसदमा बजेट प्रस्तुत गर्नुभयो।",
-        "value_kind": "data", "value_ne": "बजेटको आकार १२०० अर्ब रुपैयाँ छ।"}
+GOOD = {"headline_ne": "Budget presented in parliament", "source_ne": "Setopati", "brief": "The prime minister presented the budget.",
+        "beat1": "The prime minister presented the budget in parliament today. " * 3, "beat2": "The plan is worth 1200 billion rupees in total. " * 3,
+        "beat3": "Opposition members criticised it while the ruling party defended it. " * 3,
+        "tease_ne": "A new budget reaches parliament, but what is in it", "recap_ne": "The prime minister presented the budget in parliament.",
+        "value_kind": "data", "value_ne": "The budget is worth 1200 billion rupees."}
 
 
 class Plan(unittest.TestCase):
     def test_caps_lead_focus_and_thin_budget(self):
         sports = [story(f"s{i}", value=9) for i in range(6)]
-        world = [story(f"w{i}", value=8) for i in range(9)]
-        home = [story("p1", value=7, outlets=3), story("p2", value=6, img=False, chars=100), story("p3", value=4)]
-        tasks = d.build_tasks(data((("political", "national"), home), (("sports", "national"), sports), (("political", "international"), world)))
+        home = [story(f"n{i}", value=8) for i in range(9)]
+        world = [story("p1", value=7, outlets=3), story("p2", value=6, img=False, chars=100), story("p3", value=4)]
+        tasks = d.build_tasks(data((("political", "international"), world), (("sports", "international"), sports), (("political", "national"), home)))
         ids = [t["story_id"] for t in tasks]
         self.assertLessEqual(len(ids), 16)
         self.assertEqual(sum(i.startswith("s") for i in ids), 4)                           # sports cap
-        self.assertLessEqual(sum(i.startswith("w") for i in ids), 0.4 * len(ids))           # international cap
+        self.assertLessEqual(sum(i.startswith("n") for i in ids), 0.4 * len(ids))           # Nepal cap
         self.assertIn("p3", ids)                                                            # kept over the capped high scorers
         self.assertEqual([t["story_id"] for t in tasks if t["focus"]], ["p1"])              # most outlets, not the lead
         self.assertNotIn("p2", ids)                                                         # headline-only: 12 stories with text is enough
@@ -71,28 +71,28 @@ class Guards(unittest.TestCase):
     def test_numbers_must_come_from_source(self):
         self.assertEqual(d.unsupported_numbers("१२०० अर्ब र ५ जना", RICH), [])
         self.assertEqual(d.unsupported_numbers("मूल्य ४५०० पुग्यो", RICH), ["4500"])
-        self.assertEqual(d.drop_unsupported("बजेट आयो। मूल्य ४५०० पुग्यो।", RICH), "बजेट आयो।")
+        self.assertEqual(d.drop_unsupported("The budget is out. It costs 4500 rupees.", RICH), "The budget is out.")
 
     def test_good_answer_passes_first_time(self):
         out, issues = d.write_story(FakeLLM(GOOD), task())
         self.assertEqual((issues, out["headline_ne"]), ([], GOOD["headline_ne"]))
 
-    def test_english_answer_is_fatal_after_retries(self):
-        english = {**GOOD, "beat1": "The prime minister presented the budget today in parliament. " * 3}
-        _, issues = d.write_story(FakeLLM(english, english, english), task())
+    def test_nepali_answer_is_fatal_after_retries(self):
+        nepali = {**GOOD, "beat1": "प्रधानमन्त्रीले आज संसदमा बजेट प्रस्तुत गर्नुभयो। " * 3}
+        _, issues = d.write_story(FakeLLM(nepali, nepali, nepali), task())
         self.assertTrue(any(i.startswith("FATAL") for i in issues))
 
     def test_invented_number_is_cut_and_outlet_label_falls_back(self):
-        bad = {**GOOD, "source_ne": "Setopati", "beat2": GOOD["beat2"] + "मूल्य ९९९९ पुग्यो।"}
+        bad = {**GOOD, "source_ne": "सेतोपाटी", "beat2": GOOD["beat2"] + "It cost 9999 rupees."}
         out, issues = d.write_story(FakeLLM(bad, bad, bad), task())
-        self.assertNotIn("९९९९", out["beat2"])
+        self.assertNotIn("9999", out["beat2"])
         self.assertFalse(any(i.startswith("FATAL") for i in issues))
         self.assertEqual(out["source_ne"], "Setopati")
 
     def test_compose_matches_contract_and_running_order(self):
         import verify_dossier as v
         stories = [story("p1", value=9), story("p2", value=7, outlets=3), story("p3", value=5), story("p4", value=3), story("p5", value=2)]
-        tasks = d.build_tasks(data((("political", "national"), stories)))
+        tasks = d.build_tasks(data((("political", "international"), stories)))
         for t in tasks:
             t["source"] = RICH
         d.budget(tasks)
@@ -100,20 +100,20 @@ class Guards(unittest.TestCase):
         board = d.compose(plan_data, {t["story_id"]: GOOD for t in tasks}, SCHEMA)
         self.assertEqual(set(board[0]), {"beat_id", "segment", "scope", "story_id", "narration_text_ne", "estimated_duration_sec", "visual_type",
                                          "asset_ref", "lower_third_title_ne", "lower_third_source_ne", "audio_cue"})
-        self.assertIn("२०८३ मंसिर १५", board[0]["narration_text_ne"])
-        self.assertNotRegex("".join(b["narration_text_ne"] for b in board), r"[0-9]")   # spoken digits are Devanagari
+        self.assertIn("Tuesday, 1 December 2026", board[0]["narration_text_ne"])
+        self.assertNotRegex("".join(b["narration_text_ne"] + b["lower_third_title_ne"] for b in board), "[\u0900-\u097f]")
         self.assertEqual([b.get("role") for b in board if b.get("story_id") == "p2"], ["focus"] * 3)
         errors = v.programme_checks(board, {s["story_id"]: s for s in stories})
         self.assertEqual([e for e in errors if "estimated length" not in e], [])        # five fake stories are too short, nothing else
 
     def test_value_line_is_dropped_only_when_the_story_already_said_it(self):
-        said = "युक्रेनले अमेरिकी राष्ट्रपतिले प्रस्ताव गरेको युद्धविरामलाई समर्थन गरेको राष्ट्रपति जेलेन्स्कीले बताएका छन्।"
-        again = "अमेरिकी राष्ट्रपतिले प्रस्ताव गरेको युद्धविरामलाई युक्रेनले समर्थन गरेको राष्ट्रपति जेलेन्स्कीले बताएका छन्।"
-        gold = "हिजो प्रतितोला सुन दुई लाख ५५ हजार ३०० रुपैयाँमा कारोबार भएको थियो।"
-        silver = "हिजो प्रतितोला चाँदी तीन हजार ३२५ रुपैयाँमा कारोबार भएको थियो।"
+        said = "President Zelensky said Ukraine supported the ceasefire proposed by the American president."
+        again = "Ukraine supported the ceasefire the American president proposed, President Zelensky said."
+        gold = "Gold traded yesterday at 255300 rupees per tola."
+        silver = "Silver traded yesterday at 3325 rupees per tola."
         self.assertTrue(d.already_said(again, said))
         self.assertFalse(d.already_said(silver, gold))                                      # same words, new figures
-        tasks = d.build_tasks(data((("political", "national"), [story("p1", value=9)])))
+        tasks = d.build_tasks(data((("political", "international"), [story("p1", value=9)])))
         told = lambda value: d.running_order({"tasks": tasks, "generated_at_npt": "2026-12-01T05:00:00+05:45"}, {"p1": {**GOOD, "beat1": said, "beat2": gold, "value_ne": value}},
                                              SCHEMA, tasks, tasks[0], tasks)[0][1:3]
         self.assertEqual([b.get("value_kind") for b in told(again)], ["data", None])        # the mark moves to the beat that says it
@@ -124,8 +124,19 @@ class Guards(unittest.TestCase):
         row = lambda v, s: {"visual_type": v, "asset_ref": "img-x" if v == "IMAGE_PAN" else None, "estimated_duration_sec": s}
         board = [row("SEGMENT_BUMPER", 10), row("IMAGE_PAN", 20), row("IMAGE_PAN", 20), row("IMAGE_PAN", 20), row("IMAGE_PAN", 20)]
         d.cap_photos(board, ["intro", "story1", "story2", "story1", "story2"])
-        self.assertEqual([r["visual_type"] for r in board], ["SEGMENT_BUMPER", "IMAGE_PAN", "DATA_CARD", "IMAGE_PAN", "DATA_CARD"])   # 40 of 90 s: under 45%, the first beats keep theirs
+        self.assertEqual([r["visual_type"] for r in board], ["SEGMENT_BUMPER", "IMAGE_PAN", "DATA_CARD", "IMAGE_PAN", "DATA_CARD"])   # 40 of 90 s: under 55%, the first beats keep theirs
         self.assertIsNone(board[2]["asset_ref"])
+        board = [row("SEGMENT_BUMPER", 20), *[{**row("BROLL_CLIP", 20), "asset_ref": "clip-x"} for _ in range(4)]]
+        d.cap_photos(board, ["intro", "story1", "story2", "story1", "story2"])
+        self.assertEqual([r["visual_type"] for r in board[1:]], ["BROLL_CLIP", "DATA_CARD", "DATA_CARD", "DATA_CARD"])   # footage under 35%
+
+    def test_english_sentences_survive_abbreviations_and_footage_is_credited(self):
+        import voice_open as v
+        text = d.spoken('The U.S. said John F. Kennedy met Dr. Lee at 5 p.m. today. Prices rose 4.5%. He said "no." Then he left.')
+        self.assertEqual(v.sentences(text), ["The US said John F Kennedy met Dr Lee at 5 pm today.", "Prices rose 4.5%.", 'He said "no."', "Then he left."])
+        self.assertEqual(d.clip_credit({"source_url": "https://www.tiktok.com/@bbcnews/video/77"}), "@bbcnews on TikTok")
+        self.assertEqual(d.clip_credit({"source_url": "https://x.com/Reuters/status/1"}), "@Reuters on X")
+        self.assertEqual(d.clip_credit({"source_url": "https://www.youtube.com/watch?v=x", "outlet": "AP (YouTube)"}), "AP (YouTube)")
 
 
 class Voice(unittest.TestCase):
@@ -316,7 +327,7 @@ class Package(unittest.TestCase):
         board = [b("open", kind="SEGMENT_BUMPER"), b("political", "a", role="lead"), b("political", "a"), b("political", "b"),
                  b("sports", "c"), b("close", kind="SEGMENT_BUMPER", role="recap"), b("close", kind="SEGMENT_BUMPER")]
         marks = y.chapters(board, [0, 40, 70, 100, 104, 150, 190], {})
-        self.assertEqual(marks, [(0.0, "मुख्य समाचार"), (40, "Ta"), (104, "Tc"), (150, "समाचार सारांश")])   # b lasted 4 s: merged into Ta
+        self.assertEqual(marks, [(0.0, "Headlines"), (40, "Ta"), (104, "Tc"), (150, "Recap")])   # b lasted 4 s: merged into Ta
         self.assertEqual([y.stamp(t) for t, _ in marks], ["0:00", "0:40", "1:44", "2:30"])
         self.assertEqual(y.stamp(3725), "1:02:05")
 

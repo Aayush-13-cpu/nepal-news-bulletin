@@ -1,7 +1,7 @@
 {
   "version": 1,
   "verified_live_utc": "2026-12-01",
-  "notes": "segment/scope 'auto' = classify per item with segments_schema.json keywords. kind: rss | google_news | youtube | bluesky (youtube items are B-roll candidates; bluesky posts, read via the public getAuthorFeed API with 'actor' = handle, become per-bucket social_posts, never stories). Google News links are redirects: those items count for corroboration only.",
+  "notes": "segment/scope 'auto' = classify per item with segments_schema.json keywords. kind: rss | google_news | youtube | tiktok | bluesky (youtube and tiktok items are B-roll candidates, used when clip_ok; bluesky posts, read via the public getAuthorFeed API with 'actor' = handle, become per-bucket social_posts, never stories). Google News links are redirects: those items count for corroboration only.",
   "google_news_templates": {
     "ne": "https://news.google.com/rss/search?q={q}+when:1d&hl=ne&gl=NP&ceid=NP:ne",
     "en": "https://news.google.com/rss/search?q={q}+when:1d&hl=en-NP&gl=NP&ceid=NP:en"
@@ -66,6 +66,28 @@
 
     {"id": "bsky_breaknlinks", "name": "Breaknlinks Nepali (Bluesky)", "actor": "breaknlinksnp.bsky.social", "kind": "bluesky", "segment": "auto", "scope": "auto", "tier": 3, "lang": "ne"},
     {"id": "bsky_nepalnews", "name": "Nepal news (Bluesky)", "actor": "nepalnews.bsky.social", "kind": "bluesky", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "enabled": false, "disabled_reason": "no posts since 2025-03-26 (checked 2026-12-01)"},
-    {"id": "bsky_nepalfactcheck", "name": "Nepal Fact Check (Bluesky)", "actor": "nepalfactcheck.bsky.social", "kind": "bluesky", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "enabled": false, "disabled_reason": "no public posts (checked 2026-12-01)"}
+    {"id": "bsky_nepalfactcheck", "name": "Nepal Fact Check (Bluesky)", "actor": "nepalfactcheck.bsky.social", "kind": "bluesky", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "enabled": false, "disabled_reason": "no public posts (checked 2026-12-01)"},
+    {"id": "aljazeera", "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "kind": "rss", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en"},
+    {"id": "guardian_world", "name": "The Guardian", "url": "https://www.theguardian.com/world/rss", "kind": "rss", "segment": "political", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "guardian_business", "name": "The Guardian", "url": "https://www.theguardian.com/business/rss", "kind": "rss", "segment": "auto", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "npr_world", "name": "NPR", "url": "https://feeds.npr.org/1004/rss.xml", "kind": "rss", "segment": "political", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "dw_world", "name": "DW", "url": "https://rss.dw.com/rdf/rss-en-world", "kind": "rss", "segment": "auto", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "france24", "name": "France 24", "url": "https://www.france24.com/en/rss", "kind": "rss", "segment": "auto", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "sky_world", "name": "Sky News", "url": "https://feeds.skynews.com/feeds/rss/world.xml", "kind": "rss", "segment": "political", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "cnbc_top", "name": "CNBC", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "kind": "rss", "segment": "auto", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "guardian_sport", "name": "The Guardian", "url": "https://www.theguardian.com/sport/rss", "kind": "rss", "segment": "sports", "scope": "international", "tier": 3, "lang": "en"},
+    {"id": "gn_ap", "name": "Google News: AP", "kind": "google_news", "lang": "en", "q": "site:apnews.com", "segment": "auto", "scope": "international", "tier": 3},
+    {"id": "yt_ap", "name": "AP (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC52X5wxOL_s5yw0dQk7NtgA", "kind": "youtube", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "clip_ok": true},
+    {"id": "yt_bbc_news", "name": "BBC News (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16niRr50-MSBwiO3YDb3RA", "kind": "youtube", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "clip_ok": true},
+    {"id": "yt_al_jazeera_english", "name": "Al Jazeera English (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNye-wNBqNL5ZzHSJj3l8Bg", "kind": "youtube", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "clip_ok": true},
+    {"id": "yt_dw_news", "name": "DW News (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCknLrEdhRCp1aegoMqRaCZg", "kind": "youtube", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "clip_ok": true},
+    {"id": "yt_sky_news", "name": "Sky News (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoMdktPbSTixAyNGwb-UYkQ", "kind": "youtube", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "clip_ok": true},
+    {"id": "yt_cnbc_television", "name": "CNBC Television (YouTube)", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrp_UI8XtuYfpiqluWLD7Lw", "kind": "youtube", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "clip_ok": true},
+    {"id": "tt_bbcnews", "name": "BBC News (TikTok)", "url": "https://www.tiktok.com/@bbcnews", "kind": "tiktok", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "clip_ok": true},
+    {"id": "tt_reuters", "name": "Reuters (TikTok)", "url": "https://www.tiktok.com/@reuters", "kind": "tiktok", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "clip_ok": true},
+    {"id": "tt_apnews", "name": "AP (TikTok)", "url": "https://www.tiktok.com/@apnews", "kind": "tiktok", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "clip_ok": true},
+    {"id": "tt_dwnews", "name": "DW News (TikTok)", "url": "https://www.tiktok.com/@dwnews", "kind": "tiktok", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "clip_ok": true},
+    {"id": "tt_skynews", "name": "Sky News (TikTok)", "url": "https://www.tiktok.com/@skynews", "kind": "tiktok", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "clip_ok": true},
+    {"id": "tt_aljazeeraenglish", "name": "Al Jazeera English (TikTok)", "url": "https://www.tiktok.com/@aljazeeraenglish", "kind": "tiktok", "segment": "auto", "scope": "auto", "tier": 3, "lang": "en", "clip_ok": true}
   ]
 }
