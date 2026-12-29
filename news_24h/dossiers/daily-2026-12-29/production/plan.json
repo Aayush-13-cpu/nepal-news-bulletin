@@ -1,0 +1,612 @@
+{
+ "edition_id": "daily-2026-12-29",
+ "generated_at_npt": "2026-12-29T11:29:46.955908+05:45",
+ "broadcast_date": "2026-12-29",
+ "window": {
+  "hours": 24.0,
+  "start_npt": "2026-12-28T11:29:46.955908+05:45",
+  "end_npt": "2026-12-29T11:29:46.955908+05:45",
+  "timezone": "Asia/Kathmandu (UTC+05:45)"
+ },
+ "tasks": [
+  {
+   "story_id": "pol-nat-1",
+   "segment": "political",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "ठेक्का नलाग्दा नदीजन्य पदार्थको अनधिकृत कारोबार",
+   "outlets": [
+    "Khabarhub",
+    "Ratopati"
+   ],
+   "published_npt": "2026-12-29T11:22:14+05:45",
+   "url": "https://www.ratopati.com/story/614874/unauthorized-trading-of-riverine-products-without-a-contract",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-4cbc66c7dce04b252bcad5b1ca20ef690a66e8a4937e8826c9b091bb2ab41f13"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-4cbc66c7dce04b252bcad5b1ca20ef690a66e8a4937e8826c9b091bb2ab41f13"
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_neutral",
+   "related": [
+    "ठेक्का नलाग्दा नदीजन्य पदार्थको अनधिकृत कारोबार बढ्यो"
+   ],
+   "words_per_beat": 52,
+   "source": "ठेक्का नलाग्दा नदीजन्य पदार्थको अनधिकृत कारोबार दाङ । स्थानीय तहले नदीजन्य पदार्थ उत्खनन तथा सङ्कलनको ठेक्का लगाउन ढिलाइ गरेका कारण चोरीका घटनामा वृद्धि भएको जिल्ला प्रहरी कार्यालयको तथ्याङ्कले देखाएको छ । जिल्ला प्रहरी कार्यालय दाङका अनुसार चालु आर्थिक वर्षको हालसम्म नदीजन्य पदार्थ चोरीमा संलग्न १०९ सवारीसाधन पक्राउ परेका छन् । तीमध्ये ९४ ट्याक्टर, १३ टिपर र दुई वटा जेसिबी छन् । कानुनी कारबाहीबाट रु ३० लाख ७१ हजार ४१५ राजस्व सङ्कलन भएको जिल्ला प्रहरी कार्यालय दाङका प्रमुख श्यामु अर्यालले बताए । प्रहरीको तथ्याङ्कअनुसार आर्थिक वर्ष २०८२/८३ मा २२९ सवारीसाधन पक्राउ परेका थिए । त्यसबाट रु ६२ लाख ६४ हजार २१५ राजस्व सङ्कलन भएको थियो । कानुनअनुसार नदीजन्य पदार्थ उत्खनन तथा घाटगद्दीका लागि सिफारिस गर्ने जिम्मा जिल्ला अनुगमन समितिको हो । समितिको संयोजक जिल्ला समन्वय समितिका प्रमुख रहने व्यवस्था छ । अनुगमन समितिको सदस्यमा प्रमुख जिल्ला अधिकारी, जिल्ला प्रहरी प्रमुख, सशस्त्र प्रहरी प्रमुख, जिल्ला समन्वय समितिका एक इन्जिनियर, डिभिजन वन कार्यालय तथा आन्तरिक राजस्व कार्यालयका प्रमुखलगायत रहने व्यवस्था छ । असारदेखि भदौ मसान्तसम्म नदीजन्य पदार्थको उत्खनन तथा सङ्कलनमा रोक लगाउने गरिएको छ । ठेक्का लगाउनुभन्दा अघि स्थानीय तहले आफ्नो क्षेत्रका खोला तथा नदीको प्रारम्भिक वातावरणीय परीक्षण प्रतिवेदन तयार गरी जिल्ला अनुगमन समितिमा बुझाउनुपर्ने व्यवस्था छ । जिल्ला समन्वय समिति दाङका प्रमुख नित्यानन्द शर्माका अनुसार स्थानीय तहबाट खोला तथा नदीको प्रारम्भिक वातावरणीय परीक्षण प्रतिवेदन प्राप्त भएपछि स्थलगत अनुगमन अघि बढाइएको छ । जिल्ला समन्वय समिति दाङका अनुसार हालसम्म घोराही उपमहानगरपालिकाले मात्रै २९ स्थानका लागि २१ दिनको समयावधि राखेर नदीजन्य पदार्थको ठेक्का आह्वान गरेको छ । घोराही उपमहानगरपालिकाका इन्जिनियर मधुसुदन खतिवडाका अनुसार ठेक्काका लागि यही पुस १७ गतेसम्म म्याद रहेको छ । सबै ठेक्का लागेमा रु तीन करोड ८३ लाख ८१ हजार २११ राजस्व सङ्कलन हुनेछ । जिल्लाका अन्य पालिकाले अझै ठेक्का लगाउन सकेका छैनन् ।",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-2",
+   "segment": "political",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Opposition seeks rejection of 13 government ordinances in House of Representatives",
+   "outlets": [
+    "OnlineKhabar English News",
+    "Onlinekhabar English"
+   ],
+   "published_npt": "2026-12-29T10:55:58+05:45",
+   "url": "https://english.onlinekhabar.com/opposition-rejection-ordinances.html",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-6dfe647a3caced84fe2135d8607f950e4eb5b3628248f6dc8e838da6949fd7dd"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-6dfe647a3caced84fe2135d8607f950e4eb5b3628248f6dc8e838da6949fd7dd"
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_neutral",
+   "related": [
+    "Opposition seeks rejection of 13 government ordinances in House of Representatives"
+   ],
+   "words_per_beat": 52,
+   "source": "Kathmandu, December 29 Opposition parties have registered motions in the House of Representatives seeking the rejection of 13 of the 15 ordinances issued by President following the end of the government’s previous parliamentary session. All 15 ordinances were presented in the House on December 23. Opposition parties subsequently submitted notices seeking their rejection, but two ordinances have not been included in the motions. The two are the Ordinance to Amend Certain Nepal Acts Relating to Electricity for Investment Facilitation and Infrastructure Development, 2026, and the Ordinance to Amend Certain Nepal Acts Relating to Governance, Public Procurement and Investment for Investment Facilitation and Infrastructure Development, 2026. Notices seeking the rejection of the remaining 13 ordinances have been registered in the House. The 13 ordinances facing rejection motions are: - Ordinance to Amend Certain Nepal Acts Relating to Land, 2026 - Ordinance to Amend Certain Nepal Acts Relating to Finance, 2026 - Ordinance to Amend Certain Nepal Acts Relating to Forests and Environment for Investment Facilitation and Infrastructure Development, 2026 - Ordinance to Amend Certain Nepal Acts Relating to Culture, Tourism and Civil Aviation, 2026 - Drugs (Fourth Amendment) Ordinance, 2026 - Nepal Academy of Science, Technology and Innovation Ordinance, 2026 - Ordinance to Amend Certain Nepal Acts Relating to Labour and Foreign Employment for Investment Facilitation and Infrastructure Development, 2026 - Ordinance to Amend Certain Nepal Acts Relating to Forests, 2026 - Ordinance to Amend the Contribution-based Social Security Act, 2017, 2026 - National Enterprise Facilitation Ordinance, 2026 - Ordinance to Amend Certain Nepal Acts Relating to Insurance, 2026 - Construction Materials Management and Regulation Ordinance, 2026 - Science, Technology and Innovation Ordinance, 2026 The motions are expected to be taken up as the House continues discussions on the opposition’s proposals during the ongoing special session.",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-3",
+   "segment": "political",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "५ करोड घुस डिल प्रकरण : प्रणय सिंहसँग पनि प्रहरीको सोधपुछ",
+   "outlets": [
+    "Onlinekhabar",
+    "Ratopati"
+   ],
+   "published_npt": "2026-12-29T10:42:10+05:45",
+   "url": "https://www.ratopati.com/story/614861/5-crore-bribe-deal-case-police-also-question-pranay-singh",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-581b49de1bf6c581633fde201b6737b0e9d3d56e02836e94b400332435657efc"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-581b49de1bf6c581633fde201b6737b0e9d3d56e02836e94b400332435657efc"
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_neutral",
+   "related": [
+    "५ करोड डिल प्रकरणमा प्रणय सिंहसँग पनि प्रहरीको सोधपुछ"
+   ],
+   "words_per_beat": 52,
+   "source": "५ करोड घुस डिल प्रकरण : प्रणय सिंहसँग पनि प्रहरीको सोधपुछ काठमाडौं । त्रिभुवन विश्वविद्यालयको उपकुलपति (भीसी) नियुक्तिमा पाँच करोड रुपैयाँको लेनदेन प्रस्ताव गरेको आरोपमा नाम जोडिएका प्रणय सिंहसँग प्रहरीले सोधपुछ गरेको छ । सोमबार प्रहरीले नियन्त्रणमा लिएर सिंहसँग सोधपुछ गरेको हो । उपकुलपति बन्न सर्टलिस्टमा परेका प्रा.डा. नन्दबहादुर सिंहसँग पनि टेकुस्थित उपत्यका अपराध अनुसन्धान कार्यालयमा सोमबार नै सोधपुछ गरिएको थियो । प्रा.डा. सिंहले पक्राउ पुर्जीबिनै प्रहरीले आफूलाई गिरफ्तार गरेर सोधपुछ गरेको सामाजिक सञ्जालमा लेखेका छन् । कीर्तिपुर घर भएका प्रणय सिंह र प्रा.डा. सिंहलाई अनुसन्धान अधिकृतहरूले सँगै राखेर सोधपुछ गरेको प्रहरी स्रोतको भनाइ छ । सोधपुछका क्रममा प्रणयले आफूले प्रा.डा. नन्दबहादुरलाई चिनेको र उनको निवासमा गएको स्वीकार गरेका छन् । प्रहरीसँग नन्दबहादुरले भनेका छन्, ‘मलाई टप टेनमा परेकोमा बधाई दिँदै प्रणयले कोही व्यक्तिमार्फत रकम दिएर उपकुलपति बन्न सकिने बताएका थिए ।’ प्रहरी स्रोतका अनुसार प्रणयले रकमको डिल गरेको कुरा अस्वीकार गरेका छन् । उनको भनाइ उद्धृत गर्दै अनुसन्धानमा संलग्न एक जना अधिकृतले भने, ‘रकम डिल गरेको अस्वीकार गर्दै उहाँले चिया खाएर हिँडेको र आफूले रकम डिल नगरेको दाबी गर्नुभएको छ ।’",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-4",
+   "segment": "political",
+   "scope": "national",
+   "lang": "en",
+   "headline": "HoR to discuss three motions of urgent public importance",
+   "outlets": [
+    "Khabarhub English",
+    "Nepalnews.com"
+   ],
+   "published_npt": "2026-12-29T09:17:28+05:45",
+   "url": "https://english.khabarhub.com/2026/29/581362/",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "DATA_CARD",
+     null
+    ],
+    [
+     "DATA_CARD",
+     null
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_neutral",
+   "related": [
+    "HoR meeting today, three urgent public importance motions on agenda"
+   ],
+   "words_per_beat": 52,
+   "source": "KATHMANDU: A meeting of the House of Representatives (HoR) under the Federal Parliament is scheduled to take place at 11:00 AM today, with the agenda featuring discussions on three motions of urgent public importance. According to the Federal Parliament Secretariat, lawmaker Padma Kumari Aryal will present a motion of urgent public importance on promoting nationalism, safeguarding national interests and ensuring the Prime Minister’s accountability to Parliament. MPs Yubaraj Dulal, Aren Rai and Khadga Bahadur Budha will second the motion. Similarly, MP Nishkal Rai is scheduled to present a motion calling for an end to the practice of governing through ordinances instead of established laws. The motion also emphasises the need to uphold the rule of law, the supremacy of the Constitution, and the legislative authority and dignity of Parliament. MPs Guru Prasad Baral, Parshuram Tamang and Aren Rai will second the motion. Likewise, MP Pramesh Kumar Hamal is scheduled to present a motion of urgent public importance concerning issues related to the rule of law and the growing misuse of state power. MPs Basana Thapa, Ganesh Singh Thagunna and Ambika Devi Sangraula will second the motion. The agenda also includes a proposal to extend the tenure of the Parliamentary Special Committee on Climate Change in the Himalayas and Disasters in the Bhote Koshi-Trishuli Region. The committee was formed under Rule 180 of the House of Representatives Regulations, 2083. Comment",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-5",
+   "segment": "political",
+   "scope": "national",
+   "lang": "ne",
+   "headline": "मुस्ताङमा हिमपात हुँदा सडक अवरुद्ध",
+   "outlets": [
+    "Onlinekhabar",
+    "Ratopati"
+   ],
+   "published_npt": "2026-12-29T09:26:54+05:45",
+   "url": "https://www.onlinekhabar.com/2026/12/2086591/roads-blocked-due-to-snowfall-in-mustang",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-44efaacf8cdc7fbf2355f02d54637ea99697fd6b1ebaea7a8e2bdad290fc6c86"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-44efaacf8cdc7fbf2355f02d54637ea99697fd6b1ebaea7a8e2bdad290fc6c86"
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_neutral",
+   "related": [
+    "मुस्ताङमा हिमपात, सडक अवरुद्ध"
+   ],
+   "words_per_beat": 52,
+   "source": "१४ पुस, मुस्ताङ । मुस्ताङमा सोमबार रातिदेखि हिमपात हुँदा कागबेनी–मुक्तिनाथ र जोमसोम–कोरला सडकखण्ड अवरुद्ध भएका छन् । वारागुङ मुक्तिक्षेत्रदेखि माथिल्लो मुस्ताङसम्म हिमपात भएको हो । हिमपातका कारण वारागुङ मुक्तिक्षेत्र–१ स्थित कालोभीरदेखि मुक्तिनाथसम्मको करिब सात किलोमिटर सडकमा बाक्लो हिउँ जमेर यातायात अवरुद्ध भएको सशस्त्र प्रहरी बल नेपाल नं ३३ गुल्म मुस्ताङका प्रहरी निरीक्षक विष्णु पौडेलले जानकारी दिए । उनका अनुसार सडक अवरुद्ध भएपछि मुक्तिनाथतर्फ जाने सवारीसाधनलाई कागबेनीमा रोकिएको छ । कागबेनी–मुक्तिनाथ सडकखण्डको निरीक्षणका लागि नेपाल प्रहरी र सशस्त्र प्रहरीको टोली त्यसतर्फ गएको जिल्ला प्रहरी कार्यालय मुस्ताङका सूचना अधिकारी सन्तोष बस्यालले जानकारी दिनुभयो । मौसममा सुधार आएपछि हिउँ पन्छाएर सडक खुलाउन पहल गरिने उनले बताए । हिमपातका कारण जोमसोम–कोरला सडकखण्ड अवरुद्ध भएको छ । वारागुङ मुक्तिक्षेत्र–३ स्थित स्याङ्बोचेदेखि माथिल्लो क्षेत्रमा बाक्लो हिमपात हुँदा सडक अवरुद्ध भएको प्रहरी निरीक्षक बस्यालले जानकारी दिए । सडक अवरुद्ध भएपछि कोरला नाका र माथिल्लो मुस्ताङतर्फ जाने सवारीसाधनलाई वारागुङ मुक्तिक्षेत्र–३ स्थित छुसाङमा रोकिएको छ । मुक्तिनाथतर्फ सवारीसाधन कागबेनीमा तथा माथिल्लो मुस्ताङ जाने दर्जनौँ सवारीसाधन र मालवाहक कन्टेनर छुसाङमा रोकिएका छन् । हिमपातका कारण मुक्तिनाथ क्षेत्र र माथिल्लो मुस्ताङमा अत्यधिक चिसो बढेको छ । चिसोका कारण स्थानीय जनजीवन कष्टकर बनेको छ । मुक्तिनाथ क्षेत्रका डाँडाकाँडा हिउँले सेताम्मे भएका छन् भने माथिल्लो मुस्ताङको स्याङ्बोचेदेखि कोरला नाकासम्मको क्षेत्र हिउँले ढाकिएको छ । तल्लो मुस्ताङमा भने हिमपात भएको छैन । प्रतिक्रिया 4",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-nat-6",
+   "segment": "political",
+   "scope": "national",
+   "lang": "en",
+   "headline": "Nepal’s judiciary under scrutiny as police expose alleged network of judicial interference",
+   "outlets": [
+    "OnlineKhabar English News",
+    "Onlinekhabar English"
+   ],
+   "published_npt": "2026-12-29T09:00:50+05:45",
+   "url": "https://english.onlinekhabar.com/judiciary-scrutiny-cholendra-setting.html",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-f286c402e04b364603eba61f34a063bf9573769295ff37827dc12468acf98b4c"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-f286c402e04b364603eba61f34a063bf9573769295ff37827dc12468acf98b4c"
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_neutral",
+   "related": [
+    "Nepal’s judiciary under scrutiny as police expose alleged network of judicial interference"
+   ],
+   "words_per_beat": 52,
+   "source": "Kathmandu, December 29 Less than 100 days after taking office, Chief Justice Dr Manoj Kumar Sharma had pledged to reform the judiciary and ensure that justice was never compromised. The political leadership was making similar assurances. Government ministers had repeatedly spoken of ending the influence of middlemen in the courts. Within the judiciary, the presence of senior-most Supreme Court Justice Sapana Pradhan Malla, who had been among the more vocal critics of judicial irregularities, had offered some hope that the Judicial Council would function with greater balance. But the distance between these promises and the reality unfolding within the courts may have been considerably greater than it appeared. On September 24 and October 8, two orders issued by judges at the Lalitpur District Court raised suspicions of judicial misconduct. The orders concerned a fraud case involving Nabin Tuladhar, Janak Kumar Baral, Suresh Maharjan and Birendra Bajracharya. District judges Rudra Prasad Subedi and Dhakaram Paudel issued orders allowing the accused to be released on bail. Following their release, the accused allegedly transferred Rs 1 million each. The orders might have attracted little more than scrutiny over their merits had the investigation not uncovered a suspected financial arrangement behind them. According to a 225-page charge sheet submitted by police to the Kathmandu District Court on Monday, one of the accused, Tuladhar, had allegedly negotiated through Inam Sapkota to secure the bail orders. Investigators subsequently traced a transfer of Rs 20 million to Sapkota’s account. The police allege that Sapkota had arranged the intervention through former Chief Justice Cholendra Shumsher Rana. The investigation also uncovered an alleged attempt to influence another case involving a person related to Mahesh Shrestha. Taken together, these findings paint a troubling picture of a judicial system in which access to influential individuals, rather than legal arguments alone, may have played a role in determining the outcome of cases. More significantly, the alleged network does not appear to have been limited to district courts. The investigation has brought under scrutiny decisions involving the Special Court and the Supreme Court, including cases that had already attracted considerable public controversy. For Nepal’s judiciary, the allegations represent more than another corruption investigation. They raise the question of whether the influence of middlemen has become embedded within the very institutions responsible for delivering justice. When a former chief justice becomes an alleged intermediary The involvement of Rana is particularly significant because of the position he once occupied and the controversies that surrounded his tenure. Rana’s time as Chief Justice was marked by allegations of financial misconduct, questions about judicial appointments and growing criticism of his control over the assignment of cases and judges to benches. The controversy eventually led to a movement by legal professionals and the introduction of the lottery system for assigning cases. The system was intended to reduce the possibility of a Chief Justice influencing judicial outcomes by choosing which judges would hear particular cases. Yet the latest police findings suggest that, even after leaving office, Rana may have continued to exercise influence through informal networks. According to the investigation, Sapkota maintained regular contact with Rana, meeting him two to three times a week over several months. Their meetings reportedly continued until two or three days before Sapkota’s arrest. What makes the alleged relationship particularly striking is that Sapkota had no formal connection with the judiciary. According to the statement of Bishnu Prasad Bastola, Sapkota nevertheless had relatively easy and regular access to the former Chief Justice. Police have also uncovered an alleged arrangement involving Deepak Bhatta, who was detained on money laundering charges. Investigators found that an agreement had allegedly been discussed under which Bhatta’s brother, Sushil Bhatta, would arrange an apartment in Dubai for a member of Rana’s family if Bhatta was released on bail. The allegations suggest that the network was not simply about arranging favourable judicial orders in exchange for cash. It may also have involved promises of property, personal benefits and other forms of consideration. Police have identified Rana as the all",
+   "single_beat": false
+  },
+  {
+   "story_id": "eco-int-1",
+   "segment": "economical",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Construction of exploration tunnel for Lower Seti hydropower project to resume",
+   "outlets": [
+    "Khabarhub English",
+    "Nepalnews.com"
+   ],
+   "published_npt": "2026-12-29T07:59:37+05:45",
+   "url": "https://english.khabarhub.com/2026/29/581354/",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "DATA_CARD",
+     null
+    ],
+    [
+     "DATA_CARD",
+     null
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_neutral",
+   "related": [
+    "Construction of Lower Seti Hydropower Project’s exploratory tunnel to resume"
+   ],
+   "words_per_beat": 52,
+   "source": "DAMAULI: Tanahun Hydropower Limited is preparing to resume construction of the exploration tunnel for the 126 MW Lower Seti Hydropower Project. Chhabi Gaire, managing director of Tanahun Hydropower Limited, said the contractor had mobilised the necessary manpower, equipment and resources to resume construction of the exploration tunnel. According to Gaire, repairs to the damaged access road on the right bank of the Bodkhola stream have been completed. Meanwhile, construction of a Hume pipe bridge over the Seti River is underway to establish access to the project site by connecting the road from the Buddhasingh Highway to the opposite bank of the river. Once the temporary bridge is completed, the contractor will transport the required equipment and construction materials to the site and resume excavation of the remaining section of the exploration tunnel. The Lower Seti Hydropower Project is being developed by utilising regulated water released from the Tanahun Hydropower Project, supplemented by additional water from the Madi River. The project will have an installed capacity of 126 MW. The project aims to generate additional electricity downstream by maximising the use of water resources associated with the Tanahun Hydropower Project. Tanahun Hydropower Limited has signed a contract agreement with Kathmandu-based RK Hydro Engineering and Associates Pvt. Ltd. for the construction of the exploration tunnel. The Lower Seti project is a semi-reservoir-type hydropower project. Its dam will be constructed on the Seti River near Sarangghat in Bandipur Rural Municipality of Tanahun district. The 32-metre-high dam will create a reservoir extending approximately 12.7 kilometres. Under the project design, stored water will be channelled through a 6.75-kilometre-long tunnel to a semi-underground powerhouse at Gaighat in Devghat Rural Municipality-4. The process of acquiring approximately 146 ropanis of land required for the construction of the powerhouse and staff accommodation has also begun. Comment",
+   "single_beat": false
+  },
+  {
+   "story_id": "fin-int-1",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "UK watchdog warns against sharing bank passwords with AI agents",
+   "outlets": [
+    "Al Jazeera",
+    "Investing.com stock market news"
+   ],
+   "published_npt": "2026-12-29T10:02:36+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/uk-watchdog-warns-against-sharing-bank-passwords-with-ai-agents-93CH-5105735",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "DATA_CARD",
+     null
+    ],
+    [
+     "DATA_CARD",
+     null
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_neutral",
+   "related": [
+    "UK watchdog warns consumers against sharing bank logins with AI agents"
+   ],
+   "words_per_beat": 52,
+   "source": "Investing.com -- Britain’s Financial Conduct Authority (FCA) on Tuesday warned consumers not to share banking passwords or login details with AI agents, as the regulator increases its oversight of AI bots that can act on behalf of users for everyday tasks. The FCA published research showing that one in eight adults surveyed would be comfortable letting an AI agent invest £100 ($127) on their behalf without approving each trade. The regulator responded by urging users to understand clearly what permissions they are granting to AI agents before allowing them to act. Personal AI agents have grown in popularity, with major releases including OpenAI’s ChatGPT Dots and Meta’s Muse. The FCA said nearly a third of 18- to 24-year-olds have used a personal AI agent, compared with 16% of adults overall. In November, the FCA warned technology and social media companies that they could face regulatory action if their AI agents move into regulated financial services, such as providing financial advice. HSBC is among UK banks that have banned customers from using AI agents to access their accounts or carry out online transactions, including payments. \"AI agents could make managing your money easier, but there’s a big difference between asking AI for help and giving it permission to act,\" said FCA strategy director Charlotte Clark. \"Before you let an agent act for you, check what it can access, set clear limits and make sure you understand what it can do without asking again.\" This article was generated with the support of AI and reviewed by an editor. For more information see our T&C. What should you actually own right now? The best investments start with better data. Going with your gut has its place, but when excitement masquerades as intuition, it can lead to costly mistakes—or analysis paralysis. InvestingPro combines institutional-grade data with AI-powered insights that you don't need a finance PhD to understand. It won't guarantee winners, but it will certainly help you find more of them, more often.",
+   "single_beat": false
+  },
+  {
+   "story_id": "fin-int-2",
+   "segment": "financial",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Trump’s Taiwan remarks raise concerns over US policy shift",
+   "outlets": [
+    "Investing.com stock market news",
+    "Reuters"
+   ],
+   "published_npt": "2026-12-29T09:57:57+05:45",
+   "url": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 3,
+   "focus": false,
+   "visuals": [
+    [
+     "DATA_CARD",
+     null
+    ],
+    [
+     "DATA_CARD",
+     null
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_neutral",
+   "related": [
+    "Trump's Taiwan remarks raise concerns over US policy shift"
+   ],
+   "words_per_beat": 52,
+   "source": "TAIPEI, Dec 29 (Reuters) - US President Donald Trump’s description of Taiwan as part of China has raised alarm in Taipei over a possible shift in Washington’s policy, prompting the opposition KMT on Tuesday to demand an explanation from President Lai Ching-te. Trump made the remark in a social media post on Sunday while criticising a bill aimed at restricting China’s access to advanced AI chips, saying he did not intend to sign it. His description of Taiwan appeared at odds with Washington’s longstanding position on the island’s status. Taiwan is home to Taiwan Semiconductor Manufacturing Co (TSMC), the world’s biggest contract chipmaker. \"When the US president’s remarks point to a fundamental shift in US policy toward Taiwan, how much do President Lai Ching-te and Foreign Minister Lin Chia-lung actually know? And what concrete response do they have?\" KMT Culture and Communications Committee head Chen I-hsin said in a statement. Chen criticised Lai’s government for repeatedly touting strong Taiwan-US relations, saying diplomatic success should be measured by concrete policy commitments rather than dinners, photos or personal friendships. Taiwan Premier Cho Jung-tai, speaking to reporters on the sidelines of an event, said Taiwan’s identity and global role should not be defined by geography. Cho said Taiwan can share economic growth with its partners and build \"non-red\" democratic supply chains with like-minded allies. He urged the international community to recognise Taiwan’s contributions to global technology, economic development and regional peace and stability. The presidential office and foreign ministry did not immediately respond to a request for comment. Under its \"One China\" policy, Washington officially takes no position on Taiwan’s sovereignty but maintains close unofficial ties with the island and is the main arms supplier and international backer. Taiwan’s government welcomes US support. Trump’s remarks also drew a sharp response from the ruling Democratic Progressive Party, with senior lawmaker Wang Ting-yu rejecting his description of Taiwan as part of China in a social media post. Wang argued that the US Congress’ passage of strict chip controls showed precisely that Taiwan is not China, since Washington would not need to restrict sensitive technology from flowing to China if the two were the same. He also said Trump’s warning that China could attack Taiwan contradicted the notion that the island belonged to China. \"Doesn’t that prove Taiwan is not part of China?\" Wang said, adding that Taiwan must remain vigilant but any correction of Trump’s remarks should be left to the US political system. Washington has periodically affirmed its opposition to any change to the China-Taiwan status quo, including earlier this year. China claims Taiwan as part of its territory and has never renounced the use of force to bring the democratic island under its control. Taiwan strongly rejects China’s claims.",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-int-2",
+   "segment": "political",
+   "scope": "international",
+   "lang": "en",
+   "headline": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+   "outlets": [
+    "AP News",
+    "France 24"
+   ],
+   "published_npt": "2026-12-28T22:30:10+05:45",
+   "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 2,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-546cbf7695808828f8d40a1b2dc37e85b23b9a84b7b16957d6ca06fc02c3f301"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-546cbf7695808828f8d40a1b2dc37e85b23b9a84b7b16957d6ca06fc02c3f301"
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_neutral",
+   "related": [
+    "US strikes Cuba in a major escalation leading to a diplomatic rupture"
+   ],
+   "words_per_beat": 52,
+   "source": "To display this content from YouTube, you must enable advertisement tracking and audience measurement. One of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site. Video content Video US strikes Cuba in a major escalation leading to a diplomatic rupture Issued on: Share The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that posed a \"direct threat\" to the US homeland, but provided no evidence to support the claim.The strikes marked a dramatic escalation following months of threats, triggering the most serious rupture in decades between the two neighbours.Cuba swiftly severed its remaining diplomatic ties with the US, ordered American diplomats out of Havana and accused Washington of violating international law.We discuss the developments with our guest Stephen Wilkinson, chairman of the International Institute for the Study of Cuba at the University of Buckingham.",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-int-4",
+   "segment": "political",
+   "scope": "international",
+   "lang": "en",
+   "headline": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+   "outlets": [
+    "BBC News Asia",
+    "BBC News World"
+   ],
+   "published_npt": "2026-12-29T00:45:14+05:45",
+   "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 2,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-d3f3b9fd7ce8b47bf6718adc849a19df81c6636ea6266c6f39a72c2e8795dd3c"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-d3f3b9fd7ce8b47bf6718adc849a19df81c6636ea6266c6f39a72c2e8795dd3c"
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_neutral",
+   "related": [
+    "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly"
+   ],
+   "words_per_beat": 52,
+   "source": "- Published When Sergeant David Worcester arrived at the scene of a fatal car accident in the Australian outback, he had no inkling he would be going home with a dog named Grinch McFly. It was 4 October, and a car had violently rolled on the outskirts of Hyden, a remote town in Western Australia. Stuffed toys were strewn throughout the debris. The first officers to reach the wreckage initially feared there had been a child thrown from the vehicle. Instead, shortly after they arrived, an injured Alaskan Malamute dragged himself from the bush, wearing a service vest, and laid his head upon his owner. \"The first time I saw her, she was deceased on the ground,\" Worcester said of the young traveller whose family do not wish for her to be identified, \"and her dog, Grinch, was basically lying next to her to the point where he was touching her.\" \"He was very sombre... he knew what was going on.\" First responders tried to get the injured Malamute into a police vehicle, but he refused to leave his owner's side, travelling with her body in an ambulance to the nearest hospital. \"It was heart-wrenching,\" said Worcester. \"I just thought that's the level of love and loyalty that you don't often see in an animal.\" The police officer was so moved he would spend weeks nursing Grinch back to health, helping track down his owner's grieving family on the other side of the world, then co-ordinating a complex operation to re-unite them. But on that spring night in Hyden, police feared Grinch himself may not survive. With no animal welfare shelters or vet practices in a place so remote, the dog was facing a night alone in a cage without the medical attention he needed. His future beyond that looked unclear. When Worcester heard the fate that likely awaited Grinch, he made a \"snap decision\". Grinch would come with him to his home in the nearby town of Kulin. \"It seemed like he was going to get thrown away or forgotten.\" \"I just said, 'Nah, well... I won't allow that.'\" The police officer returned to the wreckage and collected everything he thought could belong to Grinch: toys, blankets, medication and dog food. He also grabbed a pillow and a shirt that belonged to the dog's deceased owner, in an effort to give him something familiar in his strange new home. \"I ended up sleeping on the floor with him in my sleeping bag for those first two nights,\" said Worcester, who added that Grinch initially was struggling to walk due to his injuries. The following day, they dashed to a vet over 100km away, who found two pelvic fractures and prescribed pain relief and rest. As police investigated the car wreck, Worcester began to build a picture of Grinch's life before the accident. His owner had been an Italian tourist and Grinch her support animal. A thick binder of documents revealed the dog's medical history, extensive travel adventures, and his full name, Grinch McFly - though it held no clues about where the unique moniker came from. \"It kind of occurred to me later on, like, I might end up with this dog forever,\" said Worcester. \"But that wasn't my process - my process was just... Okay, he needs care, I can give him the care. \"We'll just work all the details out later.\" It wasn't long before Grinch had him \"worked out\", Worcester said. \"He'd get chicken for dinner. He get milk in his kibble. He got cheese sticks with his little pills.\" \"He had a blank cheque.\" The sergeant even learned some rudimentary Italian to communicate with him. \"I was talking to him and he just wasn't responding. He was looking at me like I was an imbecile and I was like... 'Come on, don't you understand basic English?'\" That prompted a revelation: \"So I started Googling Italian phrases for good boy and treats and dinner.\" Worcester was far from the only person to be charmed by the Malamute. In Kulin, a town of only 350 people, Grinch quickly became a local celebrity. \"He's a very placid... very polite gentleman with lots of manners, but certainly a lot of charisma. \"He'd high-five anybody as long as they gave him a treat.\" Soon police were able to get in touch with the victim's family, and Worcester began sending them updates of Grinch's recovery. A few weeks later, they visited him in Kulin. \"When they came into the house and they were speaking Italian... Grinch, he just popped: like, 'Oh, thank goodness, someone that actually speaks my language',\" said Worcester. The love of the family plain to see, another snap decision was made: \"[I] was like, well, he has to go home.\" W",
+   "single_beat": false
+  },
+  {
+   "story_id": "pol-int-6",
+   "segment": "political",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Japan executes man who stabbed 19 people to death in a care home",
+   "outlets": [
+    "BBC News Asia",
+    "BBC News World"
+   ],
+   "published_npt": "2026-12-28T13:00:27+05:45",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 2,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-b476e12ed70ed9908b61e1becbe0f4d7ab72c0371c1a07c9da7f3bc23403ec44"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-b476e12ed70ed9908b61e1becbe0f4d7ab72c0371c1a07c9da7f3bc23403ec44"
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_neutral",
+   "related": [
+    "Japan executes man who stabbed 19 people to death in a care home"
+   ],
+   "words_per_beat": 52,
+   "source": "- Published Japan has executed two men on death row, one of whom was jailed for one of the country's deadliest mass killings. Satoshi Uematsu, 36, was convicted of stabbing 19 disabled people to death at a care home near Tokyo in 2016. Twenty-six others were injured in the attack. \"It was a grave crime that shook society,\" justice minister Takashi Yamashita told a news conference on Monday after announcing the executions. The other man who was hanged was Shozo Nishiyama - a 73-year-old convicted of a murder-robbery in 1992. There is little information available on Nishayama's decades-old case, but the 2016 killings stunned a country where violent crime is rare. The stabbings also sparked a public discussion about the treatment of people with disabilities. The identities of many of the victims remained private as their families reportedly did not want to reveal they had disabled relatives. Uematsu, a former employee of the care facility in Sagamihara city, admitted that he had stabbed his victims but he pleaded not guilty. His lawyers argued that he \"abused marijuana and suffered from mental illness\". But prosecutors said Uematsu was mentally competent and his rampage left \"no room for leniency\". The Yokohama District Court sentenced him to death in 2020, and the Supreme Court rejected his requests for a retrial. In an interview with Japan's Mainichi Shimbun newspaper, Uematsu said there was \"no point in living\" for people with mental disabilities and that he \"had to do it for the sake of society\". During his trial, he said disabled people who are unable to communicate \"create unhappiness in society\", according to Kyodo news. There are now 97 people on death row in Japan, justice minister Yamashita said on Monday. Japan last executed a man in August. He had killed five people in 2009 after dousing a gaming parlour with gasoline and setting it on fire. Japan and the United States are the only G7 countries that still impose the death penalty.",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-int-1",
+   "segment": "sports",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+   "outlets": [
+    "BBC Sport",
+    "BBC Sport Football"
+   ],
+   "published_npt": "2026-12-29T01:53:37+05:45",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 2,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-83371b24f523d47c0d2053e80fd1e891783aaa1d530e3e384af9c217b0b61d03"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-83371b24f523d47c0d2053e80fd1e891783aaa1d530e3e384af9c217b0b61d03"
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_sports",
+   "related": [
+    "Liverpool & Chelsea eye Carreras - Tuesday's gossip"
+   ],
+   "words_per_beat": 52,
+   "source": "- Published Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, Everton want Espanyol striker Roberto Fernandez. Liverpool, Chelsea and Roma have all expressed an interest in Real Madrid's Spanish left-back Alvaro Carreras, 23. (Sport - in Spanish), external AC Milan, Atletico Madrid and several Premier League clubs are keeping tabs on 24-year-old Manchester United and Ivory Coast winger Amad Diallo. (Mail), external Sunderland are also interested in Diallo who had a spell on loan at the Stadium of Light in 2022-23. (Talksport), external Everton have identified Espanyol's Roberto Fernandez, 24, as the man to end their striker search and are prepared to meet his £29m release clause. (Telegraph - subscription required), external Fernandez has been offered to Manchester United while Tottenham and Arsenal have looked at him. (Mail), external Juventus have Manchester City's Algeria left-back Rayan Ait-Nouri, 25, and Manchester United's Denmark defender Patrick Dorgu, 22, on their radar. (Sky Sports), external Manchester United do not want to loan out Netherlands forward Joshua Zirkzee, 25, or Dorgu in January despite interest from Como and Juventus respectively. (4-4-2.ch - in German), external Manchester United are set to shelve plans to sign a left-back in January after Dorgu's recent performances impressed boss Mauricio Pochettino. (Manchester Evening News), external Manchester City and Italy goalkeeper Gianluigi Donnarumma, 27, is open to returning to Serie A with Inter Milan. (Gazzetta dello Sport - in Italian), external England defender John Stones, 32, might leave Inter Milan and return to the Premier League as early as January. (Fabrizio Romano), external Manchester United continue to hold an interest in 30-year-old England and Al-Hilal striker Ollie Watkins. (Mail), external Spain left-back Alejandro Balde, 23, is attracting interest from Liverpool and Manchester United but is prepared to stay at Barcelona. (Teamtalk), external Roma have set their sights on two Chelsea players, with 22-year-old Argentina winger Alejandro Garnacho, who is on loan at Aston Villa, and English winger Jamie Gittens, 22, under consideration. (Corriere dello Sport - in Italian), external Manchester City striker Erling Haaland, 26, has a clause in his contract which allows him to facilitate when he leaves the club, with Real Madrid, Barcelona and Paris St-Germain all keen on the Norway forward. (AS - in Spanish), external Tottenham will step up their interest in Porto and Spain forward Samu Aghehowa, 22, in January. (Teamtalk), external Tottenham have joined a clutch of clubs including Juventus, AC Milan, Barcelona and Atletico Madrid chasing Monza's in-form Portuguese striker Gustavo Varela, 21. (Tuttomercatoweb - in Italian), external Manchester United's Argentina defender Lisandro Martinez, 28, is among the players Barcelona are considering to strengthen their backline. (El Nacional - in Catalan), external Liverpool, Chelsea and Aston Villa are all monitoring 28-year-old England defender Trent Alexander-Arnold's situation at Real Madrid, but a move back to the Premier League before the summer is unlikely. (Sport - in Spanish), external Ipswich are in advanced talks with former Huddersfield and West Brom boss Carlos Corberan to become their new head coach. (Guardian), external",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-int-2",
+   "segment": "sports",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Everton owners at heart of crisis - but Moyes must also take blame",
+   "outlets": [
+    "BBC Sport",
+    "BBC Sport Football"
+   ],
+   "published_npt": "2026-12-29T01:10:37+05:45",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 2,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-bd72b4ec2aecda8da9d2ec6d452da68666a3549225a616c6434d14cdec0f1916"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-bd72b4ec2aecda8da9d2ec6d452da68666a3549225a616c6434d14cdec0f1916"
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_sports",
+   "related": [
+    "Everton owners at heart of crisis - but Moyes must also take blame"
+   ],
+   "words_per_beat": 52,
+   "source": "- Published The defining image of Everton's season and one reflecting the mutinous mood of their fanbase arrived moments before the end of the dismal Boxing Day defeat by Sunderland. Everton fan 'Blainzy' cast his camera phone left to right around the magnificent Hill Dickinson Stadium to reveal thousands upon thousands of empty seats, apart from a corner packed full of celebrating Sunderland fans. Pictures can paint a thousand words and now they can travel the world in an instant. The clip of a virtually deserted 53,000-capacity arena had been viewed 1.4 million times at the last count. The hardy few left at the final whistle gave manager David Moyes and his players the same resounding raspberry they delivered at half-time, reflecting the situation as supporters turn in increasing numbers on the Scot and those above him, Everton's American owners the Friedkin Group (TFG). The prospect of a first semi-final in 11 years, a two-legged meeting with Manchester City in the Carabao Cup, cannot ease the growing anger of supporters. Everton are a club in limbo, which may even be an optimistic description given their current perilous Premier League position - 14th and falling - with owners keen to sell and a manager in Moyes who has lost the faith of large swathes of the support. When that happens, as Moyes found out so loudly against Sunderland and in the debate that has raged since, it is notoriously difficult to win that support back. Absent owners at heart of Everton crisis When TFG bought 99.5% of Everton in a deal believed to be worth in excess of £400m in December 2024, new chairman Dan Friedkin issued an open letter to supporters hoping for a new era, with a new stadium on the banks of the Mersey opening a few months later, after the chaos of Farhad Moshiri's reign. It said: \"Whilst we are new to the club, we fully understand the vital role Everton plays in local culture, history, and the lives of Evertonians here and around the world. \"We are deeply committed to honouring this legacy while contributing positively to the community, economy, and people of this remarkable city.\" In stark contrast to the message, Friedkin has never attended a game or, even more startlingly, spoken to Moyes since the manager arrived back at the club for his second spell in January 2025. To say the owners have remained at a distance is a masterpiece of understatement, with TFG's apparent lack of serious interest eventually leading to a 170-word edict in October effectively putting the club up for sale. Matt Jones, from the Blue Room Evertonian podcast, said: \"When the owners came in, they said all the right things, but we have got the new stadium, and it is all the same as it was. It has all felt a little bit flat. Being there on Boxing Day, it just felt vapid. No-one thinks Moyes is going to get sacked because there is no-one around to sack him.\" Everton fans have long suspected TFG has trained its interest on another club in its portfolio, Serie A's AS Roma, who have easier access to Champions League riches. The beginning of the end was TFG's attempt to sell 19-year-old Harrison Armstrong to Nottingham Forest in a £40m deal just before the end of the summer transfer window, a move agreed until news was leaked, prompting loud threats of \"a riot\" from furious fans attending Everton's game at Bournemouth. TFG was pressed into a climbdown and Armstrong stayed, but the damage was done and there was no coming back. Iliman Ndiaye, Everton's most creative player, was then sold to Manchester City for £65m and Beto to Fiorentina, only for a move for Monaco forward Folarin Balogun to collapse with no time to seek alternatives. It left Moyes a striker light and with only 18 senior outfield players, causing a crisis of personnel. The expensive gamble of re-signing Jack Grealish on loan has failed, the former England winger dropped in October for \"a breach of club discipline\". Everton made a profit in three of the last four windows, testimony to TFG's approach to investment in the club. Attempts to sell Everton continue, with suggestions of an £800m price tag and Bloomberg reporting recently that potential new owners have been narrowed down to eight serious candidates. Moyes is believed to have the continued support of the club's senior leadership, but why would TFG make a managerial change unless relegation became a serious possibility, with the potential impact on its investment? Former Ipswich Town manager Kieran McKenna and ex-Newcastle United bos",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-int-3",
+   "segment": "sports",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Stokesian Sonny shows he can handle the heat",
+   "outlets": [
+    "BBC Sport",
+    "BBC Sport Cricket"
+   ],
+   "published_npt": "2026-12-29T00:51:37+05:45",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 2,
+   "focus": true,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-b5a779c8afb01d34f6583a0eb5d757cd6afdcbaa339ab0b329994a7d0506cb4f"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-b5a779c8afb01d34f6583a0eb5d757cd6afdcbaa339ab0b329994a7d0506cb4f"
+    ],
+    [
+     "DATA_CARD",
+     null
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_sports",
+   "related": [
+    "Stokesian Sonny shows he can handle the heat",
+    "Stokesian Sonny shows he can handle the heat"
+   ],
+   "words_per_beat": 52,
+   "source": "- Published At Centurion Park, there is a wire fence separating spectators from the staircase that links the dressing rooms to the field. It has the vibe of a 1980s football stadium. On the fence is a sign that reads \"Please do not abuse players on the staircase\". There is no mention of abusing players anywhere else, or the pain they might go through when they step on to the outfield. No harsh words can match the suffering England had to go through on the third day of the second Test against South Africa. As smoke and the whiff of cooking meat from the braai wafted across the ground, it was the tourists who were slow-roasted. In another era, not too long ago, a day like this would have meant a prayer to Ben Stokes; a Herculean spell, the kind where no-one dares take the ball from his hand. Stokes is yesterday's man and England needed inspiration from elsewhere. On a merciless Monday, Sonny Baker was the Stokesian marathon man. Beginning with a 10-over spell either side of lunch, the 23-year-old showed the character he is known to be. Charging in, heart of a lion, all done with a smile on his face. A fan-favourite heir to Darren Gough and Mark Wood. As England were put through hard yakka, only Ollie Robinson bowled more overs on day three than Baker. Skipper Joe Root turned to the junior member of the pace attack more often than he looked to Gus Atkinson and Jofra Archer. Figures of 2-98 did not do him justice as South Africa reached 405-9 second time around for a 385-run lead. \"We've all identified him over the last few years that he's going to be a special talent,\" said England assistant coach Marcus Trescothick, who first encountered the young Baker at Somerset. \"He swings the new ball, he bowls with heart, and he continues throughout the hard, tough day that we've seen today.\" Baker is, by his own admission, a \"carry-on merchant\": histrionics, head in hands when the ball passes the bat, a leading man. He tried to tone down his personality on his England debuts in each white-ball format in the summer of 2025. The resulting poor performances led to doubts over his ability at the highest level. Baker vowed to be himself the next time he got a chance, which came with a Test debut at The Oval in June as a consequence of the Stokes-Atkinson nightclub controversy. He never got to play in the same England team as Stokes and had to wait six months for his next cap, but Baker has steadily improved in all formats every time he has pulled on an England shirt. A place in the England XI ahead of the more experienced Brydon Carse for the first Test against South Africa in Johannesburg was a vote of confidence. By that point Baker was the owner of a $2m deal in the Indian Premier League. During that Johannesburg Test, Baker gave a 20-minute address to the media that could have doubled as a stand-up routine. Among the topics covered were the chairs around his dining table, asking for a weekly delivery of chicken breasts as part of his move to Hampshire, and his sponsorship deal with a butcher. He was thrilled to find out he had been praised by his hero, Dale Steyn. A venomous haul of 3-18 at The Wanderers was enough for Baker to keep his place for the Boxing Day Test, after he went to visit Asa Tribe in hospital on Christmas Day. When this match was in the balance on the third morning, England lost the initiative and ignored Baker for too long. There was under 40 minutes to go to lunch when Baker finally got ball in hand. As he threw himself into his spell, Baker also repeatedly found himself on the turf in his follow-through – another Wood comparison. Struggling with the footholes, Baker went wide on the crease, an accidental formula to cause problems for the obdurate South Africa captain Temba Bavuma. After almost decapitating Bavuma with a snorter in Johannesburg, Baker gave the skipper a working over in Centurion. A diving caught-and-bowled was marginally ruled out when Baker was adjudged to have dragged the ball on the ground, only for the bowler to have his man via an edge behind shortly after lunch. \"He comes from an interesting angle,\" said BBC chief cricket commentator and former England fast bowler Jonathan Agnew. \"Bavuma hasn't sorted him out yet at all. The angle of his run-up is old-school. Back in the day most fast bowlers did come in on an angle because it was all about bowling wicket-to-wicket, getting sideways on and trying to swing the ball away. \"Two things happened: young fast bowlers started to break down inju",
+   "single_beat": false
+  },
+  {
+   "story_id": "spo-int-4",
+   "segment": "sports",
+   "scope": "international",
+   "lang": "en",
+   "headline": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+   "outlets": [
+    "BBC Sport",
+    "BBC Sport Football"
+   ],
+   "published_npt": "2026-12-28T23:25:29+05:45",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
+   "official": false,
+   "single_source": false,
+   "velocity": 2,
+   "news_value": 2,
+   "focus": false,
+   "visuals": [
+    [
+     "IMAGE_PAN",
+     "img-5f5f39f866b4c74fe0f0081aca4710cc3b147f11470e97e86bd3ba41064b2a40"
+    ],
+    [
+     "IMAGE_PAN",
+     "img-5f5f39f866b4c74fe0f0081aca4710cc3b147f11470e97e86bd3ba41064b2a40"
+    ]
+   ],
+   "credits": {},
+   "cue": "bed_sports",
+   "related": [
+    "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo"
+   ],
+   "words_per_beat": 52,
+   "source": "- Published Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or. The Al-Nassr forward sits on 992 competitive goals and is aiming to become the first player to reach 1,000. Since making his professional debut for Sporting in August 2002, Ronaldo has scored 846 times at club level and hit a further 146 goals for Portugal. The 41-year-old has enjoyed an illustrious career, winning 38 major trophies for club and country, including five Champions League titles. He has also been recognised individually, winning the Ballon d'Or on five occasions, but believes reaching 1,000 goals would be his greatest achievement. \"For sure 1,000 goals will come - but enjoy, day by day. This is the approach,\" Ronaldo said at the Globe Soccer Awards. \"It will probably be one of the most important trophies of my life. It will be even better than my first Champions League win or Golden Ball [Ballon d'Or]. \"I feel a little bit anxious but that's part of being human. I feel pressure but the world also makes me feel pressure - I can handle that.\" Good Bad Billionaire Cristiano Ronaldo: Football's First Billionaire Player 3 July 2026 How Cristiano Ronaldo went from childhood poverty to record-breaking footballer and one of the most recognisable people on the planet. Ronaldo scored his 992nd goal in the Saudi Super Cup final on 23 December, helping Al-Nassr beat Al Ahli 3-1. It was his 145th goal for the club - the same tally he reached at Manchester United - in his 169th appearance. Ronaldo, who was awarded the inaugural 'Greatest' prize at the Globe Soccer Awards, could be back in action on 1 January when second-placed Al-Nassr host Saudi Pro League leaders Al-Hilal. Guinness World Records says Brazil legend Pele scored 1,279 goals between 1956 and 1977, but that record also includes friendlies and exhibition games. Ronaldo retired from international football with Portugal in November after making 234 appearances, but he has yet to signal an end date for his career in domestic football - despite appeals from his wife Georgina Rodriguez. \"In the car this evening, we had a chat, my wife and my friends, speaking about the 1,000 goals. My wife said to me: 'Come on Cristiano, eight goals and you retire, then you will be with me more',\" Ronaldo said. \"I said, 'let's see, let's see'. I live in the moment, I still feel good and score goals, the future I don't know. I want to give you the answer and I don't know. Let's see what will happen. \"This is my life and my passion. This will be forever.\"",
+   "single_beat": false
+  }
+ ],
+ "social": {
+  "political/national": [
+   {
+    "text": "उनेपाको सरकार बने गाँजा र तीनपाने रक्सीलाई ब्रान्डिङ गर्ने कुलमानको घोषणा breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n5q6tpjh5s27",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-28T18:41:22+05:45"
+   }
+  ],
+  "economical/national": [
+   {
+    "text": "सौराहाको सडकमा देखिए १ हजारको नोटमा अंकित जुम्ल्याहा हात्ती राम–लक्ष्मण breaknlinks.com/nepali/categ...",
+    "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n5pvh63m6k24",
+    "outlet": "Breaknlinks Nepali (Bluesky)",
+    "published_npt": "2026-12-28T15:53:17+05:45"
+   }
+  ]
+ }
+}

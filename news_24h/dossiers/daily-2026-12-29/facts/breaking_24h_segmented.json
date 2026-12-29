@@ -1,0 +1,2399 @@
+{
+  "contract_version": 1,
+  "generated_at_npt": "2026-12-29T11:29:46.955908+05:45",
+  "window": {
+    "hours": 24.0,
+    "start_npt": "2026-12-28T11:29:46.955908+05:45",
+    "end_npt": "2026-12-29T11:29:46.955908+05:45",
+    "timezone": "Asia/Kathmandu (UTC+05:45)"
+  },
+  "feeds": {
+    "polled": 65,
+    "ok": 62,
+    "dead": [
+      {
+        "id": "yt_news_of_nepal",
+        "error": "FetchError: all fetch tiers failed: tier1: blocked (HTTP 503); tier2: FetchError: crawl4ai: Blocked by anti-bot protection: HTTP 503 with HTML content (1632 bytes); tier3: blocked (HTTP 503)"
+      },
+      {
+        "id": "yt_yoho",
+        "error": "FetchError: all fetch tiers failed: tier1: blocked (HTTP 503); tier2: FetchError: crawl4ai: Blocked by anti-bot protection: HTTP 503 with HTML content (1632 bytes); tier3: blocked (HTTP 503)"
+      },
+      {
+        "id": "yt_bbc_nepali",
+        "error": "FetchError: all fetch tiers failed: tier1: blocked (HTTP 503); tier2: FetchError: crawl4ai: Blocked by anti-bot protection: HTTP 503 with HTML content (1632 bytes); tier3: blocked (HTTP 503)"
+      }
+    ],
+    "entries": 1971,
+    "undated_dropped": 0,
+    "outside_window_dropped": 611,
+    "in_window": 1360,
+    "unclassified_dropped": 342,
+    "not_news_dropped": 0,
+    "disabled": [
+      {
+        "id": "mof",
+        "reason": "feed endpoint HTTP 404 (and broken TLS chain) on 2026-12-01"
+      },
+      {
+        "id": "lawcommission",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "ciaa",
+        "reason": "no RSS/Atom endpoint (HTTP 404 on 2026-11-30)"
+      },
+      {
+        "id": "recordnepal",
+        "reason": "/feed redirects to /not-found (HTTP 200 HTML) on 2026-12-01"
+      },
+      {
+        "id": "cijnepal",
+        "reason": "TLS certificate does not match cijnepal.org.np or www. host on 2026-12-01"
+      },
+      {
+        "id": "kathmandupost",
+        "reason": "RSS items carry no dates, so the strict 24h window drops them; covered by gn_kathmandupost"
+      },
+      {
+        "id": "ekantipur",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_ekantipur"
+      },
+      {
+        "id": "merolagani",
+        "reason": "endpoint returns no entries; covered by gn_share_market"
+      },
+      {
+        "id": "sharesansar",
+        "reason": "no RSS endpoint (HTTP 404 on 2026-11-30); covered by gn_share_market"
+      },
+      {
+        "id": "bsky_nepalnews",
+        "reason": "no posts since 2025-03-26 (checked 2026-12-01)"
+      },
+      {
+        "id": "bsky_nepalfactcheck",
+        "reason": "no public posts (checked 2026-12-01)"
+      }
+    ]
+  },
+  "repeats_dropped": [
+    {
+      "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "Trump says US hit military targets in Cuba"
+    },
+    {
+      "headline": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026"
+    },
+    {
+      "headline": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh"
+    },
+    {
+      "headline": "Trump says US struck military targets in Cuba, destroyed weapons",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "Trump says US hit military targets in Cuba"
+    },
+    {
+      "headline": "England call up spinner Leach for third Test",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "England call up spinner Leach for third Test"
+    },
+    {
+      "headline": "'Player farming' and loyalty bonuses - inside football's loan market",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "'Player farming' and loyalty bonuses - inside football's loan market"
+    },
+    {
+      "headline": "Yes Bank Shares Jump 8% as Japan’s SMFG Eyes More Stake",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "Yes Bank Shares Jump 8% as Japan’s SMFG Eyes More Stake"
+    },
+    {
+      "headline": "One person killed and others injured in California Sikh temple shooting",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "Sikh temple shooting in northern California injures at least six"
+    },
+    {
+      "headline": "Man dies after California Sikh temple shooting. Police say no evidence of faith-based hate crime",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "Sikh temple shooting in northern California injures at least six"
+    },
+    {
+      "headline": "A history of US-Cuba tensions from revolution to Trump’s energy blockade",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "A history of US-Cuba tensions from revolution to Trump’s energy blockade"
+    },
+    {
+      "headline": "South Africa build 385-run lead over England on day three of second men’s cricket Test – as it happened",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "South Africa v England: second men’s cricket Test, day three – live"
+    },
+    {
+      "headline": "Rs 5 million allocated to complete BP Memorial Park in Sindhuli",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "Rs 5 million allocated to complete BP Memorial Park in Sindhuli"
+    },
+    {
+      "headline": "NEPSE rises by 2.71 points on Monday",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "NEPSE rises by 2.71 points on Monday"
+    },
+    {
+      "headline": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "Op-ed: The hidden economic cost of the U.S. measles resurgence"
+    },
+    {
+      "headline": "सैन्य हमलापछि अमेरिकासँगको सम्बन्ध तोड्ने क्यूबाको घोषणा",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "अमेरिकाद्वारा क्यूबामा 'सैन्य हमला', हवाना के भन्छ"
+    },
+    {
+      "headline": "परिपत्र नं. ६ (घ) ८३।८४: नेपाल राष्ट्र बैंकबाट घ वर्गका लघुवित्त वित्तीय संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप ।",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "परिपत्र नं. ६ (घ) ८३।८४: नेपाल राष्ट्र बैंकबाट घ वर्गका लघुवित्त वित्तीय संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप ।"
+    },
+    {
+      "headline": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips"
+    },
+    {
+      "headline": "परिपत्र नं. ८ (क, ख, ग) २०८३/८४: नेपाल राष्ट्र बैंकबाट “क”, “ख” र “ग” वर्गका इजाजतपत्रप्राप्त संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप ।",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "परिपत्र नं. ८ (क, ख, ग) २०८३/८४: नेपाल राष्ट्र बैंकबाट “क”, “ख” र “ग” वर्गका इजाजतपत्रप्राप्त संस्थाहरुलाई जारी गरिएको एकीकृत निर्देशन, २०८२ मा संशोधन/परिमार्जन/थप ।"
+    },
+    {
+      "headline": "DCB Bank Allots 25,680 Shares under ESOP Scheme",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "DCB Bank Allots 25,680 Shares under ESOP Scheme"
+    },
+    {
+      "headline": "श्रमिकको तलब सुविधा बैंकमार्फत नै भुक्तानी गर्न निर्देशन !",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "श्रमिकको तलब सुविधा बैंकमार्फत नै भुक्तानी गर्न निर्देशन !"
+    },
+    {
+      "headline": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/03/083/84) – Laser Printer (106 Sets)",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "बोलपत्र स्वीकृत हुने आशयको सूचना (IFB No:NRB/KHARID/GOODS/NCB/03/083/84) – Laser Printer (106 Sets)"
+    },
+    {
+      "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "South Korea mounts ’all-out efforts’ to fix errors in homegrown AI service"
+    },
+    {
+      "headline": "Chepauk Stadium Latest News, Updates in Hindi | चेपॉक स्टेडियम के समाचार और अपडेट",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "Chepauk Stadium Latest News, Updates in Hindi | चेपॉक स्टेडियम के समाचार और अपडेट"
+    },
+    {
+      "headline": "Trump says 'we're not finished' after U.S. strikes Cuba",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "Trump says U.S. launched a ‘precision strike’ against Cuba"
+    },
+    {
+      "headline": "Who am I? Plus today's other quizzes",
+      "covered_in": "daily-2026-12-28-pm",
+      "covered_as": "Who am I? Plus today's other quizzes"
+    }
+  ],
+  "stale_dropped": [],
+  "buckets": [
+    {
+      "segment": "political",
+      "scope": "national",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-nat-1",
+          "rank": 1,
+          "headline": "ठेक्का नलाग्दा नदीजन्य पदार्थको अनधिकृत कारोबार",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/614874/unauthorized-trading-of-riverine-products-without-a-contract",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:22:14+05:45",
+          "latest_update_npt": "2026-12-29T11:22:14+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "दाङ । स्थानीय तहले नदीजन्य पदार्थ उत्खनन तथा सङ्कलनको ठेक्का लगाउन ढिलाइ गरेका कारण चोरीका घटनामा वृद्धि भएको जिल्ला प्रहरी कार्यालयको तथ्याङ्कले देखाएको छ । जिल्ला प्रहरी कार्यालय दाङका अनुसार चालु आर्थिक वर्षको हालसम्म नदीजन्य पदार्थ",
+          "related": [
+            {
+              "title": "ठेक्का नलाग्दा नदीजन्य पदार्थको अनधिकृत कारोबार बढ्यो",
+              "url": "https://khabarhub.com/2026/29/1060824/",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-29T10:57:59+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-1.txt",
+          "text_chars": 1807,
+          "text_excerpt": "ठेक्का नलाग्दा नदीजन्य पदार्थको अनधिकृत कारोबार\nदाङ । स्थानीय तहले नदीजन्य पदार्थ उत्खनन तथा सङ्कलनको ठेक्का लगाउन ढिलाइ गरेका कारण चोरीका घटनामा वृद्धि भएको जिल्ला प्रहरी कार्यालयको तथ्याङ्कले देखाएको छ ।\nजिल्ला प्रहरी कार्यालय दाङका अनुसार चालु आर्थिक वर्षको हालसम्म नदीजन्य पदार्थ चोरीमा संलग्न १०९ सवारीसाधन पक्राउ परेका छन् । तीमध्ये ९४ ट्याक्टर, १३ टिपर र दुई वटा जेसिबी छन् । कानुनी कारबाहीबाट रु ३० लाख ७१ हजार ४१५ राजस्व सङ्कलन भएको जिल्ला प्रहरी कार्यालय दाङका प्रमुख श्यामु अर्यालले बताए ।\nप्रहरीको तथ्याङ्कअनुसार आर्थिक वर्ष २०८२/८३ मा २२९ सवारीसाधन पक्राउ परेका थिए । त्यसबाट रु ६२ लाख ६४ हजार २१५ राजस्व सङ्कलन भएको थियो । कानुनअनुसार नदीजन्य पदार्थ उत्खनन तथा घाटगद्दीका लागि सिफारिस गर्ने जिम्मा जिल्ला अनुगमन समितिको हो । समितिको संयोजक जिल्ला समन्वय समितिका प्रमुख रहने व्यवस्था छ ।\nअनुगमन समितिको सदस्यमा प्रमुख जिल्ला अधिकारी, जिल्ला प्रहरी प्रमुख, सशस्त्र प्रहरी प्रमुख, जिल्ला समन्वय समितिका एक इन्जिनियर, डिभिजन वन कार्यालय तथा आन्तरिक राजस्व कार्यालयका प्रमुखलगायत रहने व्यवस्था छ । असारदेखि भदौ मसान्तसम्म नदीजन्य पदार्थको उत्खनन तथा सङ्कलनमा रोक लगाउने गरिएको छ ।\nठेक्का लगाउनुभन्दा अघि स्थानीय तहले आफ्नो क्षेत्रका खोला तथा नदीको प्रारम्भिक वातावरणीय परीक्षण प्रतिवेदन तयार गरी जिल्ला अनुगमन समितिमा बुझाउनुपर्ने व्यवस्था छ । जिल्ला समन्वय समिति दाङका प्रमुख नित्यानन्द शर्माका अनुसार स्थानीय तहबाट खोला तथा नदीको प्रारम्भिक वातावरणीय परीक्षण प्रतिवेदन प्राप्त भएपछि स्थलगत अनुगमन अघि बढाइएको छ ।\nजिल्ला समन्वय समिति दाङका अनुसार हालसम्म घोराही उपमहानगरपालिकाले मात्रै २९ स",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-4cbc66c7dce04b252bcad5b1ca20ef690a66e8a4937e8826c9b091bb2ab41f13"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-2",
+          "rank": 2,
+          "headline": "Opposition seeks rejection of 13 government ordinances in House of Representatives",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/opposition-rejection-ordinances.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:55:58+05:45",
+          "latest_update_npt": "2026-12-29T10:55:58+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 29 Opposition parties have registered motions in the House of Representatives seeking the rejection of 13 of the 15 ordinances issued by President following the end of the government’s previous parliamentary session. All 15 ordinances were presented in the House on December 23. Opposition parties subsequently submitted notices seeking their rejection, but two […] The post Opposition seeks rejection of 13 government ordinances in House of Representatives appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Opposition seeks rejection of 13 government ordinances in House of Representatives",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zY1lxZUxvNWNBV1FvWmt1Tk41UTM2bHotY3h2MklDcGxuU2RPcHhGVEEwaldoZjB2ZjlSTURaNXpQMVB4MVVkRTVxRWpEMHBXNEJCaVVtN2hTWjFWVnhFZTlYb0M2cjFzMHRoYTlSMmNZbW4zQUxRRw?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-29T10:55:58+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-2.txt",
+          "text_chars": 2035,
+          "text_excerpt": "Kathmandu, December 29\nOpposition parties have registered motions in the House of Representatives seeking the rejection of 13 of the 15 ordinances issued by President following the end of the government’s previous parliamentary session.\nAll 15 ordinances were presented in the House on December 23. Opposition parties subsequently submitted notices seeking their rejection, but two ordinances have not been included in the motions.\nThe two are the Ordinance to Amend Certain Nepal Acts Relating to Electricity for Investment Facilitation and Infrastructure Development, 2026, and the Ordinance to Amend Certain Nepal Acts Relating to Governance, Public Procurement and Investment for Investment Facilitation and Infrastructure Development, 2026.\nNotices seeking the rejection of the remaining 13 ordinances have been registered in the House.\nThe 13 ordinances facing rejection motions are:\n- Ordinance to Amend Certain Nepal Acts Relating to Land, 2026\n- Ordinance to Amend Certain Nepal Acts Relating to Finance, 2026\n- Ordinance to Amend Certain Nepal Acts Relating to Forests and Environment for Investment Facilitation and Infrastructure Development, 2026\n- Ordinance to Amend Certain Nepal Acts Relating to Culture, Tourism and Civil Aviation, 2026\n- Drugs (Fourth Amendment) Ordinance, 2026\n- Nepal Academy of Science, Technology and Innovation Ordinance, 2026\n- Ordinance to Amend Certain Nepal Acts Relating to Labour and Foreign Employment for Investment Facilitation and Infrastructure Deve",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6dfe647a3caced84fe2135d8607f950e4eb5b3628248f6dc8e838da6949fd7dd"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-3",
+          "rank": 3,
+          "headline": "५ करोड घुस डिल प्रकरण : प्रणय सिंहसँग पनि प्रहरीको सोधपुछ",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/614861/5-crore-bribe-deal-case-police-also-question-pranay-singh",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:42:10+05:45",
+          "latest_update_npt": "2026-12-29T10:42:10+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौं । त्रिभुवन विश्वविद्यालयको उपकुलपति (भीसी) नियुक्तिमा पाँच करोड रुपैयाँको लेनदेन प्रस्ताव गरेको आरोपमा नाम जोडिएका प्रणय सिंहसँग प्रहरीले सोधपुछ गरेको छ । सोमबार प्रहरीले नियन्त्रणमा लिएर सिंहसँग सोधपुछ गरेको हो । उपकुलपति बन्न सर्टलिस्टमा परेका",
+          "related": [
+            {
+              "title": "५ करोड डिल प्रकरणमा प्रणय सिंहसँग पनि प्रहरीको सोधपुछ",
+              "url": "https://www.onlinekhabar.com/2026/12/2086596/police-also-question-pranay-singh-in-rs-50-million-deal-case",
+              "outlet": "Onlinekhabar",
+              "tier": 3,
+              "published_npt": "2026-12-29T09:33:39+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-3.txt",
+          "text_chars": 1116,
+          "text_excerpt": "५ करोड घुस डिल प्रकरण : प्रणय सिंहसँग पनि प्रहरीको सोधपुछ\nकाठमाडौं । त्रिभुवन विश्वविद्यालयको उपकुलपति (भीसी) नियुक्तिमा पाँच करोड रुपैयाँको लेनदेन प्रस्ताव गरेको आरोपमा नाम जोडिएका प्रणय सिंहसँग प्रहरीले सोधपुछ गरेको छ । सोमबार प्रहरीले नियन्त्रणमा लिएर सिंहसँग सोधपुछ गरेको हो ।\nउपकुलपति बन्न सर्टलिस्टमा परेका प्रा.डा. नन्दबहादुर सिंहसँग पनि टेकुस्थित उपत्यका अपराध अनुसन्धान कार्यालयमा सोमबार नै सोधपुछ गरिएको थियो । प्रा.डा. सिंहले पक्राउ पुर्जीबिनै प्रहरीले आफूलाई गिरफ्तार गरेर सोधपुछ गरेको सामाजिक सञ्जालमा लेखेका छन् ।\nकीर्तिपुर घर भएका प्रणय सिंह र प्रा.डा. सिंहलाई अनुसन्धान अधिकृतहरूले सँगै राखेर सोधपुछ गरेको प्रहरी स्रोतको भनाइ छ । सोधपुछका क्रममा प्रणयले आफूले प्रा.डा. नन्दबहादुरलाई चिनेको र उनको निवासमा गएको स्वीकार गरेका छन् । प्रहरीसँग नन्दबहादुरले भनेका छन्, ‘मलाई टप टेनमा परेकोमा बधाई दिँदै प्रणयले कोही व्यक्तिमार्फत रकम दिएर उपकुलपति बन्न सकिने बताएका थिए ।’\nप्रहरी स्रोतका अनुसार प्रणयले रकमको डिल गरेको कुरा अस्वीकार गरेका छन् । उनको भनाइ उद्धृत गर्दै अनुसन्धानमा संलग्न एक जना अधिकृतले भने, ‘रकम डिल गरेको अस्वीकार गर्दै उहाँले चिया खाएर हिँडेको र आफूले रकम डिल नगरेको दाबी गर्नुभएको छ ।’",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-581b49de1bf6c581633fde201b6737b0e9d3d56e02836e94b400332435657efc"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-4",
+          "rank": 4,
+          "headline": "HoR to discuss three motions of urgent public importance",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/29/581362/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-29T09:17:28+05:45",
+          "latest_update_npt": "2026-12-29T10:18:13+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Nepalnews.com"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "KATHMANDU: A meeting of the House of Representatives (HoR) under the Federal Parliament is scheduled to take place at 11:00 AM today, with the agenda featuring discussions on three motions of urgent public importance. According to the Federal Parliament Secretariat, lawmaker Padma Kumari Aryal will present a motion of urgent public importance on promoting nationalism, […]",
+          "related": [
+            {
+              "title": "HoR meeting today, three urgent public importance motions on agenda",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMWstQ3FTT2FDYXloMk9hcU1FMWNKOWw0am9hejkyR3hMc0pfdGNZSmFJampYUTlPc2JuQTRKMHVrWGNibUZ1NDBhVDRxYzExQUZ4aTdwa01VQ0x5MFpITEU3YjIzSmFTRnlCUHVMRkg3S2Z1dVdsdVVMdl94N3NEUzdJVGdHcG5BZWNkbUNOMmZmeDQyY0FvNXk1LVIwOGJxZ0d1Y29vbjdPc280?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-29T10:18:13+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-4.txt",
+          "text_chars": 1478,
+          "text_excerpt": "KATHMANDU: A meeting of the House of Representatives (HoR) under the Federal Parliament is scheduled to take place at 11:00 AM today, with the agenda featuring discussions on three motions of urgent public importance.\nAccording to the Federal Parliament Secretariat, lawmaker Padma Kumari Aryal will present a motion of urgent public importance on promoting nationalism, safeguarding national interests and ensuring the Prime Minister’s accountability to Parliament. MPs Yubaraj Dulal, Aren Rai and Khadga Bahadur Budha will second the motion.\nSimilarly, MP Nishkal Rai is scheduled to present a motion calling for an end to the practice of governing through ordinances instead of established laws. The motion also emphasises the need to uphold the rule of law, the supremacy of the Constitution, and the legislative authority and dignity of Parliament. MPs Guru Prasad Baral, Parshuram Tamang and Aren Rai will second the motion.\nLikewise, MP Pramesh Kumar Hamal is scheduled to present a motion of urgent public importance concerning issues related to the rule of law and the growing misuse of state power. MPs Basana Thapa, Ganesh Singh Thagunna and Ambika Devi Sangraula will second the motion.\nThe agenda also includes a proposal to extend the tenure of the Parliamentary Special Committee on Climate Change in the Himalayas and Disasters in the Bhote Koshi-Trishuli Region. The committee was formed under Rule 180 of the House of Representatives Regulations, 2083.\nComment",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-5",
+          "rank": 5,
+          "headline": "मुस्ताङमा हिमपात हुँदा सडक अवरुद्ध",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2086591/roads-blocked-due-to-snowfall-in-mustang",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-29T09:26:54+05:45",
+          "latest_update_npt": "2026-12-29T09:26:54+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Onlinekhabar",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "१४ पुस, मुस्ताङ । मुस्ताङमा सोमबार रातिदेखि हिमपात हुँदा कागबेनी–मुक्तिनाथ र जोमसोम–कोरला सडकखण्ड अवरुद्ध भएका छन् । वारागुङ मुक्तिक्षेत्रदेखि माथिल्लो मुस्ताङसम्म हिमपात भएको हो । हिमपातका कारण वारागुङ मुक्तिक्षेत्र–१ स्थित कालोभीरदेखि मुक्तिनाथसम्मको करिब सात किलोमिटर सडकमा बाक्लो हिउँ जमेर यातायात अवरुद्ध भएको सशस्त्र प्रहरी बल नेपाल नं ३३ गुल्म मुस्ताङका प्रहरी निरीक्षक विष्णु पौडेलले जानकारी […]",
+          "related": [
+            {
+              "title": "मुस्ताङमा हिमपात, सडक अवरुद्ध",
+              "url": "https://www.ratopati.com/story/614845/snowfall-in-mustang-roads-blocked",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-29T09:25:58+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-5.txt",
+          "text_chars": 1470,
+          "text_excerpt": "१४ पुस, मुस्ताङ । मुस्ताङमा सोमबार रातिदेखि हिमपात हुँदा कागबेनी–मुक्तिनाथ र जोमसोम–कोरला सडकखण्ड अवरुद्ध भएका छन् । वारागुङ मुक्तिक्षेत्रदेखि माथिल्लो मुस्ताङसम्म हिमपात भएको हो ।\nहिमपातका कारण वारागुङ मुक्तिक्षेत्र–१ स्थित कालोभीरदेखि मुक्तिनाथसम्मको करिब सात किलोमिटर सडकमा बाक्लो हिउँ जमेर यातायात अवरुद्ध भएको सशस्त्र प्रहरी बल नेपाल नं ३३ गुल्म मुस्ताङका प्रहरी निरीक्षक विष्णु पौडेलले जानकारी दिए ।\nउनका अनुसार सडक अवरुद्ध भएपछि मुक्तिनाथतर्फ जाने सवारीसाधनलाई कागबेनीमा रोकिएको छ ।\nकागबेनी–मुक्तिनाथ सडकखण्डको निरीक्षणका लागि नेपाल प्रहरी र सशस्त्र प्रहरीको टोली त्यसतर्फ गएको जिल्ला प्रहरी कार्यालय मुस्ताङका सूचना अधिकारी सन्तोष बस्यालले जानकारी दिनुभयो । मौसममा सुधार आएपछि हिउँ पन्छाएर सडक खुलाउन पहल गरिने उनले बताए ।\nहिमपातका कारण जोमसोम–कोरला सडकखण्ड अवरुद्ध भएको छ । वारागुङ मुक्तिक्षेत्र–३ स्थित स्याङ्बोचेदेखि माथिल्लो क्षेत्रमा बाक्लो हिमपात हुँदा सडक अवरुद्ध भएको प्रहरी निरीक्षक बस्यालले जानकारी दिए ।\nसडक अवरुद्ध भएपछि कोरला नाका र माथिल्लो मुस्ताङतर्फ जाने सवारीसाधनलाई वारागुङ मुक्तिक्षेत्र–३ स्थित छुसाङमा रोकिएको छ । मुक्तिनाथतर्फ सवारीसाधन कागबेनीमा तथा माथिल्लो मुस्ताङ जाने दर्जनौँ सवारीसाधन र मालवाहक कन्टेनर छुसाङमा रोकिएका छन् ।\nहिमपातका कारण मुक्तिनाथ क्षेत्र र माथिल्लो मुस्ताङमा अत्यधिक चिसो बढेको छ । चिसोका कारण स्थानीय जनजीवन कष्टकर बनेको छ । मुक्तिनाथ क्षेत्रका डाँडाकाँडा हिउँले सेताम्मे भएका छन् भने माथिल्लो मुस्ताङको स्याङ्बोचेदेखि कोरला नाकासम्मको क्षेत्र हिउँले ढाकिएको छ । तल्लो मुस्ताङमा भने हिमपात भएको छैन ।\nप्रतिक्रिया 4",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-44efaacf8cdc7fbf2355f02d54637ea99697fd6b1ebaea7a8e2bdad290fc6c86"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-6",
+          "rank": 6,
+          "headline": "Nepal’s judiciary under scrutiny as police expose alleged network of judicial interference",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/judiciary-scrutiny-cholendra-setting.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-29T09:00:50+05:45",
+          "latest_update_npt": "2026-12-29T09:06:50+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "OnlineKhabar English News",
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Kathmandu, December 29 Less than 100 days after taking office, Chief Justice Dr Manoj Kumar Sharma had pledged to reform the judiciary and ensure that justice was never compromised. The political leadership was making similar assurances. Government ministers had repeatedly spoken of ending the influence of middlemen in the courts. Within the judiciary, the presence […] The post Nepal’s judiciary under scrutiny as police expose alleged network of judicial interference appeared first on OnlineKhabar English News .",
+          "related": [
+            {
+              "title": "Nepal’s judiciary under scrutiny as police expose alleged network of judicial interference",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FTGVRU3ZaUGc3VmZZdC1Cdjk5UVhQejVmZjZVRDdxeGpiZHJXOWUwaHVWeHpfTjlieWpucU1XZkYzY3Z0VW5Ja19hajk3MGQtRVdzN00wQzFUdzR4RmYyeU1fX01ON3lYZGlvZW9hQ05PUE9VQ0xPVmpkTWxFT3c?oc=5",
+              "outlet": "OnlineKhabar English News",
+              "tier": 3,
+              "published_npt": "2026-12-29T09:06:50+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-nat-6.txt",
+          "text_chars": 13019,
+          "text_excerpt": "Kathmandu, December 29\nLess than 100 days after taking office, Chief Justice Dr Manoj Kumar Sharma had pledged to reform the judiciary and ensure that justice was never compromised.\nThe political leadership was making similar assurances. Government ministers had repeatedly spoken of ending the influence of middlemen in the courts. Within the judiciary, the presence of senior-most Supreme Court Justice Sapana Pradhan Malla, who had been among the more vocal critics of judicial irregularities, had offered some hope that the Judicial Council would function with greater balance.\nBut the distance between these promises and the reality unfolding within the courts may have been considerably greater than it appeared.\nOn September 24 and October 8, two orders issued by judges at the Lalitpur District Court raised suspicions of judicial misconduct. The orders concerned a fraud case involving Nabin Tuladhar, Janak Kumar Baral, Suresh Maharjan and Birendra Bajracharya. District judges Rudra Prasad Subedi and Dhakaram Paudel issued orders allowing the accused to be released on bail. Following their release, the accused allegedly transferred Rs 1 million each.\nThe orders might have attracted little more than scrutiny over their merits had the investigation not uncovered a suspected financial arrangement behind them.\nAccording to a 225-page charge sheet submitted by police to the Kathmandu District Court on Monday, one of the accused, Tuladhar, had allegedly negotiated through Inam Sapkota ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f286c402e04b364603eba61f34a063bf9573769295ff37827dc12468acf98b4c"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-7",
+          "rank": 7,
+          "headline": "नेपाल पुनर्बीमा कम्पनीमा ४ सञ्चालकको बहाली, संस्थागत लगानीकर्ताबाट शेरचन र पोखरेल",
+          "lang": "ne",
+          "url": "https://bizmandu.com/content/20261229112727.html",
+          "outlet": "Bizmandu",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:27:27+05:45",
+          "latest_update_npt": "2026-12-29T11:27:27+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Bizmandu"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौं। नेपाल पुनर्बीमा कम्पनीमा चार जना सञ्चालक आएका छन्। अर्थ मन्त्रालयका उपसचिव सन्तोष पौडेल सरकारको प्रतिनिधिका रुपमा सञ्चालक बनेका छन्। यस्तै संस्थागत लगानीकर्ताका तर्फबाट राजेन्द्रमान शेरचन र राकेश पोखरेल तथा सर्वसाधारण सेयरधनीका तर्फबाट उज्वल राज अर्यालले मंगलबार पदबहाली गरेको जानकारी कम्पनीले नेपाल बीमा प्राधिकरण लगायत नियामकलाई गराएको छ। कम्पनीमा अर्थ मन्त्रालयका सहसचिव अमृत लम्साल अध्यक्ष […] The post नेपाल पुनर्बीमा कम्पनीमा ४ सञ्चालकको बहाली, संस्थागत लगानीकर्ताबाट शेरचन र पोखरेल appeared first on BIZMANDU .",
+          "related": [],
+          "text_file": "facts/articles/pol-nat-7.txt",
+          "text_chars": 408,
+          "text_excerpt": "काठमाडौं। नेपाल पुनर्बीमा कम्पनीमा चार जना सञ्चालक आएका छन्। अर्थ मन्त्रालयका उपसचिव सन्तोष पौडेल सरकारको प्रतिनिधिका रुपमा सञ्चालक बनेका छन्।\nयस्तै संस्थागत लगानीकर्ताका तर्फबाट राजेन्द्रमान शेरचन र राकेश पोखरेल तथा सर्वसाधारण सेयरधनीका तर्फबाट उज्वल राज अर्यालले मंगलबार पदबहाली गरेको जानकारी कम्पनीले नेपाल बीमा प्राधिकरण लगायत नियामकलाई गराएको छ।\nकम्पनीमा अर्थ मन्त्रालयका सहसचिव अमृत लम्साल अध्यक्ष छन्।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-3045a5eb903db19191888bd4737bc47d2d0685ae9361f120a5a7ac0d2a473d98"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-nat-8",
+          "rank": 8,
+          "headline": "पुटिनद्वारा फिनल्यान्डको हवाई क्षेत्रमा रुसी क्षेप्यास्त्र प्रवेश गरेको स्वीकार",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/614873/putin-admits-russian-missile-entered-finnish-airspace",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:20:42+05:45",
+          "latest_update_npt": "2026-12-29T11:20:42+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौँ । रुसी राष्ट्रपति भ्लादिमिर पुटिनले गत साता रुसी क्षेप्यास्त्र फिनल्यान्डको हवाई क्षेत्रमा प्रवेश गरेको घटनाको जिम्मेवारी स्वीकार गर्दै प्राविधिक खराबीका कारण यस्तो भएको बताएका छन् । डिसेम्बर २३ मा भएको घटनाबारे पुटिनले फिनल्यान्डका राष्ट्रपति अलेक्जेन्डर",
+          "related": [],
+          "text_file": "facts/articles/pol-nat-8.txt",
+          "text_chars": 1607,
+          "text_excerpt": "पुटिनद्वारा फिनल्यान्डको हवाई क्षेत्रमा रुसी क्षेप्यास्त्र प्रवेश गरेको स्वीकार\nकाठमाडौँ । रुसी राष्ट्रपति भ्लादिमिर पुटिनले गत साता रुसी क्षेप्यास्त्र फिनल्यान्डको हवाई क्षेत्रमा प्रवेश गरेको घटनाको जिम्मेवारी स्वीकार गर्दै प्राविधिक खराबीका कारण यस्तो भएको बताएका छन् ।\nडिसेम्बर २३ मा भएको घटनाबारे पुटिनले फिनल्यान्डका राष्ट्रपति अलेक्जेन्डर स्टबलाई टेलिफोन गरी क्षमायाचना गरेको स्टबले बताएका छन् । रुसी क्षेप्यास्त्र फिनल्यान्डको हवाई क्षेत्रमा प्रवेश गरेपछि त्यसलाई त्यहाँको वायुसेनाले खसालेको थियो ।\nपुटिनले क्षेप्यास्त्र निर्धारित मार्गबाट विचलित हुनुमा प्राविधिक खराबी जिम्मेवार रहेको बताउँदै घटनाको पूर्ण अनुसन्धान गरी पुनः यस्तो हुन नदिन आवश्यक कदम चाल्ने आश्वासन दिएको रुसी सरकारी सञ्चारमाध्यमले जनाएका छन् ।\nस्टबका अनुसार करिब ४५ मिनेट भएको टेलिफोन वार्तामा उनले रुसलाई घटनाको पूर्ण जिम्मेवारी लिन र फिनल्यान्डको सुरक्षालाई गम्भीर रूपमा लिन आग्रह गरेका थिए । फिनल्यान्डले युरोपेली सङ्घ (इयु) र उत्तर एटलान्टिक सन्धि सङ्गठन (नेटो) का साझेदारसँग मिलेर थप कदम चाल्ने पनि उनले बताएका छन् ।\nरुससँग एक हजार ३४० किलोमिटर सीमा जोडिएको फिनल्यान्ड सन् २०२३ मा नेटोमा आबद्ध भएको थियो । रुस–युक्रेन द्वन्द्व सुरु भएपछि नेटो सदस्य राष्ट्रको हवाई क्षेत्रमा रुसी क्षेप्यास्त्र खसालिएको यो पहिलो घटना हो ।\nघटनापछि नेटो, इयु र युरोपेली साझेदारहरूले रुसको आलोचना गरेका छन् । फिनल्यान्डले रुसी राजदूतलाई बोलाएर स्पष्टीकरण मागेको छ भने स्विडेनले पनि रुसी राजदूतलाई बोलाउँदै घटनालाई गम्भीर र अस्वीकार्य भनेको छ ।\nफिनल्यान्डले घटनाको अनुसन्धान जारी राखेको छ । राष्ट्रपति स्टबले युक्रेनी राष्ट्रपति भोलोदिमर जेल",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-30b52a05ca0481033b72813c540f4ce53fb272d49194c1c58314b87f8f377755"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "उनेपाको सरकार बने गाँजा र तीनपाने रक्सीलाई ब्रान्डिङ गर्ने कुलमानको घोषणा breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n5q6tpjh5s27",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-28T18:41:22+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "political",
+      "scope": "international",
+      "segment_label_ne": "राजनीतिक समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय राजनीति",
+      "stories": [
+        {
+          "story_id": "pol-int-1",
+          "rank": 1,
+          "headline": "Is the US attack on Cuba legal?",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:06:28+05:45",
+          "latest_update_npt": "2026-12-29T11:06:28+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Is the US attack on Cuba legal? Reuters",
+          "related": [
+            {
+              "title": "Explained: Is the US attack on Cuba legal?",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR3ZjT2dWWU0wMWlyTjgtbS02MnRWV193YWJ3YW13cHB6VUtQRGQwM3k0NTY0bFNkNEZzQzVNaDZId1haWWdVU2wyOWFCNHByR3NNVG9EYVROVDktQ1ZDejdmaC1NR1pDQmhDWXZvTlFzRGt6WDVUSEJ5MUc5djBYazd1M204SmRaRU0w?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-29T10:45:38+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Is the US attack on Cuba legal? Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-2",
+          "rank": 2,
+          "headline": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+          "lang": "en",
+          "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+          "outlet": "France 24",
+          "tier": 3,
+          "published_npt": "2026-12-28T22:30:10+05:45",
+          "latest_update_npt": "2026-12-29T07:49:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "AP News",
+            "France 24"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that posed a \"direct threat\" to the US homeland, but provided no evidence to support the claim. The strikes marked a dramatic escalation following months of threats, triggering the most serious rupture in decades between the two neighbours. Cuba swiftly severed its remaining diplomatic ties with the US, ordered American diplomats out of Havana and accused Washington of violating international law. We discuss the developme",
+          "related": [
+            {
+              "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+              "outlet": "AP News",
+              "tier": 3,
+              "published_npt": "2026-12-29T07:49:00+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-2.txt",
+          "text_chars": 1086,
+          "text_excerpt": "To display this content from YouTube, you must enable advertisement tracking and audience measurement.\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nVideo content Video\nUS strikes Cuba in a major escalation leading to a diplomatic rupture\nIssued on:\nShare\nThe United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that posed a \"direct threat\" to the US homeland, but provided no evidence to support the claim.The strikes marked a dramatic escalation following months of threats, triggering the most serious rupture in decades between the two neighbours.Cuba swiftly severed its remaining diplomatic ties with the US, ordered American diplomats out of Havana and accused Washington of violating international law.We discuss the developments with our guest Stephen Wilkinson, chairman of the International Institute for the Study of Cuba at the University of Buckingham.",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-546cbf7695808828f8d40a1b2dc37e85b23b9a84b7b16957d6ca06fc02c3f301"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-3",
+          "rank": 3,
+          "headline": "Putin admits Russian missile crossed into Finland",
+          "lang": "en",
+          "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+          "outlet": "Sky News",
+          "tier": 3,
+          "published_npt": "2026-12-29T00:24:00+05:45",
+          "latest_update_npt": "2026-12-29T05:52:00+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "AP News",
+            "Sky News"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week.",
+          "related": [
+            {
+              "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+              "outlet": "AP News",
+              "tier": 3,
+              "published_npt": "2026-12-29T05:52:00+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week.",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-4",
+          "rank": 4,
+          "headline": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-29T00:45:14+05:45",
+          "latest_update_npt": "2026-12-29T00:45:14+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+          "related": [
+            {
+              "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+              "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-29T00:45:14+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-4.txt",
+          "text_chars": 5566,
+          "text_excerpt": "- Published\nWhen Sergeant David Worcester arrived at the scene of a fatal car accident in the Australian outback, he had no inkling he would be going home with a dog named Grinch McFly.\nIt was 4 October, and a car had violently rolled on the outskirts of Hyden, a remote town in Western Australia.\nStuffed toys were strewn throughout the debris. The first officers to reach the wreckage initially feared there had been a child thrown from the vehicle.\nInstead, shortly after they arrived, an injured Alaskan Malamute dragged himself from the bush, wearing a service vest, and laid his head upon his owner.\n\"The first time I saw her, she was deceased on the ground,\" Worcester said of the young traveller whose family do not wish for her to be identified, \"and her dog, Grinch, was basically lying next to her to the point where he was touching her.\"\n\"He was very sombre... he knew what was going on.\"\nFirst responders tried to get the injured Malamute into a police vehicle, but he refused to leave his owner's side, travelling with her body in an ambulance to the nearest hospital.\n\"It was heart-wrenching,\" said Worcester.\n\"I just thought that's the level of love and loyalty that you don't often see in an animal.\"\nThe police officer was so moved he would spend weeks nursing Grinch back to health, helping track down his owner's grieving family on the other side of the world, then co-ordinating a complex operation to re-unite them.\nBut on that spring night in Hyden, police feared Grinch himsel",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d3f3b9fd7ce8b47bf6718adc849a19df81c6636ea6266c6f39a72c2e8795dd3c"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-5",
+          "rank": 5,
+          "headline": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTNpbWpWZVdOQkUxTEtrRjNvR3d5VkN5bHBXempLUGozYkZMYUJhM1FScHJFeDEyNGxHaWxhZTVLVHI0Z1FtWWRyWWlsb1dpSGl0TURsZ20xSXhNS0V3V2NJbXdZeWQ1TEpycTNvM1J6Vnp0Q3pOZ1AzVTlhNFlfWTl6TjE4d1hDa0JpeFJ0RWVsbnhOU05Bd2syUnh6T2V2RlpCNk01djlRckNodm82WjdNX2l5WnIxZTNOeWVwbkFrRG82TFJB?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-28T21:19:02+05:45",
+          "latest_update_npt": "2026-12-28T21:19:02+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Reuters",
+            "The Kathmandu Post"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says Reuters",
+          "related": [
+            {
+              "title": "Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVkZSY0ExUllqaVFJV1BMV2VPSWU0dEJSYVVyMC1GeF9vYW11YnAzWGRQY3lNY2JmcjZFNzBfWUozcnM5MHRCbWVnbFVqb0R5MEl1WjBLLVNZZElDVTQ5ZWkycE96dEl1eU94YXg1eE8zQ0RHdXQ5U2djMS0tU2tDdS10VjVvQ2dOM3pVamd1VGlRc1VkLXhhMTRaX0g1WFc4MGYwdFY1RHNwZHRzSGtDUTV6RGgwaWJMX09aUFhMUjlmZksxLVc1RjlKY2MzaTdFM0xkcHh3?oc=5",
+              "outlet": "The Kathmandu Post",
+              "tier": 3,
+              "published_npt": "2026-12-28T16:50:07+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-6",
+          "rank": 6,
+          "headline": "Japan executes man who stabbed 19 people to death in a care home",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC News World",
+          "tier": 3,
+          "published_npt": "2026-12-28T13:00:27+05:45",
+          "latest_update_npt": "2026-12-28T13:00:27+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC News Asia",
+            "BBC News World"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+          "related": [
+            {
+              "title": "Japan executes man who stabbed 19 people to death in a care home",
+              "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC News Asia",
+              "tier": 3,
+              "published_npt": "2026-12-28T13:00:27+05:45"
+            }
+          ],
+          "text_file": "facts/articles/pol-int-6.txt",
+          "text_chars": 1973,
+          "text_excerpt": "- Published\nJapan has executed two men on death row, one of whom was jailed for one of the country's deadliest mass killings.\nSatoshi Uematsu, 36, was convicted of stabbing 19 disabled people to death at a care home near Tokyo in 2016. Twenty-six others were injured in the attack.\n\"It was a grave crime that shook society,\" justice minister Takashi Yamashita told a news conference on Monday after announcing the executions.\nThe other man who was hanged was Shozo Nishiyama - a 73-year-old convicted of a murder-robbery in 1992.\nThere is little information available on Nishayama's decades-old case, but the 2016 killings stunned a country where violent crime is rare.\nThe stabbings also sparked a public discussion about the treatment of people with disabilities. The identities of many of the victims remained private as their families reportedly did not want to reveal they had disabled relatives.\nUematsu, a former employee of the care facility in Sagamihara city, admitted that he had stabbed his victims but he pleaded not guilty. His lawyers argued that he \"abused marijuana and suffered from mental illness\".\nBut prosecutors said Uematsu was mentally competent and his rampage left \"no room for leniency\".\nThe Yokohama District Court sentenced him to death in 2020, and the Supreme Court rejected his requests for a retrial.\nIn an interview with Japan's Mainichi Shimbun newspaper, Uematsu said there was \"no point in living\" for people with mental disabilities and that he \"had to do it for",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-b476e12ed70ed9908b61e1becbe0f4d7ab72c0371c1a07c9da7f3bc23403ec44"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-7",
+          "rank": 7,
+          "headline": "Bangladesh labels Sheikh Hasina’s failed return attempt “staged”, reiterates demand for extradition from India",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/29/581391/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:22:36+05:45",
+          "latest_update_npt": "2026-12-29T11:22:36+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "DHAKA: Bangladesh, on Tuesday, issued a formal statement on the failed attempt by ousted Prime Minister Sheikh Hasina to return to her country via the Petrapole-Beenapole land port . Describing the former PM’s move as a “carefully staged event”, Dhaka reiterated its demand for her extradition from India under the bilateral treaty. Bangladesh’s Foreign Ministry […]",
+          "related": [],
+          "text_file": "facts/articles/pol-int-7.txt",
+          "text_chars": 3744,
+          "text_excerpt": "DHAKA: Bangladesh, on Tuesday, issued a formal statement on the failed attempt by ousted Prime Minister Sheikh Hasina to return to her country via the Petrapole-Beenapole land port\n. Describing the former PM’s move as a “carefully staged event”, Dhaka reiterated its demand for her extradition from India under the bilateral treaty. Bangladesh’s Foreign Ministry said the circumstances surrounding the event, including “the extent of facilitation by the authorities on the Indian side,” were a matter of “grave concern” to Dhaka.\nThe ministry noted that Hasina has been convicted of crimes against humanity by Bangladesh’s International Crimes Tribunal. “The Government of Bangladesh strongly condemns the incident that took place on the Indian side of the Benapole–Petrapole border involving fugitive Sheikh Hasina, who has been convicted of crimes against humanity by Bangladesh’s International Crimes Tribunal.\nThe circumstances surrounding this carefully staged event, including the extent of facilitation by the authorities on the Indian side, are a matter of grave concern to Bangladesh.\nThe incident was preceded and accompanied by widespread acts of violence and terror by supporters of Awami League, whose activities are banned, resulting in the tragic loss of innocent lives, including that of a serving police officer, injuries to law enforcement personnel and the destruction of public and private property.\nThese acts constituted a serious attempt to undermine public order and destabili",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "pol-int-8",
+          "rank": 8,
+          "headline": "Cuba strikes underline a Trump return to quasi‑feudal imperialism in Latin America",
+          "lang": "en",
+          "url": "https://english.onlinekhabar.com/cuba-trump-quasi-feudal-imperialism.html",
+          "outlet": "Onlinekhabar English",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:17:28+05:45",
+          "latest_update_npt": "2026-12-29T11:17:28+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "U.S. precision airstrikes on Cuba came as a surprise to almost no one. After all, the Trump administration had hinted for weeks at the possibility of military action against the Caribbean island. The U.S. military reportedly even warned the government in Havana ahead of time of its intention to attack an alleged drone and missile […] The post Cuba strikes underline a Trump return to quasi‑feudal imperialism in Latin America appeared first on OnlineKhabar English News .",
+          "related": [],
+          "text_file": "facts/articles/pol-int-8.txt",
+          "text_chars": 7210,
+          "text_excerpt": "U.S. precision airstrikes on Cuba came as a surprise to almost no one.\nAfter all, the Trump administration had hinted for weeks at the possibility of military action against the Caribbean island. The U.S. military reportedly even warned the government in Havana ahead of time of its intention to attack an alleged drone and missile factory in Havana’s port in the early hours of Dec. 28, 2026.\nThe meaning of the attack, however, is more mysterious.\nWashington’s justification for the offensive was overwhelmingly about national security. That’s hardly a shock – U.S. policymakers used similar reasoning to justify American intervention against Cuba ever since the the Cuban Revolution in 1959.\nUnder the Trump administration, this policy has been framed under a broader aggressive hemispheric policy blueprint known as the Trump Corollary to the Monroe Doctrine – the 19th-century U.S. policy that aimed to keep foreign powers out of the Western Hemisphere.\nBut as a longtime expert on U.S. intervention in Latin America, I don’t think the current Trump regional policy is a simple reboot of that earlier interventionist policy, which President Teddy Roosevelt revamped and expanded in his own 1904 “Corollary.”\nRather, the best way to understand the Trump variant is by turning back the clock a few more centuries, to the apparently long-gone era of mercantilism – the quasi-feudal economic system based on exclusive imperial control of colonial riches.\nDrones — threat or theater?\nIn a news confer",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f88ba7be0f952cb7757830be84924ac352f12a0bab48ec5e77a3e77cc85087e3"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-1556b29aad7e6869650aa6268dc98780660bd359151482f610b67bcbe86fa75b",
+          "source_url": "https://www.tiktok.com/@aljazeeraenglish/video/7724254130855791903",
+          "video_title": "Former Bangladeshi PM Sheikh Hasina has reached India’s Petrapole bor...",
+          "matched_story_id": "pol-int-7",
+          "match": "name_match"
+        },
+        {
+          "clip_id": "clip-1bbb0aa178179ded01948fad41736f9975eed7d2b8a3a68f7cce8d4b4938d5c9",
+          "source_url": "https://www.tiktok.com/@reuters/video/7724284749015010591",
+          "video_title": "Ousted Bangladeshi Prime Minister Sheikh Hasina turned back at the In...",
+          "matched_story_id": "pol-int-7",
+          "match": "name_match"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "economical",
+      "scope": "national",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "राष्ट्रिय अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-nat-1",
+          "rank": 1,
+          "headline": "जुम्लामा पाँच महिनामा ११ करोडभन्दा बढी राजस्व सङ्कलन",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/614872/jumla-collects-over-rs-110-million-in-revenue-in-five-months",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:18:32+05:45",
+          "latest_update_npt": "2026-12-29T11:18:32+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "जुम्ला । आन्तरिक राजस्व कार्यालय जुम्लाले चालु आर्थिक वर्षको पहिलो पाँच महिनामा रु ११ करोड पाँच लाख ३७ हजार राजस्व सङ्कलन गरेको छ । कार्यालयले साउनदेखि मङ्सिर मसान्तसम्म रु १५ करोड ८७ लाख ७० हजार राजस्व",
+          "related": [
+            {
+              "title": "जुम्लामा पहिलो पाँच महिनामा ११ करोड राजस्व सङ्कलन",
+              "url": "https://khabarhub.com/2026/29/1062952/",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-29T11:05:36+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-1.txt",
+          "text_chars": 1644,
+          "text_excerpt": "जुम्लामा पाँच महिनामा ११ करोडभन्दा बढी राजस्व सङ्कलन\nजुम्ला । आन्तरिक राजस्व कार्यालय जुम्लाले चालु आर्थिक वर्षको पहिलो पाँच महिनामा रु ११ करोड पाँच लाख ३७ हजार राजस्व सङ्कलन गरेको छ ।\nकार्यालयले साउनदेखि मङ्सिर मसान्तसम्म रु १५ करोड ८७ लाख ७० हजार राजस्व सङ्कलन गर्ने लक्ष्य राखेको थियो । लक्ष्यको ७३ दशमलव ४५ प्रतिशत राजस्व सङ्कलन भएको आन्तरिक राजस्व कार्यालय जुम्लाका सूचना अधिकारी सन्देश घिमिरेले जानकारी दिए ।\nउनका अनुसार, आयकरतर्फ रु नौ करोड ४२ लाख, मूल्य अभिवृद्धिकरतर्फ रु एक करोड ४५ लाख ७ हजार, अन्तःशुल्कतर्फ रु ६६ लाख ४४ हजार, बहाल करतर्फ रु १९ लाख ८६ हजार सङ्कलन भएको छ ।\nकार्यालयमा हालसम्म मूल्य अभिवृद्धि करतर्फ दर्ता भएका करदाता एक हजार ८५१ छन् । यस्तै, आयकरतर्फ १७ हजार ४७९, अन्तःशुल्क ५८५, व्यक्तिगत स्थायी लेखा नम्बर २४ हजार ७१८ र विथहोल्डिङ लेखा नम्बर ८४० रहेको सूचना अधिकारी घिमिरेले जानकारी दिए ।\nनिर्माण व्यवसायीलगायत ठूला तथा साना व्यवसायीलाई प्राथमिकता दिई करदाता सेवासम्बन्धी कार्य सञ्चालन गरिएको छ । राजस्व सङ्कलनसँगै कार्यालयले बजार अनुगमन तथा कर प्रशासनलाई प्रभावकारी बनाउन कालिकोट, मुगु र जुम्लामा गरी नौ पटक करदाता शिक्षा प्रदान गरिएको छ ।\nकरदाता सेवा विस्तारका लागि कार्यालयले समन्वय गरी कालिकोटको पचालझरना गाउँपालिका, रास्कोट नगरपालिका र सान्नीत्रिवेणी गाउँपालिकामा करदाता सेवा सञ्चालन गरिएको आन्तरिक राजस्व कार्यालय जुम्लाका प्रमुख कर अधिकृत रिषिराम अर्जेलको भनाइ छ ।\nआन्तरिक राजस्व विभागको परिपत्रअनुसार आर्थिक ऐन, २०८३ ले करदातालाई कर विवरण तथा कर दाखिला अद्यावधिक गर्ने अवसर दिएको छ ।\nचालु आर्थिक वर्षमा कार्यालयले कुल रु ५६ करोड ८७ लाख ७० हजार राजस्व सङ्कलन गर्ने",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-b3a78b969a9f57d5864a7f8feeeb799a8a85072cf084d8a16e667e2b65878f35"
+          ],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-2",
+          "rank": 2,
+          "headline": "सूर्यविनायक–धुलिखेल सडक विस्तार : आगामी असारसम्म सक्ने लक्ष्य (तस्बिर)",
+          "lang": "ne",
+          "url": "https://khabarhub.com/2026/29/1062918/",
+          "outlet": "Khabarhub",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:27:56+05:45",
+          "latest_update_npt": "2026-12-29T10:27:56+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "काठमाडौँ– सूर्यविनायक–धुलिखेल सडक आयोजना (१५.८ किलोमिटर) को काम चालु आर्थिक वर्षको असार मसान्तभित्रै सम्पन्न गर्ने लक्ष्य साथ धमाधम काम जारी छ । दुई ठेक्कामार्फत अघि बढाइएको विस्तार कार्यमा दुवै खण्डको गरेर कूल भौतिक प्रगति ७०.५ प्रतिशत पुगेको छ । साँगामा निर्माण गरिएको अन्डरपासले भारी सवारीसाधनको आवागमन सहज बनाएको छ । पहिलो खण्ड (सूर्यविनायक–साँगा, ७.५ किमि) […]",
+          "related": [
+            {
+              "title": "सूर्यविनायक–धुलिखेल सडक विस्तार : ७० प्रतिशत काम पूरा, असारसम्म सक्ने लक्ष्य (तस्बिरहरू)",
+              "url": "https://www.ratopati.com/story/614843/suryabinayak-dhulikhel-road-expansion-70-percent-work-completed-target-to-be-completed-by-ashar-photos",
+              "outlet": "Ratopati",
+              "tier": 3,
+              "published_npt": "2026-12-29T09:16:22+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-2.txt",
+          "text_chars": 2998,
+          "text_excerpt": "काठमाडौँ– सूर्यविनायक–धुलिखेल सडक आयोजना (१५.८ किलोमिटर) को काम चालु आर्थिक वर्षको असार मसान्तभित्रै सम्पन्न गर्ने लक्ष्य साथ धमाधम काम जारी छ । दुई ठेक्कामार्फत अघि बढाइएको विस्तार कार्यमा दुवै खण्डको गरेर कूल भौतिक प्रगति ७०.५ प्रतिशत पुगेको छ । साँगामा निर्माण गरिएको अन्डरपासले भारी सवारीसाधनको आवागमन सहज बनाएको छ ।\nपहिलो खण्ड (सूर्यविनायक–साँगा, ७.५ किमि) मा करिब ६० प्रतिशत भौतिक प्रगति भएको योजना प्रमुख इन्जिनियर विजयकुमार महतोले जानकारी दिए । सुरुको करिब १.५ किलोमिटर खण्डमा ६ लेनमै कालोपत्रे सकिएको छ भने साँगा उकालोको अन्डरपास नजिकको तल्लो लेनमा पहिलो तहको कालोपत्रे पूरा भएको छ । जगाती खोलाको पुल र एप्रोच रोडबाहेकका खण्डमा सर्भिस लेन कालोपत्रे गर्ने तयारी छ, दायाँतर्फ नाली चोकसम्म करिब २ किलोमिटर कालोपत्रे भइसकेको र बायाँतर्फ पुनः सुरु गरिएको छ ।\nदुवै सर्भिस लेनमा कालोपत्रे सकिएपछि सवारीसाधन डाइभर्सन गरी मुख्य लेनमा एकैपटक काम गर्ने योजना छ । विगतमा जनशक्तिमा आधारित काम हुँदा ढिलाइ भए पनि अब करिब २००–३०० मेसिन परिचालन गरिएकाले बाँकी ४० प्रतिशत काम ६ महिनाभित्रै सक्ने विश्वास लिइएको छ ।\nदोस्रो खण्ड (साँगा–धुलिखेल, ८.३ किमि) मा करिब ८० प्रतिशत प्रगति भएको योजना प्रमुख महतोले बताए । मध्यपूर्वको तनावका कारण बिटुमेन महँगिँदा धेरै ठाउँमा काम सुस्ताए पनि यस खण्डमा निर्माण व्यवसायीले सामग्री व्यवस्थापन गर्दै काम अघि बढाएको छ ।\nकरिब ७ किलोमिटरमा पहिलो तहको कालोपत्रे सकिएको छ (बजार क्षेत्र र महादेव खोलाछेउ थोरै बाँकी) तथा सर्भिस लेनमा दोस्रो तह (फिनिसिङ अस्फाल्ट) सुरु भएको उनले बताए । अवरोध नआए चैत–वैशाखसम्म काम सक्ने योजना छ ।\nसडकसँगै डिजाइन एन्ड बिल्ड मोडलमा जगाती खोला, महादेव ",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-3",
+          "rank": 3,
+          "headline": "Economic Digest: A Snapshot of Nepal’s Business News",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/29/581314/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-29T08:00:48+05:45",
+          "latest_update_npt": "2026-12-29T08:04:05+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub",
+            "Khabarhub English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "KATHMANDU: Economic Digest presents a brief yet comprehensive roundup of major business developments in Nepal, delivered in clear and accessible summaries. Nepal’s economic landscape presents a mixed picture, characterised by abundant banking liquidity, growing digital financial activity, modest stock market gains and persistent structural challenges in investment, trade and production. While several indicators point to […]",
+          "related": [
+            {
+              "title": "Economic Digest: A Snapshot of Nepal’s Business News",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hNS1NMjhKRmlZWXUzRzZoeFpWbjR5SUpUa2lLcENsWFlPYWdPZ3FwTVJwcC1xem8wcDZIcjhUSVpFZ1ZCeFhJNEt0OHZ4TnFQLV8xZG5Oa0g?oc=5",
+              "outlet": "Khabarhub",
+              "tier": 3,
+              "published_npt": "2026-12-29T08:04:05+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-nat-3.txt",
+          "text_chars": 20098,
+          "text_excerpt": "KATHMANDU: Economic Digest presents a brief yet comprehensive roundup of major business developments in Nepal, delivered in clear and accessible summaries.\nNepal’s economic landscape presents a mixed picture, characterised by abundant banking liquidity, growing digital financial activity, modest stock market gains and persistent structural challenges in investment, trade and production. While several indicators point to improving financial activity, the broader economy continues to face difficulties in translating available resources into productive investment, employment and sustainable growth.\nThe banking sector remains flush with liquidity, prompting Nepal Rastra Bank (NRB) to withdraw Rs. 40 billion through its deposit collection instrument, following an earlier withdrawal of Rs. 25 billion. The accumulation of surplus funds, driven by rising deposits and weak credit demand, suggests that financial institutions are struggling to channel available capital into productive sectors. Although excess liquidity helps maintain financial stability, persistently weak lending demand could indicate subdued private-sector investment and limited business expansion.\nThe stock market reflects similar uncertainty. NEPSE gained 2.71 points to close at 2,576.29, with turnover increasing to Rs. 4.98 billion. However, declining share prices across 220 companies, compared with gains in only 56, indicate that the marginal index increase does not represent broad-based investor confidence. The de",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-4",
+          "rank": 4,
+          "headline": "Govt to introduce child-responsive budget code",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBINmJuMnZKblQxbU1GVXFlV2RlaXRrZk54V09YZ004TGUyUkRhZ2JRWWc5bmxpQVhBNWxGQ1oyZ1FOWm1Kd3pKNHZkNW5QSGRB?oc=5",
+          "outlet": "The Rising Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-29T07:13:10+05:45",
+          "latest_update_npt": "2026-12-29T07:13:10+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Hamro Patro",
+            "The Rising Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Govt to introduce child-responsive budget code The Rising Nepal",
+          "related": [
+            {
+              "title": "Govt to introduce child-responsive budget code",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHhrYVRlZVptUk1JZXlPdnBBVUhwY2h0cF9ESkFPLVlqS2JWZzRVOWQwS3lhSkZuTzlaUHdMTFQtWWgwRlJucDRTN2g3NW41LWF6TkJlN0RXOUszWFM3ZkNvUW0tWnNmNjA2eld6bmZHUkZEb2JuQ19obnpvUGNGWTBIUXRicUN1dHZCb3dDQUxTakVGcVhkME9VaTU3MTd2RjZMYV9lM3pvemV5?oc=5",
+              "outlet": "Hamro Patro",
+              "tier": 3,
+              "published_npt": "2026-12-29T07:11:30+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Govt to introduce child-responsive budget code The Rising Nepal",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-5",
+          "rank": 5,
+          "headline": "Jumla revenue office collects Rs 110.53 million in first five months",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/29/581387/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:14:24+05:45",
+          "latest_update_npt": "2026-12-29T11:14:24+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "JUMLA: The Inland Revenue Office, Jumla, has collected Rs 110.537 million in revenue during the first five months of the current fiscal year. The office had set a revenue collection target of Rs 158.77 million for the period from Shrawan to Mangsir, achieving 73.45 percent of the target, according to Sandesh Ghimire, information officer at […]",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-5.txt",
+          "text_chars": 1865,
+          "text_excerpt": "JUMLA: The Inland Revenue Office, Jumla, has collected Rs 110.537 million in revenue during the first five months of the current fiscal year.\nThe office had set a revenue collection target of Rs 158.77 million for the period from Shrawan to Mangsir, achieving 73.45 percent of the target, according to Sandesh Ghimire, information officer at the office.\nOf the total revenue collected, Rs 94.2 million came from income tax, Rs 14.507 million from Value Added Tax (VAT), Rs 6.644 million from excise duty and Rs 1.986 million from rental tax.\nAccording to Ghimire, the office currently has 1,851 VAT-registered taxpayers, 17,479 income taxpayers and 585 taxpayers registered for excise duty. In addition, 24,718 individuals have registered Permanent Account Numbers (PAN), while 840 entities have withholding account numbers.\nThe office has prioritised taxpayer services, focusing on both large and small businesses, including those operating in the construction sector. Alongside revenue collection, it has also conducted market monitoring and organised nine taxpayer education programmes in Kalikot, Mugu and Jumla to improve tax awareness and administration.\nRishiram Arjel, chief tax officer at the Inland Revenue Office, Jumla, said the office had expanded taxpayer services through coordination with local governments. Services are being provided in Pachaljharna Rural Municipality, Raskot Municipality and Sanni Triveni Rural Municipality of Kalikot district.\nMeanwhile, under a circular issued",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-6",
+          "rank": 6,
+          "headline": "हात्ती महोत्सव कि हात्तीमाथिको मनोरञ्जन ? सौराहाले बदल्नुपर्छ पर्यटनको मोडेल",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2086641/elephant-festival-or-elephant-based-entertainment-sauraha-needs-to-change-its-tourism-model",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:14:15+05:45",
+          "latest_update_npt": "2026-12-29T11:14:15+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "प्रश्न हात्ती महोत्सव आयोजना गर्ने कि नगर्ने भन्ने मात्र होइन । महोत्सवको उद्देश्य के हो र त्यसले हात्तीको जीवनमा कस्तो प्रभाव पार्छ भन्ने हो ।",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-6.txt",
+          "text_chars": 10027,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- चितवनको सौराहामा सोमबार हात्ती महोत्सव समापन गरी हात्तीहरूलाई सामूहिक वनभोज खुवाइयो र हात्तीको फुटबल खेल प्रदर्शन गरियो।\n- लेखमा हात्तीलाई मनोरञ्जनका लागि बल धकेल्न बाध्य पार्नु पशु कल्याणविपरीत रहेको भन्दै यस्ता गतिविधिमाथि प्रश्न उठाइएको छ।\n- सौराहाको पर्यटनलाई हात्तीको प्राकृतिक व्यवहार र कल्याणलाई प्राथमिकता दिने हात्तीमैत्री मोडेलतर्फ लैजानुपर्ने सुझाव दिइएको छ।\nनेपालको तेस्रो प्रमुख पर्यटकीय गन्तव्यका रूपमा चिनिने चितवनको सौराहामा सोमबार हात्ती महोत्सव समापन गरियो । महोत्सवको अन्तिम दिन हात्तीहरूलाई सामूहिक वनभोज खुवाइयो ।\nमहोत्सवका प्रमुख आकर्षणमध्ये एउटा थियो– हात्तीको फुटबल खेल । सुन्दै अचम्म लाग्ने ! हात्तीको फुटबल खेल ?\nहात्तीले फुटबल खेल्छ भन्ने प्रचार गरिएपछि स्थानीयवासीमा पनि कौतूहल जाग्यो । हात्तीले कसरी फुटबल खेल्छ होला भन्ने जिज्ञासाले सौराहा जाने बाटोमा भीड बढ्यो । साना टेम्पो र म्याजिक गाडी भरिभराउ भए । महोत्सवस्थल बाघमारा सामुदायिक वनको चौरमा गीत, सङ्गीत, नाचगान र दोहोरीसमेत चल्यो ।\nअब हात्तीले फुटबल खेल्ने बेला भयो । चौरमा दर्शकहरूको घेरा लाग्यो । दुईवटा हात्ती मैदानमा प्रवेश गराइए । दुवै हात्तीको घाँटीमा माहुते बसेका थिए । उनीहरूको हातमा लट्ठी थियो । हात्तीको शरीरमा दश थरीका रङ घसेर रूपरङ नै बदलिएको थियो ।\nमाहुतेले हातमा लट्ठी लिएर पिट्दै र खुट्टाले हात्तीको कानमा घोच्दै निर्देशन दिइरहेका थिए । डर, त्रास र दबाबका बीच हात्ती बलतिर अघि बढ्थ्यो । हात्तीले भुइँमा रहेको बललाई न राम्ररी हेर्थ्यो, न त्यसमा कुनै विशेष चासो नै देखाउँथ्यो ।\nमाहुतेले पटकपटक ‘ गत–गत’ गर्दै कानमा खुट्टाले घोचेपछि बल्ल उसले बलला",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-6461abd1d4ffc04134d154f4febc5aa1483e418b66f8dff60146ef89dd92442a"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-7",
+          "rank": 7,
+          "headline": "सार्वजनिक खरिदको पारदर्शिता",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/614856/transparency-of-public-procurement",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:45:00+05:45",
+          "latest_update_npt": "2026-12-29T10:45:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "राज्यले नागरिकलाई प्रदान गर्ने आधारभूत सेवा, पूर्वाधार विकास र दैनिक प्रशासन सञ्चालनका लागि आवश्यक पर्ने वस्तु, सेवा वा निर्माण कार्य खरिद गर्ने प्रक्रिया नै सार्वजनिक खरिद हो । सडक, पुल, विद्यालय, अस्पताल, सिँचाइ तथा ऊर्जा",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-7.txt",
+          "text_chars": 8524,
+          "text_excerpt": "सार्वजनिक खरिदको पारदर्शिता\nसारांश\n- सार्वजनिक खरिद राज्य कोषको ठूलो हिस्सा खर्च हुने प्रक्रिया भएकाले यो सुशासन, आर्थिक अनुशासन र भ्रष्टाचार नियन्त्रणको मुख्य आधारशिला हो ।\n- सार्वजनिक खरिदमा पारदर्शिता भन्नाले खरिद योजनादेखि भुक्तानीसम्मका प्रत्येक चरणलाई सरोकारवाला र आम नागरिकले जान्न, बुझ्न र प्रश्न गर्न सक्ने अवस्था बुझिन्छ ।\n- कानुनी व्यवस्था बलियो भए तापनि स्पेसिफिकेसनमा लकिङ, मिलेमतो, खरिद टुक्र्याउने प्रवृत्ति, बोलपत्र रद्द र अनुगमनको कमजोरी जस्ता व्यवहारिक चुनौतीहरू देखिएका छन् ।\nराज्यले नागरिकलाई प्रदान गर्ने आधारभूत सेवा, पूर्वाधार विकास र दैनिक प्रशासन सञ्चालनका लागि आवश्यक पर्ने वस्तु, सेवा वा निर्माण कार्य खरिद गर्ने प्रक्रिया नै सार्वजनिक खरिद हो । सडक, पुल, विद्यालय, अस्पताल, सिँचाइ तथा ऊर्जा आयोजनादेखि औषधि, उपकरण र परामर्श सेवासम्मका आवश्यकता यही प्रक्रियाबाट पूरा हुन्छन् ।\nराज्य कोषको ठुलो हिस्सा यसै माध्यमबाट खर्च हुने भएकाले सार्वजनिक खरिद प्राविधिक वा प्रशासनिक प्रक्रिया मात्र होइन, यो सुशासन, आर्थिक अनुशासन र भ्रष्टाचार नियन्त्रणको मुख्य आधारशिला पनि हो ।\nखरिद प्रक्रिया पारदर्शी, प्रतिस्पर्धी र जबाफदेही हुँदा सीमित स्रोतको अधिकतम उपयोग भई गुणस्तरीय विकास र जनविश्वास हासिल हुन्छ । यसको विपरीत, प्रक्रिया अपारदर्शी हुँदा लागत बढ्ने, गुणस्तर खस्कने, आयोजना ढिला हुने र अन्ततः नागरिकले पाउने सेवा नै कमजोर हुने जोखिम रहन्छ । त्यसैले यस विषयमा कानुनी व्यवस्थासँगै त्यसको व्यवहारिक कार्यान्वयनको मूल्याङ्कन पनि उत्तिकै आवश्यक हुन्छ ।\nपारदर्शिताका आधारभूत तत्त्व\nसार्वजनिक खरिदमा पारदर्शिता भन्नाले खरिद योजनादेखि भुक्तानीसम्मका प्रत्येक चरणलाई सरोकारवाला र आम नागरि",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-ee1c4e8f85b06e1c37ebf74eaf66063dbdfb7f80139587d90f7567a9f2456067"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-nat-8",
+          "rank": 8,
+          "headline": "दोलाखको विकासको लागि इको टुरिजम– बंगलादेशका राजदुत मो. सफिकुर",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/29/803023/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-29T09:37:07+05:45",
+          "latest_update_npt": "2026-12-29T09:37:07+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "News of Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "दोलखा । नेपालका लागि बङ्गलादेशको राजदुत मो. सफिकुर रहमान दुई दिने दोलखा भ्रमण सकेर सोमवार दिउँसो काठमाडौँ फर्किएका छन् । परिवार सहित दोलखा आएका राजदुत सफिकुर प्रसिद्ध कालिञ्चोक मन्दिर पुगेका थिए । उनले दोलखा उद्योग बाणिज्य संघले आयोजना गरेको चौथो दोलखा महोत्सव– २०८३ को अवलोकन समेत गरेका थिए । राजदुत मो. सफिकुरको दोलखा भ्रमणमा सहजिकरण […]",
+          "related": [],
+          "text_file": "facts/articles/eco-nat-8.txt",
+          "text_chars": 1785,
+          "text_excerpt": "दोलखा ।\nनेपालका लागि बङ्गलादेशको राजदुत मो. सफिकुर रहमान दुई दिने दोलखा भ्रमण सकेर सोमवार दिउँसो काठमाडौँ फर्किएका छन् । परिवार सहित दोलखा आएका राजदुत सफिकुर प्रसिद्ध कालिञ्चोक मन्दिर पुगेका थिए । उनले दोलखा उद्योग बाणिज्य संघले आयोजना गरेको चौथो दोलखा महोत्सव– २०८३ को अवलोकन समेत गरेका थिए ।\nराजदुत मो. सफिकुरको दोलखा भ्रमणमा सहजिकरण दोलखा उद्योग बाणिज्य संघका पूर्व अध्यक्ष इन्द्र बहादुर श्रेष्ठले गरेका थिए । भ्रमणको क्रममा उनले कालिञ्चोक क्षेत्रमामात्र दुई घण्टा भन्दा बढी समय विताएका थिए ।\nसोमवार दोलखा उद्योग बाणिज्य संघले आयोजना गरेको स्वागत कार्यक्रममा नेपालका लागि बङ्गलादेशको राजदुत मो. सफिकुरले दोलाखको विकासको लागि प्रकृतिमा आधारीत दिगो पर्यटन (इको टुरिजम) लाई प्राथामिकता दिनुपर्ने बताए । उनले दोलखाको सुन्दरता कालिञ्चोक, शैलुङ, जिरी, चरिकोट जस्ता ठाउँको प्रवद्धन गर्न सकिए इको टुरिजमलाई अघि बढाउन सकिने बताए ।\nदोलखाको कालिञ्चोक, शैलुङ लगायतका क्षेत्रमा प्रयाप्त मात्रामा भारत, बङ्गलादेश लगायतका मुलुकको पर्यटक आएको आफुले देखेको उल्लेख गर्दै राजदुत मो. सफिकुरले बंगलादेशका पर्यटकहरुलाई दोलखा भ्रमणमा थप प्रोत्साहित गर्न र बंगलादेशका व्यवसायीहरुलाई दोलखाको पर्यटन लगायतका क्षेत्रमा लगानी गर्ने बातावरण निर्माण गर्न आफुले पहल गर्ने बताए ।\nराजदुत मो. सफिकुरले दोलखामा लगानीको वातावरण निर्माण गर्न नेपाल सरकार, दोलखा उद्योग बाणिज्य संघ लगायतका क्षेत्रले विशेष पहल गर्नुपर्ने पनि बताए । उनले दोलखाको सुन्तला, किवि लगायतका फलफुल बंगलादेशमा निर्यात गर्न सकिने भएकोले त्यसको पहल गर्न दोलखा उद्योग बाणिज्य संघलाई आग्रह समेत गरे ।\nदोलखा भ्रमणमा आएका नेपालका लागि बंगलादेशका राजदुत मो. सफिकुरलाई द",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f2c66652afe2aef98e1a5d46fdd322320fa3ed6f2bc8f129a8c43598b3f07a78"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": [
+        {
+          "text": "सौराहाको सडकमा देखिए १ हजारको नोटमा अंकित जुम्ल्याहा हात्ती राम–लक्ष्मण breaknlinks.com/nepali/categ...",
+          "url": "https://bsky.app/profile/breaknlinksnp.bsky.social/post/3n5pvh63m6k24",
+          "outlet": "Breaknlinks Nepali (Bluesky)",
+          "published_npt": "2026-12-28T15:53:17+05:45"
+        }
+      ]
+    },
+    {
+      "segment": "economical",
+      "scope": "international",
+      "segment_label_ne": "आर्थिक समाचार",
+      "scope_label_ne": "विश्व अर्थतन्त्र",
+      "stories": [
+        {
+          "story_id": "eco-int-1",
+          "rank": 1,
+          "headline": "Construction of exploration tunnel for Lower Seti hydropower project to resume",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/29/581354/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-29T07:59:37+05:45",
+          "latest_update_npt": "2026-12-29T10:43:13+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Khabarhub English",
+            "Nepalnews.com"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "DAMAULI: Tanahun Hydropower Limited is preparing to resume construction of the exploration tunnel for the 126 MW Lower Seti Hydropower Project. Chhabi Gaire, managing director of Tanahun Hydropower Limited, said the contractor had mobilised the necessary manpower, equipment and resources to resume construction of the exploration tunnel. According to Gaire, repairs to the damaged access […]",
+          "related": [
+            {
+              "title": "Construction of Lower Seti Hydropower Project’s exploratory tunnel to resume",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRW1ZRW9uVnVLc3ZKckFLN0pyUGNMeFBDVThMcndPdzYxMkkzU3UwcGZfYWs0dHVTZkM5eld0dTNSTXlWTm9aLVZ2bnFsVXE5SmJiZ1VFaERiTnd5dWdSQ3JRWUE4cUs0clREaURVRzBkWTQzU3F4N1E3NXZUUjVrQUZPNWJ5aDRFTXFZb3ZZOC1RNGVIc3hOdlNiVVdVZjdqaTFlWjB5VmJfZy1tZ2NyZTJMSWRKZk81?oc=5",
+              "outlet": "Nepalnews.com",
+              "tier": 3,
+              "published_npt": "2026-12-29T10:43:13+05:45"
+            }
+          ],
+          "text_file": "facts/articles/eco-int-1.txt",
+          "text_chars": 2025,
+          "text_excerpt": "DAMAULI: Tanahun Hydropower Limited is preparing to resume construction of the exploration tunnel for the 126 MW Lower Seti Hydropower Project.\nChhabi Gaire, managing director of Tanahun Hydropower Limited, said the contractor had mobilised the necessary manpower, equipment and resources to resume construction of the exploration tunnel.\nAccording to Gaire, repairs to the damaged access road on the right bank of the Bodkhola stream have been completed. Meanwhile, construction of a Hume pipe bridge over the Seti River is underway to establish access to the project site by connecting the road from the Buddhasingh Highway to the opposite bank of the river.\nOnce the temporary bridge is completed, the contractor will transport the required equipment and construction materials to the site and resume excavation of the remaining section of the exploration tunnel.\nThe Lower Seti Hydropower Project is being developed by utilising regulated water released from the Tanahun Hydropower Project, supplemented by additional water from the Madi River. The project will have an installed capacity of 126 MW.\nThe project aims to generate additional electricity downstream by maximising the use of water resources associated with the Tanahun Hydropower Project.\nTanahun Hydropower Limited has signed a contract agreement with Kathmandu-based RK Hydro Engineering and Associates Pvt. Ltd. for the construction of the exploration tunnel.\nThe Lower Seti project is a semi-reservoir-type hydropower project. It",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-2",
+          "rank": 2,
+          "headline": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+          "outlet": "CNBC",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:27:42+05:45",
+          "latest_update_npt": "2026-12-29T10:27:42+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "CNBC"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-2.txt",
+          "text_chars": 4389,
+          "text_excerpt": "Tensions between the U.S. and China are set to rise as a bill expanding chip export curbs on China comes into effect in January — but the overall impact of the legislation on bilateral ties would hinge on how effectively it is enforced.\nAndrew Nien-dzu Yang, secretary-general at the Taipei-based Chinese Council of Advanced Policy Studies, said that the chip control restrictions will \"for sure\" damage U.S.-China relations. Yang, who served as Taiwan's defense minister in 2013, also said that the move will delay Chinese efforts aimed at advanced chip development.\nThe Export Controls Modernization Act requires the administration to notify Congress whenever certain chips are approved for sale to China, while banning the sale of Nvidia's more advanced Blackwell chips to Beijing. It also requires shipments to include location verification technology, or other methods to ensure they are not improperly diverted.\nExperts told CNBC that several things were still uncertain, including the extent to which the law would be enforced by the Trump administration. President Donald Trump has refused to sign the bill, though it will still become a law on Jan. 1.\nThe export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing, which means that \"both sides continue to have a shared interest in avoiding a full-fledged trade war,\" according to Wendy Cutler, senior vice president at the Asia Society Policy Institute.\nTrump has said that the bill wou",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-8e14708ae43e18df5b2ffa2f826ac6427aff344e4eae04d21214b26f06080657"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-3",
+          "rank": 3,
+          "headline": "Indian shares muted in thin trade, oil prices in focus",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
+          "outlet": "Reuters",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:19:31+05:45",
+          "latest_update_npt": "2026-12-29T10:19:31+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Indian shares muted in thin trade, oil prices in focus Reuters",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Indian shares muted in thin trade, oil prices in focus Reuters",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-4",
+          "rank": 4,
+          "headline": "What does the US stand to gain from attacking Cuba?",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+          "outlet": "Al Jazeera",
+          "tier": 3,
+          "published_npt": "2026-12-29T07:39:56+05:45",
+          "latest_update_npt": "2026-12-29T07:39:56+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Al Jazeera"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-4.txt",
+          "text_chars": 10139,
+          "text_excerpt": "United States President Donald Trump has justified his attack on Cuba by portraying the island as a national security threat. But experts say there is little evidence to support that claim and that it obscures the political and economic interests driving US policy towards Cuba.\nEarly Monday morning, Trump announced on Truth Social that the US had launched air strikes on military facilities in Havana, targeting what he described as Cuba’s offensive drone and missile programme.\nAfter weeks of threats from Washington and recent US military drills off the coast of Cuba, the attack marked a dramatic escalation in Trump’s long-running pressure campaign against the island.\nSpeaking at a news conference in the hours after the predawn strikes, Trump claimed the operation had destroyed Cuba’s offensive weapons, which he characterised as an “intolerable” danger to the US.\n“This was not some remote or theoretical danger thousands of miles away,” he said. “It was a direct threat to our homeland.”\nTrump pledged further attacks if Cuba retaliated or refused to meet Washington’s demands, although he did not make clear what those demands were.\nWhen asked why the US had not gone further in its military offensive, Trump said, “We may go all the way. Strategically, we didn’t have to. Let’s see what happens.”\nHavana condemned the attack and announced it was severing diplomatic relations with Washington.\nDoes Cuba pose a threat to the US?\nCuban President Miguel Diaz-Canel has denied that his count",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-898bfbd3fbd5add3a692d316010c9e93864a9a9f6463318bf88afcc21f5ea2a2"
+          ],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-5",
+          "rank": 5,
+          "headline": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+          "lang": "en",
+          "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+          "outlet": "CNBC",
+          "tier": 3,
+          "published_npt": "2026-12-29T01:47:19+05:45",
+          "latest_update_npt": "2026-12-29T01:47:19+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "CNBC"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-5.txt",
+          "text_chars": 5832,
+          "text_excerpt": "Every weekday, the CNBC Investing Club with Jim Cramer releases the Homestretch — an actionable afternoon update, just in time for the last hour of trading on Wall Street. Stocks are trading lower to start the holiday-shortened trading week, with the S & P 500 and Nasdaq off modestly. Investors are attempting to understand the implications of the overnight U.S. airstrikes against Cuba. President Donald Trump said Cuba posed a \"direct threat to our homeland,\" but acknowledged the U.S. had no evidence that the island nation was planning an imminent attack. Semiconductor stocks are under pressure after Trump said he won't sign the bill that restricts AI chip exports, which will allow the bipartisan measure to become law. The president said the bill \"does serious damage\" to America's relationship with China. Beijing vowed retaliation and is reportedly considering export controls on so-called rare earths. These materials, which are in abundance in China, are used in the manufacturing of modern-day technology, from electric vehicles to electronics to defense systems. The bigger question is whether China uses the U.S. chip controls to act on its long-standing threat to attack self-ruled Taiwan, which it views as a \"breakaway province.\" Devastating geopolitical consequences aside, any incursion into Taiwan could disrupt a hotbed of semiconductor manufacturing. Anthropic is one of our newest additions to the portfolio, alongside SpaceX . We sent out a trade alert on the initiations Mo",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-bb39038d319dca7869e28e38c420937270ae99deab83f2523f386b979062ba61"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-6",
+          "rank": 6,
+          "headline": "Tariffs and global trade",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4xaE5zb1c3N0hDYmpHMWNMazZZc2dRREQyQmw3MGROYzNDbUtFbFNVSXNGb0xWSHppYWM0cDZQbUNpZGhB?oc=5",
+          "outlet": "AP News",
+          "tier": 3,
+          "published_npt": "2026-12-29T00:26:57+05:45",
+          "latest_update_npt": "2026-12-29T00:26:57+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "AP News"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Tariffs and global trade AP News",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Tariffs and global trade AP News",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-7",
+          "rank": 7,
+          "headline": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+          "outlet": "CNBC",
+          "tier": 3,
+          "published_npt": "2026-12-28T23:16:11+05:45",
+          "latest_update_npt": "2026-12-28T23:16:11+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "CNBC"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-7.txt",
+          "text_chars": 4447,
+          "text_excerpt": "Wall Street spent much of 2026 testing the limits of its conviction in artificial intelligence.\nStocks climbed to record highs only to later slide into a correction, as Nvidia, the poster child of the AI boom, found itself in a leadership crisis in the back half of the year. The year also saw some of Nvidia's chipmaking peers more than double in value. Signs of investors' risk appetite were also evident in the IPO market, with SpaceX setting a record for an initial offering in June, before being surpassed by Anthropic's public debut in November.\nThe upheaval extended beyond technology stocks. The Iran war that began in late February disrupted vital routes for global energy supplies, the Federal Reserve reversed course on interest rates in September and bitcoin's appeal as an alternative to gold came under pressure.\nHere are six charts that defined 2026 on Wall Street.\n1. S&P 500: A record rally met reality\nThe S&P 500 endured a turbulent 2026 as investors navigated tariff uncertainty, the Iran war, rising interest rates and shifting enthusiasm for all things artificial intelligence. The benchmark rallied more than 20% from its March lows to a record closing high of 7,818.93 on Oct. 6.\nBut the rally gave way to a correction in November before stocks staged another comeback heading into year-end.\n2. Wall Street fell in and out of love with AI\nIn 2026, investors weighed the tech sector's growth potential against concerns over soaring spending and valuations.\nTogether, Amazon, Me",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-7216abe2737df00d27679b86c98b2e896b222e8bbb7c874c048e558ee226aab3"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "eco-int-8",
+          "rank": 8,
+          "headline": "Why Cuba's economy is collapsing",
+          "lang": "en",
+          "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf",
+          "outlet": "DW",
+          "tier": 3,
+          "published_npt": "2026-12-28T22:18:00+05:45",
+          "latest_update_npt": "2026-12-28T22:18:00+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "DW"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.",
+          "related": [],
+          "text_file": "facts/articles/eco-int-8.txt",
+          "text_chars": 4824,
+          "text_excerpt": "How bad is Cuba's economy right now?\nCuba's economy, which is in its worst crisis in decades, faces more misery after the United States military bombed what President Donald Trump said was a drone facility in Havana that posed a threat to US security.\nThe strike comes on top of a yearlong US fuel blockade of the Caribbean island. It deals a fresh blow to a communist country already mired in years of shortages of food and medicine, rolling blackouts and soaring inflation.\nCuban Economy Minister Joaquin Alonso Vazquez told parliament earlier this month that the government expects the economy to shrink by 12% this year.\nFor many years, Cuba relied on subsidized oil from Venezuela, which supplied about a third of the island's oil needs. These supplies were halted abruptly at the start of 2026 when Trump ordered airstrikes on neighboring Venezuela and the capture of longtime leader Nicolas Maduro.\nThe US president also threatened tariffs on any nation supplying Cuba with oil, prompting Mexico — Cuba's largest supplier — to stop deliveries.\nThese moves led to nationwide power cuts that have caused a negative chain reaction across the economy, with agriculture, industry and tourism severely hit.\nAlonso Vazquez also noted that tourism — a major source of revenue — has collapsed this year, as only 30% of the expected visitors showed up. As a result, nearly three-quarters of the country's hotels have closed.\nWhy is Cuba's economy collapsing?\nTrump's fuel blockade has exacerbated years ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-47bfe41965754c942b00783265a488d8a29e70d4aebb32b59ec71ff9f12198ab"
+          ],
+          "news_value": 0,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [
+        {
+          "clip_id": "clip-784eaa7bea6805d1df8bcd75d56759bdf9b20f237db4815447536878d71bcbe6",
+          "source_url": "https://www.tiktok.com/@aljazeeraenglish/video/7724257868370791710",
+          "video_title": "President Donald Trump has announced on his Truth Social account that...",
+          "matched_story_id": "eco-int-4",
+          "match": "name_match"
+        }
+      ],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "national",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-nat-1",
+          "rank": 1,
+          "headline": "पुस १४ गते रु.२५ अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना ।",
+          "lang": "en",
+          "url": "https://www.nrb.org.np/pdm/%e0%a4%aa%e0%a5%81%e0%a4%b8-%e0%a5%a7%e0%a5%aa-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a8%e0%a5%ab-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%a7-%e0%a4%ac%e0%a4%b0-2/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25aa%25e0%25a5%2581%25e0%25a4%25b8-%25e0%25a5%25a7%25e0%25a5%25aa-%25e0%25a4%2597%25e0%25a4%25a4%25e0%25a5%2587-%25e0%25a4%25b0%25e0%25a5%2581-%25e0%25a5%25a8%25e0%25a5%25ab-%25e0%25a4%2585%25e0%25a4%25b0%25e0%25a5%258d%25e0%25a4%25ac%25e0%25a4%2595%25e0%25a5%258b-%25e0%25a5%25a7-%25e0%25a4%25ac%25e0%25a4%25b0-2",
+          "outlet": "Nepal Rastra Bank notices",
+          "tier": 1,
+          "published_npt": "2026-12-29T09:38:10+05:45",
+          "latest_update_npt": "2026-12-29T09:38:10+05:45",
+          "velocity_score": 4,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Nepal Rastra Bank notices"
+          ],
+          "official_tier1": true,
+          "single_source_tier3": false,
+          "summary": "The post पुस १४ गते रु.२५ अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना । appeared first on the official site of the Central Bank of Nepal .",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "The post पुस १४ गते रु.२५ अर्बको १ बर्षे नेपाल राष्ट्र बैंक ऋणपत्र निष्कासन सम्बन्धी सूचना । appeared first on the official site of the Central Bank of Nepal .",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": [
+            "doc-966aca484558f787f49207bf85b69322d8b9a08b250d11261781d8bb89a408d6"
+          ]
+        },
+        {
+          "story_id": "fin-nat-2",
+          "rank": 2,
+          "headline": "Axis Bank Shares Slip After Cybersecurity Incident Disclosure",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRkpqS21nbHVOR3FxUkZzbzJHNlE5REtVb2lIOXFMYll2X0hjMV9oSERMRzRfOEI3bjZJZGIxSVBzeVItUHNja3FyQmJzZG55LTBsa1pnbzl5YUN6YlU5MF9fRWxkbUhUMmtlT2pMVFY0YnRrSXFCVEUxQ0pUZVRZWko2aXZEVkZ3bDEyckxCWXVOd2Z2OFZwNTJPbkN4UF80SWJqaUhuYlA?oc=5",
+          "outlet": "BW Businessworld",
+          "tier": 3,
+          "published_npt": "2026-12-29T01:57:49+05:45",
+          "latest_update_npt": "2026-12-29T01:57:49+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BW Businessworld",
+            "Moneycontrol.com"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Axis Bank Shares Slip After Cybersecurity Incident Disclosure BW Businessworld",
+          "related": [
+            {
+              "title": "Axis Bank shares under pressure after cybersecurity incident disclosure; lender says ‘no impact on...",
+              "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQalNJWGpXUXJSb3hUWkM0U2ZBVHJGeXRuRWxvcXhldlpUTXV0RVdLd2ZDbVNTam1NUXY2R2ZCYVhWeXVwUkM0c3hBYkVuZU5wQjdYNjNzMEt2TU9qcUFUbTd6YzVNOFdOS1JQLXVfVmprNjBOUlAwT2Z5SndLcjZYRWRDdXl3MlIxbnZUQngyOGN2enZCUzJhY1hKcmlwQkVza0tkYTRQQk1vSFFWMnVTWmJIX3lDbVY1RlRGRTJSd1FadFl3UnB5bVh4dlZhZ210eTRzN0hRaG5HSmVQVUtOY0VhNmFUaHNWZGJOTEFxemdmOGlscGxhN2xGeUlUMF8taGVOcktyYXFsVDdJcEJyci1mS0xlbFFCNmpJS9IBogJBVV95cUxNTTZUVmozMnY1d2hkVmszcmZFeUZuN2dvSzBtb1VMQkVZbFFGNk55dEVIck5obHVGbmxEcHphNXQ3ekl5QmhLOGhKN0hYcXlDSXo1bHVjaHg3WnhsYS1aYVZsM2dxekFaakpoVGtBRDBLT1FPekN2YjRmcGRiS1NVU1FvcmpEcTZCbmFacHFJSTV0dnE4NUVEeGFXZzdrU1ZtcVhaQV9ud0RDSU54cHpmRHZFejRYYk5FbGZoem1zTVdGNF9XckhQVDFUSHdhT01oVUVrdktraWV0a0dxb09IT2MwaHk0UjcxTTVPNTh6RlJGVVVMZzItMmE4WWxKYTZYRlhlclpUejljQUp1THJndmRUUnNvLWtmNDlyX2YyOTF6Zw?oc=5",
+              "outlet": "Moneycontrol.com",
+              "tier": 3,
+              "published_npt": "2026-12-28T12:15:56+05:45"
+            }
+          ],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Axis Bank Shares Slip After Cybersecurity Incident Disclosure BW Businessworld",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": 0,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-3",
+          "rank": 3,
+          "headline": "Gold price rises by Rs 2,500 per tola in Nepali market",
+          "lang": "en",
+          "url": "https://english.khabarhub.com/2026/29/581394/",
+          "outlet": "Khabarhub English",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:26:02+05:45",
+          "latest_update_npt": "2026-12-29T11:26:02+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Khabarhub English"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "KATHMANDU: The prices of gold and silver increased in the domestic market on Tuesday, according to the Federation of Nepal Gold and Silver Dealers’ Association. The price of gold has risen by Rs 2,500 per tola, reaching Rs 248,700 per tola on Tuesday, up from Rs 246,200 on the previous day. Similarly, the price of […]",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-3.txt",
+          "text_chars": 431,
+          "text_excerpt": "KATHMANDU: The prices of gold and silver increased in the domestic market on Tuesday, according to the Federation of Nepal Gold and Silver Dealers’ Association.\nThe price of gold has risen by Rs 2,500 per tola, reaching Rs 248,700 per tola on Tuesday, up from Rs 246,200 on the previous day.\nSimilarly, the price of silver has increased by Rs 60 per tola to Rs 3,155. It was traded at Rs 3,095 per tola on the previous day.\nComment",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-4",
+          "rank": 4,
+          "headline": "सुन तोलामा २५ सय रुपैयाँ बढ्यो",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2086645/gold-price-rises-by-rs-2500-per-tola",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:22:19+05:45",
+          "latest_update_npt": "2026-12-29T11:22:19+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "१४ पुस काठमाडौं । मंगलबार सुनचाँदीको मूल्य बढेको छ । नेपाल सुनचाँदी व्यवसायी महासंघका अनुसार आज सुनको मूल्य तोलामा २५ सय रुपैयाँ बढेको छ । यो वृद्धिपछि महासंघले आजका लागि सुनको भाउ प्रतितोला २ लाख ४८ हजार ७ सय रुपैयाँ तोकेको छ । अघिल्लो दिन २ लाख ४६ हजार २ सय रुपैयाँ थियो । यसअघि […]",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-4.txt",
+          "text_chars": 979,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- मंगलबार सुनको भाउ तोलामा २ हजार ५ सय रुपैयाँ बढेर २ लाख ४८ हजार ७ सय रुपैयाँ कायम भएको नेपाल सुनचाँदी व्यवसायी महासंघले जनाएको छ।\n- त्यस्तै चाँदीको भाउ तोलामा ६० रुपैयाँ बढेर ३ हजार १५५ रुपैयाँ पुगेको महासंघले जनाएको छ।\n- महासंघका अनुसार अघिल्लो दिन सुन २ लाख ४६ हजार २ सय रुपैयाँ र चाँदी ३ हजार ९५ रुपैयाँ थियो।\n१४ पुस काठमाडौं । मंगलबार सुनचाँदीको मूल्य बढेको छ । नेपाल सुनचाँदी व्यवसायी महासंघका अनुसार आज सुनको मूल्य तोलामा २५ सय रुपैयाँ बढेको छ ।\nयो वृद्धिपछि महासंघले आजका लागि सुनको भाउ प्रतितोला २ लाख ४८ हजार ७ सय रुपैयाँ तोकेको छ । अघिल्लो दिन २ लाख ४६ हजार २ सय रुपैयाँ थियो । यसअघि गत वर्षको माग १५ गते सुनको भाउ हालसम्मकै उच्च ३ लाख ३९ हजार ३ सय रुपैयाँसम्म पुगेको रेकर्ड छ ।\nत्यस्तै चाँदीको भाउ आज तोलामा ६० रुपैयाँ बढेको छ । अघिल्लो दिन प्रतितोला ३ हजार ९५ रुपैयाँ रहेको चाँदी आज ३ हजार १५५ रुपैयाँ कायम भएको छ । यसअघि गत वर्षको माघ १५ गते चाँदीको भाउ ७ हजार ५ सय रुपैयाँसम्म पुगेको रेकर्ड छ ।\nप्रतिक्रिया 4",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-f10ff02f9d3bc78827a15db153d89bc4cc947f698babf8dd19f6aab006ce7d0c"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-5",
+          "rank": 5,
+          "headline": "७ दिनभित्र संस्थागत सबलीकरणबारे कार्ययोजना पेस गर्न नेप्सेलाई अर्थ समितिको निर्देशन",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/614871/finance-committee-directs-nepse-to-submit-action-plan-on-institutional-strengthening-within-7-days",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:13:14+05:45",
+          "latest_update_npt": "2026-12-29T11:13:14+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "​काठमाडौं । प्रतिनिधि सभा अन्तर्गतको अर्थ समितिले नेपाल स्टक एक्सचेन्ज (नेप्से) लाई संस्थागत सबलीकरणका लागि विस्तृत कार्ययोजना प्रस्तुत गर्न निर्देशन दिएको छ । ​मंगलबार बसेको समितिको बैठकमा सभापति कृष्णहरि बुढाथोकीले सात दिनभित्र विस्तृत कार्ययोजना बनाएर समितिमा",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-5.txt",
+          "text_chars": 684,
+          "text_excerpt": "७ दिनभित्र संस्थागत सबलीकरणबारे कार्ययोजना पेस गर्न नेप्सेलाई अर्थ समितिको निर्देशन\nकाठमाडौं । प्रतिनिधि सभा अन्तर्गतको अर्थ समितिले नेपाल स्टक एक्सचेन्ज (नेप्से) लाई संस्थागत सबलीकरणका लागि विस्तृत कार्ययोजना प्रस्तुत गर्न निर्देशन दिएको छ ।\nमंगलबार बसेको समितिको बैठकमा सभापति कृष्णहरि बुढाथोकीले सात दिनभित्र विस्तृत कार्ययोजना बनाएर समितिमा पेस गर्न नेप्सेलाई निर्देशन दिएका हुन् ।\nनेप्सेको समग्र सुधार, कार्यक्षमता अभिवृद्धि र पुँजी बजारलाई थप व्यवस्थित तथा प्रभावकारी बनाउन संस्थागत सबलीकरण अपरिहार्य रहेको भन्दै समितिले उक्त समयसीमा तोकेको हो ।\nबैठकमा नेप्सेको वर्तमान अवस्था, प्रविधिगत सुधार र आगामी दिनमा गर्नुपर्ने नीतिगत तथा संरचनागत परिवर्तनका विषयमा समेत छलफल भएको थियो ।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-ddd9efd763338e9a8d88fc7e2464d5fb540ef5041b70e5f0e02e65e87d4f63a6"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-6",
+          "rank": 6,
+          "headline": "इन्भेस्टमेन्ट बैंकको जागिर छोडेको ६ वर्षपछि वरुणले पाए प्राइम बैंकमा सञ्चालकको नियुक्ति",
+          "lang": "ne",
+          "url": "https://bizmandu.com/content/20261229111253.html",
+          "outlet": "Bizmandu",
+          "tier": 3,
+          "published_npt": "2026-12-29T11:12:53+05:45",
+          "latest_update_npt": "2026-12-29T11:12:53+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Bizmandu"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौं। पूर्वबैंकर वरण श्रेष्ठ प्राइम कमर्सियल बैंकको सञ्चालक नियुक्त भएका छन्। बैंकको जागिर छोडेको ६ वर्षपछि वरुणले सञ्चालकमा नियुक्ति पाएका हुन्। प्राइम कमर्सियल बैंकको सञ्चालक समितिको मंगलबार बसेको बैठकले वरुणलाई चार वर्षका लागि स्वतन्त्र सञ्चालकमा नियुक्ति दिने निर्णय गरेको छ। उनको नियुक्ति मंगलबारबाट नै लागू भएको छ। वरुणले सन् १९९१ देखि २००२ सम्म तत्कालीन नेपाल […] The post इन्भेस्टमेन्ट बैंकको जागिर छोडेको ६ वर्षपछि वरुणले पाए प्राइम बैंकमा सञ्चालकको नियुक्ति appeared first on BIZMANDU .",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-6.txt",
+          "text_chars": 448,
+          "text_excerpt": "काठमाडौं। पूर्वबैंकर वरण श्रेष्ठ प्राइम कमर्सियल बैंकको सञ्चालक नियुक्त भएका छन्। बैंकको जागिर छोडेको ६ वर्षपछि वरुणले सञ्चालकमा नियुक्ति पाएका हुन्।\nप्राइम कमर्सियल बैंकको सञ्चालक समितिको मंगलबार बसेको बैठकले वरुणलाई चार वर्षका लागि स्वतन्त्र सञ्चालकमा नियुक्ति दिने निर्णय गरेको छ। उनको नियुक्ति मंगलबारबाट नै लागू भएको छ।\nवरुणले सन् १९९१ देखि २००२ सम्म तत्कालीन नेपाल इन्डोस्वेज बैंक र त्यसपछि २०२१ सम्म नेपाल इन्भेस्टमेन्ट बैंकमा काम गरेका थिए।",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-c00af9fdaa6957fd9ba445e762eb4f8a6d85e42e7cdbba8a245e28ff4e921e54"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-7",
+          "rank": 7,
+          "headline": "बढ्यो सुन-चाँदीको भाउ, आज कतिमा हुँदैछ किनबेच?",
+          "lang": "ne",
+          "url": "https://www.setopati.com/kinmel/banking/405909",
+          "outlet": "Setopati",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:57:22+05:45",
+          "latest_update_npt": "2026-12-29T10:57:22+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Setopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "नेपाल सुनचाँदी व्यवसायी महासंघका अनुसार आज सुन प्रतितोला दुई लाख ४८ हजार सात सय रूपैयाँमा किनबेच भइरहेको छ।",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-7.txt",
+          "text_chars": 46,
+          "text_excerpt": "बढ्यो सुन-चाँदीको भाउ, आज कतिमा हुँदैछ किनबेच?",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-e939f4ac5be775060c1bdde47aae01baa2b3360d0803a9257289f4846044936f"
+          ],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-nat-8",
+          "rank": 8,
+          "headline": "सुनको मूल्य २५ सय रुपैयाँले बढ्यो, तोलाको कति ?",
+          "lang": "ne",
+          "url": "https://arthasarokar.com/2026/12/the-price-of-gold-has-increased-by-2500-rupees-how-much-per-tola.html",
+          "outlet": "Artha Sarokar",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:55:51+05:45",
+          "latest_update_npt": "2026-12-29T10:55:51+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Artha Sarokar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौं । साताको कारोबारको तेस्रो दिन मंगलबार सुनको मूल्य बढेको छ । कारोबारको अघिल्लो दिनको तुलनामा आज सुनको मूल्य प्रतितोला २५ सय रुपैयाँले बढेको हो । कारोबारको अघिल्लो दिन प्रतितोला २ लाख ४६ हजार २ सय रुपैयाँमा कारोबार भईरहेको छापावाला सुन, आज २५ सय रुपैयाँले बढेर २ लाख ४८ हजार ७ सय रुपैयाँमा कारोबार भईरहेको Continue reading \"सुनको मूल्य २५ सय रुपैयाँले बढ्यो, तोलाको कति ?\"",
+          "related": [],
+          "text_file": "facts/articles/fin-nat-8.txt",
+          "text_chars": 713,
+          "text_excerpt": "काठमाडौं । साताको कारोबारको तेस्रो दिन मंगलबार सुनको मूल्य बढेको छ । कारोबारको अघिल्लो दिनको तुलनामा आज सुनको मूल्य प्रतितोला २५ सय रुपैयाँले बढेको हो ।\nकारोबारको अघिल्लो दिन प्रतितोला २ लाख ४६ हजार २ सय रुपैयाँमा कारोबार भईरहेको छापावाला सुन, आज २५ सय रुपैयाँले बढेर २ लाख ४८ हजार ७ सय रुपैयाँमा कारोबार भईरहेको छ ।\nयता चाँदीको मूल्य ६० रुपैयाँले बढेर प्रतितोला ३१५५ रुपैयाँमा कारोबार भईरहेको छ । नेपाल सुनचाँदी व्यवसायी महासंघका अनुसार प्रति १० ग्राम छापावाला सुनको मूल्य २ लाख १३ हजार २ सय २० रुपैयाँ र प्रति १० ग्राम चाँदीको मूल्य २७०५ रुपैयाँ कायम भएको छ ।\nसुनचाँदीको मूल्य सम्बन्धि दैनिक विवरण अर्थ सरोकार डटकममा ‘अटो अपडेट’ हुन्छ । अर्थ सरोकार ‘सुनचाँदी पेज’ मा सो विवरण हेर्न सकिन्छ ।\nप्रतिक्रिया दिनुहोस्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d4132f8964e25ad9200a015150cf81a38a2a7a40f5407f4cf44fc09d5e6a9690"
+          ],
+          "news_value": -1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "financial",
+      "scope": "international",
+      "segment_label_ne": "वित्तीय समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय वित्तीय बजार",
+      "stories": [
+        {
+          "story_id": "fin-int-1",
+          "rank": 1,
+          "headline": "UK watchdog warns against sharing bank passwords with AI agents",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/uk-watchdog-warns-against-sharing-bank-passwords-with-ai-agents-93CH-5105735",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:02:36+05:45",
+          "latest_update_npt": "2026-12-29T10:02:36+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Al Jazeera",
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+              "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+              "outlet": "Al Jazeera",
+              "tier": 3,
+              "published_npt": "2026-12-29T09:42:13+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-1.txt",
+          "text_chars": 2028,
+          "text_excerpt": "Investing.com -- Britain’s Financial Conduct Authority (FCA) on Tuesday warned consumers not to share banking passwords or login details with AI agents, as the regulator increases its oversight of AI bots that can act on behalf of users for everyday tasks.\nThe FCA published research showing that one in eight adults surveyed would be comfortable letting an AI agent invest £100 ($127) on their behalf without approving each trade. The regulator responded by urging users to understand clearly what permissions they are granting to AI agents before allowing them to act.\nPersonal AI agents have grown in popularity, with major releases including OpenAI’s ChatGPT Dots and Meta’s Muse. The FCA said nearly a third of 18- to 24-year-olds have used a personal AI agent, compared with 16% of adults overall.\nIn November, the FCA warned technology and social media companies that they could face regulatory action if their AI agents move into regulated financial services, such as providing financial advice.\nHSBC is among UK banks that have banned customers from using AI agents to access their accounts or carry out online transactions, including payments.\n\"AI agents could make managing your money easier, but there’s a big difference between asking AI for help and giving it permission to act,\" said FCA strategy director Charlotte Clark. \"Before you let an agent act for you, check what it can access, set clear limits and make sure you understand what it can do without asking again.\"\nThis article w",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-2",
+          "rank": 2,
+          "headline": "Trump’s Taiwan remarks raise concerns over US policy shift",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-29T09:57:57+05:45",
+          "latest_update_npt": "2026-12-29T09:57:57+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "Investing.com stock market news",
+            "Reuters"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "",
+          "related": [
+            {
+              "title": "Trump's Taiwan remarks raise concerns over US policy shift",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUxEVF90S245NHNYeU15YXNiR1pNMXJRcWZGbVR0aDJ5OFRFQ2dLeFBYVWt4QXBrUEYxOEJsYW1DRF9VYVB1dXo4aDZxRlJiUnhWVWx2bGxiYXZiM3VKTWFVRFk4alZhQnFKMDNVem1pVDhIeFdTZlM5cVotWktCRXhnTVlabmUxdkQ1VDFYMGxWSDNMLWltOTZwRWFncWMweDlnZllpSk8?oc=5",
+              "outlet": "Reuters",
+              "tier": 3,
+              "published_npt": "2026-12-29T09:54:29+05:45"
+            }
+          ],
+          "text_file": "facts/articles/fin-int-2.txt",
+          "text_chars": 2959,
+          "text_excerpt": "TAIPEI, Dec 29 (Reuters) - US President Donald Trump’s description of Taiwan as part of China has raised alarm in Taipei over a possible shift in Washington’s policy, prompting the opposition KMT on Tuesday to demand an explanation from President Lai Ching-te.\nTrump made the remark in a social media post on Sunday while criticising a bill aimed at restricting China’s access to advanced AI chips, saying he did not intend to sign it. His description of Taiwan appeared at odds with Washington’s longstanding position on the island’s status.\nTaiwan is home to Taiwan Semiconductor Manufacturing Co (TSMC), the world’s biggest contract chipmaker.\n\"When the US president’s remarks point to a fundamental shift in US policy toward Taiwan, how much do President Lai Ching-te and Foreign Minister Lin Chia-lung actually know? And what concrete response do they have?\" KMT Culture and Communications Committee head Chen I-hsin said in a statement.\nChen criticised Lai’s government for repeatedly touting strong Taiwan-US relations, saying diplomatic success should be measured by concrete policy commitments rather than dinners, photos or personal friendships.\nTaiwan Premier Cho Jung-tai, speaking to reporters on the sidelines of an event, said Taiwan’s identity and global role should not be defined by geography.\nCho said Taiwan can share economic growth with its partners and build \"non-red\" democratic supply chains with like-minded allies. He urged the international community to recognise Taiwan’s",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 3,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-3",
+          "rank": 3,
+          "headline": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:39:17+05:45",
+          "latest_update_npt": "2026-12-29T10:39:17+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-3.txt",
+          "text_chars": 4254,
+          "text_excerpt": "Dec 28 (Reuters) - The US is removing Chinese memory chipmaker CXMT from a Pentagon list of companies accused of aiding China’s military, handing one of Beijing’s leading semiconductor manufacturers a victory just as Washington moves to tighten curbs on access to advanced technology.\nThe Department of Defense disclosed the move in a Federal Register notice on Monday. It cited an August 18 ruling by a US appeals court that found the Pentagon had violated Chinese lidar maker Hesai’s rights by blacklisting it without giving it a chance to contest the evidence.\nThe Pentagon said the removal of CXMT is \"without prejudice\", meaning it reserves the right to relist the company in the future based on \"additional or supplementary grounds\".\nThe notice did not say that CXMT had been cleared of the allegations that led to its designation, or provide any assessment of the company’s ties to China’s military.\nCXMT could benefit from the removal of the designation, which, while not imposing formal sanctions, inflicts reputational damage, restricts Pentagon contracts with listed companies and would put curbs on purchases of their products or services through third parties from 2027.\nCXMT’s Shanghai shares rose 1.1% on Tuesday.\nFormally known as ChangXin Memory Technologies, CXMT is central to China’s push to build a homegrown AI chip supply chain in its technology race with the US.\nIt is China’s biggest maker of dynamic random-access memory chips by revenue and a growing challenger to global l",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-4",
+          "rank": 4,
+          "headline": "Why is CXMT stock climbing today?",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/why-is-cxmt-stock-climbing-today-93CH-5105741",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:26:17+05:45",
+          "latest_update_npt": "2026-12-29T10:26:17+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-4.txt",
+          "text_chars": 1858,
+          "text_excerpt": "Risk Disclosure: Trading in financial instruments and/or cryptocurrencies involves high risks including the risk of losing some, or all, of your investment amount, and may not be suitable for all investors. Prices of cryptocurrencies are extremely volatile and may be affected by external factors such as financial, regulatory or political events. Trading on margin increases the financial risks.\nBefore deciding to trade in financial instrument or cryptocurrencies you should be fully informed of the risks and costs associated with trading the financial markets, carefully consider your investment objectives, level of experience, and risk appetite, and seek professional advice where needed.\nFusion Media would like to remind you that the data contained in this website is not necessarily real-time nor accurate. The data and prices on the website are not necessarily provided by any market or exchange, but may be provided by market makers, and so prices may not be accurate and may differ from the actual price at any given market, meaning prices are indicative and not appropriate for trading purposes. Fusion Media and any provider of the data contained in this website will not accept liability for any loss or damage as a result of your trading, or your reliance on the information contained within this website.\nIt is prohibited to use, store, reproduce, display, modify, transmit or distribute the data contained in this website without the explicit prior written permission of Fusion Medi",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-5",
+          "rank": 5,
+          "headline": "NIBLSTF (NIBL Stable Fund)",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lREF3RTFkUG9MVVAwM05kTEthNVVCRWFsSUhuTDdRcW5YeUdodGlRQy1hNnBwQ2dWS3BTUnR3ekpOLVhCMllPemFNS1RYMzMwUWpzbUQ2Unl4LUFWOUtRUFdOYmFmNHNlMFdZWURxbm1NTkdNZWpKNGZoSEg?oc=5",
+          "outlet": "merolagani",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:25:57+05:45",
+          "latest_update_npt": "2026-12-29T10:25:57+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "merolagani"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "NIBLSTF (NIBL Stable Fund) merolagani",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "NIBLSTF (NIBL Stable Fund) merolagani",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-6",
+          "rank": 6,
+          "headline": "NIBLSF (NIBL Sahabhagita Fund)",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hVXNUM183UjlwTm1kbk9CenhqLW1pbFhCMVUwV1hDUGxOOXEyT3NnYzFoOEdMek45LXlKV3hFMDRTNWhhUjFIYTdadlpOdWtpTkZIYmR6UXNEam9HbGhXdXZ6LUo2S0pUS0tjX3c4UmM?oc=5",
+          "outlet": "merolagani",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:25:05+05:45",
+          "latest_update_npt": "2026-12-29T10:25:05+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "merolagani"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "NIBLSF (NIBL Sahabhagita Fund) merolagani",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "NIBLSF (NIBL Sahabhagita Fund) merolagani",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-7",
+          "rank": 7,
+          "headline": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/us-judge-closes-40-million-fund-from-musk-tesla-sec-settlement-5105740",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:23:06+05:45",
+          "latest_update_npt": "2026-12-29T10:23:06+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-7.txt",
+          "text_chars": 2217,
+          "text_excerpt": "Investing.com -- A U.S. federal judge has ordered the closure of an investor compensation fund established following a securities fraud settlement involving Elon Musk and Tesla Inc., bringing an end to a case stemming from the billionaire’s 2018 proposal to take the electric vehicle maker private.\nU.S. District Judge Lewis Liman in Manhattan directed that the remaining $448,830 in the fund be transferred to the U.S. Treasury after administrators distributed $41.53 million to 3,350 investors who suffered losses linked to Musk’s alleged misconduct.\nThe fund was established after the Securities and Exchange Commission brought its first civil enforcement action against Musk in 2018, accusing him of securities fraud over a series of posts on Twitter, now known as X.\nThe case centred on an August 7, 2018, post in which Musk said he had secured funding to potentially take Tesla private. His comments drove the company’s shares more than 6% higher during that trading session, but the stock subsequently retreated after it emerged that financing had not been arranged.\nMusk and Tesla each agreed to pay $20 million in civil penalties to settle the SEC’s allegations without admitting wrongdoing. As part of the agreement, Musk also stepped down as Tesla’s chairman. The combined $40 million payment subsequently increased through accumulated interest.\nThe fund, known as a Fair Fund, was established to compensate investors affected by the alleged securities fraud. The latest court order formal",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "fin-int-8",
+          "rank": 8,
+          "headline": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
+          "lang": "en",
+          "url": "https://www.investing.com/news/stock-market-news/cxmt-shares-climb-after-us-removes-it-from-chinese-military-blacklist-5105739",
+          "outlet": "Investing.com stock market news",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:19:25+05:45",
+          "latest_update_npt": "2026-12-29T10:19:25+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Investing.com stock market news"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/fin-int-8.txt",
+          "text_chars": 1438,
+          "text_excerpt": "Investing.com-- Shares of China’s biggest memory chipmaker ChangXin Memory Technologies (CXMT) (SS:688825) rose on Tuesday after the U.S. Department of Defense removed the company from its list of Chinese firms alleged to have links to the military.\nShanghai-listed CXMT shares rose 1.5% to 36.97 yuan by 04:28 GMT.\nThe Pentagon disclosed the decision in a Federal Register notice, saying the removal complied with an August 18 ruling by a U.S. appeals court in a separate case involving Chinese lidar maker Hesai Technology.\nThe Pentagon said the decision was without prejudice, allowing it to relist CXMT on additional or supplementary grounds.\nCXMT is China’s largest maker of dynamic random-access memory (DRAM) chips and a growing competitor to Samsung Electronics, SK Hynix and Micron Technology.\nThe move comes as Washington considers tighter restrictions on China’s access to advanced semiconductor and artificial intelligence technologies.\nIs 688825 a bargain right now?\nThe fastest way to find out is looking at our Fair Value estimate.\nIt runs 17 proven valuation models on 688825 and gives you one number, plus the upside or downside against today’s price. \nDo the same for thousands of other stocks and you stop guessing which ones are already priced for perfection. \n370,000+ investors rely on powerful InvestingPro tools from Investing.com to validate their trading ideas . \nFull access now 55% off during our New Year Sale",
+          "extraction_via": "trafilatura",
+          "img_ids": [],
+          "news_value": 1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "national",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-nat-1",
+          "rank": 1,
+          "headline": "चौदण्डीगढीमा आठौँ मेयर कप रनिङशिल्ड प्रारम्भ",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/29/803034/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:21:01+05:45",
+          "latest_update_npt": "2026-12-29T10:21:01+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "News of Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "उदयपुर । उदयपुरको चौदण्डीगढी नगरपालिका–५ स्थित सुन्दरपुर खेलमैदानमा आठौँ मेयर कप रनिङ सिल्ड फुटबल प्रतियोगिता–२०८३ सुरु भएको छ । चौदण्डीगढी नगर युवा तथा खेलकुद विकास समितिको आयोजनामा सञ्चालन भएको हो । प्रतियोगिताको नगरप्रमुख कालुमान लामाले पानसमा बत्ती बाल्नुका साथै खेलाडीलाई बल हस्तान्तरण गरेर उद्घाटन गर्नुभयो । प्रतियोगिताको उद्घाटन खेलमा वडा नम्बर ८ ले वडा नम्बर […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-1.txt",
+          "text_chars": 1521,
+          "text_excerpt": "उदयपुर ।\nउदयपुरको चौदण्डीगढी नगरपालिका–५ स्थित सुन्दरपुर खेलमैदानमा आठौँ मेयर कप रनिङ सिल्ड फुटबल प्रतियोगिता–२०८३ सुरु भएको छ । चौदण्डीगढी नगर युवा तथा खेलकुद विकास समितिको आयोजनामा सञ्चालन भएको हो ।\nप्रतियोगिताको नगरप्रमुख कालुमान लामाले पानसमा बत्ती बाल्नुका साथै खेलाडीलाई बल हस्तान्तरण गरेर उद्घाटन गर्नुभयो । प्रतियोगिताको उद्घाटन खेलमा वडा नम्बर ८ ले वडा नम्बर ७ लाई पराजित गर्दै विजयी सुरुवात गरेको छ । नगरभित्रका विभिन्न वडाका फुटबल टोलीहरूको सहभागिता रहेको प्रतियोगिता पुस १९ गतेसम्म सञ्चालन हुने आयोजकले जनाएको छ ।\nप्रतियोगिताको विजेता टोलीले नगद ६५ हजार रुपैयाँसहित रनिङ सिल्ड, ट्रफी, मेडल र प्रमाणपत्र प्राप्त गर्नेछ भने उपविजेता टोलीले नगद ४५ हजार रुपैयाँसहित ट्रफी, मेडल र प्रमाणपत्र पाउनेछ । उद्घाटन समारोहलाई सम्बोधन गर्दै नगरप्रमुख लामाले खेलकुदले युवाको शारीरिक तथा मानसिक विकाससँगै अनुशासन, स्वास्थ्य र आपसी सद्भाव कायम गर्न महत्वपूर्ण भूमिका खेल्ने बताउनुभयो । उहाँले नगरपालिकाले खेलकुद क्षेत्रको विकास र खेलाडीको क्षमता अभिवृद्धिका लागि निरन्तर सहयोग गर्ने प्रतिबद्धता व्यक्त गर्नुभयो ।\nआयोजक समितिका पदाधिकारीले प्रतियोगितालाई निष्पक्ष, मर्यादित र व्यवस्थित रूपमा सम्पन्न गर्ने बताएका छन् । उद्घाटन समारोहमा नगर उपप्रमुख, पूर्व नगरप्रमुख, वडाध्यक्ष, राजनीतिक दलका प्रतिनिधि, खेलकुद पदाधिकारी, खेलाडी, दर्शक तथा सञ्चारकर्मीहरूको उल्लेख्य उपस्थिति रहेको थियो । यसैबीच, प्रतियोगिताअन्तर्गत मंगलबार दुई खेल सञ्चालन हुनेछन् । दिउँसो १ बजे साइड ‘बी’ तर्फ वडा नम्बर २ र वडा नम्बर ६ बीच प्रतिस्पर्धा हुनेछ भने दिउँसो ३ बजे साइड ‘ ए’ तर्फ वडा नम्बर ३ र वडा नम्बर १० आमनेसामने हुने आ\nतपा",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-28dad96fef022d12b0fa2303b4046aa6697fc391b92d727e7cffab2cd53f3910"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-2",
+          "rank": 2,
+          "headline": "एभरेस्ट महिला भलिबल लिगको प्रत्यक्ष प्रशारण हिमालय स्पोर्ट्समा",
+          "lang": "ne",
+          "url": "https://www.onlinekhabar.com/2026/12/2086623/everest-womens-volleyball-league-to-be-broadcast-live-on-himalaya-sports",
+          "outlet": "Onlinekhabar",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:19:19+05:45",
+          "latest_update_npt": "2026-12-29T10:19:19+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Onlinekhabar"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "१४ पुस, काठमाडौं । रेड बुल एभरेस्ट महिला भलिबल लिगको तेस्रो संस्करणको आधिकारिक प्रत्यक्ष प्रसारकमा हिमालय स्पोर्ट्स चयन भएको छ । आयोजक इनफिनिटी ड्रिम्सले मंगलबार हिमालय स्पोर्ट्सलाई आधिकारिक प्रसारक घोषणा गरेको हो । सम्झौताअनुसार लिगका सम्पूर्ण खेल हिमालय स्पोर्ट्स टेलिभिजन च्यानलबाट प्रत्यक्ष प्रसारण हुनेछन् । त्यस्तै, हिमालय स्पोर्ट्स र एभरेस्ट महिला भलिबल लिगका आधिकारिक युट्युब […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-2.txt",
+          "text_chars": 1857,
+          "text_excerpt": "News Summary\nGenerated by OK AI. Editorially reviewed.\n- रेड बुल एभरेस्ट महिला भलिबल लिगको तेस्रो संस्करणको आधिकारिक प्रत्यक्ष प्रसारकमा हिमालय स्पोर्ट्स चयन भएको छ ।\n- सम्झौताअनुसार लिगका सबै खेल हिमालय स्पोर्ट्स टेलिभिजन र आधिकारिक युट्युब च्यानलबाट प्रत्यक्ष प्रसारण हुनेछन् ।\n- तेस्रो संस्करण आगामी माघ १ देखि १० गतेसम्म काठमाडौंको त्रिपुरेश्वरस्थित दशरथ रंगशालाको कभर्ड हलमा हुनेछ ।\n१४ पुस, काठमाडौं । रेड बुल एभरेस्ट महिला भलिबल लिगको तेस्रो संस्करणको आधिकारिक प्रत्यक्ष प्रसारकमा हिमालय स्पोर्ट्स चयन भएको छ ।\nआयोजक इनफिनिटी ड्रिम्सले मंगलबार हिमालय स्पोर्ट्सलाई आधिकारिक प्रसारक घोषणा गरेको हो ।\nसम्झौताअनुसार लिगका सम्पूर्ण खेल हिमालय स्पोर्ट्स टेलिभिजन च्यानलबाट प्रत्यक्ष प्रसारण हुनेछन् । त्यस्तै, हिमालय स्पोर्ट्स र एभरेस्ट महिला भलिबल लिगका आधिकारिक युट्युब च्यानलबाट पनि खेलको प्रत्यक्ष प्रसारण गरिनेछ । यससँगै नेपालसहित विदेशमा रहेका दर्शकले पनि प्रतियोगिताका खेल हेर्न पाउनेछन् ।\nतेस्रो संस्करण आगामी माघ १ देखि १० गतेसम्म (जनवरी १५ देखि २४) काठमाडौंको त्रिपुरेश्वरस्थित दशरथ रंगशालाको कभर्ड हलमा आयोजना हुनेछ ।\nलिगमा पाँच फ्रेन्चाइज टोली कर्णाली यश्विस, सुदूरपश्चिम रोयल वारियर्स, काठमाडौं गोल्डेन्स, लुम्बिनी लाभाज र पोखरा एन्जल्सले प्रतिस्पर्धा गर्नेछन् ।\nमहिला भलिबललाई धेरै दर्शकमाझ पुर्‍याउने र खेलाडीको पहिचान तथा दृश्यता बढाउने उद्देश्यसहित प्रसारण साझेदारी गरिएको आयोजकले जनाएको छ ।\nहिमालय स्पोर्ट्सका मार्केटिङ म्यानेजर ज्ञान पोखरेलले लिगको आधिकारिक प्रसारक बन्न पाउँदा खुसी व्यक्त गरे । उनले नेपाली महिला खेलाडीले ठूलो मञ्च र नियमित सञ्चारमाध्यमको कभरेज पाउनुपर्ने उल्लेख ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-129847678d98a5615f7f6230744ca35ed980ae2d1c539d434e2637809d523bc3"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-3",
+          "rank": 3,
+          "headline": "डिआइजिपि रनिङशिल्डमा उदयपुरको क्यानभास स्कुल उप विजेता",
+          "lang": "ne",
+          "url": "https://newsofnepal.com/2026/12/29/803029/",
+          "outlet": "News of Nepal",
+          "tier": 3,
+          "published_npt": "2026-12-29T10:18:37+05:45",
+          "latest_update_npt": "2026-12-29T10:18:37+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "News of Nepal"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "उदयपुर । धरानमा जारी आठौँ कोशी प्रदेश अन्तरविद्यालय डीआईजीपी रनिङ फुटबल प्रतियोगिता–२०८३ को उपाधि आयोजक नेपाल पुलिस स्कुल धरानले जितेको छ । आइतबार धरानमा सम्पन्न फाइनल खेलमा नेपाल पुलिस स्कुल धरानले उदयपुरको क्यानभास एकेडेमी गाईघाटलाई २–० गोलले पराजित गर्दै उपाधि हात पारेको हो । उपाधिसँगै नेपाल पुलिस स्कुल धरानले नगद एक लाख पाँच रुपैयाँसहित ट्रफी, […]",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-3.txt",
+          "text_chars": 1506,
+          "text_excerpt": "उदयपुर ।\nधरानमा जारी आठौँ कोशी प्रदेश अन्तरविद्यालय डीआईजीपी रनिङ फुटबल प्रतियोगिता–२०८३ को उपाधि आयोजक नेपाल पुलिस स्कुल धरानले जितेको छ ।\nआइतबार धरानमा सम्पन्न फाइनल खेलमा नेपाल पुलिस स्कुल धरानले उदयपुरको क्यानभास एकेडेमी गाईघाटलाई २–० गोलले पराजित गर्दै उपाधि हात पारेको हो ।\nउपाधिसँगै नेपाल पुलिस स्कुल धरानले नगद एक लाख पाँच रुपैयाँसहित ट्रफी, मेडल र प्रमाणपत्र प्राप्त गरेको छ । त्यसैगरी उपविजेता बनेको क्यानभास एकेडेमी गाईघाटले नगद पचास हजार पाँच रुपैयाँसहित ट्रफी, मेडल र प्रमाणपत्र प्राप्त गरेको छ ।\nविजेता तथा उपविजेता टोलीका खेलाडीलाई नेपाल प्रहरीका प्रहरी नायव महानिरीक्षक शेखर खनालले ट्रफी तथा प्रमाणपत्र हस्तान्तरण गर्नुभएको थियो ।\nप्रतियोगितामा कोशी प्रदेशका सुनसरी, झापा, मोरङ, उदयपुर, पाँचथर र धनकुटाका १६ विद्यालयको सहभागिता रहेको थियो ।\nयसअघि शुक्रबार सम्पन्न सेमिफाइनल खेलमा नेपाल पुलिस स्कुल धरानले झापाको इस्ट होराइजन सेकेन्डरी हाई स्कुललाई १–० गोलले पराजित गर्दै फाइनलमा स्थान बनाएको थियो । उक्त खेलको पहिलो हाफ गोलरहित बराबरीमा सकिए पनि दोस्रो हाफमा रिजन गुरुङले निर्णायक गोल गर्दै नेपाल पुलिस स्कुललाई जित दिलाएका थिए । उनी खेलको ‘प्लेयर अफ द म्याच’ घोषित भएका थिए ।\nत्यस्तै, दोस्रो सेमिफाइनलमा क्यानभास एकेडेमी गाईघाटले सुनसरीको सुनखरी एकेडेमीलाई टाइब्रेकरमा ४–३ गोलले पराजित गर्दै फाइनल यात्रा तय गरेको थियो । निर्धारित ७० मिनेटको खेल गोलरहित बराबरीमा सकिएपछि खेलको निर्णय टाइब्रेकरबाट गरिएको थियो । टाइब्रेकरमा क्यानभासका चार खेलाडीले गोल गर्दा सुनखरीका तीन खेलाडीले मात्र गोल गर्न सकेका थिए । क्यानभासका पारस तामाङ ‘प्लेयर अफ द म्याच’ घोषित भएका थिए ।\nतपाईंको विचार लेख्",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-226f58c0099a3811d930f338e47a846b53a5317901b781dbbee10ff58232968a"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-4",
+          "rank": 4,
+          "headline": "राखेपले लगाएको प्रतिबन्ध हटेपछि के-के गर्दैछ एन्फा ?",
+          "lang": "ne",
+          "url": "https://www.ratopati.com/story/614846/what-is-anfa-doing-after-the-ban-imposed-by-the-nsc-was-lifted",
+          "outlet": "Ratopati",
+          "tier": 3,
+          "published_npt": "2026-12-29T09:33:30+05:45",
+          "latest_update_npt": "2026-12-29T09:33:30+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ratopati"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "काठमाडौँ । नेपाली फुटबल लामो समयदेखि विवाद, गुटबन्दी र प्रशासनिक अन्योलमा रुमल्लिएको छ । अखिल नेपाल फुटबल संघ (एन्फा) र राष्ट्रिय खेलकुद परिषद् (राखेप) बिचको विवादले फुटबल गतिविधि प्रभावित बन्यो भने अन्तर्राष्ट्रिय फुटबल महासंघ (फिफा)",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-4.txt",
+          "text_chars": 8155,
+          "text_excerpt": "राखेपले लगाएको प्रतिबन्ध हटेपछि के-के गर्दैछ एन्फा ?\nसारांश\n- राष्ट्रिय खेलकुद परिषद् (राखेप) ले अखिल नेपाल फुटबल संघ (एन्फा) माथिको प्रतिबन्ध फुकुवा गरेपछि एन्फाले रोकिएका फुटबल गतिविधि सञ्चालन गर्ने तयारी गरेको छ ।\n- फिफाको निलम्बन फुकुवा गराउनु एन्फाको मुख्य चुनौती हो, जसका लागि एन्फाले फिफा र एएफसीको निर्देशनअनुसार अघि बढ्नुपर्नेछ ।\n- एन्फाले राष्ट्रिय लिग, महिला लिग र उमेर समूहका प्रतियोगिता सञ्चालनलाई प्राथमिकता दिँदै एकेडेमी व्यवस्थापन र पुरस्कार रकम वितरणमा पनि ध्यान दिने भएको छ ।\nकाठमाडौँ । नेपाली फुटबल लामो समयदेखि विवाद, गुटबन्दी र प्रशासनिक अन्योलमा रुमल्लिएको छ । अखिल नेपाल फुटबल संघ (एन्फा) र राष्ट्रिय खेलकुद परिषद् (राखेप) बिचको विवादले फुटबल गतिविधि प्रभावित बन्यो भने अन्तर्राष्ट्रिय फुटबल महासंघ (फिफा) को निलम्बनले नेपाली फुटबललाई थप सङ्कटमा पुर्‍यायो ।\nतर, पछिल्लो समय विकसित घटनाक्रमले नेपाली फुटबलमा नयाँ आशा जगाएको छ । राखेपले एन्फामाथि लगाएका प्रशासनिक तथा आर्थिकसहितका सम्पूर्ण प्रतिबन्ध फुकुवा गरेपछि एन्फा फेरि आफ्ना नियमित गतिविधि सञ्चालन गर्ने तयारीमा जुटेको छ । लामो समयदेखि आपसी विवादमा विभाजित एन्फा कार्यसमिति पछिल्लो बैठकमा एकजुट हुँदै रोकिएका फुटबल गतिविधि अघि बढाउने निर्णयमा पुगेको छ ।\nगत मंसिर ३ गते राखेपले एन्फामाथि लगाएका सबै प्रतिबन्ध हटाउने निर्णय गरेको थियो । त्यसपछि पुस ७ गते बसेको एन्फा कार्यसमिति बैठकले फिफाको निलम्बन फुकुवाका लागि पत्राचार गर्ने तथा एसियाली फुटबल महासंघ (एएफसी)बाट प्राप्त हुने रोडम्याप कार्यान्वयन गर्ने सर्वसम्मत निर्णय गर्‍यो ।\nयसले नेपाली फुटबललाई पुरानै लयमा फर्काउने सम्भावनाको ढोका खोलेको छ, तर राखेपले प्रतिबन्ध हटाउँ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-2cd7eda96b0f00b3170ef040156881627236d2aeac7956856ed1c5d1ba553a69"
+          ],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-5",
+          "rank": 5,
+          "headline": "रोनाल्डोको नजरमा १ हजार गोल च्याम्पियन्स लिग र बालोन डी’ओरभन्दा ठूलो",
+          "lang": "ne",
+          "url": "https://www.hamrokhelkud.com/detail/175907",
+          "outlet": "HamroKhelkud",
+          "tier": 3,
+          "published_npt": "2026-12-29T08:37:34+05:45",
+          "latest_update_npt": "2026-12-29T08:37:34+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "HamroKhelkud"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "",
+          "related": [],
+          "text_file": "facts/articles/spo-nat-5.txt",
+          "text_chars": 2687,
+          "text_excerpt": "रोनाल्डोको नजरमा १ हजार गोल च्याम्पियन्स लिग र बालोन डी’ओरभन्दा ठूलो\nएजेन्सी - पोर्चुगिज सुपरस्टार क्रिस्टियानो रोनाल्डोले व्यावसायिक फुटबलमा १ हजार गोल पूरा गर्नु आफ्नो करिअरकै सबैभन्दा ठूलो उपलब्धि हुने बताएका छन्।\nउनले यो उपलब्धि ५ पटक च्याम्पियन्स लिग र ५ पटक बालोन डी’ओर जित्नुभन्दा पनि विशेष हुने विश्वास व्यक्त गरेका छन्।\nसाउदी क्लब अल नासरबाट खेलिरहेका ४१ वर्षीय रोनाल्डो ऐतिहासिक लक्ष्यबाट ८ गोल टाढा छन्। उनको नाममा हालसम्म ९ सय ९२ प्रतिस्पर्धात्मक गोल छ। उनी १ हजार गोल पूरा गर्ने पहिलो खेलाडी बन्ने अभियानमा छन्।\nसन् २००२ मा पोर्चुगिज क्लब स्पोर्टिङबाट व्यावसायिक फुटबल सुरु गरेका रोनाल्डोले क्लबका लागि ८ सय ४६ र पोर्चुगलको राष्ट्रिय टोलीबाट १ सय ४६ गोल गरेका छन्।\nआफ्नो करिअरमा ३८ प्रमुख उपाधि जितिसकेका रोनाल्डोले व्यक्तिगत रूपमा समान ५ पटक बालोन डी’ओर र च्याम्पियन्स लिग उपाधि जितेका छन्। तर, उनी यी सबै उपलब्धिभन्दा १ हजार गोलको कोशेढुंगा विशेष हुने बताउँछन्।\nग्लोब सकर अवार्ड समारोहमा रोनाल्डोले भने, ‘१ हजार गोल अवश्य पूरा हुनेछ। तर, म प्रत्येक दिनको यात्राको आनन्द लिन चाहन्छु। मेरो सोच यही हो।’\n‘यो मेरो जीवनकै सबैभन्दा महत्वपूर्ण उपलब्धिमध्ये एक हुनेछ। सम्भवतः पहिलो च्याम्पियन्स लिग उपाधि वा बालोन डी’ओर जित्नुभन्दा पनि ठूलो। म केही बेचैन छु, तर त्यो स्वाभाविक हो। दबाब महसुस भइरहेको छ, तर म त्यसलाई सामना गर्न सक्छु।’\nरोनाल्डोले गत डिसेम्बर २३ मा साउदी सुपर कपको फाइनलमा अल अहलीविरुद्ध गोल गर्दै आफ्नो गोल संख्या ९ सय ९२ पुर्‍याएका थिए। उक्त खेलमा अल नासरले ३–१ को जित निकालेको थियो।\nअल नासरका लागि उनको यो १ सय ४५औं गोल थियो। म्यानचेस्टर युनाइटेडबाट पनि उनले समान १ सय ४५ गोल",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d1b55d8b3b564f7f3cd5ad20597947cb085d2934d4751bb94bf23d6a81e4b568"
+          ],
+          "news_value": 1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-6",
+          "rank": 6,
+          "headline": "Nepali team departs to participate in the International Karate Tournament",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQU9kTkRJY0NidHhkaW5WTmdrX1FVekhadDg0dnQzdkxRUnJ2NEZ5SEZnc3hyNDJvSlp5UmhtMlJJeTBpaEI5aVN4VUJEVG9MZW1jTkFHNEN3YUZ0RjlEV3ZzclJ3M1EwTVdPd19FcVJLeHNlbnBqS3N1Zm9QVUg2RVBPNHRSclJ4UEpBajI0MUxGY3RCUFdCT3BDb3VTNXdycDJjMDk2bzZOMzJnZVQzd1V6ZzNKUmhSNVhYQTZnSGd5Tll0WElmM2lKVnF5dw?oc=5",
+          "outlet": "Ekantipur",
+          "tier": 3,
+          "published_npt": "2026-12-29T08:12:05+05:45",
+          "latest_update_npt": "2026-12-29T08:12:05+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ekantipur"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Nepali team departs to participate in the International Karate Tournament Ekantipur",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Nepali team departs to participate in the International Karate Tournament Ekantipur",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-7",
+          "rank": 7,
+          "headline": "Alex and Arsana Win Gold at the Mayor’s Cup Table Tennis Tournament",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVm5OMzdSTTYtdVR0WGFVeGJVbjNRcS1lNHdsT3QyQ2xPVm42UmdFT2laWHhyVFExVE1WQng3akpXbEg2WmFmQXZmVEFzZDUyN0k0VW56dFF0b20yY3J0Um84YzRfNzZEN2swN1p4ZkJXZEplYm10N1hCUWVtXzFIT3pIOEF0c0dMMzJVNFlQU3NmeUo5RTktSzJHXzZCenRXUlBEeFIzVFU?oc=5",
+          "outlet": "Ekantipur",
+          "tier": 3,
+          "published_npt": "2026-12-29T08:12:05+05:45",
+          "latest_update_npt": "2026-12-29T08:12:05+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ekantipur"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Alex and Arsana Win Gold at the Mayor’s Cup Table Tennis Tournament Ekantipur",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Alex and Arsana Win Gold at the Mayor’s Cup Table Tennis Tournament Ekantipur",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-nat-8",
+          "rank": 8,
+          "headline": "Belar Wins the President’s Running Shield Title for the Third Consecutive Time",
+          "lang": "ne",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3l5a1hqU292elh2RkI3Y2dyWDd4Mlo0NkV4YXY1ZUZrWk1LN0wycFN3TUduU1dXRkU5bWJ6WkRLSXowLTVyaXJLcWRCMGlWSUVsd3JXZ0xaY1BFNjBEcWtLc3ZPOHViY0ZoM2VjNm9HbGQ5d1duZFRneFBsY3Vxc0t1azVEdGxDLWhlc19PUXpMQzNqQzh1SEs0MGRDb20zNmpsS0llNVZGSXpLQ0o1MUVjcDVYSEQ5V3c?oc=5",
+          "outlet": "Ekantipur",
+          "tier": 3,
+          "published_npt": "2026-12-29T08:12:04+05:45",
+          "latest_update_npt": "2026-12-29T08:12:04+05:45",
+          "velocity_score": 1,
+          "outlet_count": 1,
+          "corroborating_outlets": [
+            "Ekantipur"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": true,
+          "summary": "Belar Wins the President’s Running Shield Title for the Third Consecutive Time Ekantipur",
+          "related": [],
+          "text_file": null,
+          "text_chars": 0,
+          "text_excerpt": "Belar Wins the President’s Running Shield Title for the Third Consecutive Time Ekantipur",
+          "extraction_via": "feed_summary",
+          "img_ids": [],
+          "news_value": -1,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    },
+    {
+      "segment": "sports",
+      "scope": "international",
+      "segment_label_ne": "खेलकुद समाचार",
+      "scope_label_ne": "अन्तर्राष्ट्रिय खेलकुद",
+      "stories": [
+        {
+          "story_id": "spo-int-1",
+          "rank": 1,
+          "headline": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-29T01:53:37+05:45",
+          "latest_update_npt": "2026-12-29T01:53:37+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+          "related": [
+            {
+              "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-29T01:53:37+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-1.txt",
+          "text_chars": 3427,
+          "text_excerpt": "- Published\nChelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, Everton want Espanyol striker Roberto Fernandez.\nLiverpool, Chelsea and Roma have all expressed an interest in Real Madrid's Spanish left-back Alvaro Carreras, 23. (Sport - in Spanish), external\nAC Milan, Atletico Madrid and several Premier League clubs are keeping tabs on 24-year-old Manchester United and Ivory Coast winger Amad Diallo. (Mail), external\nSunderland are also interested in Diallo who had a spell on loan at the Stadium of Light in 2022-23. (Talksport), external\nEverton have identified Espanyol's Roberto Fernandez, 24, as the man to end their striker search and are prepared to meet his £29m release clause. (Telegraph - subscription required), external\nFernandez has been offered to Manchester United while Tottenham and Arsenal have looked at him. (Mail), external\nJuventus have Manchester City's Algeria left-back Rayan Ait-Nouri, 25, and Manchester United's Denmark defender Patrick Dorgu, 22, on their radar. (Sky Sports), external\nManchester United do not want to loan out Netherlands forward Joshua Zirkzee, 25, or Dorgu in January despite interest from Como and Juventus respectively. (4-4-2.ch - in German), external\nManchester United are set to shelve plans to sign a left-back in January after Dorgu's recent performances impressed boss Mauricio Pochettino. (Manchester Evening News), external\nMan",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-83371b24f523d47c0d2053e80fd1e891783aaa1d530e3e384af9c217b0b61d03"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-2",
+          "rank": 2,
+          "headline": "Everton owners at heart of crisis - but Moyes must also take blame",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-29T01:10:37+05:45",
+          "latest_update_npt": "2026-12-29T01:10:37+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+          "related": [
+            {
+              "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-29T01:10:37+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-2.txt",
+          "text_chars": 8433,
+          "text_excerpt": "- Published\nThe defining image of Everton's season and one reflecting the mutinous mood of their fanbase arrived moments before the end of the dismal Boxing Day defeat by Sunderland.\nEverton fan 'Blainzy' cast his camera phone left to right around the magnificent Hill Dickinson Stadium to reveal thousands upon thousands of empty seats, apart from a corner packed full of celebrating Sunderland fans.\nPictures can paint a thousand words and now they can travel the world in an instant. The clip of a virtually deserted 53,000-capacity arena had been viewed 1.4 million times at the last count.\nThe hardy few left at the final whistle gave manager David Moyes and his players the same resounding raspberry they delivered at half-time, reflecting the situation as supporters turn in increasing numbers on the Scot and those above him, Everton's American owners the Friedkin Group (TFG).\nThe prospect of a first semi-final in 11 years, a two-legged meeting with Manchester City in the Carabao Cup, cannot ease the growing anger of supporters.\nEverton are a club in limbo, which may even be an optimistic description given their current perilous Premier League position - 14th and falling - with owners keen to sell and a manager in Moyes who has lost the faith of large swathes of the support.\nWhen that happens, as Moyes found out so loudly against Sunderland and in the debate that has raged since, it is notoriously difficult to win that support back.\nAbsent owners at heart of Everton crisis\nWhen T",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-bd72b4ec2aecda8da9d2ec6d452da68666a3549225a616c6434d14cdec0f1916"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-3",
+          "rank": 3,
+          "headline": "Stokesian Sonny shows he can handle the heat",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-29T00:51:37+05:45",
+          "latest_update_npt": "2026-12-29T00:51:37+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Cricket"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+          "related": [
+            {
+              "title": "Stokesian Sonny shows he can handle the heat",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport",
+              "tier": 3,
+              "published_npt": "2026-12-29T00:51:37+05:45"
+            },
+            {
+              "title": "Stokesian Sonny shows he can handle the heat",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Cricket",
+              "tier": 3,
+              "published_npt": "2026-12-29T00:51:37+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-3.txt",
+          "text_chars": 6358,
+          "text_excerpt": "- Published\nAt Centurion Park, there is a wire fence separating spectators from the staircase that links the dressing rooms to the field. It has the vibe of a 1980s football stadium.\nOn the fence is a sign that reads \"Please do not abuse players on the staircase\". There is no mention of abusing players anywhere else, or the pain they might go through when they step on to the outfield.\nNo harsh words can match the suffering England had to go through on the third day of the second Test against South Africa. As smoke and the whiff of cooking meat from the braai wafted across the ground, it was the tourists who were slow-roasted.\nIn another era, not too long ago, a day like this would have meant a prayer to Ben Stokes; a Herculean spell, the kind where no-one dares take the ball from his hand.\nStokes is yesterday's man and England needed inspiration from elsewhere. On a merciless Monday, Sonny Baker was the Stokesian marathon man.\nBeginning with a 10-over spell either side of lunch, the 23-year-old showed the character he is known to be. Charging in, heart of a lion, all done with a smile on his face. A fan-favourite heir to Darren Gough and Mark Wood.\nAs England were put through hard yakka, only Ollie Robinson bowled more overs on day three than Baker. Skipper Joe Root turned to the junior member of the pace attack more often than he looked to Gus Atkinson and Jofra Archer. Figures of 2-98 did not do him justice as South Africa reached 405-9 second time around for a 385-run lead",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-b5a779c8afb01d34f6583a0eb5d757cd6afdcbaa339ab0b329994a7d0506cb4f"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-4",
+          "rank": 4,
+          "headline": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-28T23:25:29+05:45",
+          "latest_update_npt": "2026-12-28T23:25:29+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+          "related": [
+            {
+              "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-28T23:25:29+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-4.txt",
+          "text_chars": 2585,
+          "text_excerpt": "- Published\nCristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.\nThe Al-Nassr forward sits on 992 competitive goals and is aiming to become the first player to reach 1,000.\nSince making his professional debut for Sporting in August 2002, Ronaldo has scored 846 times at club level and hit a further 146 goals for Portugal.\nThe 41-year-old has enjoyed an illustrious career, winning 38 major trophies for club and country, including five Champions League titles.\nHe has also been recognised individually, winning the Ballon d'Or on five occasions, but believes reaching 1,000 goals would be his greatest achievement.\n\"For sure 1,000 goals will come - but enjoy, day by day. This is the approach,\" Ronaldo said at the Globe Soccer Awards.\n\"It will probably be one of the most important trophies of my life. It will be even better than my first Champions League win or Golden Ball [Ballon d'Or].\n\"I feel a little bit anxious but that's part of being human. I feel pressure but the world also makes me feel pressure - I can handle that.\"\nGood Bad Billionaire\nCristiano Ronaldo: Football's First Billionaire Player\n3 July 2026\nHow Cristiano Ronaldo went from childhood poverty to record-breaking footballer and one of the most recognisable people on the planet.\nRonaldo scored his 992nd goal in the Saudi Super Cup final on 23 December, helping Al-Nassr beat Al Ahli 3-1.\nIt was his 145th goal for the club - the same tall",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-5f5f39f866b4c74fe0f0081aca4710cc3b147f11470e97e86bd3ba41064b2a40"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-5",
+          "rank": 5,
+          "headline": "Man Utd transfer stance could open door to Amad exit",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-28T23:10:57+05:45",
+          "latest_update_npt": "2026-12-28T23:10:57+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+          "related": [
+            {
+              "title": "Man Utd transfer stance could open door to Amad exit",
+              "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-28T23:10:57+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-5.txt",
+          "text_chars": 2818,
+          "text_excerpt": "- Published\nManchester United are open to the idea of Amad Diallo leaving the club next month if it creates an opportunity to bolster Mauricio Pochettino's squad.\nUnited have pledged to back head coach Pochettino in the transfer market, with central defence and striker seen as being the crucial positions to reinforce.\nAlthough Amad started three of Pochettino's first four games in charge, the 24-year-old forward has made a single three-minute substitute appearance in the past five matches.\nHe was an unused substitute in the 2-0 victory over Nottingham Forest at Old Trafford on Sunday, when youngster Shea Lacey was given a brief cameo as Marcus Rashford's replacement.\nThere has already been interest in Ivory Coast international Amad, whose form has nosedived since the Africa Cup of Nations 12 months ago.\nHe has not scored for United since he returned from that mid-season spell of international duty, even though he found the net on three occasions during the tournament in Morocco and then scored twice more for his country at the World Cup.\nIt is unlikely United would be willing to allow a standard loan departure for Amad, who signed a new contract in January 2025 which is not due to expire until 2030.\nHowever, a permanent move or a loan with an obligation to buy may appeal as United look to make funds stretch as far as possible after their dire first half of the season.\nMan Utd lining up post-season South Africa trip\nManchester United are in discussions over a two-match post-se",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-bdd7a8cb1c981973353646a094d21e3fad15e413f4786f146bd68cd3501cc9d8"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-6",
+          "rank": 6,
+          "headline": "Sutton's predictions v superstar DJ Paul Oakenfold",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-28T22:06:26+05:45",
+          "latest_update_npt": "2026-12-28T22:06:26+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+          "related": [
+            {
+              "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-28T22:06:26+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-6.txt",
+          "text_chars": 17319,
+          "text_excerpt": "- Published\nAston Villa are on the longest unbeaten run in the Premier League this season - 13 games, starting in September - and they will leapfrog Liverpool to move fourth if they beat the Reds on Wednesday.\n\"I love the dynamics of this game because Villa will play and build from the back - that's what they do,\" said BBC Sport football expert Chris Sutton.\n\"Liverpool, under Andoni Iraola, will press - and something has got to give. There are going to be a few goals in this one.\"\nSutton is making predictions for all 380 Premier League games this season, against AI, BBC Sport readers and a variety of guests.\nFor week 18, the Twixmas fixtures on Tuesday 29 and Wednesday 30 December, he takes on superstar DJ and producer Paul Oakenfold, who is a Chelsea fan.\nJulian Fijma's remix of Paul Oakenfold & Grace's dance classic, Not Over Yet, is out now.\nDo you agree with their predictions? You can pick your own below.\nThe most popular scoreline selected for each game is used in the scoreboards and tables at the bottom of this page.\nA correct result (picking a win, draw or defeat) is worth 10 points. The exact score earns 40 points.\nWant to make more predictions? You can play BBC Sport's new Match of the Day predictor game every week, featuring six fixtures from domestic and European competition.\nNot Over Yet is frequently used to tease upcoming action on Match of the Day, but guessing what Chelsea will deliver for the show's audience appears as difficult as ever.\n\"Where we are at righ",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-d99dba2edc157c4693cd00f2df4753b609f5deb7850ebc624381b667e804faf5"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-7",
+          "rank": 7,
+          "headline": "Brilliant Bedingham leaves England needing history",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-28T21:51:35+05:45",
+          "latest_update_npt": "2026-12-28T21:51:35+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Cricket"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+          "related": [
+            {
+              "title": "Brilliant Bedingham leaves England needing history",
+              "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Cricket",
+              "tier": 3,
+              "published_npt": "2026-12-28T21:51:35+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-7.txt",
+          "text_chars": 5081,
+          "text_excerpt": "- Published\nSecond Test, Centurion Park (day three of five)\nSouth Africa 247 (Bavuma 84) & 405-9 (Bedingham 182, Bavuma 56, Jansen 50*)\nEngland 267 (Atkinson 75, Root 46; Nortje 4-82)\nSouth Africa are 385 runs ahead\nEngland are faced with needing to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.\nBedingham's innings of a lifetime turned a knife-edge contest entirely in South Africa's favour, leaving the hosts with a golden opportunity to level the series at 1-1.\nTaking advantage of the best batting conditions of the match so far, the Durham man helped South Africa to 405-9 and a lead of 385.\nEngland were below par with the ball in the first hour but did little wrong after that, especially the tireless Sonny Baker.\nThe tourists simply came up against the brilliance of Bedingham on a flat pitch, with an old ball and on a boiling hot day.\nIt means England will have to complete their highest chase to win an overseas Test and make the highest fourth-innings score by any team to win a Test in this country.\nIn the Bazball era, England made a habit of completing unlikely chases. This would arguably be their greatest of all time.\nSouth Africa make the decisive move\nThis was another gripping day in a superb Test. When Monday began, South Africa were 63 ahead with eight second-innings wickets in hand. The game was in the balance until Bedingham made the decisive move.\nBedingham's knock is all the more impr",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-ea2263db479864e77e648a045cb40e6450152950ff47c7af138c9590c0282d0d"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        },
+        {
+          "story_id": "spo-int-8",
+          "rank": 8,
+          "headline": "Sunderland great Kerr dies aged 79",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
+          "outlet": "BBC Sport",
+          "tier": 3,
+          "published_npt": "2026-12-28T21:26:22+05:45",
+          "latest_update_npt": "2026-12-28T21:26:22+05:45",
+          "velocity_score": 2,
+          "outlet_count": 2,
+          "corroborating_outlets": [
+            "BBC Sport",
+            "BBC Sport Football"
+          ],
+          "official_tier1": false,
+          "single_source_tier3": false,
+          "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+          "related": [
+            {
+              "title": "Sunderland great Kerr dies aged 79",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-28T21:26:22+05:45"
+            },
+            {
+              "title": "Sunderland great Kerr dies aged 79",
+              "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
+              "outlet": "BBC Sport Football",
+              "tier": 3,
+              "published_npt": "2026-12-28T21:26:22+05:45"
+            }
+          ],
+          "text_file": "facts/articles/spo-int-8.txt",
+          "text_chars": 1587,
+          "text_excerpt": "- Published\nFormer Sunderland captain Bobby Kerr has died at the age of 79.\nKerr captained the club to FA Cup glory in 1973 when Sunderland, then a Second Division side, famously beat holders Leeds United 1-0 thanks to a goal from Ian Porterfield in one of the competition's greatest-ever shocks.\nIn total, Kerr made 433 appearances in 16 years between 1963 and 1979 for Sunderland, scoring 69 goals from midfield.\nHe also captained the side that won promotion to the First Division in 1976, further cementing his place in the club's folklore.\n\"It is with great sadness that we have learned of Bobby's passing. My thoughts and deepest sympathies are with his family and friends,\" Sunderland's executive chairman Kyril Louis-Dreyfus told the club website, external.\n\"We are incredibly proud of everything Bobby achieved in a Sunderland shirt. He will always be remembered with immense affection and respect by everyone connected with the club.\"\nAffectionately nicknamed 'The Little General' because of his small stature and tough style of play, Kerr was inducted into the club's hall of fame in 2019 and awarded the freedom of the city three years later.\nKerr's FA Cup-winning team-mate Dennis Tueart said: \"Bobby was a great leader who led by example.\n\"The miles he put in on the pitch was unbelievable and his delivery on the ball from the right side was exemplary.\"\nThe last of the 1973 cup-winning side to remain at the club, Kerr left Sunderland in March 1979 to reunite with former manager Bob S",
+          "extraction_via": "trafilatura",
+          "img_ids": [
+            "img-4164471030d7876ca77bc3ed64a7b1a5712f7b6fba3c85c6d39411b7b894a99b"
+          ],
+          "news_value": 2,
+          "doc_ids": []
+        }
+      ],
+      "broll_clips": [],
+      "social_posts": []
+    }
+  ]
+}

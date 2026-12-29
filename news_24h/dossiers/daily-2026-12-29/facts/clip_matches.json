@@ -1,0 +1,521 @@
+[
+  {
+    "story_id": "pol-nat-7",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=XHh_7HP9NSk",
+    "outlet": "Bizmandu",
+    "tier": "A",
+    "published_utc": "2026-12-29T11:27:27+05:45",
+    "fuzz": null,
+    "shared_names": [],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download"
+  },
+  {
+    "story_id": "pol-int-2",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=moIfEAWpkE8",
+    "outlet": "France 24",
+    "tier": "A",
+    "published_utc": "2026-12-28T22:30:10+05:45",
+    "fuzz": null,
+    "shared_names": [],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download"
+  },
+  {
+    "story_id": "pol-int-2",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/shorts/0abReA39Rm0",
+    "outlet": "Al Jazeera English (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-29T03:00:02+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cuba",
+      "donald",
+      "havana",
+      "monday",
+      "states",
+      "trump",
+      "united",
+      "washington"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 15.3
+  },
+  {
+    "story_id": "pol-int-2",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=KQf2CnscYYE",
+    "outlet": "CNBC Television (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T17:39:44+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "american",
+      "cuba",
+      "donald",
+      "states",
+      "trump",
+      "united"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 13.0
+  },
+  {
+    "story_id": "pol-int-2",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/shorts/ey5PyjERz_w",
+    "outlet": "Sky News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T11:22:46+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "study",
+      "university",
+      "youtube"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 12.2
+  },
+  {
+    "story_id": "pol-int-2",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=Jbhlt3DD8GI",
+    "outlet": "AP (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T21:43:55+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cuba",
+      "donald",
+      "monday",
+      "states",
+      "trump",
+      "united"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 11.0
+  },
+  {
+    "story_id": "pol-int-3",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=HsW8_UjPPss",
+    "outlet": "AP (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-29T00:29:16+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "finland",
+      "finnish",
+      "president",
+      "putin",
+      "russian",
+      "vladimir"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 27.9
+  },
+  {
+    "story_id": "pol-int-7",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=PTEjjqTG0VI",
+    "outlet": "DW News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-29T02:00:25+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "bangladesh",
+      "hasina",
+      "india",
+      "minister",
+      "pm",
+      "prime",
+      "sheikh"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 27.3
+  },
+  {
+    "story_id": "pol-int-7",
+    "clip_id": "clip-1556b29aad7e6869650aa6268dc98780660bd359151482f610b67bcbe86fa75b",
+    "source_url": "https://www.tiktok.com/@aljazeeraenglish/video/7724254130855791903",
+    "outlet": "Al Jazeera English (TikTok)",
+    "tier": "C",
+    "published_utc": "2026-12-28T07:31:27+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "hasina",
+      "india",
+      "petrapole",
+      "pm",
+      "sheikh"
+    ],
+    "transcript_hits": [],
+    "window": "1:26",
+    "decision": "accepted",
+    "weight": 20.4
+  },
+  {
+    "story_id": "pol-int-7",
+    "clip_id": "clip-1bbb0aa178179ded01948fad41736f9975eed7d2b8a3a68f7cce8d4b4938d5c9",
+    "source_url": "https://www.tiktok.com/@reuters/video/7724284749015010591",
+    "outlet": "Reuters (TikTok)",
+    "tier": "C",
+    "published_utc": "2026-12-28T09:30:03+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "hasina",
+      "minister",
+      "prime",
+      "sheikh"
+    ],
+    "transcript_hits": [],
+    "window": "1:26",
+    "decision": "accepted",
+    "weight": 14.4
+  },
+  {
+    "story_id": "pol-int-8",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=6uASZRPaTtg",
+    "outlet": "Sky News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T21:18:24+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "america",
+      "american",
+      "cuba",
+      "cuban",
+      "president",
+      "trump"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 13.8
+  },
+  {
+    "story_id": "eco-int-2",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=bN0wh7LRMFs",
+    "outlet": "CNBC Television (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T17:27:22+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "china",
+      "cnbc",
+      "nvidia"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 11.7
+  },
+  {
+    "story_id": "eco-int-4",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=H6xSAhszuDM",
+    "outlet": "DW News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-29T04:15:26+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cuba",
+      "diaz",
+      "donald",
+      "miguel",
+      "president",
+      "social",
+      "trump",
+      "washington"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 17.0
+  },
+  {
+    "story_id": "eco-int-4",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=H1aNGcLuVNg",
+    "outlet": "BBC News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-29T00:51:05+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cuba",
+      "diaz",
+      "donald",
+      "havana",
+      "miguel",
+      "president",
+      "trump",
+      "washington"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 16.1
+  },
+  {
+    "story_id": "eco-int-4",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=B_W9VY6PhfM",
+    "outlet": "DW News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T10:26:25+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cuba",
+      "donald",
+      "havana",
+      "president",
+      "social",
+      "states",
+      "trump",
+      "washington"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 13.7
+  },
+  {
+    "story_id": "eco-int-4",
+    "clip_id": "clip-784eaa7bea6805d1df8bcd75d56759bdf9b20f237db4815447536878d71bcbe6",
+    "source_url": "https://www.tiktok.com/@aljazeeraenglish/video/7724257868370791710",
+    "outlet": "Al Jazeera English (TikTok)",
+    "tier": "C",
+    "published_utc": "2026-12-28T07:45:57+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "donald",
+      "president",
+      "social",
+      "trump",
+      "truth"
+    ],
+    "transcript_hits": [],
+    "window": "1:26",
+    "decision": "accepted",
+    "weight": 11.4
+  },
+  {
+    "story_id": "eco-int-5",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=U_A77q9C064",
+    "outlet": "CNBC Television (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-29T00:18:29+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cnbc",
+      "cramer",
+      "jim"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 13.5
+  },
+  {
+    "story_id": "eco-int-5",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=x0mYcKB-1O8",
+    "outlet": "Sky News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T16:13:30+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "america",
+      "china",
+      "cuba",
+      "donald",
+      "trump"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 10.7
+  },
+  {
+    "story_id": "eco-int-7",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=eyWLRdABy24",
+    "outlet": "CNBC Television (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T19:04:18+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "federal",
+      "reserve"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 10.0
+  },
+  {
+    "story_id": "eco-int-8",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=suLK0kLLQ6Y",
+    "outlet": "BBC News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T17:00:02+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cuba",
+      "havana",
+      "states",
+      "trump",
+      "united",
+      "why"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 11.7
+  },
+  {
+    "story_id": "eco-int-8",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/shorts/G2aLp1V2xDY",
+    "outlet": "AP (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T21:41:30+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cuba",
+      "donald",
+      "states",
+      "trump",
+      "united",
+      "why"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 11.4
+  },
+  {
+    "story_id": "eco-int-8",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=gXm8R2PH2WQ",
+    "outlet": "BBC News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-29T00:53:25+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "cuba",
+      "havana",
+      "states",
+      "united",
+      "why"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 10.7
+  },
+  {
+    "story_id": "fin-nat-6",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=XHh_7HP9NSk",
+    "outlet": "Bizmandu",
+    "tier": "A",
+    "published_utc": "2026-12-29T11:12:53+05:45",
+    "fuzz": null,
+    "shared_names": [],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download"
+  },
+  {
+    "story_id": "fin-int-2",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=-pbqwAzuSmE",
+    "outlet": "CNBC Television (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T19:33:53+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "china",
+      "donald",
+      "sunday",
+      "trump"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 11.1
+  },
+  {
+    "story_id": "fin-int-2",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=Y4LPYGkPK0Q",
+    "outlet": "Sky News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T18:37:44+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "donald",
+      "foreign",
+      "minister",
+      "trump"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 9.6
+  },
+  {
+    "story_id": "fin-int-2",
+    "clip_id": null,
+    "source_url": "https://www.youtube.com/watch?v=1A7DFwD8EtQ",
+    "outlet": "Sky News (YouTube)",
+    "tier": "C",
+    "published_utc": "2026-12-28T14:25:14+00:00",
+    "fuzz": null,
+    "shared_names": [
+      "donald",
+      "foreign",
+      "minister",
+      "trump"
+    ],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download",
+    "weight": 9.6
+  },
+  {
+    "story_id": "spo-int-1",
+    "clip_id": null,
+    "source_url": "https://x.com/FabrizioRomano/status/2137531444637635040",
+    "outlet": "BBC Sport",
+    "tier": "A",
+    "published_utc": "2026-12-29T01:53:37+05:45",
+    "fuzz": null,
+    "shared_names": [],
+    "transcript_hits": [],
+    "window": "5:35",
+    "decision": "rejected:download"
+  }
+]

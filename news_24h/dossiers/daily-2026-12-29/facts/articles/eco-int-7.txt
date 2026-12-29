@@ -1,0 +1,30 @@
+From AI bets to oil shocks: Turbulent 2026 in six charts
+https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html
+
+Wall Street spent much of 2026 testing the limits of its conviction in artificial intelligence.
+Stocks climbed to record highs only to later slide into a correction, as Nvidia, the poster child of the AI boom, found itself in a leadership crisis in the back half of the year. The year also saw some of Nvidia's chipmaking peers more than double in value. Signs of investors' risk appetite were also evident in the IPO market, with SpaceX setting a record for an initial offering in June, before being surpassed by Anthropic's public debut in November.
+The upheaval extended beyond technology stocks. The Iran war that began in late February disrupted vital routes for global energy supplies, the Federal Reserve reversed course on interest rates in September and bitcoin's appeal as an alternative to gold came under pressure.
+Here are six charts that defined 2026 on Wall Street.
+1. S&P 500: A record rally met reality
+The S&P 500 endured a turbulent 2026 as investors navigated tariff uncertainty, the Iran war, rising interest rates and shifting enthusiasm for all things artificial intelligence. The benchmark rallied more than 20% from its March lows to a record closing high of 7,818.93 on Oct. 6.
+But the rally gave way to a correction in November before stocks staged another comeback heading into year-end.
+2. Wall Street fell in and out of love with AI
+In 2026, investors weighed the tech sector's growth potential against concerns over soaring spending and valuations.
+Together, Amazon, Meta, Alphabet, Microsoft and Oracle were expected to invest a combined $800 billion in capital expenditures in 2026 and $1.2 trillion in 2027, according to consensus estimates compiled by Goldman Sachs.
+Oracle projected capital spending of more than $90 billion for fiscal 2027 while taking on heavy debt to fund its data center buildout. Its shares fell more than 38% for the year through Dec. 24. Data center operator CoreWeave tumbled more than 20% amid scrutiny of its rising debt load and capital spending.
+Yet investors didn't entirely abandon the AI trade.
+Anthropic's record-breaking November debut at a roughly $1.5 trillion valuation, and chipmakers Advanced Micro Devices and Micron Technology more than doubled in value during the year.
+Meanwhile, Nvidia faced additional pressure in November amid uncertainty surrounding CEO Jensen Huang's future.
+3. Nvidia: AI darling lost its shine
+The chipmaker's troubles intensified in November, when the stock more than 25% — its worst month in 2026 and leaving Nvidia down 24% for the year through Dec. 24.
+4. Oil: War redrew global oil routes
+Shipping traffic through the Strait of Hormuz plunged nearly 96% between the start of the Iran war and Dec. 20, based on a CNBC analysis, disrupting a critical artery for global energy supplies. Oil producers turned to alternative export routes, including Saudi Arabia's Red Sea port of Yanbu.
+The disruption sent crude prices higher, rattled financial markets and reignited inflation concerns. U.S. gasoline prices jumped to $3.98 by late March from $2.98 a gallon in late February.
+By Christmas Eve, prices had eased to $3.35, still 50 cents higher than a year earlier, according to AAA.
+5. Fed reverses course
+The Federal Reserve shifted back to tighter monetary policy in 2026 as inflation remained stubbornly above its 2% target. After Chairman Kevin Warsh took over as chair in May, the Fed in September delivered its first rate hike since 2023, followed by another in December, lifting its benchmark overnight lending rate to a range of 4.00% to 4.25%.
+AI also emerged as a new focus for monetary policy under Warsh, with the Fed launching a productivity and jobs task force to examine the technology's economic impact. For investors, a key question heading into 2027 is whether AI-driven productivity gains can support stronger growth without fueling inflation, potentially easing pressure on interest rates and supporting equity valuations.
+6. Bitcoin put to the test
+Bitcoin plunged more than 45% from Jan. 2 through Dec. 24, nearly three times the decline in gold futures.
+The gap widened in December as concerns over encryption security rattled cryptocurrency markets and bitcoin tumbled below $50,000, triggering a bearish technical signal known as a "death cross."
+"Broader AI-related decryption concerns could support demand for physical gold if public confidence in financial assets is affected," Citigroup analysts wrote in December.

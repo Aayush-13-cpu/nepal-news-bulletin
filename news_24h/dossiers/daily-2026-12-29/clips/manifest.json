@@ -1,0 +1,46 @@
+{
+  "clips": [
+    {
+      "clip_id": "clip-784eaa7bea6805d1df8bcd75d56759bdf9b20f237db4815447536878d71bcbe6",
+      "filename": "784eaa7bea6805d1df8bcd75d56759bdf9b20f237db4815447536878d71bcbe6.mp4",
+      "sha256": "784eaa7bea6805d1df8bcd75d56759bdf9b20f237db4815447536878d71bcbe6",
+      "downloaded_at_utc": "2026-12-29T05:59:03.081884+00:00",
+      "source_url": "https://www.tiktok.com/@aljazeeraenglish/video/7724257868370791710",
+      "start": "1",
+      "end": "26",
+      "start_s": 1.0,
+      "end_s": 26.0,
+      "duration_s": 25.0,
+      "duration_sec": 25.0,
+      "subtitle_files": []
+    },
+    {
+      "clip_id": "clip-1556b29aad7e6869650aa6268dc98780660bd359151482f610b67bcbe86fa75b",
+      "filename": "1556b29aad7e6869650aa6268dc98780660bd359151482f610b67bcbe86fa75b.mp4",
+      "sha256": "1556b29aad7e6869650aa6268dc98780660bd359151482f610b67bcbe86fa75b",
+      "downloaded_at_utc": "2026-12-29T05:59:05.439302+00:00",
+      "source_url": "https://www.tiktok.com/@aljazeeraenglish/video/7724254130855791903",
+      "start": "1",
+      "end": "26",
+      "start_s": 1.0,
+      "end_s": 26.0,
+      "duration_s": 25.0,
+      "duration_sec": 25.0,
+      "subtitle_files": []
+    },
+    {
+      "clip_id": "clip-1bbb0aa178179ded01948fad41736f9975eed7d2b8a3a68f7cce8d4b4938d5c9",
+      "filename": "1bbb0aa178179ded01948fad41736f9975eed7d2b8a3a68f7cce8d4b4938d5c9.mp4",
+      "sha256": "1bbb0aa178179ded01948fad41736f9975eed7d2b8a3a68f7cce8d4b4938d5c9",
+      "downloaded_at_utc": "2026-12-29T05:59:13.797378+00:00",
+      "source_url": "https://www.tiktok.com/@reuters/video/7724284749015010591",
+      "start": "1",
+      "end": "26",
+      "start_s": 1.0,
+      "end_s": 26.0,
+      "duration_s": 25.0,
+      "duration_sec": 25.0,
+      "subtitle_files": []
+    }
+  ]
+}

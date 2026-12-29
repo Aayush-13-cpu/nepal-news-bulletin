@@ -1,0 +1,17 @@
+{
+  "documents": [
+    {
+      "doc_id": "doc-966aca484558f787f49207bf85b69322d8b9a08b250d11261781d8bb89a408d6",
+      "filename": "966aca484558f787f49207bf85b69322d8b9a08b250d11261781d8bb89a408d6.pdf",
+      "source_url": "https://nrb.org.np/pdm/%e0%a4%aa%e0%a5%81%e0%a4%b8-%e0%a5%a7%e0%a5%aa-%e0%a4%97%e0%a4%a4%e0%a5%87-%e0%a4%b0%e0%a5%81-%e0%a5%a8%e0%a5%ab-%e0%a4%85%e0%a4%b0%e0%a5%8d%e0%a4%ac%e0%a4%95%e0%a5%8b-%e0%a5%a7-%e0%a4%ac%e0%a4%b0-2",
+      "wayback_url": "",
+      "downloaded_at_utc": "2026-12-29T05:58:34.514605+00:00",
+      "sha256": "966aca484558f787f49207bf85b69322d8b9a08b250d11261781d8bb89a408d6",
+      "category": "cat_3_money_corruption_and_corporate",
+      "tier": 1,
+      "fetched_via": "tier1_http",
+      "encoding_detected": "preeti",
+      "extracted_text_file": "966aca484558f787f49207bf85b69322d8b9a08b250d11261781d8bb89a408d6.pdf.unicode.txt"
+    }
+  ]
+}
