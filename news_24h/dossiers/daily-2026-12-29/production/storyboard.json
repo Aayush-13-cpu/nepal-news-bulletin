@@ -221,7 +221,7 @@
   "segment": "political",
   "scope": "national",
   "story_id": "pol-nat-4",
-  "narration_text_ne": "The House of Representatives in Kathmandu will meet at 11:00 AM today to discuss three motions of urgent public importance. According to the Federal Parliament Secretariat, lawmaker Padma Kumari Aryal will present a motion regarding nationalism and the Prime Minister's accountability. Other lawmakers are scheduled to second this motion.",
+  "narration_text_ne": "The House of Representatives in Kathmandu was scheduled to meet at 11:00 AM today to discuss three motions of urgent public importance. According to the Federal Parliament Secretariat, lawmaker Padma Kumari Aryal was due to present a motion regarding nationalism and the Prime Minister's accountability. Other lawmakers were scheduled to second this motion.",
   "estimated_duration_sec": 20.5,
   "visual_type": "DATA_CARD",
   "asset_ref": null,
@@ -234,7 +234,7 @@
   "segment": "political",
   "scope": "national",
   "story_id": "pol-nat-4",
-  "narration_text_ne": "MP Nishkal Rai will also present a motion calling for an end to governing through ordinances. Additionally, MP Pramesh Kumar Hamal will raise concerns about the rule of law and misuse of state power. The meeting includes a proposal to extend the tenure of a special climate change committee. The meeting agenda includes discussions on nationalism, the rule of law, and the misuse of state power.",
+  "narration_text_ne": "MP Nishkal Rai was also due to present a motion calling for an end to governing through ordinances. Additionally, MP Pramesh Kumar Hamal was to raise concerns about the rule of law and misuse of state power. The meeting includes a proposal to extend the tenure of a special climate change committee. The meeting agenda includes discussions on nationalism, the rule of law, and the misuse of state power.",
   "estimated_duration_sec": 27.5,
   "visual_type": "DATA_CARD",
   "asset_ref": null,
@@ -440,42 +440,26 @@
   "estimated_duration_sec": 21.0,
   "visual_type": "IMAGE_PAN",
   "asset_ref": "img-b5a779c8afb01d34f6583a0eb5d757cd6afdcbaa339ab0b329994a7d0506cb4f",
-  "lower_third_title_ne": "Analysis: Sonny Baker shines for England in South Africa",
+  "lower_third_title_ne": "Sonny Baker shines for England in South Africa",
   "lower_third_source_ne": "Source: BBC Sport, BBC Sport Cricket",
-  "audio_cue": "bed_sports",
-  "role": "focus"
+  "audio_cue": "bed_sports"
  },
  {
   "beat_id": "BEAT_34",
   "segment": "sports",
   "scope": "international",
   "story_id": "spo-int-3",
-  "narration_text_ne": "Assistant coach Marcus Trescothick described Baker as a special talent who bowls with heart. The bowler, who previously played for Somerset, took figures of 2-98 on Monday. Skipper Joe Root used the young seamer more frequently than Gus Atkinson or Jofra Archer during a difficult day for the touring side.",
-  "estimated_duration_sec": 21.0,
+  "narration_text_ne": "Assistant coach Marcus Trescothick described Baker as a special talent who bowls with heart. The bowler, who previously played for Somerset, took figures of 2-98 on Monday. Skipper Joe Root used the young seamer more frequently than Gus Atkinson or Jofra Archer during a difficult day for the touring side. The young bowler has steadily improved in all formats since his Test debut in June.",
+  "estimated_duration_sec": 27.0,
   "visual_type": "IMAGE_PAN",
   "asset_ref": "img-b5a779c8afb01d34f6583a0eb5d757cd6afdcbaa339ab0b329994a7d0506cb4f",
-  "lower_third_title_ne": "Analysis: Sonny Baker shines for England in South Africa",
+  "lower_third_title_ne": "Sonny Baker shines for England in South Africa",
   "lower_third_source_ne": "Source: BBC Sport, BBC Sport Cricket",
   "audio_cue": "bed_sports",
-  "role": "focus"
+  "value_kind": "context"
  },
  {
   "beat_id": "BEAT_35",
-  "segment": "sports",
-  "scope": "international",
-  "story_id": "spo-int-3",
-  "narration_text_ne": "The related headlines provide no additional details or different reporting styles to compare. Both BBC Sport and BBC Sport Cricket share the same headline regarding Baker's ability to handle the heat. Consequently, there are no visible differences in how the outlets report the specific background of this story. The young bowler has steadily improved in all formats since his Test debut in June.",
-  "estimated_duration_sec": 26.0,
-  "visual_type": "DATA_CARD",
-  "asset_ref": null,
-  "lower_third_title_ne": "Analysis: Sonny Baker shines for England in South Africa",
-  "lower_third_source_ne": "Source: BBC Sport, BBC Sport Cricket",
-  "audio_cue": "bed_sports",
-  "role": "focus",
-  "value_kind": "primary"
- },
- {
-  "beat_id": "BEAT_36",
   "segment": "sports",
   "scope": "international",
   "story_id": "spo-int-4",
@@ -489,7 +473,7 @@
   "value_kind": "why"
  },
  {
-  "beat_id": "BEAT_37",
+  "beat_id": "BEAT_36",
   "segment": "sports",
   "scope": "international",
   "story_id": "spo-int-4",
@@ -502,7 +486,7 @@
   "audio_cue": "bed_sports"
  },
  {
-  "beat_id": "BEAT_38",
+  "beat_id": "BEAT_37",
   "segment": "close",
   "scope": null,
   "story_id": null,
@@ -516,7 +500,7 @@
   "role": "recap"
  },
  {
-  "beat_id": "BEAT_39",
+  "beat_id": "BEAT_38",
   "segment": "close",
   "scope": null,
   "story_id": null,
