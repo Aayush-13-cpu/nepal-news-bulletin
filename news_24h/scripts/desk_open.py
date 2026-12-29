@@ -22,7 +22,7 @@ HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE.parent / "scripts"))
 from verify_dossier import MAX_NATIONAL, MAX_SPORTS, MAX_STORIES, SECONDS, SENTENCE_END, VALUE_KINDS, VICTIMS  # noqa: E402  one source for the format
 SCHEMA = HERE / "sources/segments_schema.json"
-CHANNEL = "Khulla Manch"
+CHANNEL = "News Savy"
 TARGET_WORDS = 1700            # ~12 min at the voice's measured 2.4 words/s: inside the 8-15 min format (480-900 s)
 BEAT_WORDS = (35, 90)          # per story beat, scaled by how many stories the day has
 SOURCE_CHARS = 4500            # article text handed to the writer

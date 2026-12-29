@@ -289,6 +289,17 @@ class Render(unittest.TestCase):
         self.assertEqual(r.upcoming(titles, "घ"), ["क", "ख", "ग"])
         self.assertEqual(r.upcoming(titles, "अरू"), titles)            # bumpers and cards keep the full list
 
+    def test_cards_get_their_own_storys_photo_but_never_with_victims(self):
+        import tempfile
+        import render_bulletin as r
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "images").mkdir()
+            rows = [{"img_id": f"img-{s}", "story_id": s} for s in ("a", "b")] + [{"img_id": "img-x"}]
+            (Path(tmp) / "images/manifest.json").write_text(json.dumps({"images": rows}))
+            beat = lambda sid, text: {"story_id": sid, "narration_text_ne": text, "lower_third_title_ne": "T"}
+            board = [beat("a", "Banks spend more."), beat("b", "A bus fell."), beat("b", "Three people were killed.")]
+            self.assertEqual(r.card_photos(Path(tmp), board), {"a": "img-a"})
+
     def test_has_video_rejects_audio_only_clip(self):
         import subprocess
         import tempfile

@@ -22,7 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import render_bulletin as rb   # noqa: E402
 from desk_open import edition   # noqa: E402
 
-CHANNEL = "Khulla Manch"
+CHANNEL = "News Savy"
 DISCLOSURE = "This bulletin is read by an artificial intelligence (AI) voice."
 TITLE_MAX, MIN_CHAPTER = 100, 10        # YouTube's title limit; a chapter must last at least 10 s
 
@@ -79,10 +79,11 @@ def lead_beat(board):
             or next((b for b in board if b["visual_type"] != "SEGMENT_BUMPER"), board[0]))
 
 
-def thumbnail(dossier, beat, day_ne, path):
-    src = rb.assets(dossier).get(beat.get("asset_ref") or "")
+def thumbnail(dossier, board, beat, day_ne, path):
+    ref = beat.get("asset_ref") if beat["visual_type"] == "IMAGE_PAN" else rb.card_photos(dossier, board).get(beat.get("story_id"))
+    src = rb.assets(dossier).get(ref or "")
     img = None
-    if src and src.is_file() and beat["visual_type"] == "IMAGE_PAN":
+    if src and src.is_file():
         try:
             img = ImageOps.fit(Image.open(src).convert("RGB"), (1280, 720))
         except OSError:
@@ -97,15 +98,15 @@ def thumbnail(dossier, beat, day_ne, path):
     f = rb.font(78, True)
     lines = rb.wrap(beat.get("lower_third_title_ne", ""), f, 1160, 2)
     y = 690 - 96 * len(lines)
-    d.rectangle([60, y - 26, 72, 690], fill=rb.YELLOW)
+    d.rectangle([60, y - 26, 72, 690], fill=rb.RED)
     for line in lines:
         d.text((92, y), line, font=f, fill=rb.WHITE)
         y += 96
     mark = rb.logo(150)
     img.alpha_composite(mark, (1280 - mark.width - 30, 24))
     tag = rb.font(36, True)
-    d.rectangle([40, 30, 80 + int(tag.getlength(day_ne)), 86], fill=rb.YELLOW)
-    d.text((60, 58), day_ne, font=tag, fill=rb.NAVY, anchor="lm")
+    d.rectangle([40, 30, 80 + int(tag.getlength(day_ne)), 86], fill=rb.RED)
+    d.text((60, 58), day_ne, font=tag, fill=rb.WHITE, anchor="lm")
     img.convert("RGB").save(path)
 
 
@@ -145,7 +146,7 @@ def package(dossier):
               "Spotted a mistake? Tell us in the comments; corrections are published in the next bulletin."]
     (out / "youtube_description.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
-    thumbnail(dossier, lead, day_ne, out / "thumbnail.png")
+    thumbnail(dossier, board, lead, day_ne, out / "thumbnail.png")
 
     clips = [b for b in board if b["visual_type"] == "BROLL_CLIP"]
     review = [f"# Review before upload — {day}", "", "Tick every box; do not upload with an open box.", "",

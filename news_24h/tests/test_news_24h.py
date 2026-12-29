@@ -302,7 +302,7 @@ class ClipMatching(unittest.TestCase):
 
 class Programme(unittest.TestCase):
     """The professional running order (verify_dossier.programme_checks) and the news_value score behind the lead."""
-    OPEN = "Hello and welcome to Khulla Manch. One. Two. Three. Four."
+    OPEN = "Hello and welcome to News Savy. One. Two. Three. Four."
 
     def board(self):
         beat = lambda i, sid, **kw: {"beat_id": f"BEAT_{i:02d}", "segment": "political", "scope": "international", "story_id": sid,

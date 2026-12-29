@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Phase 2: render a daily dossier's storyboard into a 1080p Nepali news bulletin MP4 (Khulla Manch).
+"""Phase 2: render a daily dossier's storyboard into a 1080p Nepali news bulletin MP4 (News Savy).
 
 render_bulletin.py <dossier_dir> [--font-dir DIR]
 
 Needs production/storyboard.json, production/audio/BEAT_xx.wav (voice_open.py; its BEAT_xx.json sentence timings are
 used when present, else sentence gaps are found in the audio) and the three manifests; PDF pages come pre-rendered in
 production/pages/ (desk_open.py plan).
-Picture: every beat is cut on its sentences: the open shows each headline's own picture as it is read, data cards bring
+Picture: photos or clips run behind everything from the first frame, tinted navy under titles and cards; every beat is cut on its sentences: the open shows each headline's own picture as it is read, data cards bring
 each sentence in as it is spoken, a story running over several beats keeps one continuous camera move. Lower thirds
-slide in, a ticker scrolls, and a blue/yellow brand wipe (with a whoosh) covers every change of story.
+slide in, a ticker scrolls, and a navy/red brand wipe (with a whoosh) covers every change of story.
 Sound: one programme-long narration track (EQ, gentle compression) over the channel's news music (bgm/*.mp3; else a synthesized bed) that ducks under the
 voice, with stings on the open, segment bumpers and close; -14 LUFS with a true peak no higher than -1 dBTP. Segments are encoded silent and the single audio
 track is laid on at the end, so picture and voice stay frame-exact over the whole bulletin.
@@ -28,7 +28,7 @@ from datetime import date
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 W, H, FPS, SR = 1920, 1080, 25, 48000
 TICKER_LABEL, AI_NOTICE, AI_NOTICE_SECS = "TOP STORIES", "AI voice", 10.0
@@ -47,15 +47,17 @@ BGM_SECONDS, BGM_HIT, BGM_FINAL_HIT = 104.28, 1.65, 99.25
 BGM_BEDS = {"bed_neutral": ((25.65, 38.45), (64.05, 76.85)), "bed_urgent": ((12.85, 25.65), (25.65, 38.45)), "bed_sports": ((38.45, 64.05),)}
 # music RMS (under speech, in the clear): ~19 dB under the voice and steady, so it neither masks words nor pumps in pauses
 BED_LEVEL, THEME_LEVEL, GRAVE = (0.022, 0.05), (0.03, 0.16), 0.5
-BRAND = ("KHULLA", "MANCH")
+BRAND = ("NEWS", "SAVY")
 TAGLINE = "The last {} hours in world news"   # 12 for the -am/-pm editions, 24 otherwise (window())
 
 
 def window(dossier):
     return "12" if re.search(r"-(am|pm)$", dossier.name) else "24"
-# Khulla Manch theme, sampled from the channel logo: deep teal -> teal field, gold accents, cream text (names kept from the old palette)
-NAVY, BLUE, YELLOW, WHITE = (0, 50, 55), (1, 70, 74), (248, 173, 2), (252, 243, 223)
-LOGO = Path(__file__).resolve().parent.parent / "sources/brand/khulla_manch_logo.png"   # shipped to Kaggle with news_24h/sources
+# News Savy theme, sampled from the channel logo: near-black navy field, red accents, white text
+NAVY, BLUE, RED, WHITE = (0, 11, 33), (10, 28, 62), (252, 4, 23), (252, 252, 252)
+TINT = 165                           # 0-255: navy over a photo or clip that runs behind text
+LOGO = Path(__file__).resolve().parent.parent / "sources/brand/news_savy_logo.png"   # shipped to Kaggle with news_24h/sources
+BACKDROP = LOGO.parent / "world_backdrop.jpg"
 STINGS = ("intro_sting", "segment_sting", "outro_sting")
 BEDS = {   # bpm, chords (MIDI), kick on 1 and 3
     "bed_neutral": (100, [(50, 57, 62, 65), (46, 53, 58, 62), (53, 57, 60, 65), (48, 55, 60, 64)], False),
@@ -92,27 +94,20 @@ def wrap(text, fnt, width, max_lines):
     return lines
 
 
-def gradient(size, top, bottom):
-    col = np.linspace(0, 1, size[1])[:, None, None]
-    arr = np.array(top)[None, None] * (1 - col) + np.array(bottom)[None, None] * col
-    return Image.fromarray(np.repeat(arr, size[0], axis=1).astype(np.uint8))
-
-
 def wordmark(size):
-    """Channel bug, as in the logo: cream KHULLA MANCH on deep teal over a gold rule."""
+    """Channel bug, as in the logo: white NEWS and red SAVY on navy."""
     f = font(size, True)
-    text, pad, h = " ".join(BRAND), size // 3, int(size * 1.5)
-    rule = max(2, size // 9)
-    w = int(f.getlength(text)) + 2 * pad
+    first, pad, h = f"{BRAND[0]} ", size // 3, int(size * 1.5)
+    w = int(f.getlength(first + BRAND[1])) + 2 * pad
     img = Image.new("RGBA", (w, h), (*NAVY, 255))
     d = ImageDraw.Draw(img)
-    d.text((pad, (h - rule) // 2), text, font=f, fill=WHITE, anchor="lm")
-    d.rectangle([pad, h - rule - pad // 2, w - pad, h - pad // 2], fill=YELLOW)
+    d.text((pad, h // 2), first, font=f, fill=WHITE, anchor="lm")
+    d.text((pad + f.getlength(first), h // 2), BRAND[1], font=f, fill=RED, anchor="lm")
     return img
 
 
 def logo(height):
-    """The channel logo (emblem + name + gold rule) on transparency; None when the asset is missing."""
+    """The channel logo (emblem + name) on transparency; None when the asset is missing."""
     if not LOGO.is_file():
         return None
     img = Image.open(LOGO).convert("RGBA")
@@ -124,14 +119,15 @@ def big_size():
 
 
 def brand_background(path):
-    """Deep blue field with diagonal light bands and a faint wordmark; panned like a photo, so cards are never static."""
+    """Satellite world map under navy with diagonal light bands and a faint wordmark, for what has no picture of its own; panned like a photo."""
     bw, bh = big_size()
-    img = gradient((bw, bh), NAVY, BLUE).convert("RGBA")
+    img = ImageOps.fit(Image.open(BACKDROP).convert("RGB"), (bw, bh))
+    img = Image.blend(img, Image.new("RGB", (bw, bh), NAVY), TINT / 255).convert("RGBA")
     layer = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
     for i, x in enumerate(range(-bh, bw, bw // 7)):
         d.polygon([(x, bh), (x + bh, 0), (x + bh + bw // 28, 0), (x + bw // 28, bh)], fill=(255, 255, 255, 10 + 6 * (i % 2)))
-    d.rectangle([0, bh - 18 * SUPER, bw, bh], fill=(*YELLOW, 200))
+    d.rectangle([0, bh - 18 * SUPER, bw, bh], fill=(*RED, 200))
     mark = wordmark(150 * SUPER)
     mark.putalpha(mark.getchannel("A").point(lambda a: a * 9 // 255))   # faint: the open card shows the real logo over it
     layer.alpha_composite(mark, ((bw - mark.width) // 2, (bh - mark.height) // 2))
@@ -163,13 +159,13 @@ def crop_layer(img, path):
 
 
 def draw_rich(draw, xy, line, fnt, fill, anchor="la"):
-    """Draw a line word by word; words carrying digits are highlighted in yellow."""
+    """Draw a line word by word; words carrying digits are highlighted in red."""
     x, y = xy
     if anchor == "ma":
         x -= fnt.getlength(line) / 2
     space = fnt.getlength(" ")
     for word in line.split():
-        draw.text((x, y), word, font=fnt, fill=YELLOW if re.search(r"[0-9०-९]", word) else fill)
+        draw.text((x, y), word, font=fnt, fill=RED if re.search(r"[0-9०-९]", word) else fill)
         x += fnt.getlength(word) + space
 
 
@@ -180,13 +176,13 @@ def text_layer(lines_spec, path):
 
 
 def sentence_card(text, path):
-    """Spoken sentence on a data card: big white text with a yellow rule, numbers highlighted."""
+    """Spoken sentence on a data card: big white text with a red rule, numbers highlighted."""
     f = font(66, True)
     lines = wrap(text, f, W - 420, 5)
     top = 560 - len(lines) * 48
 
     def paint(d):
-        d.rectangle([150, top - 10, 162, top + len(lines) * 96 - 20], fill=YELLOW)
+        d.rectangle([150, top - 10, 162, top + len(lines) * 96 - 20], fill=RED)
         for i, line in enumerate(lines):
             draw_rich(d, (210, top + i * 96), line, f, WHITE)
     return text_layer(paint, path)
@@ -196,10 +192,10 @@ def heading_card(title, source, path):
     def paint(d):
         f, s = font(46, True), font(34)
         t = wrap(title, f, W - 380, 1)[0]
-        d.rectangle([150, 150, 150 + int(f.getlength(t)) + 60, 236], fill=YELLOW)
-        d.text((180, 193), t, font=f, fill=NAVY, anchor="lm")
+        d.rectangle([150, 150, 150 + int(f.getlength(t)) + 60, 236], fill=RED)
+        d.text((180, 193), t, font=f, fill=WHITE, anchor="lm")
         if source:
-            d.text((150, 868), source, font=s, fill=YELLOW)
+            d.text((150, 868), source, font=s, fill=WHITE)
     return text_layer(paint, path)
 
 
@@ -210,14 +206,14 @@ def lower_third(title, source, path):
         bottom = H - 96
         top = bottom - 40 - 72 * len(lines) - (50 if source else 0)
         d.rectangle([60, top, W - 60, bottom], fill=(*BLUE, 240))
-        d.rectangle([60, top, 76, bottom], fill=YELLOW)
-        d.rectangle([60, bottom - 6, W - 60, bottom], fill=YELLOW)
+        d.rectangle([60, top, 76, bottom], fill=RED)
+        d.rectangle([60, bottom - 6, W - 60, bottom], fill=RED)
         y = top + 20
         for line in lines:
             draw_rich(d, (110, y), line, f, WHITE)
             y += 72
         if source:
-            d.text((110, y + 2), source, font=s, fill=YELLOW)
+            d.text((110, y + 2), source, font=s, fill=WHITE)
     return text_layer(paint, path)
 
 
@@ -228,8 +224,8 @@ def headline_banner(text, path):
         lines = wrap(text, f, W - 320, 3)
         bottom = H - 70
         top = bottom - 40 - 80 * len(lines)
-        d.rectangle([60, top - 64, 60 + int(tag.getlength(TICKER_LABEL)) + 50, top], fill=YELLOW)
-        d.text((85, top - 32), TICKER_LABEL, font=tag, fill=NAVY, anchor="lm")
+        d.rectangle([60, top - 64, 60 + int(tag.getlength(TICKER_LABEL)) + 50, top], fill=RED)
+        d.text((85, top - 32), TICKER_LABEL, font=tag, fill=WHITE, anchor="lm")
         d.rectangle([60, top, W - 60, bottom], fill=(*NAVY, 235))
         for i, line in enumerate(lines):
             draw_rich(d, (100, top + 22 + i * 80), line, f, WHITE)
@@ -237,11 +233,11 @@ def headline_banner(text, path):
 
 
 def title_card(title, subtitle, path, mark=False):
-    """Bumper / open / close: wordmark or segment name, a yellow rule and a subtitle."""
+    """Bumper / open / close: wordmark or segment name, a red rule and a subtitle."""
     def paint(d):
         y = H // 2 - 80
         emblem = logo(470) if mark else None
-        if emblem:   # the full logo carries its own gold rule; logo + subtitle centred as one block
+        if emblem:   # logo + subtitle centred as one block
             top = (H - emblem.height - 110) // 2
             d._image.paste(emblem, ((W - emblem.width) // 2, top), emblem)
             y = top + emblem.height - 50
@@ -251,10 +247,15 @@ def title_card(title, subtitle, path, mark=False):
         else:
             d.text((W // 2, y), title, font=font(110, True), fill=WHITE, anchor="ms")
         if not emblem:
-            d.rectangle([W // 2 - 180, y + 40, W // 2 + 180, y + 50], fill=YELLOW)
+            d.rectangle([W // 2 - 180, y + 40, W // 2 + 180, y + 50], fill=RED)
         if subtitle:
-            d.text((W // 2, y + 90), subtitle, font=font(50), fill=YELLOW, anchor="mt")
+            d.text((W // 2, y + 90), subtitle, font=font(50), fill=WHITE, anchor="mt")
     return text_layer(paint, path)
+
+
+def tint_layer(path):
+    """Navy over the whole frame: text stays readable on any photo or clip."""
+    return text_layer(lambda d: d.rectangle([0, 0, W, H], fill=(*NAVY, TINT)), path)
 
 
 def subtitle_card(text, path):
@@ -292,11 +293,11 @@ def chrome(label, today_ne, path):
         right = f"{label}  |  {today_ne}" if label else today_ne
         tw = int(tag.getlength(right))
         d.rectangle([W - 90 - tw, 40, W - 50, 40 + mark.height], fill=(*NAVY, 220))
-        d.rectangle([W - 90 - tw, 40 + mark.height - 5, W - 50, 40 + mark.height], fill=YELLOW)
+        d.rectangle([W - 90 - tw, 40 + mark.height - 5, W - 50, 40 + mark.height], fill=RED)
         d.text((W - 70, 40 + mark.height // 2), right, font=tag, fill=WHITE, anchor="rm")
         lab = font(32, True)
-        d.rectangle([0, H - 64, int(lab.getlength(TICKER_LABEL)) + 60, H], fill=YELLOW)
-        d.text((30, H - 32), TICKER_LABEL, font=lab, fill=NAVY, anchor="lm")
+        d.rectangle([0, H - 64, int(lab.getlength(TICKER_LABEL)) + 60, H], fill=RED)
+        d.text((30, H - 32), TICKER_LABEL, font=lab, fill=WHITE, anchor="lm")
     return text_layer(paint, path)
 
 
@@ -308,7 +309,7 @@ def ticker_strip(titles, path):
     d = ImageDraw.Draw(img)
     x = gap // 2
     for t in titles:
-        d.rectangle([x - 50, 26, x - 38, 38], fill=YELLOW)
+        d.rectangle([x - 50, 26, x - 38, 38], fill=RED)
         d.text((x, 32), t, font=f, fill=WHITE, anchor="lm")
         x += int(f.getlength(t)) + gap
     img.save(path)
@@ -319,9 +320,9 @@ def wipe_panel(path):
     pw = W + 200
     img = Image.new("RGB", (pw, H), BLUE)
     d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, 60, H], fill=YELLOW)
-    d.rectangle([pw - 60, 0, pw, H], fill=YELLOW)
-    d.rectangle([60, H // 2 + 90, pw - 60, H // 2 + 100], fill=YELLOW)
+    d.rectangle([0, 0, 60, H], fill=RED)
+    d.rectangle([pw - 60, 0, pw, H], fill=RED)
+    d.rectangle([60, H // 2 + 90, pw - 60, H // 2 + 100], fill=RED)
     mark = wordmark(90)
     img.paste(mark, ((pw - mark.width) // 2, (H - mark.height) // 2), mark)
     img.save(path)
@@ -415,8 +416,8 @@ def camera(n, run, offset):
             f"scale={W}:{H}:flags=area,setsar=1,format=yuv420p")
 
 
-def render_segment(shots, items, p, chrome_png, ticker, panel, n, out):
-    """shots: [(start_s, still or ('clip', path))]; items: [(png, (x, y), start, end, motion)] motion: up|left|None."""
+def render_segment(shots, items, p, chrome_png, ticker, panel, n, out, tint=None):
+    """tint: (full-frame png, end_s) over the picture, under everything else. shots: [(start_s, still or ('clip', path))]; items: [(png, (x, y), start, end, motion)] motion: up|left|None."""
     secs = p["frames"] / FPS
     inputs, graph = [], []
     for k, (t0, src) in enumerate(shots):
@@ -448,6 +449,10 @@ def render_segment(shots, items, p, chrome_png, ticker, panel, n, out):
         idx += 1
         return f"L{idx - 1}"
 
+    if tint:
+        k = add(tint[0])
+        graph.append(f"[{acc}][{k}]overlay=0:0:enable='lt(t,{tint[1]:.3f})':shortest=1[tn]")
+        acc = "tn"
     if ticker:
         strip, width = ticker
         graph.append(f"[{acc}]drawbox=x=0:y={H - 64}:w={W}:h=64:color=0x{BLUE[0]:02x}{BLUE[1]:02x}{BLUE[2]:02x}@0.95:t=fill[tb]")
@@ -767,6 +772,14 @@ def picture(beat, files, dossier, work, cache):
     return cache[src]
 
 
+def card_photos(dossier, board):
+    """story_id -> img_id of the story's own harvested photo, for its cards; never for a story with victims."""
+    manifest = dossier / "images/manifest.json"
+    rows = json.loads(manifest.read_text(encoding="utf-8")).get("images", []) if manifest.is_file() else []
+    grave = {b.get("story_id") for b in board if VICTIMS.search(f"{b.get('lower_third_title_ne') or ''} {b['narration_text_ne']}")}
+    return {r["story_id"]: r["img_id"] for r in reversed(rows) if r.get("story_id") and r["story_id"] not in grave}
+
+
 def render(dossier):
     board = json.loads((dossier / "production/storyboard.json").read_text(encoding="utf-8"))
     audio_dir = dossier / "production/audio"
@@ -798,6 +811,13 @@ def render(dossier):
         stills, segments, jobs = {}, [], []
         pool = ThreadPoolExecutor(max(1, (os.cpu_count() or 2) // 2))   # one filter graph is mostly single-threaded
         story_beats = [(b, picture(b, files, dossier, work, stills)) for b in board]
+        photos = card_photos(dossier, board)
+        photo = lambda b: picture({"visual_type": "IMAGE_PAN", "asset_ref": photos.get(b.get("story_id"))}, files, dossier, work, stills)
+        cards = [pic or photo(b) for b, pic in story_beats]                  # what can run behind each beat: its picture, else its story's photo
+        tint = work / "tint.png"
+        tint_layer(tint)
+        lead_photo = next((photo(b) for b in board if b.get("role") == "lead"), None)
+        lead_pic = next((c for b, c in zip(board, cards) if c and b.get("role") == "lead"), None)
         for n, (beat, p) in enumerate(zip(board, plans)):
             sidecar = audio_dir / f"{beat['beat_id']}.json"
             parts = sentences(beat["narration_text_ne"])
@@ -806,10 +826,18 @@ def render(dossier):
             label = labels.get(beat["segment"], "")
             png = lambda tag: work / f"{beat['beat_id']}_{tag}.png"
             kind, still = beat["visual_type"], story_beats[n][1]
-            shots, items, chrome_png, show_ticker = [(0.0, bg)], [], None, True
+            back = cards[n]
+            if kind == "SEGMENT_BUMPER":                      # open and close: the first picture of the day; a segment: its own first one
+                fits = [c for b, c in zip(board, cards) if c and beat["segment"] in ("open", "close", b["segment"])]
+                back = next((c for c in fits if not isinstance(c, tuple)), fits[0] if fits else None)   # photo first: clips carry burned-in captions
+                if beat["segment"] in ("open", "close"):
+                    back = lead_photo or back
+            shots, items, chrome_png, show_ticker = [(0.0, back or bg)], [], None, True
+            tinted = secs if back and still is None else 0.0
             if beat["segment"] == "open" or beat.get("role") == "recap":
                 show_ticker = False
                 first_end = cuts[1] - 0.1 if len(parts) > 1 else secs
+                tinted = min(tinted, first_end)               # the headlines' own pictures play untinted
                 if beat["segment"] == "open":
                     items.append((png("mark"), title_card("", TAGLINE.format(window(dossier)), png("mark"), mark=True), 0.95, first_end, "up"))
                     items.append((png("ai"), corner_tag(AI_NOTICE, 40, png("ai")), 0.5, min(secs, AI_NOTICE_SECS), None))
@@ -817,13 +845,14 @@ def render(dossier):
                     items.append((png("mark"), title_card(beat.get("lower_third_title_ne") or "Main stories", today_ne, png("mark")), 0.15, first_end, "up"))
                 for k, text in enumerate(parts[1:], 1):       # each headline over its own story's picture
                     words = tokens(text)
-                    best = max(((len(words & tokens(b["narration_text_ne"])), pic) for b, pic in story_beats if pic and b is not beat),
+                    best = max(((len(words & tokens(b["narration_text_ne"])), pic) for b, pic in zip(board, cards) if pic and b is not beat),
                                key=lambda s: s[0], default=(0, None))
                     if best[0] < max(3, 0.35 * len(words)):   # shared filler words are not a match
-                        best = (0, None)
+                        best = (0, lead_pic if k == 1 else None)   # the lead is always the first headline
                     headline = text
                     if best[1]:
-                        shots.append((cuts[k], best[1]))
+                        if shots[-1][1] != best[1]:           # already running: let it play on
+                            shots.append((cuts[k], best[1]))
                         items.append((png(f"h{k}"), headline_banner(headline, png(f"h{k}")), cuts[k] + 0.25, cuts[k + 1] - 0.1 if k + 1 < len(parts) else secs, "left"))
                     else:
                         if shots[-1][1] != bg:
@@ -840,6 +869,9 @@ def render(dossier):
             elif still is None:                               # DATA_CARD, or a story whose picture is missing
                 chrome_png = png("chrome")
                 chrome(label, today_ne, chrome_png)
+                outlet = beat.get("lower_third_source_ne", "").removeprefix("Source:").strip()
+                if back and outlet:
+                    items.append((png("cr"), corner_tag(f"Photo: {outlet}", 110, png("cr")), 0.0, secs, None))
                 items.append((png("head"), heading_card(beat.get("lower_third_title_ne", ""), beat.get("lower_third_source_ne", ""), png("head")),
                               max(0.0, p["lead"] - 0.2), secs, "left" if p["wipe_in"] else None))
                 for k, text in enumerate(parts):
@@ -860,7 +892,7 @@ def render(dossier):
                                   max(0.0, p["lead"] - 0.1) if fresh else 0.0, secs, "left" if fresh else None))
             seg = work / f"{beat['beat_id']}.mp4"
             ticker = ticker_for(beat.get("lower_third_title_ne")) if show_ticker else None
-            jobs.append(pool.submit(render_segment, shots, items, p, chrome_png, ticker, panel, p["run_index"], seg))
+            jobs.append(pool.submit(render_segment, shots, items, p, chrome_png, ticker, panel, p["run_index"], seg, (tint, tinted) if tinted else None))
             segments.append(seg)
             print(f"  {beat['beat_id']} {kind:<18} {secs:5.1f}s  shots={len(shots)} items={len(items)}", flush=True)
         for job in jobs:

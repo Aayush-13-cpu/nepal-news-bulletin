@@ -1,4 +1,4 @@
-# Khulla Manch (खुल्ला मञ्च): automated Nepali news bulletin
+# News Savy: automated Nepali news bulletin
 
 One terminal command scrapes the last 12 hours of Nepali and world news, writes a professional Nepali bulletin, voices it, renders a 1080p video and gives you an MP4 with its YouTube title, description, chapters and thumbnail.
 
@@ -212,7 +212,7 @@ After any change, run the tests ([section 7](#7-work-on-it-locally)), commit, an
 | Change pauses and breaths | `pace()` and `BREATH_WORDS` in `voice_open.py` |
 | Change music volume | `BED_LEVEL`, `THEME_LEVEL` and `GRAVE` in `render_bulletin.py` |
 | Replace the music | See below |
-| Change colours, logo, on-screen brand, tagline | `NAVY`, `BLUE`, `YELLOW`, `LOGO`, `BRAND` and `TAGLINE_NE` in `render_bulletin.py`; the image in `sources/brand/` |
+| Change colours, logo, on-screen brand, tagline | `NAVY`, `BLUE`, `RED`, `TINT` (how dark photos behind text are), `LOGO`, `BRAND` and `TAGLINE` in `render_bulletin.py`; the image in `sources/brand/` |
 | Change the spoken channel name, greeting, sign-off | `CHANNEL_NE`, `running_order()` and `outro()` in `desk_open.py` |
 | Change the writing style | `SYSTEM` in `desk_open.py`. Update `SKILL.md` to match |
 | Use another writing model | `OPEN_DESK_REPO` and `OPEN_DESK_FILE` defaults in `run_daily_news.sh` |
