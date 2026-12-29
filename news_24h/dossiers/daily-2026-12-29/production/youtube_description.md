@@ -14,15 +14,15 @@ Chapters:
 4:04 Opposition seeks rejection of 13 ordinances
 4:46 Police question Pranay Singh in bribe case
 5:24 HoR to discuss urgent public motions
-6:08 Snowfall blocks roads in Mustang
-6:47 Police expose alleged judicial interference network
-7:36 UK regulator warns against sharing bank logins
-8:17 Trump remarks spark Taiwan policy concerns
-8:58 Liverpool and Chelsea eye Real Madrid defender
-9:43 Everton owners blamed for club crisis
-10:23 Analysis: Sonny Baker shines for England in South Africa
-11:23 Ronaldo targets 1,000 career goals
-12:04 Recap
+6:10 Snowfall blocks roads in Mustang
+6:49 Police expose alleged judicial interference network
+7:38 UK regulator warns against sharing bank logins
+8:18 Trump remarks spark Taiwan policy concerns
+8:59 Liverpool and Chelsea eye Real Madrid defender
+9:44 Everton owners blamed for club crisis
+10:24 Sonny Baker shines for England in South Africa
+11:07 Ronaldo targets 1,000 career goals
+11:47 Recap
 
 Sources:
 • Lower Seti tunnel construction to resume — Khabarhub English, Nepalnews.com: https://english.khabarhub.com/2026/29/581354/
@@ -39,7 +39,7 @@ Sources:
 • Trump remarks spark Taiwan policy concerns — Investing.com stock market news, Reuters: https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728
 • Liverpool and Chelsea eye Real Madrid defender — BBC Sport, BBC Sport Football: https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss
 • Everton owners blamed for club crisis — BBC Sport, BBC Sport Football: https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss
-• Analysis: Sonny Baker shines for England in South Africa — BBC Sport, BBC Sport Cricket: https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss
+• Sonny Baker shines for England in South Africa — BBC Sport, BBC Sport Cricket: https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss
 • Ronaldo targets 1,000 career goals — BBC Sport, BBC Sport Football: https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss
 
 This bulletin is read by an artificial intelligence (AI) voice.

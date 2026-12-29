@@ -2,7 +2,7 @@
 
 Tick every box; do not upload with an open box.
 
-- [ ] Watch the whole video (39 beats): narration matches the pictures and lower thirds.
+- [ ] Watch the whole video (38 beats): narration matches the pictures and lower thirds.
 - [ ] Every clip shows the same event as its story (evidence: facts/clip_matches.json):
   - (no clips today)
 - [ ] No dead, injured or grieving people shown; nothing graphic in the first 15 seconds.
