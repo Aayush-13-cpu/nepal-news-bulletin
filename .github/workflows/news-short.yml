@@ -1,0 +1,131 @@
+name: news-short
+# The daily reel and its news posts, from shorts/. Started by generate.py or by the schedule.
+
+on:
+  schedule:
+    - cron: "10 4 * * *"
+  workflow_dispatch:
+    inputs:
+      story:
+        description: "A file in stories/ to render, such as test.json. Empty: scrape and write today's news"
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: short-${{ inputs.story }}
+  cancel-in-progress: false
+
+env:
+  PARTS: 16
+  PYTHONUNBUFFERED: 1
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    defaults: { run: { working-directory: shorts } }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { sparse-checkout: shorts } # the bulletins' dossiers are hundreds of MB
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          uv venv -q --python 3.13 .venv && uv pip install -q --python .venv/bin/python -r requirements.txt
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            shorts/.cache/earth.jpg
+            shorts/.cache/*.geojson
+            shorts/.cache/voice
+            shorts/.cache/cutout
+            shorts/.cache/llm
+          key: shorts-${{ hashFiles('shorts/pipeline/common.py', 'shorts/pipeline/audio.py', 'shorts/pipeline/people.py', 'shorts/pipeline/write.py') }}
+          restore-keys: shorts-
+      - run: .venv/bin/python -m pytest -q
+      - name: Scrape and write today's news
+        if: ${{ !inputs.story }}
+        run: |
+          .venv/bin/python -m pipeline.scrape
+          .venv/bin/python -m pipeline.write
+      - name: Voice, map and photos
+        env:
+          STORY: ${{ inputs.story || 'today.json' }}
+        run: |
+          .venv/bin/python -m pipeline.build "stories/$(basename "$STORY")"
+          cp "stories/$(basename "$STORY")" work/story.json
+          .venv/bin/python -m pipeline.posts work/story.json || echo "::warning::no news posts today" # the posts job then fails, the video goes on
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with: { name: work, path: shorts/work/, retention-days: 7, if-no-files-found: ignore }
+
+  render:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    defaults: { run: { working-directory: shorts } }
+    strategy:
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { sparse-checkout: shorts } # the bulletins' dossiers are hundreds of MB
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 22, cache: npm, cache-dependency-path: shorts/package-lock.json }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: work, path: shorts/work }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          npm ci --no-audit --no-fund
+          node render.mjs "part_$(printf %02d ${{ matrix.part }}).mp4" ${{ matrix.part }} $PARTS
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: "part-${{ matrix.part }}", path: "shorts/part_*.mp4", retention-days: 3 }
+
+  posts:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults: { run: { working-directory: shorts } }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { sparse-checkout: shorts } # the bulletins' dossiers are hundreds of MB
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 22, cache: npm, cache-dependency-path: shorts/package-lock.json }
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: work, path: shorts/work }
+      - run: |
+          npm ci --no-audit --no-fund
+          node render.mjs --posts posts
+          test "$(ls posts/post-*.jpg | wc -l)" -ge 5
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: posts, path: shorts/posts/, retention-days: 7 }
+
+  release:
+    needs: [render, posts]
+    if: ${{ !cancelled() && needs.render.result == 'success' }} # a problem with the posts must not hold back the video
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { path: ., merge-multiple: true }
+      - name: Join, check and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          ls
+          test "$(ls part_*.mp4 | wc -l)" = "$PARTS"
+          for f in part_*.mp4; do echo "file '$f'"; done > list.txt
+          name="news-$(date -u +%F)-${{ github.run_number }}"
+          ffmpeg -v error -f concat -safe 0 -i list.txt -i audio.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart "$name.mp4"
+          want=$(jq .duration plan.json); got=$(ffprobe -v error -show_entries stream=duration -select_streams v -of csv=p=0 "$name.mp4")
+          echo "duration $got, wanted $want"
+          awk -v a="$got" -v b="$want" 'BEGIN { d = a - b; exit !(d < 0.2 && d > -0.2) }'
+          shopt -s nullglob
+          posts=(post-*.jpg)
+          if [ ${#posts[@]} -gt 0 ]; then zip -q -j "$name-posts.zip" "${posts[@]}" post-captions.txt; posts+=("$name-posts.zip" post-captions.txt); fi
+          gh release create "$name" "$name.mp4" "${posts[@]}" story.json --title "$name" --notes-file description.md

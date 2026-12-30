@@ -1,0 +1,642 @@
+{
+ "date": "29 DEC 2026",
+ "stories": [
+  {
+   "headline": "Thousands of Cubans march in Havana to oppose US attack",
+   "strap": "Cubans march against US strikes",
+   "people": [
+    "Donald Trump",
+    "Miguel Díaz-Canel"
+   ],
+   "source": "Straits Times",
+   "url": "https://www.straitstimes.com/world/europe/thousands-of-cubans-march-in-havana-to-oppose-us-attack",
+   "countries": [
+    "CU"
+   ],
+   "photos": [
+    "Havana"
+   ],
+   "beats": [
+    {
+     "text": "Thousands of Cubans have marched through Havana with President Miguel Díaz-Canel to condemn US strikes.",
+     "focus": "Havana",
+     "zoom": "country",
+     "red": [
+      "marched",
+      "strikes"
+     ],
+     "props": [
+      {
+       "type": "crowd",
+       "on": "marched",
+       "place": "Havana"
+      }
+     ]
+    },
+    {
+     "text": "He says Monday's attack on a naval shipyard started a fire and injured one person.",
+     "focus": "Havana",
+     "zoom": "country",
+     "red": [
+      "shipyard",
+      "fire"
+     ],
+     "props": [
+      {
+       "type": "fire",
+       "on": "fire",
+       "place": "Havana"
+      }
+     ],
+     "headline": true
+    },
+    {
+     "text": "Donald Trump says the US is not finished, and the UN Security Council meets on Tuesday.",
+     "focus": "Cuba",
+     "zoom": "country",
+     "red": [
+      "not",
+      "finished"
+     ],
+     "props": []
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/osintradar.bsky.social/post/3n5qxpntwfc2f",
+     "time": "2026-12-28T20:21:32.857+00:00",
+     "text": "Cuban President Miguel Díaz-Canel, dressed in military fatigues and accompanied by his wife, Lis Cuesta, joined a protest march in Havana heading toward the U.S. Embassy. Demonstrators were heard chanting, “Long live the Communist Party!”",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3Aaxsb4cya6zgpnbtrkbjmu3pj/bafkreicfxhcsxbhaxvbhdmrqw6icksnakl3gafoda57kue5ukfufda6f4m/playlist.m3u8"
+      }
+     ],
+     "name": "@osintradar",
+     "site": "bluesky",
+     "countries": [],
+     "title": "Díaz-Canel at the march"
+    },
+    {
+     "url": "https://bsky.app/profile/wartranslated.bsky.social/post/3n5qgahu37s2v",
+     "time": "2026-12-28T15:08:50.851+00:00",
+     "text": "This morning, the US struck Cuba using F-35 fighter jets, targeting a naval shipyard and a military facility in the port of Havana, and announced the destruction of Cuba's strike drone and missile program.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3A3ilzhrzkar3icae4mfyupmqp/bafkreienoi2wwe3pgkzzma7fsyyoswufgml22tvmitcbssmkgj4vlyfo6a/playlist.m3u8"
+      }
+     ],
+     "name": "@wartranslated",
+     "site": "bluesky",
+     "countries": [],
+     "title": "Havana, strike night"
+    }
+   ]
+  },
+  {
+   "headline": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+   "strap": "Gaza death toll hits 75,000",
+   "people": [],
+   "source": "PBS",
+   "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+   "countries": [
+    "PS",
+    "IL"
+   ],
+   "photos": [],
+   "beats": [
+    {
+     "text": "Gaza's health ministry says the war has now killed 75,000 Palestinians.",
+     "focus": "Gaza",
+     "zoom": "country",
+     "red": [
+      "75,000"
+     ],
+     "props": [],
+     "stat": {
+      "value": 75000.0,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": "",
+      "on": "75,000",
+      "pre": "",
+      "post": "killed, ministry says"
+     }
+    },
+    {
+     "text": "It says the latest victim was a nurse, shot on Monday in northern Gaza City.",
+     "focus": "Gaza",
+     "zoom": "country",
+     "red": [
+      "nurse"
+     ],
+     "props": [],
+     "headline": true
+    },
+    {
+     "text": "Israel's army says its troops identified a suspect who had crossed the ceasefire line.",
+     "focus": "Gaza",
+     "zoom": "country",
+     "red": [
+      "ceasefire",
+      "line"
+     ],
+     "props": []
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/thenewarab.bsky.social/post/3n5r37ckse22u",
+     "time": "2026-12-28T21:23:57.650+00:00",
+     "text": "Over three years of genocide in Gaza, Israel has killed 75,000 Palestinians, wounded hundreds of thousands and destroyed more than 81 per cent of the territory’s buildings and infrastructure.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3A6rmrhohel6shjpoug4yfzspr/bafkreiatys66hw7sdxkcozf67kxg5oig6geul3cs6um7vwkqjfpachyj2u/playlist.m3u8"
+      }
+     ],
+     "name": "@thenewarab",
+     "site": "bluesky",
+     "countries": [],
+     "title": "Rubble in Gaza",
+     "trim": [
+      0,
+      4.9
+     ]
+    },
+    {
+     "url": "https://bsky.app/profile/aljazeera.com/post/3n5q72emyh322",
+     "time": "2026-12-28T13:00:06.052+00:00",
+     "text": "Israeli attacks on Gaza kill one person as hospital generators fail https://aje.news/d34b5p",
+     "media": [
+      {
+       "kind": "photo",
+       "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:2lofqead276vtc5647ye7sl2/bafkreihfqeepcogpsapyv3enqzhaxckc4vdo2fbfbveacocbibdghndaxi"
+      }
+     ],
+     "name": "Al Jazeera",
+     "site": "bluesky",
+     "countries": [],
+     "title": "Destroyed homes in Gaza"
+    }
+   ]
+  },
+  {
+   "headline": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "strap": "Sudan calls Ethiopia an aggressor",
+   "people": [],
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+   "countries": [
+    "SD",
+    "ET"
+   ],
+   "photos": [],
+   "beats": [
+    {
+     "text": "Sudan has recalled its ambassador from Ethiopia after declaring its neighbor an aggressor state.",
+     "focus": "Khartoum",
+     "zoom": "country",
+     "red": [
+      "aggressor",
+      "state"
+     ],
+     "props": [
+      {
+       "type": "cross",
+       "on": "recalled",
+       "place": "Khartoum"
+      }
+     ]
+    },
+    {
+     "text": "UN aid chief Tom Fletcher says more than 55,000 refugees are at risk from fighting in Gedaref.",
+     "focus": "Gedaref",
+     "zoom": "country",
+     "red": [
+      "55,000",
+      "refugees"
+     ],
+     "props": [
+      {
+       "type": "crowd",
+       "on": "refugees",
+       "place": "Gedaref"
+      }
+     ],
+     "stat": {
+      "value": 55000.0,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": "",
+      "on": "55,000",
+      "pre": "",
+      "post": "refugees at risk"
+     },
+     "headline": true
+    },
+    {
+     "text": "Ethiopia denies supporting the fighters, while Fletcher warns of a wider regional conflict.",
+     "focus": "Ethiopia",
+     "zoom": "country",
+     "red": [
+      "denies"
+     ],
+     "props": []
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/thenewarab.bsky.social/post/3n5qslxde7c2s",
+     "time": "2026-12-28T18:49:58.340+00:00",
+     "text": "Sudan has declared Ethiopia an aggressor state, accusing it of allowing Rapid Support Forces fighters to launch cross-border attacks from its territory. Ethiopia denied the allegations as thousands flee renewed fighting in eastern Sudan.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3A6rmrhohel6shjpoug4yfzspr/bafkreihligmkyxqpl5o6dfbtvf2rpfyi7luhn6tpqca4m6ashvt3e7rxty/playlist.m3u8"
+      }
+     ],
+     "name": "@thenewarab",
+     "site": "bluesky",
+     "countries": [],
+     "sure": false,
+     "title": "Sudanese Defense Minister speaks"
+    }
+   ]
+  },
+  {
+   "headline": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire",
+   "strap": "Russia strikes Ukraine before truce",
+   "people": [
+    "Vladimir Putin",
+    "Volodymyr Zelenskyy"
+   ],
+   "source": "PBS",
+   "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
+   "countries": [
+    "UA",
+    "RU",
+    "FI"
+   ],
+   "photos": [],
+   "beats": [
+    {
+     "text": "Russia has struck Ukraine days before the second of three holiday ceasefires.",
+     "focus": "Ukraine",
+     "zoom": "country",
+     "red": [
+      "struck"
+     ],
+     "props": [
+      {
+       "type": "strike",
+       "on": "struck",
+       "place": "Ukraine",
+       "from": "Russia"
+      }
+     ]
+    },
+    {
+     "text": "Officials say four people were killed, and the attacks cut power in Kyiv.",
+     "focus": "Kyiv",
+     "zoom": "country",
+     "red": [
+      "four",
+      "power"
+     ],
+     "props": [
+      {
+       "type": "powerplant",
+       "on": "power",
+       "place": "Kyiv"
+      }
+     ],
+     "stat": {
+      "value": 4.0,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": "",
+      "on": "four",
+      "pre": "",
+      "post": "people killed"
+     },
+     "headline": true
+    },
+    {
+     "text": "Zelenskyy warns of another massive strike, while Putin blames a malfunction for a missile that crossed into Finland.",
+     "focus": "Finland",
+     "zoom": "country",
+     "red": [
+      "massive",
+      "malfunction"
+     ],
+     "props": []
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/euronews.com/post/3n5r4i66yip2e",
+     "time": "2026-12-28T21:46:48.449+00:00",
+     "text": "Russia’s President Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week in what he called an “unintentional” incident.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3A6uybbvnd3pfjh5oztjngzdss/bafkreialdotnqy2nop3g2ak6qyo2xma33t5etjjjqbsucakeatvmzebjse/playlist.m3u8"
+      }
+     ],
+     "name": "Euronews",
+     "site": "bluesky",
+     "countries": [],
+     "title": "Putin speaks on Ukraine"
+    },
+    {
+     "url": "https://bsky.app/profile/united24media.com/post/3n5of6osrxw2t",
+     "time": "2026-12-27T19:44:34.150+00:00",
+     "text": "🚨 BREAKING: Russia attacked Kyiv with drones on the evening of December 27, striking the upper floors of a residential building. Six people, including a child, were injured.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3Aopq5phhuquxppobexcp2cm4y/bafkreib6i6uz7su33ywm7cqgxkim5lwntssqcaneb6wcthfjqi6h5uphum/playlist.m3u8"
+      }
+     ],
+     "name": "@united24media.com",
+     "site": "bluesky",
+     "countries": [],
+     "sure": true,
+     "title": "Fire in Kyiv"
+    }
+   ]
+  },
+  {
+   "headline": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
+   "strap": "Cameroon detains concert organizers",
+   "people": [
+    "Paul Biya",
+    "René Emmanuel Sadi"
+   ],
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert",
+   "countries": [
+    "CM"
+   ],
+   "photos": [
+    "Yaoundé Military Stadium",
+    "scattered shoes",
+    "grieving families"
+   ],
+   "search": [
+    "Yaoundé concert crush",
+    "Tiakola cancelled tour",
+    "Cameroon stadium tragedy"
+   ],
+   "beats": [
+    {
+     "text": "Cameroon authorities have detained concert organizers after a deadly crush at Yaoundé's stadium.",
+     "focus": "Yaoundé",
+     "zoom": "city",
+     "red": [
+      "detained",
+      "crush"
+     ],
+     "props": [
+      {
+       "type": "crowd",
+       "on": "crush",
+       "place": "Yaoundé"
+      }
+     ]
+    },
+    {
+     "text": "The government says at least 21 people died and 31 were injured.",
+     "focus": "Yaoundé",
+     "zoom": "city",
+     "red": [
+      "21",
+      "injured"
+     ],
+     "props": [],
+     "stat": {
+      "value": 21.0,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": "",
+      "on": "21",
+      "pre": "at least",
+      "post": "died"
+     }
+    },
+    {
+     "text": "President Paul Biya offered condolences while rapper Tiakola cancelled his African tour.",
+     "focus": "Yaoundé",
+     "zoom": "city",
+     "red": [
+      "condolences",
+      "cancelled"
+     ],
+     "props": [],
+     "headline": true
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/channel4news.bsky.social/post/3n5np66u3ws2d",
+     "time": "2026-12-27T13:10:35.543+00:00",
+     "text": "Several people are thought to have been killed in a crowd crush before a concert by French rapper Tiakola in Cameroon. There is no official confirmation of the death toll but an investigation is underway. The artist has yet to comment following the incident.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3A572hutetu6rfcrof4jyzm6xi/bafkreibouvdyyug4ysxqvlrpnwvig5lvfag2tscn2dkvghyvq4zbi3wj6u/playlist.m3u8"
+      }
+     ],
+     "name": "Channel 4 News",
+     "site": "bluesky",
+     "countries": [],
+     "title": "Debris at Yaoundé concert"
+    }
+   ]
+  },
+  {
+   "headline": "One person killed and others injured in California Sikh temple shooting",
+   "strap": "One dead at California Sikh temple",
+   "people": [
+    "Xavier Becerra"
+   ],
+   "source": "PBS",
+   "url": "https://www.pbs.org/newshour/show/news-wrap-powerful-noreaster-batters-east-coast",
+   "countries": [
+    "US"
+   ],
+   "photos": [],
+   "beats": [
+    {
+     "text": "One man has died and five were wounded in a shooting at a Sikh temple in California.",
+     "focus": "United States",
+     "zoom": "country",
+     "red": [
+      "died",
+      "five"
+     ],
+     "props": []
+    },
+    {
+     "text": "A suspect who was taken into custody has since been released.",
+     "focus": "United States",
+     "zoom": "country",
+     "red": [
+      "released"
+     ],
+     "props": [
+      {
+       "type": "question",
+       "on": "released",
+       "place": "United States"
+      }
+     ],
+     "headline": true
+    },
+    {
+     "text": "Governor-elect Xavier Becerra says nobody should fear for their safety in a place of worship.",
+     "focus": "United States",
+     "zoom": "country",
+     "red": [
+      "safety",
+      "worship"
+     ],
+     "props": []
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/cnn.com/post/3n5rn7qonfp2h",
+     "time": "2026-12-29T02:46:19.251+00:00",
+     "text": "One person is dead and five others remain hospitalized after a shooting during a large gathering at a Sikh temple in California's Central Valley early Sunday evening, according to police. https://cnn.it/4BSQMLb",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3Adzezcmpb3fhcpns4n4xm4ur5/bafkreicfzr3nsoptgf7w2ymqph2w54mgvkz53brn6sgllrfbp3z3i5z6ea/playlist.m3u8"
+      }
+     ],
+     "name": "CNN",
+     "site": "bluesky",
+     "countries": [],
+     "title": "Sikh temple, French Camp",
+     "trim": [
+      9.5,
+      19.8
+     ]
+    },
+    {
+     "url": "https://bsky.app/profile/pbsnews.org/post/3n5rcle2j3s2d",
+     "time": "2026-12-28T23:35:57.046+00:00",
+     "text": "One person has died following a weekend shooting at a Sikh temple in Northern California. A suspect who had been in custody has since been released.\r\n\r\nFive more men were wounded in Sunday's shooting and were taken to an area hospital.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3Adtwphuxvtvimwtra5yh4ujt4/bafkreibrte3y3zhutch2nte6evbp4255vrnw7fudexgs7wdjf4hjsixwpa/playlist.m3u8"
+      }
+     ],
+     "name": "PBS News",
+     "site": "bluesky",
+     "countries": [],
+     "title": "Police at the temple",
+     "trim": [
+      9.5,
+      15.5
+     ]
+    }
+   ]
+  },
+  {
+   "headline": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+   "strap": "Bangladesh turns Hasina back",
+   "people": [
+    "Sheikh Hasina"
+   ],
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+   "countries": [
+    "BD",
+    "IN"
+   ],
+   "photos": [],
+   "beats": [
+    {
+     "text": "Bangladesh has turned back its ousted leader Sheikh Hasina at the Indian border.",
+     "focus": "Bangladesh",
+     "zoom": "country",
+     "red": [
+      "turned",
+      "back"
+     ],
+     "props": [
+      {
+       "type": "cross",
+       "on": "turned",
+       "place": "Bangladesh"
+      }
+     ]
+    },
+    {
+     "text": "A court sentenced her to death over the deadly crackdown on protesters in 2024.",
+     "focus": "Dhaka",
+     "zoom": "country",
+     "red": [
+      "sentenced"
+     ],
+     "props": [
+      {
+       "type": "courthouse",
+       "on": "court",
+       "place": "Dhaka"
+      }
+     ],
+     "headline": true
+    },
+    {
+     "text": "Hasina says she will try again next month, while Dhaka accuses Indian authorities of helping her.",
+     "focus": "Bangladesh",
+     "zoom": "country",
+     "red": [
+      "again",
+      "next",
+      "month"
+     ],
+     "props": []
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/osint-mirrors.bsky.social/post/3n5pkztsr2i6s",
+     "time": "2026-12-28T07:04:43.549+00:00",
+     "text": "Source: @osint613 on X\n\nSheikh Hasina, Bangladesh's ousted leader, has reached the Indian border ahead of her return to Bangladesh.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3A6ww7okz6jqpephokvsrx3dvm/bafkreieym22l2c5kaablly63qod7fr2o2s3ysqmcosjirsji4p2f4xdyou/playlist.m3u8"
+      }
+     ],
+     "name": "@osint-mirrors",
+     "site": "bluesky",
+     "countries": [],
+     "title": "Hasina arrives at the border"
+    },
+    {
+     "url": "https://bsky.app/profile/en.afp.com/post/3n5pzhhle5k2r",
+     "time": "2026-12-28T11:20:02.848+00:00",
+     "text": "🇧🇩 Ousted Bangladesh prime minister Sheikh Hasina said Monday she was refused entry into her homeland as she attempted to return from two years of exile in India. \n➡️ u.afp.com/Stw2",
+     "media": [
+      {
+       "kind": "photo",
+       "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:r4ve5hjtfjubdwrvlxcad62e/bafkreif6pxy27jxm7jgamvj65apb23lfkrhypch7axzrd47q6kcupumjwm"
+      }
+     ],
+     "name": "AFP",
+     "site": "bluesky",
+     "countries": [],
+     "title": "Hasina after being refused"
+    }
+   ]
+  }
+ ]
+}

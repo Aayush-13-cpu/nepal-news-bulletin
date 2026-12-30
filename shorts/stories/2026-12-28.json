@@ -1,0 +1,557 @@
+{
+ "date": "28 DEC 2026",
+ "stories": [
+  {
+   "headline": "US launches 'precision strike' against Cuba, Trump says",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+   "countries": [
+    "CU",
+    "US"
+   ],
+   "photos": [
+    "Havana harbour",
+    "Havana Malecon",
+    "Havana"
+   ],
+   "beats": [
+    {
+     "text": "Donald Trump says the US military has struck a military site and a naval shipyard in Cuba's capital, Havana.",
+     "focus": "Havana",
+     "zoom": "region",
+     "red": [
+      "Trump",
+      "struck"
+     ],
+     "props": [
+      {
+       "type": "port",
+       "place": "Havana",
+       "keep": true,
+       "size": 0.15,
+       "dlat": -0.2
+      },
+      {
+       "type": "strike",
+       "from": "Miami",
+       "place": "Havana",
+       "on": "struck"
+      }
+     ]
+    },
+    {
+     "text": "He claims all of Cuba's offensive weapons were destroyed.",
+     "focus": "Havana",
+     "zoom": "city",
+     "red": [
+      "destroyed"
+     ],
+     "headline": true,
+     "props": [
+      {
+       "type": "explosion",
+       "place": "Havana",
+       "on": "destroyed",
+       "dlon": 0.7,
+       "dlat": -0.3,
+       "size": 0.2
+      }
+     ]
+    },
+    {
+     "text": "Moscow has condemned the strikes as blatant aggression.",
+     "focus": "Cuba",
+     "zoom": "wide",
+     "red": [
+      "Moscow",
+      "aggression"
+     ],
+     "props": [
+      {
+       "type": "warship",
+       "place": "Havana",
+       "dlat": 2.4,
+       "dlon": -4,
+       "heading": 120,
+       "size": 0.09
+      }
+     ]
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/militarynewsua.bsky.social/post/3n5pq2cdog22w",
+     "time": "2026-12-28T08:31:38.151+00:00",
+     "text": "❗️The moment of the US strike on Havana.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3Avdkutau3xlw4p5jgj7cihr3i/bafkreihmbikpa64emzjzftv26hu4djiozorm7kiurnr6xoclrgfdyvnguu/playlist.m3u8"
+      }
+     ],
+     "name": "@militarynewsua",
+     "site": "bluesky",
+     "countries": [],
+     "sure": false,
+     "title": "Havana, strike night"
+    },
+    {
+     "url": "https://bsky.app/profile/littlethinktank.fr/post/3n5po4so35j2m",
+     "time": "2026-12-28T07:57:14.244+00:00",
+     "text": "‼️ [ 🇺🇸 ÉTATS-UNIS | 🇨🇺 CUBA ]\n\n🔸 Les frappes américaines sur Cuba cette nuit, filmées depuis le toit d'un immeuble.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3A2awsew56svs4bona4lj2tj67/bafkreigvr25juuwjsrfe74guv3xg6sw3ktt3eeexmrywoyxpboqp45ka6q/playlist.m3u8"
+      }
+     ],
+     "name": "@littlethinktank.fr",
+     "site": "bluesky",
+     "countries": [],
+     "title": "Flash over Havana"
+    }
+   ]
+  },
+  {
+   "headline": "Political earthquake: Serbia elects student-backed professor as president",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
+   "countries": [
+    "RS"
+   ],
+   "photos": [
+    "Belgrade National Assembly",
+    "Belgrade protest"
+   ],
+   "beats": [
+    {
+     "text": "Serbia has elected a professor with no political experience as its next president.",
+     "focus": "Serbia",
+     "zoom": "country",
+     "red": [
+      "president"
+     ],
+     "headline": true,
+     "props": [
+      {
+       "type": "ballot",
+       "place": "Belgrade",
+       "on": "elected",
+       "size": 0.13,
+       "dlat": -0.2,
+       "keep": true
+      }
+     ]
+    },
+    {
+     "text": "Radomir Saicic, backed by the student movement, took 84.7% of the vote.",
+     "focus": "Belgrade",
+     "zoom": "region",
+     "red": [
+      "student"
+     ],
+     "stat": {
+      "value": 84.7,
+      "decimals": 1,
+      "suffix": "%",
+      "on": "84.7",
+      "pre": "Radomir Saicic took",
+      "post": "of the presidential vote"
+     },
+     "props": [
+      {
+       "type": "crowd",
+       "place": "Belgrade",
+       "dlat": -1.5,
+       "dlon": 0.6,
+       "size": 0.16,
+       "on": "student"
+      }
+     ]
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/tvpworld.bsky.social/post/3n5nao5d5xs2p",
+     "time": "2026-12-27T08:50:52.445+00:00",
+     "text": "Serbia is voting amid political uncertainty and the aftermath of a deadly industrial disaster. Chemistry professor Radomir Saičić, backed by the student-led Student List movement, is widely expected to win the presidential election.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3Aml6kkoa6cedlznz72k7fmhmx/bafkreiaxamhai6tty3qj5xsbq5fjnawtcqmlrs7cwez6mlxtruylbrrhxe/playlist.m3u8"
+      }
+     ],
+     "name": "@tvpworld",
+     "site": "bluesky",
+     "countries": [],
+     "sure": false,
+     "title": "Voting in Serbia"
+    }
+   ]
+  },
+  {
+   "headline": "Israel hits east Lebanon after strike kills Hezbollah leader",
+   "source": "DW",
+   "url": "https://rss.dw.com/rdf/rss-en-world",
+   "countries": [
+    "LB",
+    "IL"
+   ],
+   "photos": [
+    "Beirut",
+    "Baalbek"
+   ],
+   "beats": [
+    {
+     "text": "Israel has launched new airstrikes on eastern Lebanon, a day after killing Hezbollah's military commander.",
+     "focus": "Lebanon",
+     "zoom": "country",
+     "red": [
+      "airstrikes",
+      "Hezbollah"
+     ],
+     "headline": true,
+     "props": [
+      {
+       "type": "jet",
+       "place": "Lebanon",
+       "dlat": -1.2,
+       "dlon": -0.6,
+       "heading": 25,
+       "on": "launched",
+       "size": 0.17
+      },
+      {
+       "type": "explosion",
+       "place": "Lebanon",
+       "dlat": 0.1,
+       "dlon": 0.25,
+       "on": "eastern",
+       "size": 0.16
+      }
+     ]
+    },
+    {
+     "text": "The army says it hit a weapons store.",
+     "focus": "Lebanon",
+     "zoom": "country",
+     "red": [
+      "weapons"
+     ],
+     "props": [
+      {
+       "type": "explosion",
+       "place": "Lebanon",
+       "dlat": 0.3,
+       "dlon": 0.4,
+       "size": 0.15
+      }
+     ]
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/sentdefender-mirr.selfhosted.social/post/5xkzqb5ckh222",
+     "time": "2026-12-26T20:12:29.248+00:00",
+     "text": "The Israeli Air Force carried out a targeted strike tonight on an apartment building to the south of Beirut, Lebanon, in an apparent assassination attempt on a senior official of Hezbollah.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3A6sfanwmqr6yr4kavngda4dre/bafkreic5zlhsfwwfp5fjcogba5g24zyewh5lplqch6eqzn4wet6vw2hb2a/playlist.m3u8"
+      }
+     ],
+     "name": "@sentdefender-mirr.selfhosted.social",
+     "site": "bluesky",
+     "countries": [],
+     "title": "Beirut, 26 December"
+    },
+    {
+     "url": "https://bsky.app/profile/sentdefender-mirr.selfhosted.social/post/5xmnhumzc6u22",
+     "time": "2026-12-26T20:17:57.350+00:00",
+     "text": "The target of tonight’s Israeli strike on the southern suburbs of Beirut was reportedly Hezbollah’s top military commander Bilal Abu Issa, with the results of the strike currently unknown.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3A6sfanwmqr6yr4kavngda4dre/bafkreig4o2iafit7nyp54jpevhqr32xwvzb7iz4357oycv6bmpju62ca3i/playlist.m3u8"
+      }
+     ],
+     "name": "@sentdefender-mirr.selfhosted.social",
+     "site": "bluesky",
+     "countries": [],
+     "sure": false,
+     "title": "Beirut, 26 December"
+    }
+   ]
+  },
+  {
+   "headline": "Sheikh Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+   "countries": [
+    "BD",
+    "IN"
+   ],
+   "photos": [
+    "Benapole",
+    "Dhaka"
+   ],
+   "beats": [
+    {
+     "text": "Bangladesh's ousted leader, Sheikh Hasina, says she was blocked from returning home from India.",
+     "focus": "Bangladesh",
+     "zoom": "country",
+     "red": [
+      "blocked",
+      "Hasina"
+     ],
+     "props": [
+      {
+       "type": "route",
+       "from": "Kolkata",
+       "place": "Dhaka",
+       "on": "leader"
+      },
+      {
+       "type": "cross",
+       "place": "Dhaka",
+       "dlat": -0.7,
+       "dlon": -1.4,
+       "on": "blocked",
+       "size": 0.12
+      }
+     ]
+    },
+    {
+     "text": "She faces a death sentence there, and more than 1,500 security personnel guarded one crossing.",
+     "focus": "Bangladesh",
+     "zoom": "country",
+     "red": [
+      "death"
+     ],
+     "stat": {
+      "value": 1500,
+      "on": "1,500",
+      "pre": "more than",
+      "post": "security personnel at the border"
+     },
+     "props": [
+      {
+       "type": "soldiers",
+       "place": "Kolkata",
+       "dlat": 0.6,
+       "dlon": 0.6,
+       "on": "security",
+       "size": 0.15
+      }
+     ]
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/osint-mirrors.bsky.social/post/3n5pkztsr2i6s",
+     "time": "2026-12-28T07:04:43.549+00:00",
+     "text": "Source: @osint613 on X Sheikh Hasina, Bangladesh's ousted leader, has reached the Indian border ahead of her return to Bangladesh.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3A6ww7okz6jqpephokvsrx3dvm/bafkreieym22l2c5kaablly63qod7fr2o2s3ysqmcosjirsji4p2f4xdyou/playlist.m3u8"
+      }
+     ],
+     "name": "@osint-mirrors",
+     "site": "bluesky",
+     "countries": [],
+     "sure": false,
+     "title": "Hasina at the border"
+    }
+   ]
+  },
+  {
+   "headline": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+   "countries": [
+    "CM"
+   ],
+   "photos": [
+    "Yaounde",
+    "Yaounde Cameroon"
+   ],
+   "beats": [
+    {
+     "text": "In Cameroon, at least 21 people have died in a crush at a stadium concert.",
+     "focus": "Yaounde",
+     "zoom": "region",
+     "red": [
+      "died",
+      "crush"
+     ],
+     "stat": {
+      "value": 21,
+      "on": "21",
+      "pre": "at least",
+      "post": "people killed in the crush"
+     },
+     "props": [
+      {
+       "type": "crowd",
+       "place": "Yaounde",
+       "dlat": -0.3,
+       "size": 0.18,
+       "keep": true
+      }
+     ]
+    },
+    {
+     "text": "Witnesses say thousands tried to enter through small gates.",
+     "focus": "Yaounde",
+     "zoom": "city",
+     "red": [
+      "thousands"
+     ],
+     "headline": true
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/globalcrowds.bsky.social/post/3n5q7hoqauk2g",
+     "time": "2026-12-28T13:07:37.151+00:00",
+     "text": "21 KILLED IN CROWD CRUSH AT STADIUM CONCERT IN YAOUNDÉ, CAMEROON Only hours after sharing the tragic news from Nigeria, we are deeply saddened to be writing about another loss of life, this time in Cameroon. At least 21 people died and 31 were injured on Saturday evening in a crowd crush",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3Aki7lerulyq2af7xkqrjz4im4/bafkreidfs7i6bsszhuff7tmwviuqp5ig7pqk77uxojpoytjebr7lmfrnhm/playlist.m3u8"
+      }
+     ],
+     "name": "@globalcrowds",
+     "site": "bluesky",
+     "countries": [],
+     "sure": false,
+     "title": "Yaounde stadium"
+    }
+   ]
+  },
+  {
+   "headline": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "source": "NPR",
+   "url": "https://feeds.npr.org/1004/rss.xml",
+   "countries": [
+    "CD"
+   ],
+   "photos": [
+    "Ebola treatment",
+    "Kinshasa"
+   ],
+   "beats": [
+    {
+     "text": "The Ebola outbreak in Congo has passed 14,000 confirmed cases.",
+     "focus": "DR Congo",
+     "zoom": "country",
+     "red": [
+      "Ebola"
+     ],
+     "stat": {
+      "value": 14001,
+      "on": "14,000",
+      "pre": "now",
+      "post": "confirmed Ebola cases"
+     },
+     "props": [
+      {
+       "type": "virus",
+       "place": "DR Congo",
+       "dlat": -5,
+       "on": "Ebola",
+       "size": 0.17,
+       "keep": true
+      }
+     ]
+    },
+    {
+     "text": "The government says more than 7,000 people have died since May.",
+     "focus": "DR Congo",
+     "zoom": "country",
+     "red": [
+      "died"
+     ],
+     "props": [
+      {
+       "type": "ring",
+       "place": "DR Congo",
+       "dlat": -5,
+       "size": 0.4
+      }
+     ]
+    }
+   ],
+   "clips": [
+    {
+     "url": "https://bsky.app/profile/efe.com/post/3n5lqbiizhm2i",
+     "time": "2026-12-26T18:25:01.143+00:00",
+     "text": "VIDEO | La República Democrática del Congo rebasa la barrera de los 7.000 muertos por el brote de ébola.",
+     "media": [
+      {
+       "kind": "video",
+       "url": "https://video.bsky.app/watch/did%3Aplc%3Aybty5x2ny6ydl4hh6rxqezdo/bafkreiftr3jgealb2jmhjxn7zxmlazm632au5rnoisjjdn4ilnysq7vldi/playlist.m3u8"
+      }
+     ],
+     "name": "@efe.com",
+     "site": "bluesky",
+     "countries": [],
+     "sure": true,
+     "title": "Ebola response, Congo"
+    }
+   ]
+  },
+  {
+   "headline": "Taiwan rejects 'erroneous remarks' after Trump calls it part of China",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+   "countries": [
+    "TW",
+    "CN"
+   ],
+   "photos": [
+    "Taipei",
+    "Taipei 101"
+   ],
+   "beats": [
+    {
+     "text": "And Taiwan has rejected remarks by Donald Trump, who called the island part of China.",
+     "focus": "Taiwan",
+     "zoom": "region",
+     "red": [
+      "rejected",
+      "Trump"
+     ],
+     "props": [
+      {
+       "type": "ring",
+       "place": "Taiwan",
+       "on": "island",
+       "size": 0.3
+      }
+     ],
+     "claims": [
+      {
+       "who": "TRUMP",
+       "says": "part of China"
+      },
+      {
+       "who": "TAIWAN",
+       "says": "separate entities"
+      }
+     ]
+    },
+    {
+     "text": "Its foreign ministry says the two are separate entities.",
+     "focus": "Taiwan",
+     "zoom": "region",
+     "red": [
+      "separate"
+     ],
+     "headline": true
+    }
+   ]
+  }
+ ]
+}

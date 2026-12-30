@@ -1,0 +1,27 @@
+{
+  "name": "News Savy",
+  "timezone": "UTC",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "hook": "This is what happened in the last 24 hours.",
+  "outro": "Watch the full video on our channel, and follow News Savy for more.",
+  "say": {
+    "Saicic": "Sigh-chitch",
+    "Yaounde": "Yah-oon-day",
+    "Zelenskyy": "Zelensky",
+    "Kyiv": "Keev",
+    "Savy": "Savvy"
+  },
+  "theme": {
+    "brand": [
+      "NEWS",
+      "SAVY"
+    ],
+    "full": "WATCH THE FULL VIDEO ON OUR CHANNEL",
+    "tagline": "THE WORLD IN 24 HOURS",
+    "accent": "#e3132c",
+    "navy": "#0a1c48",
+    "blue": "#1f6bff",
+    "on": "#ffffff"
+  }
+}

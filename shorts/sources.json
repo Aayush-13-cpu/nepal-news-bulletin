@@ -1,0 +1,18 @@
+[
+  {"name": "BBC", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+  {"name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml"},
+  {"name": "DW", "url": "https://rss.dw.com/rdf/rss-en-world"},
+  {"name": "France 24", "url": "https://www.france24.com/en/rss"},
+  {"name": "NPR", "url": "https://feeds.npr.org/1004/rss.xml"},
+  {"name": "UN News", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"},
+  {"name": "The Guardian", "url": "https://www.theguardian.com/world/rss"},
+  {"name": "Sky News", "url": "https://feeds.skynews.com/feeds/rss/world.xml"},
+  {"name": "Euronews", "url": "https://www.euronews.com/rss?level=theme&name=news"},
+  {"name": "CBS News", "url": "https://www.cbsnews.com/latest/rss/world"},
+  {"name": "CNA", "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6311"},
+  {"name": "The Hindu", "url": "https://www.thehindu.com/news/international/feeder/default.rss"},
+  {"name": "PBS", "url": "https://www.pbs.org/newshour/feeds/rss/world"},
+  {"name": "RFI", "url": "https://www.rfi.fr/en/rss"},
+  {"name": "Straits Times", "url": "https://www.straitstimes.com/news/world/rss.xml"},
+  {"name": "Kyiv Independent", "url": "https://kyivindependent.com/news-archive/rss/"}
+]

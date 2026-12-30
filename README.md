@@ -12,6 +12,18 @@ news_24h/bulletin.sh
 
 ---
 
+## One command for everything
+
+```bash
+python3 generate.py                   # the long bulletin and the daily reel with its posts, side by side
+python3 generate.py long --hours 24   # only the bulletin (12 hours by default); --redo ID renders one again
+python3 generate.py short             # only the reel and posts; --story F renders shorts/stories/F
+```
+
+Both are built on GitHub's runners and downloaded here: the bulletin into its dossier's `production/`, the reel and posts into `shorts/output/<release>/`. The reel lives in [`shorts/`](shorts/README.md) (workflow `news-short.yml`); everything below is about the long bulletin. `news_24h/bulletin.sh` still works and calls `generate.py long`.
+
+---
+
 ## 1. Make your first video
 
 You need a GitHub account, `git`, the [GitHub CLI `gh`](https://cli.github.com) and `bash` (Linux, macOS, or WSL on Windows). You do **not** need Python or ffmpeg for this section.

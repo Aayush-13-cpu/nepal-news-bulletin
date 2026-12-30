@@ -1,0 +1,83 @@
+<!doctype html><meta charset="utf-8"><link rel="icon" href="data:,">
+<style>
+@font-face{font-family:Inter;font-weight:700;src:url(/assets/fonts/Inter-Bold.ttf)}
+@font-face{font-family:Inter;font-weight:900;src:url(/assets/fonts/Inter-Black.ttf)}
+@font-face{font-family:Mono;src:url(/assets/fonts/JetBrainsMono-Bold.ttf)}
+@font-face{font-family:Anton;src:url(/assets/fonts/Anton-Regular.ttf)}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;overflow:hidden;position:relative;background:var(--navy);color:#fff;font:700 34px/1.32 Inter}
+body>*{position:absolute}
+/* The same in every post, always in the same place: wordmark, date, the slanted red and blue stripes, the navy panel, the foot */
+#photo{left:0;top:0;width:1080px;height:860px;object-fit:cover;object-position:50% 30%}
+#shade{left:0;right:0;top:0;height:240px;background:linear-gradient(#040b20d9,#040b2000)}
+#band{inset:0}#band div{position:absolute;inset:0}
+#red{background:var(--accent);clip-path:polygon(0 776px,100% 676px,100% 1350px,0 1350px)}
+#blue{background:var(--blue);clip-path:polygon(0 794px,100% 694px,100% 1350px,0 1350px)}
+#panel{background:linear-gradient(170deg,#12307a,var(--navy) 55%,#050e28);clip-path:polygon(0 806px,100% 706px,100% 1350px,0 1350px)}
+#mark{left:60px;top:50px;display:flex;align-items:center;gap:14px;font:60px/76px Anton;letter-spacing:.5px;text-shadow:0 3px 10px #000a}
+#mark b{font-weight:400;padding:0 16px;background:var(--accent);box-shadow:8px 8px 0 var(--blue);text-shadow:none}
+#date{right:60px;top:64px;padding:0 20px;font:900 26px/50px Inter;letter-spacing:2px;background:var(--navy);border-left:8px solid var(--blue)}
+#main{left:60px;right:60px;top:822px;height:424px;display:flex;flex-direction:column;justify-content:center;gap:24px}
+#where{display:flex;align-items:center;gap:18px;width:max-content;white-space:nowrap;font:900 32px/44px Inter;letter-spacing:4px;text-transform:uppercase}
+#where img{height:44px;max-width:88px;border-radius:5px;box-shadow:0 0 0 2px #fff6}
+#title{font-family:Anton;font-weight:400;line-height:1.27;text-transform:uppercase;text-wrap:balance}
+#title b{display:inline-block;line-height:1.13;font-weight:400;background:var(--accent);padding:0 .12em}
+#where img+img,#where span+img{margin-left:22px}
+#text{color:#dbe6ff;text-wrap:pretty}
+#foot{left:60px;right:60px;top:1262px;height:62px;display:flex;align-items:center;justify-content:space-between;gap:30px;border-top:2px solid #ffffff2e;padding-top:12px;font:20px/1.25 Mono;color:#b9c9ee;white-space:nowrap;text-transform:uppercase}
+#foot span{white-space:pre-line}#foot b{font:900 24px Inter;color:#fff;letter-spacing:.5px}
+#face{right:60px;top:560px;width:216px;height:216px;border-radius:50%;border:7px solid #fff;background:radial-gradient(circle at 50% 35%,var(--blue),var(--navy));overflow:hidden;box-shadow:0 10px 30px #0009}
+#face img{position:absolute;left:50%;bottom:-14px;height:205px;transform:translateX(-50%)}
+#name{right:60px;top:752px;width:216px;text-align:center}#name b{display:inline-block;padding:7px 16px;background:var(--accent);font:900 22px Inter;letter-spacing:1px;white-space:nowrap}
+/* the big number */
+.number #photo{height:1350px;filter:grayscale(1) contrast(1.05)}
+.number #shade{height:1350px;background:linear-gradient(#0a1c48b8,#0a1c48d9 45%,#0a1c48cc)}
+.number #red,.number #blue,.number #panel{transform:translateY(190px)}
+.number #main{top:200px;height:660px}
+#big{font:300px/1.12 Anton;white-space:nowrap;width:max-content;text-shadow:9px 9px 0 var(--accent)}
+.number #text{position:absolute;top:836px;left:0;right:0;height:200px;color:#fff;font-weight:900}
+/* the cover: a slice of each of the first three stories */
+#slices{inset:0}#slices img{position:absolute;top:0;height:500px;width:460px;object-fit:cover;object-position:50% 30%;clip-path:polygon(100px 0,100% 0,360px 100%,0 100%)}
+#slices img:nth-child(1){left:-100px}#slices img:nth-child(2){left:265px}#slices img:nth-child(3){left:630px;width:560px;clip-path:polygon(100px 0,100% 0,100% 100%,0 100%)}
+body:not(.cover) #slices,.cover #photo{display:none}.cover #red,.cover #blue,.cover #panel{transform:translateY(-300px);height:1700px;bottom:auto}
+.cover #red{clip-path:polygon(0 776px,100% 676px,100% 100%,0 100%)}.cover #blue{clip-path:polygon(0 794px,100% 694px,100% 100%,0 100%)}.cover #panel{clip-path:polygon(0 806px,100% 706px,100% 100%,0 100%)}
+.cover #main{top:500px;height:746px;gap:26px}
+.cover #title{font-size:92px}
+#list{display:flex;flex-direction:column;gap:14px;padding:0;list-style:none}
+#list li{display:flex;align-items:center;gap:24px;font:900 1em/1.15 Inter;letter-spacing:-.3px;text-transform:uppercase}
+#list img{width:72px;height:48px;object-fit:cover;border-radius:5px;box-shadow:0 0 0 2px #fff6;flex:none}
+</style>
+<body>
+<img id="photo"><div id="slices"></div><div id="shade"></div><div id="band"><div id="red"></div><div id="blue"></div><div id="panel"></div></div>
+<div id="mark"></div><div id="date"></div><div id="main"></div><div id="face"><img></div><div id="name"><b></b></div>
+<div id="foot"><span></span><b></b></div>
+<script type="module">
+const { theme, date, posts } = await (await fetch('/work/posts.json')).json();
+const $ = (id) => document.getElementById(id), esc = (s) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
+for (const k of ['accent', 'navy', 'blue']) document.documentElement.style.setProperty(`--${k}`, theme[k]);
+$('mark').innerHTML = `${esc(theme.brand[0])}<b>${esc(theme.brand[1])}</b>`; $('date').textContent = date;
+await Promise.all(['700 1em Inter', '900 1em Inter', '1em Mono', '1em Anton'].map((f) => document.fonts.load(f)));
+const load = async (img, src) => { img.src = src; await img.decode(); };
+// the largest size at which everything fits its box
+const fit = (el, most, least, ok) => { for (let s = most; s >= least; s -= 2) { el.style.fontSize = s + 'px'; if (ok()) return; } throw new Error(`the text does not fit: ${el.textContent}`); };
+window.show = async (i) => {
+  const p = posts[i], main = $('main'); document.body.className = p.kind;
+  $('slices').innerHTML = (p.pictures ?? []).map((s) => `<img src="${esc(s)}">`).join('');
+  if (!p.pictures) await load($('photo'), p.src);
+  $('foot').firstChild.textContent = [p.source && `Source: ${p.source}`, p.credit && `Picture: ${p.credit}`].filter(Boolean).join('\n'); $('foot').lastChild.textContent = 'FOLLOW ' + theme.brand.join(' ');
+  fit($('foot').firstChild, 21, 13, () => $('foot').firstChild.offsetHeight <= 54);
+  $('face').hidden = $('name').hidden = !p.face;
+  if (p.face) { await load($('face').firstChild, p.face.src); $('name').firstChild.textContent = p.face.name; }
+  const where = p.places ? `<div id="where">${p.places.map((c) => `<img src="${esc(c.flag)}"><span>${esc(c.name)}</span>`).join('')}</div>` : '';
+  if (p.kind === 'cover') main.innerHTML = `<h1 id="title">The world in <b>24 hours</b></h1><ul id="list">${p.stories.map((s) => `<li><img src="${esc(s.flag)}">${esc(s.title)}</li>`).join('')}</ul>`;
+  else if (p.kind === 'number') main.innerHTML = `${where}<div id="big">${esc(p.number)}</div><p id="text">${esc(p.text)}</p>`;
+  else main.innerHTML = `${where}<h1 id="title">${p.title.split(' ').map((w) => (p.hot.includes(w) ? `<b>${esc(w)}</b>` : esc(w))).join(' ')}</h1><p id="text">${esc(p.text)}</p>`;
+  await Promise.all([...document.querySelectorAll('#main img,#slices img')].map((m) => m.decode()));
+  const inside = () => main.scrollHeight <= main.clientHeight && main.scrollWidth <= main.clientWidth;
+  if (p.places) fit($('where'), 32, 16, () => $('where').offsetWidth <= 960);
+  if (p.kind === 'number') { fit($('big'), 330, 90, () => $('big').offsetWidth <= 950); fit($('text'), 50, 24, () => $('text').scrollHeight <= 200); }
+  else if (p.kind === 'cover') fit($('list'), 44, 22, inside);
+  else fit($('title'), 104, 44, inside);
+};
+window.names = posts.map((p) => p.file); window.ready = true;
+</script>

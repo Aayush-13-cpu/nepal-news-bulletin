@@ -1,0 +1,9 @@
+{
+  "name": "news-24-hr",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "puppeteer-core": "^24.0.0",
+    "three": "^0.180.0"
+  }
+}
